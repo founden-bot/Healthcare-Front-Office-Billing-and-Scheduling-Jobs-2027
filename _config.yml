@@ -1,0 +1,11 @@
+title: "Healthcare Front Office, Scheduling, Billing and Coding Jobs by State, 2027"
+description: "Healthcare Front Office, Billing and Scheduling Jobs in every US state, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
