@@ -13,8 +13,8 @@ description: "5 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 3 |
 | St. Elizabeth Healthcare | [Registration Specialist PRN](https://carejobs.now/jobs/st-elizabeth-healthcare/registration-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
 | St. Elizabeth Healthcare | [Clinical Office Assistant - Medical Oncology Clinic](https://carejobs.now/jobs/st-elizabeth-healthcare/clinical-office-assistant-medical-oncology-clinic?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 5 |
 | OrthoCincy | [Certified Coder](https://carejobs.now/jobs/orthocincy/certified-coder?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 16 |
 | OrthoCincy | [Medical Office Scheduler](https://carejobs.now/jobs/orthocincy/medical-office-scheduler?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 13 |
-| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 3 |

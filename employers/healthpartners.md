@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # HealthPartners: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at HealthPartners on this list. Updated Dec 30, 2026.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**15 open healthcare front office, scheduling, billing and coding jobs at HealthPartners on this list. Updated Dec 30, 2026.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,8 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Receptionist III, Women's Services](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-women-s-services?utm_source=github&utm_medium=front-office-jobs-list) | Burnsville, MN | $20.13-$30.19/hr | Nov 20 |
+| [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.13-$30.19/hr | Sep 24 |
 | [Medical II Receptionist](https://carejobs.now/jobs/healthpartners/medical-ii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.54-$29.32/hr | Dec 29 |
 | [Team Lead, Patient Financial Services, Patient Access](https://carejobs.now/jobs/healthpartners/team-lead-patient-financial-services-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $24.76-$37.14/hr | Dec 22 |
 | [Ambulatory Reception Scheduler Coordinator](https://carejobs.now/jobs/healthpartners/ambulatory-reception-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $20.13-$30.19/hr | Dec 21 |

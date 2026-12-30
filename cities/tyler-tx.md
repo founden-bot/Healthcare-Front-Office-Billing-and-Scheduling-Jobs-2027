@@ -1,11 +1,11 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Tyler, TX (2027)"
-description: "8 open healthcare front office, scheduling, billing and coding jobs in Tyler, Texas, with the pay each posting states. Updated every day."
+description: "9 open healthcare front office, scheduling, billing and coding jobs in Tyler, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Tyler, TX (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs in Tyler, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open healthcare front office, scheduling, billing and coding jobs in Tyler, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "8 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| EyeCare Partners | [Medical Receptionist - Tyler, TX](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 5 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | CHRISTUS Health | [Patient Access Representative - Patient Access Center - Tyler, TX](https://carejobs.now/jobs/christus-health/patient-access-representative-patient-access-center-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | CHRISTUS Health | [Specialty Coder Senior - Coding PB - Tyler, TX](https://carejobs.now/jobs/christus-health/specialty-coder-senior-coding-pb-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |

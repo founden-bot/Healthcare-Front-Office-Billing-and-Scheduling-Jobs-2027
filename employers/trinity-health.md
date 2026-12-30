@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Trinity Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**61 open healthcare front office, scheduling, billing and coding jobs at Trinity Health on this list. Updated Dec 30, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**60 open healthcare front office, scheduling, billing and coding jobs at Trinity Health on this list. Updated Dec 30, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -20,7 +20,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Scheduling Specialist, Per Diem](https://carejobs.now/jobs/trinity-health/scheduling-specialist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 29 |
 | [Unit Secretary 32 hours day shift - ER](https://carejobs.now/jobs/trinity-health/unit-secretary-32-hours-day-shift-er?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80/hour | Dec 29 |
 | [Coordinator, Patient Access](https://carejobs.now/jobs/trinity-health/coordinator-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 28 |
-| [Front Desk Registration - Imaging Office](https://carejobs.now/jobs/trinity-health/front-desk-registration-imaging-office?utm_source=github&utm_medium=front-office-jobs-list) | Troy, NY | $19.15 - $24.55/hour | Dec 28 |
 | [Medical Receptionist - Primary Care Canton](https://carejobs.now/jobs/trinity-health/medical-receptionist-primary-care-canton?utm_source=github&utm_medium=front-office-jobs-list) | Canton Township, MI |  | Dec 28 |
 | [Medical Receptionist Academic Family Medicine Livingston](https://carejobs.now/jobs/trinity-health/medical-receptionist-academic-family-medicine-livingston?utm_source=github&utm_medium=front-office-jobs-list) | Brighton, MI |  | Dec 28 |
 | [Patient Access Representative](https://carejobs.now/jobs/trinity-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 28 |

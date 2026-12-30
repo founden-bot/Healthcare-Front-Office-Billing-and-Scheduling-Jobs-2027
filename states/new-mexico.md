@@ -5,7 +5,7 @@ description: "108 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in New Mexico (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 29 |
 | Presbyterian Healthcare Services | [Patient Access Advocate I-PresNow-ABQ](https://carejobs.now/jobs/presbyterian-healthcare-services/patient-access-advocate-i-presnow-abq?utm_source=github&utm_medium=front-office-jobs-list) | Isleta and Coors, NM |  | Dec 29 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 23 |
@@ -34,7 +35,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 | Gila Regional Medical Center | [Patient Access Representative (Cancer Center)](https://carejobs.now/jobs/gila-regional-medical-center/patient-access-representative-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Silver City, NM |  | Dec 11 |
 | Presbyterian Medical Services | [Customer Access Representative](https://carejobs.now/jobs/presbyterian-medical-services/customer-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Farmington, Grants and 2 more, NM |  | Dec 8 |
 | CHRISTUS Health | [Patient Access Representative - Patient Access Center - Santa Fe, NM](https://carejobs.now/jobs/christus-health/patient-access-representative-patient-access-center-santa-fe-nm?utm_source=github&utm_medium=front-office-jobs-list) | Santa Fe, NM |  | Dec 7 |
-| Providence | [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
 | CHRISTUS Health | [Patient Access Representative Lead - Patient Access Center - Alamogordo, NM](https://carejobs.now/jobs/christus-health/patient-access-representative-lead-patient-access-center-alamogordo-nm?utm_source=github&utm_medium=front-office-jobs-list) | Alamogordo, NM |  | Dec 2 |
 | Ardent Health | [Financial Counselor Oncology](https://carejobs.now/jobs/ardent-health/financial-counselor-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 1 |
 | Holy Cross Medical Center | [Clinic Access Representative - Primary Care](https://carejobs.now/jobs/holy-cross-medical-center/clinic-access-representative-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Taos, NM |  | Nov 18 |
@@ -54,11 +54,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque and Las Cruces, NM |  | Dec 28 |
+| Eye Associates of New Mexico | [Medical Receptionist](https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque and Santa Fe, NM |  | Dec 23 |
 | Three Crosses Regional Hospital | [Medical Receptionist - TCRH Family Clinic 241- FT](https://carejobs.now/jobs/three-crosses-regional-hospital/medical-receptionist-tcrh-family-clinic-241-ft?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 28 |
 | LifePoint Health | [Front Desk Representative](https://carejobs.now/jobs/lifepoint-health/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 28 |
 | CHS (Community Health Systems) | [Receptionist- MountainView Pulmonology and Sleep Lab](https://carejobs.now/jobs/chs-community-health-systems/receptionist-mountainview-pulmonology-and-sleep-lab?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 28 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque and Las Cruces, NM |  | Dec 28 |
-| Eye Associates of New Mexico | [Medical Receptionist](https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque and Santa Fe, NM |  | Dec 23 |
 | Dental Dreams | [Bilingual Receptionist (Central)](https://carejobs.now/jobs/dental-dreams/bilingual-receptionist-central?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM | $15-$18/hr | Dec 23 |
 | Dental Dreams | [Dental Receptionist (Bilingual)](https://carejobs.now/jobs/dental-dreams/dental-receptionist-bilingual?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM | $15-$17/hr | Dec 23 |
 | Holy Cross Medical Center | [Front Office Coordinator](https://carejobs.now/jobs/holy-cross-medical-center/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Taos, NM |  | Dec 16 |

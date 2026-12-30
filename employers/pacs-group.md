@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # PACS Group: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**18 open healthcare front office, scheduling, billing and coding jobs at PACS Group on this list. Updated Dec 30, 2026.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**17 open healthcare front office, scheduling, billing and coding jobs at PACS Group on this list. Updated Dec 30, 2026.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -18,7 +18,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Castro Valley and Sonoma, CA |  | Dec 29 |
 | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Live Oak and San Diego, CA |  | Dec 28 |
 | [Receptionist / Medical Records Assistant](https://carejobs.now/jobs/pacs-group/receptionist-medical-records-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC | $18-$20/hour | Dec 28 |
-| [Evening Receptionist](https://carejobs.now/jobs/pacs-group/evening-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 23 |
 | [Weekend Receptionist - Palm Valley Post Acute](https://carejobs.now/jobs/pacs-group/weekend-receptionist-palm-valley-post-acute?utm_source=github&utm_medium=front-office-jobs-list) | Goodyear, AZ |  | Dec 23 |
 | [Receptionist Part Time-Weekends](https://carejobs.now/jobs/pacs-group/receptionist-part-time-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Las Vegas, NV |  | Dec 22 |
 | [Unit Secretary-Ward Clerk](https://carejobs.now/jobs/pacs-group/unit-secretary-ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Napa, CA |  | Dec 22 |

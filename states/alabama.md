@@ -5,13 +5,13 @@ description: "235 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Alabama (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (26), [Mobile](../cities/mobile-al.md) (21), [Huntsville](../cities/huntsville-al.md) (15), [Montgomery](../cities/montgomery-al.md) (15)
+By city: [Birmingham](../cities/birmingham-al.md) (26), [Mobile](../cities/mobile-al.md) (22), [Huntsville](../cities/huntsville-al.md) (15), [Montgomery](../cities/montgomery-al.md) (15)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (77), [Medical receptionists](#medical-receptionists) (54), [Medical administrative assistants](#medical-administrative-assistants) (17), [Medical schedulers](#medical-schedulers) (34), [Health unit coordinators](#health-unit-coordinators) (19), [Medical coders](#medical-coders) (18), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (9)
 
@@ -58,10 +58,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Athens and Huntsville, AL |  | Dec 29 |
+| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 10 |
+| American Family Care | [Medical Receptionist-PRN](https://carejobs.now/jobs/american-family-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Mobile, AL |  | Sep 23 |
 | Alabama Oncology | [Receptionist - Grandview Clinic Location](https://carejobs.now/jobs/alabama-oncology/receptionist-grandview-clinic-location?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Homewood, AL |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Athens and Huntsville, AL |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist - Overnight Weekends](https://carejobs.now/jobs/brookdale-senior-living/receptionist-overnight-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Huntsville, AL |  | Dec 28 |
 | DNA Comprehensive Therapy Services | [Front Desk Receptionist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 28 |
 | EyeCare Partners | [Front Office Specialist - Mobile, AL](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-mobile-al?utm_source=github&utm_medium=front-office-jobs-list) | Mobile, AL |  | Dec 23 |
@@ -75,7 +77,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 | Huntsville Hospital Health System | [Receptionist-Jones Valley FP Clinic-CWPN-FT](https://carejobs.now/jobs/hh-health-system/receptionist-jones-valley-fp-clinic-cwpn-ft?utm_source=github&utm_medium=front-office-jobs-list) | Huntsville, AL |  | Dec 12 |
 | Huntsville Hospital Health System | [Receptionist-OB-GYN Clinic-CWPN-FT](https://carejobs.now/jobs/hh-health-system/receptionist-ob-gyn-clinic-cwpn-ft?utm_source=github&utm_medium=front-office-jobs-list) | Huntsville, AL |  | Dec 12 |
 | Christ Health Center | [Front Office Receptionist](https://carejobs.now/jobs/christ-health-center/front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL | $17-$19/hr | Dec 11 |
-| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 10 |
 | CHS (Community Health Systems) | [Receptionist - Dothan Surgical Services](https://carejobs.now/jobs/chs-community-health-systems/receptionist-dothan-surgical-services?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Dec 10 |
 | Clearview Cancer Institute | [Receptionist - CCI Main](https://carejobs.now/jobs/clearview-cancer-institute/receptionist-cci-main?utm_source=github&utm_medium=front-office-jobs-list) | Huntsville, AL |  | Dec 10 |
 | Christ Health Center | [Bilingual Front Office Receptionist](https://carejobs.now/jobs/christ-health-center/bilingual-front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL | $17-$18/hr | Dec 9 |
@@ -87,7 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 | CHS (Community Health Systems) | [Receptionist - FMG Cardiology](https://carejobs.now/jobs/chs-community-health-systems/receptionist-fmg-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Nov 25 |
 | CHS (Community Health Systems) | [Receptionist - FMG PrimeCare Dothan](https://carejobs.now/jobs/chs-community-health-systems/receptionist-fmg-primecare-dothan?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Nov 25 |
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Florence, AL |  | Nov 14 |
-| Stonehaven Health and Rehabilitation Center | [Medical Records / Receptionist](https://carejobs.now/jobs/stonehaven-health-and-rehabilitation-center/medical-records-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bessemer, AL |  | Nov 11 |
 
 ## Medical administrative assistants
 

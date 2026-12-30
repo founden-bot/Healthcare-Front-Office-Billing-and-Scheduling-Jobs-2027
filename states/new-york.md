@@ -1,17 +1,17 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in New York (2027)"
-description: "1,059 open healthcare front office, scheduling, billing and coding jobs in New York, at Albany Med Health System, Mount Sinai Health System, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "1,059 open healthcare front office, scheduling, billing and coding jobs in New York, at Albany Med Health System, Northwell Health, Mount Sinai Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in New York (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (21), [Albany](../cities/albany-ny.md) (20), [Brooklyn](../cities/brooklyn-ny.md) (17), [Rochester](../cities/rochester-ny.md) (13), [Syracuse](../cities/syracuse-ny.md) (11), [Binghamton](../cities/binghamton-ny.md) (7), [Garden City](../cities/garden-city-ny.md) (6), [Saratoga Springs](../cities/saratoga-springs-ny.md) (6), [Bronx](../cities/bronx-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (25), [Albany](../cities/albany-ny.md) (20), [Brooklyn](../cities/brooklyn-ny.md) (18), [Rochester](../cities/rochester-ny.md) (12), [Syracuse](../cities/syracuse-ny.md) (11), [Binghamton](../cities/binghamton-ny.md) (7), [Saratoga Springs](../cities/saratoga-springs-ny.md) (7), [Garden City](../cities/garden-city-ny.md) (6), [Queens](../cities/queens-ny.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (287), [Medical receptionists](#medical-receptionists) (267), [Medical administrative assistants](#medical-administrative-assistants) (273), [Medical schedulers](#medical-schedulers) (77), [Health unit coordinators](#health-unit-coordinators) (47), [Medical coders](#medical-coders) (53), [Medical billers](#medical-billers) (36), [Health information technicians](#health-information-technicians) (19)
 
@@ -58,6 +58,25 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Community Medical and Dental Care | [Medical Receptionist](https://carejobs.now/jobs/community-medical-and-dental-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Monsey, NY | $18-$26/hr | Dec 28 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 23 |
+| OWM Integrative Wellness | [Medical Receptionist - Buffalo, NY](https://carejobs.now/jobs/owm-integrative-wellness/medical-receptionist-buffalo-ny?utm_source=github&utm_medium=front-office-jobs-list) | Buffalo, NY | $24-$26/hr | Dec 18 |
+| Refocus Eye Health | [Medical Receptionist - Keyhani Eye Associates](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist-keyhani-eye-associates?utm_source=github&utm_medium=front-office-jobs-list) | Yorktown Heights, NY | $18-$23/hr | Nov 18 |
+| Northwell Health | [Medical Receptionist - FlexStaff](https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New Hyde Park, NY | $20/hr | Oct 28 |
+| Rendr | [Medical Receptionist - Brooklyn, NY](https://carejobs.now/jobs/rendr/medical-receptionist-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY |  | Oct 23 |
+| Advanced Dermatology | [Medical Receptionist](https://carejobs.now/jobs/advanced-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New York and Albertson, NY | $21-$23/hr | Oct 20 |
+| Northwell Health | [Medical Receptionist – FlexStaff (Temp)](https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff-temp?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $20/hr | Oct 7 |
+| Northwell Health | [Medical Receptionist (Temp) FlexStaff](https://carejobs.now/jobs/northwell-health/medical-receptionist-temp-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New York, Staten Island and 4 more, NY | $20/hr | Oct 7 |
+| Gotham Podiatry | [Medical Receptionist - New York, NY](https://carejobs.now/jobs/gotham-podiatry/medical-receptionist-new-york-ny?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $50000-$55000/yr | Sep 28 |
+| Rendr | [Medical Receptionist - Full Time/Part Time - Brooklyn, NY](https://carejobs.now/jobs/rendr/medical-receptionist-full-time-part-time-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY |  | Sep 15 |
+| The Center for Rheumatology Llp | [Medical Receptionist Saratoga](https://carejobs.now/jobs/the-center-for-rheumatology-llp/medical-receptionist-saratoga?utm_source=github&utm_medium=front-office-jobs-list) | Saratoga Springs, NY | $18-$19/hr | Jun 4 |
+| The Dermatology Specialists | [Dermatology Medical Receptionist - Nassau County](https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-nassau-county?utm_source=github&utm_medium=front-office-jobs-list) | Bellmore, NY | $18.50 per hour | Dec 22, 2025 |
+| The Dermatology Specialists | [Dermatology Medical Receptionist - New Rochelle](https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-new-rochelle?utm_source=github&utm_medium=front-office-jobs-list) | New Rochelle, NY | $18.50 per hour | Aug 14, 2025 |
+| OCLI Vision | [Medical Receptionist](https://carejobs.now/jobs/ocli-vision/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Patchogue, East Setauket and 6 more, NY | $18-$24/hr | Dec 28 |
+| Rendr | [Medical Receptionist - Flushing, NY](https://carejobs.now/jobs/rendr/medical-receptionist-flushing-ny?utm_source=github&utm_medium=front-office-jobs-list) | Queens, NY |  | Nov 11 |
+| Rendr | [Medical Receptionist - Part Time - Brooklyn, NY](https://carejobs.now/jobs/rendr/medical-receptionist-part-time-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY |  | Aug 4 |
+| Rendr | [Medical Receptionist - Full Time - Flushing, NY](https://carejobs.now/jobs/rendr/medical-receptionist-full-time-flushing-ny?utm_source=github&utm_medium=front-office-jobs-list) | Queens, NY |  | Jun 25 |
+| The Dermatology Specialists | [Dermatology Medical Receptionist - Manhattan](https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-manhattan?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $18.50 per hour | Jan 6, 2025 |
 | Spring Fertility | [Front Desk Coordinator](https://carejobs.now/jobs/spring-fertility/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $20-$28/hr | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Niskayuna and Syracuse, NY |  | Dec 29 |
 | U.S. Physical Therapy | [Front Desk Coordinator (N. Patchogue-Part Time)](https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator-n-patchogue-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Patchogue, NY | $17 - $20/hour | Dec 29 |
@@ -69,25 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 | Trinity Health | [Medical Receptionist - Outpatient Behavioral Health](https://carejobs.now/jobs/trinity-health/medical-receptionist-outpatient-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Syracuse, NY | $18.14 - $22.10/hour | Dec 29 |
 | WellNow Urgent Care | [Receptionist](https://carejobs.now/jobs/wellnow-urgent-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Amherst, Oneonta and 4 more, NY | $17-$18/hr | Dec 29 |
 | U.S. Physical Therapy | [Front Desk Coordinator (Plainview-Full Time)](https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator-plainview-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Plainview, NY | $17 - $20/hour | Dec 28 |
-| U.S. Physical Therapy | [Front Desk Coordinator (Full Time)](https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $17 - $20/hour | Dec 28 |
-| OCLI Vision | [Medical Receptionist (Experienced)](https://carejobs.now/jobs/ocli-vision/medical-receptionist-experienced?utm_source=github&utm_medium=front-office-jobs-list) | Hawthorne, NY | $18-$26/hr | Dec 28 |
-| OCLI Vision | [Medical Receptionist](https://carejobs.now/jobs/ocli-vision/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Patchogue, East Setauket and 6 more, NY | $18-$24/hr | Dec 28 |
-| Blossom Healthcare Center | [Receptionist](https://carejobs.now/jobs/blossom-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $16.88-$18.92/hr | Dec 28 |
-| Community Medical and Dental Care | [Medical Receptionist](https://carejobs.now/jobs/community-medical-and-dental-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Monsey, NY | $18-$26/hr | Dec 28 |
-| Trinity Health | [Front Desk Registration - Imaging Office](https://carejobs.now/jobs/trinity-health/front-desk-registration-imaging-office?utm_source=github&utm_medium=front-office-jobs-list) | Troy, NY | $19.15 - $24.55/hour | Dec 28 |
-| Valor Healthcare | [Medical Office Receptionist](https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Glens Falls and Ithaca, NY |  | Dec 23 |
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 23 |
-| Premier Care Dental Management | [Front Desk Coordinator (Pediatrics)](https://carejobs.now/jobs/premier-care-dental-management/front-desk-coordinator-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | North Massapequa, NY | $17/HR - $23/HR | Dec 23 |
-| Centers Health Care | [Receptionist - NY](https://carejobs.now/jobs/centers-health-care/receptionist-ny?utm_source=github&utm_medium=front-office-jobs-list) | New York |  | Dec 23 |
-| Centers Health Care | [Front Desk Receptionist - NY](https://carejobs.now/jobs/centers-health-care/front-desk-receptionist-ny?utm_source=github&utm_medium=front-office-jobs-list) | New York |  | Dec 23 |
-| ENT and Allergy Associates | [Medical Receptionist - Babylon](https://carejobs.now/jobs/ent-and-allergy-associates/medical-receptionist-babylon?utm_source=github&utm_medium=front-office-jobs-list) | Babylon, NY | $21/hr | Dec 23 |
-| Premier Care Dental Management | [Front Desk Coordinator (Pediatric/Orthodontic)](https://carejobs.now/jobs/premier-care-dental-management/front-desk-coordinator-pediatric-orthodontic?utm_source=github&utm_medium=front-office-jobs-list) | Rye Brook, NY | $23/hr - $25/hr | Dec 22 |
-| Dental365 | [Front Desk Coordinator (Pediatric/Orthodontic)](https://carejobs.now/jobs/dental365/front-desk-coordinator-pediatric-orthodontic?utm_source=github&utm_medium=front-office-jobs-list) | Rye Brook, NY | $23/hr - $25/hr | Dec 22 |
-| Bronx Center | [Front Desk Receptionist](https://carejobs.now/jobs/bronx-center/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bronx, NY | $18/hr | Dec 22 |
-| Brooklyn Center | [Receptionist](https://carejobs.now/jobs/brooklyn-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $18.87/hr | Dec 22 |
-| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Pomona and New York, NY |  | Dec 22 |
-| PM Pediatric Care | [Front Desk Associate (Full-Time) Bellerose, NY](https://carejobs.now/jobs/pm-pediatric-care/front-desk-associate-full-time-bellerose-ny?utm_source=github&utm_medium=front-office-jobs-list) | Bellerose, NY | $18 - $25/hour | Dec 22 |
-| ENT and Allergy Associates | [Medical Receptionist - Plainview](https://carejobs.now/jobs/ent-and-allergy-associates/medical-receptionist-plainview?utm_source=github&utm_medium=front-office-jobs-list) | Plainview, NY | $21/hr | Dec 21 |
 
 ## Medical administrative assistants
 
@@ -132,6 +132,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Valley View Manor | [Nursing Scheduler and Medical records](https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, NY | $22-$28/hr | Nov 11 |
 | Affirmed Home Care | [Scheduling Coordinator](https://carejobs.now/jobs/affirmed-home-care/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Garden City and Manhattan, NY | $60000-$70000/yr | Dec 29 |
 | Americare | [Scheduling Coordinator](https://carejobs.now/jobs/americare/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY |  | Dec 29 |
 | Elite Home Health Care | [Overnight On-Call Scheduler](https://carejobs.now/jobs/elite-home-health-care/overnight-on-call-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $25-$27/hr | Dec 29 |
@@ -161,7 +162,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 | Ellis Medicine | [Scheduling Coordinator II](https://carejobs.now/jobs/ellis-medicine/scheduling-coordinator-ii?utm_source=github&utm_medium=front-office-jobs-list) | Schenectady, NY | $17.46-$25.32/hr | Dec 9 |
 | Rochester Regional Health | [Lead Scheduler - Unity Hospital - Plastic Surgery (Full-Time, Days) - Rochester, NY](https://carejobs.now/jobs/rochester-regional-health/lead-scheduler-unity-hospital-plastic-surgery-full-time-days-rochester-ny?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY |  | Dec 8 |
 | Helio Health | [Centralized Scheduler](https://carejobs.now/jobs/helio-health/centralized-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Utica, NY | $18.67 - $20.76 per hour | Dec 3 |
-| St. John's Riverside Hospital | [Scheduling Coordinator](https://carejobs.now/jobs/st-johns-riverside-hospital/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Yonkers, NY |  | Dec 1 |
 
 ## Health unit coordinators
 
@@ -206,6 +206,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
 | Rochester Regional Health | [Coder - Outpatient - Rochester, NY](https://carejobs.now/jobs/rochester-regional-health/coder-outpatient-rochester-ny?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY |  | Dec 22 |
 | University of Rochester Medical Center | [Med Records Coder II](https://carejobs.now/jobs/university-of-rochester-medical-center/med-records-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | New York | $20.34 - $28.51/hour | Dec 21 |
 | Albany Med Health System | [Inpatient Hospital Coder (Remote)](https://carejobs.now/jobs/albany-med-health-system/inpatient-hospital-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $59,066.00 - $88,599.00/year | Dec 15 |
@@ -219,7 +220,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (287)
 | United Health Services (New York) | [Inpatient Coder- Clinical Documentation Improvement Specialist Coder](https://carejobs.now/jobs/united-health-services-new-york/inpatient-coder-clinical-documentation-improvement-specialist-coder?utm_source=github&utm_medium=front-office-jobs-list) | Binghamton, NY | $30.58 - $45.86 per hour | Dec 1 |
 | Northwell Health | [Senior Coder (Inpatient Coding)](https://carejobs.now/jobs/northwell-health/senior-coder-inpatient-coding?utm_source=github&utm_medium=front-office-jobs-list) | Lake Success, NY | $66220-$108180/yr | Nov 19 |
 | UnitedHealth Group | [Medical Coder - Pro-Fee ED](https://carejobs.now/jobs/unitedhealth-group/medical-coder-pro-fee-ed?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $20.00 to $36.00 per hour | Nov 17 |
-| Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
 | Stony Brook Medicine Clinical Practice Management Plan | [Certified Coder](https://carejobs.now/jobs/stony-brook-medicine-clinical-practice-management-plan/certified-coder?utm_source=github&utm_medium=front-office-jobs-list) | St. James, NY | $27.91 - $34.87/hour | Nov 10 |
 | Oswego Health | [Certified Professional Coder](https://carejobs.now/jobs/oswego-health/certified-professional-coder?utm_source=github&utm_medium=front-office-jobs-list) | Oswego, NY | $20.00-$24.00/hr | Nov 10 |
 | Mount Sinai Health System | [Inpatient Coding Specialist I - Medical Records - Mount Sinai Hospital - FT Days 8AM-4PM (Remote)](https://carejobs.now/jobs/mount-sinai-health-system/inpatient-coding-specialist-i-medical-records-mount-sinai-hospital-ft-days-8am-4pm-remote?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $39.88 - $39.88 Hourly | Nov 9 |

@@ -13,8 +13,8 @@ description: "5 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Mass General Brigham | [Unit Secretary](https://carejobs.now/jobs/mass-general-brigham/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Beth Israel Lahey Health | [Unit Coordinator - Labor and Delivery](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-labor-and-delivery?utm_source=github&utm_medium=front-office-jobs-list) | $20.00 - $26.92/hour | Dec 23 |
-| Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Dana-Farber Cancer Institute | [Unit Coordinator- Inpatient Oncology](https://carejobs.now/jobs/dana-farber-cancer-institute/unit-coordinator-inpatient-oncology?utm_source=github&utm_medium=front-office-jobs-list) | $22.27 - $25.42/hour | Dec 14 |
 | Cambridge Health Alliance | [Clinical Practice Assistant](https://carejobs.now/jobs/cambridge-health-alliance/clinical-practice-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 7 |

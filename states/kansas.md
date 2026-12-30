@@ -5,7 +5,7 @@ description: "105 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Kansas (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -57,6 +57,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (58),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| EyeCare Partners | [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, KS |  | Dec 28 |
 | Integrity Care Group | [Medical Receptionist - Full Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Andover, Lawrence and 1 more, KS |  | Dec 28 |
 | Erickson Senior Living | [Front Desk / Receptionist](https://carejobs.now/jobs/erickson-senior-living/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $16/hr | Dec 28 |
@@ -68,7 +69,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (58),
 | The Delmar Gardens Family | [Receptionist (PRN)](https://carejobs.now/jobs/the-delmar-gardens-family/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lenexa, KS |  | Nov 24 |
 | PACS Group | [Night Receptionist](https://carejobs.now/jobs/pacs-group/night-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS |  | Nov 24 |
 | EyeCare Partners | [Medical Receptionist - Float - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-float-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
-| EyeCare Partners | [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
 | KVC Health Systems | [Receptionist - PRN](https://carejobs.now/jobs/kvc-health-systems/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Hays, KS | $16/hr | Nov 6 |
 | The Joint Chiropractic | [Full Time Front Desk Coordinator - Olathe](https://carejobs.now/jobs/the-joint-chiropractic/full-time-front-desk-coordinator-olathe?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS | $17-$19/hr | Nov 5 |
 | Marathon Health | [Medical Receptionist - Topeka, KS (32 hours/weekly with PTO and Benefits)](https://carejobs.now/jobs/marathon-health/medical-receptionist-topeka-ks-32-hours-weekly-with-pto-and-benefits?utm_source=github&utm_medium=front-office-jobs-list) | Topeka, KS | $19.00-23.00/hr | Aug 27 |

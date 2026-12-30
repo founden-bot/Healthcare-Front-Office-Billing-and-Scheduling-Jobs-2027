@@ -5,7 +5,7 @@ description: "283 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Wisconsin (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,6 +58,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (130)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| GastroIntestinal Associates, S.C. | [Medical Receptionist - New Wisconsin Rapids Location](https://carejobs.now/jobs/gastrointestinal-associates-sc/medical-receptionist-new-wisconsin-rapids-location?utm_source=github&utm_medium=front-office-jobs-list) | Wisconsin Rapids, WI |  | May 19 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI |  | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rice Lake, Tomah and 8 more, WI |  | Dec 29 |
 | Ascendent Health Partners | [Front Desk Receptionist – All Kind Smiles](https://carejobs.now/jobs/ascendent-health-partners/front-desk-receptionist-all-kind-smiles?utm_source=github&utm_medium=front-office-jobs-list) | West Allis, WI | $20-$22/hr | Dec 29 |
@@ -87,7 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (130)
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI |  | Nov 14 |
 | Bedrock Healthcare | [Evening Receptionist](https://carejobs.now/jobs/bedrock-healthcare/evening-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Watertown, WI |  | Nov 11 |
 | Bedrock Healthcare | [PM Receptionist](https://carejobs.now/jobs/bedrock-healthcare/pm-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Watertown, WI | $15-$16/hr | Nov 11 |
-| Bedrock Healthcare | [Weekend Receptionist](https://carejobs.now/jobs/bedrock-healthcare/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Watertown, WI | $15-$17/hr | Nov 11 |
 
 ## Medical administrative assistants
 

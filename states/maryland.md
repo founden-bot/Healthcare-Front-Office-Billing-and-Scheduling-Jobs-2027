@@ -5,7 +5,7 @@ description: "267 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Maryland (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,8 +58,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (99),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trusted Doctors | [Front Desk Associate - The Pediatric Center of Frederick](https://carejobs.now/jobs/trusted-doctors/front-desk-associate-the-pediatric-center-of-frederick?utm_source=github&utm_medium=front-office-jobs-list) | Frederick, MD | $18/hr | Dec 29 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rockville, MD |  | Dec 29 |
+| Anne Arundel Dermatology | [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Westminster, MD | $16.00 - 19.00/hour | Dec 5 |
+| Trusted Doctors | [Front Desk Associate - The Pediatric Center of Frederick](https://carejobs.now/jobs/trusted-doctors/front-desk-associate-the-pediatric-center-of-frederick?utm_source=github&utm_medium=front-office-jobs-list) | Frederick, MD | $18/hr | Dec 29 |
 | Arbor Terrace Senior Living | [Receptionist](https://carejobs.now/jobs/arbor-terrace-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lanham, MD | $15-$15.5/hr | Dec 28 |
 | True Sports Physical Therapy | [Front Desk Coordinator](https://carejobs.now/jobs/true-sports-physical-therapy/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Timonium, MD | $16-$18/hr | Dec 24 |
 | Johns Hopkins Medicine | [Receptionist - Glen Burnie, MD](https://carejobs.now/jobs/johns-hopkins-medicine/receptionist-glen-burnie-md?utm_source=github&utm_medium=front-office-jobs-list) | Glen Burnie, MD |  | Dec 24 |
@@ -85,7 +86,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (99),
 | Smile Doctors | [Front Desk Coordinator I with Override](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator-i-with-override?utm_source=github&utm_medium=front-office-jobs-list) | Chevy Chase, MD | $15-$22.15/hr | Dec 10 |
 | Charter Senior Living of Woodholme Crossing | [Receptionists](https://carejobs.now/jobs/charter-senior-living-of-woodholme-crossing/receptionists?utm_source=github&utm_medium=front-office-jobs-list) | Pikesville, MD | $16.5-$19/hr | Dec 9 |
 | University of Maryland Medical System | [Front Office Coordinator, Urology](https://carejobs.now/jobs/university-of-maryland-medical-system/front-office-coordinator-urology?utm_source=github&utm_medium=front-office-jobs-list) | Easton, MD |  | Dec 8 |
-| Anne Arundel Dermatology | [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Westminster, MD | $16.00 - 19.00/hour | Dec 5 |
 | Mercy Medical Center Baltimore | [Medical Receptionist - Bilingual Spanish](https://carejobs.now/jobs/mercy-medical-center-baltimore/medical-receptionist-bilingual-spanish?utm_source=github&utm_medium=front-office-jobs-list) | Glen Burnie, MD | $17.83 - $26.75/Hr | Dec 2 |
 | Concentra | [Front Office Specialist 830am to 5pm](https://carejobs.now/jobs/concentra/front-office-specialist-830am-to-5pm?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $17.89 to $23.25 hourly | Dec 2 |
 

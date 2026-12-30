@@ -13,9 +13,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
 | [Patient Access Representative - Urology](https://carejobs.now/jobs/kingman-regional-medical-center/patient-access-representative-urology?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Dec 29 |
 | [Unit Coordinator Med Surg Full Time Nights-6010](https://carejobs.now/jobs/kingman-regional-medical-center/unit-coordinator-med-surg-full-time-nights-6010?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Dec 29 |
 | [Outpatient Scheduler (Full Time) - Respiratory Services](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-respiratory-services?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Dec 18 |
-| [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
 | [Coder-Health Information-8125](https://carejobs.now/jobs/kingman-regional-medical-center/coder-health-information-8125?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 3 |
 | [ER-Unit Coordinator-FT (10a-10p)](https://carejobs.now/jobs/kingman-regional-medical-center/er-unit-coordinator-ft-10a-10p?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Oct 15 |

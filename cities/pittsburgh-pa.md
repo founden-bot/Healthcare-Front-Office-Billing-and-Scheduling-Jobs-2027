@@ -13,6 +13,7 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Concentra | [Medical Receptionist](https://carejobs.now/jobs/concentra/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 8 |
 | Champion City Nursing & Rehabilitation | [Receptionist](https://carejobs.now/jobs/champion-city-nursing-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Champion City Nursing & Rehabilitation | [Weekend Receptionist](https://carejobs.now/jobs/champion-city-nursing-and-rehabilitation/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
@@ -24,7 +25,6 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 | UPMC | [Certified Coding Specialist I-Profee](https://carejobs.now/jobs/upmc/certified-coding-specialist-i-profee?utm_source=github&utm_medium=front-office-jobs-list) | $28.73-$49.66/hr | Dec 24 |
 | Allegheny Health Network | [Unit Secretary - 12A Cardiac Telemetry - AGH - Full Time - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/unit-secretary-12a-cardiac-telemetry-agh-full-time-pittsburgh-pa?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | St. Clair Hospital | [Physician Practice Billing Clerk SCMG \#8927](https://carejobs.now/jobs/st-clair-hospital/physician-practice-billing-clerk-scmg-8927?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
-| Rose Meadows Health and Rehab Center | [Receptionist](https://carejobs.now/jobs/rose-meadows-health-and-rehab-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $14-$16/hr | Dec 21 |
 | Allegheny Health Network | [Scheduler - Addiction Medicine - Federal St. - FT - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/scheduler-addiction-medicine-federal-st-ft-pittsburgh-pa?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | St. Clair Hospital | [Unit Secretary \#8724](https://carejobs.now/jobs/st-clair-hospital/unit-secretary-8724?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | LIFE Pittsburgh | [Scheduling Associate](https://carejobs.now/jobs/life-pittsburgh/scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) | $20-$25/hr | Dec 15 |

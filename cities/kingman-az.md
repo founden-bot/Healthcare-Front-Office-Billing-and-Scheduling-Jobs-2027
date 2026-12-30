@@ -13,10 +13,10 @@ description: "7 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 9 |
 | Kingman Regional Medical Center | [Patient Access Representative - Urology](https://carejobs.now/jobs/kingman-regional-medical-center/patient-access-representative-urology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Kingman Regional Medical Center | [Unit Coordinator Med Surg Full Time Nights-6010](https://carejobs.now/jobs/kingman-regional-medical-center/unit-coordinator-med-surg-full-time-nights-6010?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Respiratory Services](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-respiratory-services?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology (Part Time) - Kingman, AZ](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-part-time-kingman-az?utm_source=github&utm_medium=front-office-jobs-list) | $19-$22/hr | Dec 17 |
-| Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 9 |
 | Kingman Regional Medical Center | [Coder-Health Information-8125](https://carejobs.now/jobs/kingman-regional-medical-center/coder-health-information-8125?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 3 |
 | Kingman Regional Medical Center | [ER-Unit Coordinator-FT (10a-10p)](https://carejobs.now/jobs/kingman-regional-medical-center/er-unit-coordinator-ft-10a-10p?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 15 |

@@ -5,13 +5,13 @@ description: "926 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Florida (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Miami](../cities/miami-fl.md) (18), [Tampa](../cities/tampa-fl.md) (13), [Orlando](../cities/orlando-fl.md) (12), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (8), [Jacksonville](../cities/jacksonville-fl.md) (8), [West Palm Beach](../cities/west-palm-beach-fl.md) (8), [Naples](../cities/naples-fl.md) (7), [Lakeland](../cities/lakeland-fl.md) (5), [Pensacola](../cities/pensacola-fl.md) (5)
+By city: [Miami](../cities/miami-fl.md) (18), [Tampa](../cities/tampa-fl.md) (12), [Jacksonville](../cities/jacksonville-fl.md) (11), [Orlando](../cities/orlando-fl.md) (11), [West Palm Beach](../cities/west-palm-beach-fl.md) (8), [Naples](../cities/naples-fl.md) (7), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (6), [Florida](../cities/florida-fl.md) (5), [Hollywood](../cities/hollywood-fl.md) (5), [Pensacola](../cities/pensacola-fl.md) (5), [Sarasota](../cities/sarasota-fl.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (318), [Medical receptionists](#medical-receptionists) (240), [Medical administrative assistants](#medical-administrative-assistants) (100), [Medical schedulers](#medical-schedulers) (117), [Health unit coordinators](#health-unit-coordinators) (55), [Medical coders](#medical-coders) (53), [Medical billers](#medical-billers) (28), [Health information technicians](#health-information-technicians) (15)
 
@@ -58,10 +58,25 @@ Jump to: [Patient access representatives](#patient-access-representatives) (318)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| DNA Comprehensive Therapy Services | [Front Desk Receptionist / Medical Assistant](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vero Beach and Winter Haven, FL |  | Dec 15 |
+| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, Saint Lucie and 13 more, FL |  | Dec 29 |
+| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brandon, FL |  | Dec 22 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Boca Raton, FL](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-boca-raton-fl?utm_source=github&utm_medium=front-office-jobs-list) | Boynton Beach and Boca Raton, FL |  | Dec 22 |
+| EyeCare Partners | [Medical Receptionist - Largo, FL](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 19 |
+| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dunedin and Jacksonville, FL |  | Dec 10 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist (Part Time)- Debary/Orange City, FL](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-part-time-debary-orange-city-fl?utm_source=github&utm_medium=front-office-jobs-list) | DeLand, Orange City and 1 more, FL |  | Nov 24 |
+| Pediatric Associates Family of Companies | [020 - Front Office - (01) Primary Care - Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/020-front-office-01-primary-care-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, FL |  | Nov 2 |
+| Sunshine Pediatrics of Florida | [Medical Receptionist - Lutz, FL](https://carejobs.now/jobs/sunshine-pediatrics-of-florida/medical-receptionist-lutz-fl?utm_source=github&utm_medium=front-office-jobs-list) | Lutz, FL |  | Aug 17 |
+| ENT and Allergy of FL | [Medical Receptionist-Part Time - Wesley Chapel, FL](https://carejobs.now/jobs/ent-and-allergy-of-fl/medical-receptionist-part-time-wesley-chapel-fl?utm_source=github&utm_medium=front-office-jobs-list) | Wesley Chapel, FL | $17-$19/hr | Jul 1 |
+| Bluebird Kids Health | [Medical Receptionist](https://carejobs.now/jobs/bluebird-kids-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Feb 23, 2026 |
+| Retina Group of Florida | [Medical Receptionist](https://carejobs.now/jobs/retina-group-of-florida/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jupiter and Sarasota, FL |  | Dec 9, 2021 |
+| McIver Urological Clinic | [Medical Receptionist](https://carejobs.now/jobs/mciver-urological-clinic/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville and St Johns, FL |  | Dec 14 |
+| DNA Comprehensive Therapy Services | [Medical Assistant/ Front Desk Receptionist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/medical-assistant-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bradenton, FL |  | Nov 16 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist- Punta Gorda, FL.](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-punta-gorda-fl?utm_source=github&utm_medium=front-office-jobs-list) | Punta Gorda, FL |  | Dec 24 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist- Bokeelia, FL.](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-bokeelia-fl?utm_source=github&utm_medium=front-office-jobs-list) | Bokeelia, FL |  | Dec 3 |
 | OrthoSynetics | [Orthodontic Front Desk Representative](https://carejobs.now/jobs/orthosynetics/orthodontic-front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Plantation and Pembroke Pines, FL | $19-$25/hr | Dec 29 |
 | Celebration Health & Wellness | [Front Desk Medical Receptionist - Celebration OBGYN - Celebration, FL](https://carejobs.now/jobs/celebration-health-and-wellness/front-desk-medical-receptionist-celebration-obgyn-celebration-fl?utm_source=github&utm_medium=front-office-jobs-list) | Celebration, FL |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sarasota, Orlando and 1 more, FL |  | Dec 29 |
-| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, Saint Lucie and 13 more, FL |  | Dec 29 |
 | Pediatric Associates Family of Companies | [Medical Receptionist Floater](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist-floater?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, FL |  | Dec 29 |
 | AdventHealth | [Receptionist](https://carejobs.now/jobs/adventhealth/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Orlando, FL | $15.84 - $25.34/hour | Dec 29 |
 | Coast Dental | [Receptionist - North Lakeland ( MUST HAVE DENTAL EXPERIENCE )](https://carejobs.now/jobs/coast-dental/receptionist-north-lakeland-must-have-dental-experience?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 29 |
@@ -73,21 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (318)
 | Centrum Health | [Front Desk Receptionist - West Hialeah Clinic](https://carejobs.now/jobs/centrum-health/front-desk-receptionist-west-hialeah-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Hialeah, FL |  | Dec 28 |
 | Kidney Partner | [Medical Receptionist](https://carejobs.now/jobs/kidney-partner/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 28 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lauderhill, Orlando and 2 more, FL |  | Dec 28 |
-| Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Miramar Beach, Fort Walton Beach and 1 more, FL |  | Dec 28 |
-| DNA Comprehensive Therapy Services | [Front Desk Receptionist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brandon, Tallahassee and 7 more, FL |  | Dec 28 |
-| Humana | [Coordinator, Front Desk](https://carejobs.now/jobs/humana/coordinator-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Deerfield Beach, Tamarac and 1 more, FL |  | Dec 28 |
-| PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL | $18-$22/hr | Dec 28 |
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Yulee, Orlando and 8 more, FL | $38,000-$50,400/yr | Dec 27 |
-| AdventHealth | [Medical Front Office Assistant](https://carejobs.now/jobs/adventhealth/medical-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL | $15.84 - $25.34/hour | Dec 25 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist- Fort Myers, FL.](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-fort-myers-fl?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL |  | Dec 24 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist (Part Time) - Heathrow, FL](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-part-time-heathrow-fl?utm_source=github&utm_medium=front-office-jobs-list) | Heathrow, FL |  | Dec 24 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist- Punta Gorda, FL.](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-punta-gorda-fl?utm_source=github&utm_medium=front-office-jobs-list) | Punta Gorda, FL |  | Dec 24 |
-| Clear Sight Partners | [Front Office Coordinator](https://carejobs.now/jobs/clear-sight-partners/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | St. Petersburg, Plant City and 2 more, FL |  | Dec 23 |
-| Family Health Centers of Southwest Florida | [Medical Receptionist - Women's Health](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/medical-receptionist-women-s-health?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $19.00+/hr | Dec 23 |
-| Family Health Centers of Southwest Florida | [Medical Receptionist - Pediatrics](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/medical-receptionist-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Port Charlotte, FL | $15-$18 per hour | Dec 23 |
-| Florida ENT Associates | [Medical Front Desk](https://carejobs.now/jobs/florida-ent-associates/medical-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Pembroke Pines, Winter Haven and 3 more, FL |  | Dec 23 |
-| Courtyard Rehabilitation | [Front Desk Receptionist - Weekends](https://carejobs.now/jobs/courtyard-rehabilitation/front-desk-receptionist-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Marianna, FL | $15/hr | Dec 23 |
-| PACS Group | [Evening Receptionist](https://carejobs.now/jobs/pacs-group/evening-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 23 |
 
 ## Medical administrative assistants
 
@@ -206,6 +206,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (318)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BayCare Health System | [Medical Records Coder III Outpatient - Remote](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-remote?utm_source=github&utm_medium=front-office-jobs-list) | Clearwater and North Carolina, FL |  | Nov 5 |
+| BayCare Health System | [Medical Records Coder III Outpatient (PRN/REMOTE in FL)](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-prn-remote-in-fl?utm_source=github&utm_medium=front-office-jobs-list) | Florida, FL |  | Jul 21 |
 | Humana | [IPA Consultative Coder - Ft. Myers](https://carejobs.now/jobs/humana/ipa-consultative-coder-ft-myers?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $59,300 - $80,900 per year | Dec 29 |
 | AdventHealth | [Inpatient Surgical Coder](https://carejobs.now/jobs/adventhealth/inpatient-surgical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Altamonte Springs, FL | $26.55 - $49.39/hour | Dec 22 |
 | BayCare Health System | [Advanced Inpatient Coder Specialist (REMOTE)](https://carejobs.now/jobs/baycare-health-system/advanced-inpatient-coder-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | North Carolina, South Carolina and 3 more, FL |  | Dec 18 |
@@ -234,8 +236,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (318)
 | UF Health | [Coder Ancillary](https://carejobs.now/jobs/uf-health/coder-ancillary?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Oct 13 |
 | UF Health | [Coder OP / Health Information Management (HIM)](https://carejobs.now/jobs/uf-health/coder-op-health-information-management-him?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Oct 13 |
 | UF Health | [Physician Billing Coder](https://carejobs.now/jobs/uf-health/physician-billing-coder?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, FL |  | Oct 13 |
-| Broward Health | [Inpatient Coding Specialist - Remote](https://carejobs.now/jobs/broward-health/inpatient-coding-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Oct 9 |
-| Baptist Health (Jacksonville) | [Physician Services Coding Auditor Baptist Jacksonville](https://carejobs.now/jobs/baptist-health-jacksonville/physician-services-coding-auditor-baptist-jacksonville?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Oct 7 |
 
 ## Medical billers
 

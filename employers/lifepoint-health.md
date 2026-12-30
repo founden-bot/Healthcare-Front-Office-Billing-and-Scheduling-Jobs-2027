@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # LifePoint Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**46 open healthcare front office, scheduling, billing and coding jobs at LifePoint Health on this list. Updated Dec 30, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**45 open healthcare front office, scheduling, billing and coding jobs at LifePoint Health on this list. Updated Dec 30, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -44,7 +44,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Florence, AL |  | Nov 14 |
 | [Front Desk Representative - Pediatric Associates](https://carejobs.now/jobs/lifepoint-health/front-desk-representative-pediatric-associates?utm_source=github&utm_medium=front-office-jobs-list) | Benton, AR |  | Nov 12 |
 | [Hospital Call Center Scheduler](https://carejobs.now/jobs/lifepoint-health/hospital-call-center-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY | $15 - $19/hour | Nov 11 |
-| [Receptionist - Family Wellness](https://carejobs.now/jobs/lifepoint-health/receptionist-family-wellness?utm_source=github&utm_medium=front-office-jobs-list) | Monteagle, TN |  | Nov 7 |
 | [Billing Coordinator](https://carejobs.now/jobs/lifepoint-health/billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Nov 6 |
 | [Procedure Scheduler](https://carejobs.now/jobs/lifepoint-health/procedure-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Hickory, NC |  | Nov 5 |
 | [Care Aide/ Unit Clerk - Med Surg / Tele](https://carejobs.now/jobs/lifepoint-health/care-aide-unit-clerk-med-surg-tele?utm_source=github&utm_medium=front-office-jobs-list) | Marquette, MI |  | Nov 2 |

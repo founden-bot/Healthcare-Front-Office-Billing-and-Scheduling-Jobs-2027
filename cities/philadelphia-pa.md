@@ -13,6 +13,8 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
+| The Dermatology Specialists | [Medical Receptionist- Old City](https://carejobs.now/jobs/the-dermatology-specialists/medical-receptionist-old-city?utm_source=github&utm_medium=front-office-jobs-list) | $18.50 per hour | Jan 6, 2025 |
 | Temple Health | [RMC SCHEDULER, Nursing Resources 36HR Day Shift (10am-10:30pm)](https://carejobs.now/jobs/temple-health/rmc-scheduler-nursing-resources-36hr-day-shift-10am-10-30pm?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Temple Health | [Rep Patient Access- Chestnut Hill/PT/4pm- 1230am/ Rotating weekends](https://carejobs.now/jobs/temple-health/rep-patient-access-chestnut-hill-pt-4pm-1230am-rotating-weekends?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
@@ -27,11 +29,9 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 | Jefferson Health | [Unit Clerk - Observation Unit - Full Time, Day - Jefferson Frankford](https://carejobs.now/jobs/jefferson-health/unit-clerk-observation-unit-full-time-day-jefferson-frankford?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Temple Health | [UNIT CLERK MRICU 35HR Rotating Shifts](https://carejobs.now/jobs/temple-health/unit-clerk-mricu-35hr-rotating-shifts?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Temple Health | [Unit Clerk, 5A-Medical Surgical, Part-Time 14hr, 7a-3p (219026-00006919)](https://carejobs.now/jobs/temple-health/unit-clerk-5a-medical-surgical-part-time-14hr-7a-3p-219026-00006919?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 25 |
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Temple Health | [UNIT SECRETARY 3A Med Surg 20HR Day Shift FCCC](https://carejobs.now/jobs/temple-health/unit-secretary-3a-med-surg-20hr-day-shift-fccc?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Fresenius Medical Care | [Front Desk Coordinator - Philadelphia, PA](https://carejobs.now/jobs/fresenius-medical-care/front-desk-coordinator-philadelphia-pa?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
-| Temple Health | [Receptionist III, Radiology - Episcopal Hospital](https://carejobs.now/jobs/temple-health/receptionist-iii-radiology-episcopal-hospital?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | AristaCare at East Falls | [Unit Clerk](https://carejobs.now/jobs/aristacare-at-east-falls/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | $21-$23/hr | Dec 16 |
 | Advantmed | [Medical Records Technician - Philadelphia, PA](https://carejobs.now/jobs/advantmed/medical-records-technician-philadelphia-pa?utm_source=github&utm_medium=front-office-jobs-list) | $18-$21 per hour | Dec 11 |
 | Jefferson Health | [Research Billing Coder-1](https://carejobs.now/jobs/jefferson-health/research-billing-coder-1?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 7 |

@@ -5,13 +5,13 @@ description: "267 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Indiana (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (16), [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/evansville-in.md) (8), [Terre Haute](../cities/terre-haute-in.md) (8), [Bloomington](../cities/bloomington-in.md) (6), [Granger](../cities/granger-in.md) (5), [Lafayette](../cities/lafayette-in.md) (5), [South Bend](../cities/south-bend-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (16), [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/evansville-in.md) (9), [Terre Haute](../cities/terre-haute-in.md) (8), [Bloomington](../cities/bloomington-in.md) (6), [Granger](../cities/granger-in.md) (5), [Lafayette](../cities/lafayette-in.md) (5), [Newburgh](../cities/newburgh-in.md) (5), [South Bend](../cities/south-bend-in.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (89), [Medical receptionists](#medical-receptionists) (65), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (37), [Health unit coordinators](#health-unit-coordinators) (17), [Medical coders](#medical-coders) (18), [Medical billers](#medical-billers) (9)
 
@@ -58,6 +58,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Beacon Health System | [Medical Receptionist/Scheduler](https://carejobs.now/jobs/beacon-health-system/medical-receptionist-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | South Bend, IN |  | Dec 18 |
 | OrthoCincy | [Physical Therapy Medical Receptionist](https://carejobs.now/jobs/orthocincy/physical-therapy-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Greendale, IN |  | Dec 29 |
 | Independence Village | [Receptionist](https://carejobs.now/jobs/independence-village/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fishers, IN | $16.00 per hour | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis and Crown Point, IN |  | Dec 29 |
@@ -68,7 +69,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 | Crown Point HC | [Receptionist](https://carejobs.now/jobs/crown-point-hc/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, IN |  | Dec 22 |
 | Magnolia Health Systems | [Weekend Receptionist](https://carejobs.now/jobs/magnolia-health-systems/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Avon and Columbus, IN |  | Dec 22 |
 | Life Care Centers of America | [Receptionist AP Clerk](https://carejobs.now/jobs/life-care-centers-of-america/receptionist-ap-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Valparaiso, IN |  | Dec 21 |
-| Beacon Health System | [Medical Receptionist/Scheduler](https://carejobs.now/jobs/beacon-health-system/medical-receptionist-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | South Bend, IN |  | Dec 18 |
 | The Wyndmoor Assisted Living | [Receptionist](https://carejobs.now/jobs/the-wyndmoor-assisted-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Terre Haute, IN |  | Dec 18 |
 | Santa Cruz Community Health | [Clinic Receptionist (Dugger Clinic)](https://carejobs.now/jobs/santa-cruz-community-health/clinic-receptionist-dugger-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Dugger, IN |  | Dec 17 |
 | Norton Healthcare | [Receptionist, Norton King's Daughters' Medical Offices - Hilltop, 8a-5p](https://carejobs.now/jobs/norton-healthcare/receptionist-norton-king-s-daughters-medical-offices-hilltop-8a-5p?utm_source=github&utm_medium=front-office-jobs-list) | Madison, IN |  | Dec 16 |
@@ -91,10 +91,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Medical administrative assistants
 
-**32 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.32 and $17.66, with $17.63 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**32 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.32 and $17.66, with $17.63 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Newburgh, IN |  | Dec 9 |
 | Deaconess Health System | [Medical Office Assistant Float](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, Washington and 1 more, IN |  | Dec 29 |
 | Parkview Health | [Department Secretary](https://carejobs.now/jobs/parkview-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Warsaw and Fort Wayne, IN |  | Dec 29 |
 | Hendricks Regional Health | [Secretary/Receptionist - Hendricks Oncology Full Time](https://carejobs.now/jobs/hendricks-regional-health/secretary-receptionist-hendricks-oncology-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Danville and Brownsburg, IN |  | Dec 29 |

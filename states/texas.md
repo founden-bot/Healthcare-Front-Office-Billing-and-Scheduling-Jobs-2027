@@ -5,13 +5,13 @@ description: "923 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Texas (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (27), [San Antonio](../cities/san-antonio-tx.md) (25), [Dallas](../cities/dallas-tx.md) (19), [Galveston](../cities/galveston-tx.md) (10), [Fort Worth](../cities/fort-worth-tx.md) (9), [Austin](../cities/austin-tx.md) (8), [Edinburg](../cities/edinburg-tx.md) (8), [Tyler](../cities/tyler-tx.md) (8), [Amarillo](../cities/amarillo-tx.md) (7), [Lubbock](../cities/lubbock-tx.md) (7), [McAllen](../cities/mcallen-tx.md) (7), [Longview](../cities/longview-tx.md) (6), [Mesquite](../cities/mesquite-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (27), [San Antonio](../cities/san-antonio-tx.md) (24), [Dallas](../cities/dallas-tx.md) (19), [Galveston](../cities/galveston-tx.md) (10), [Austin](../cities/austin-tx.md) (9), [Tyler](../cities/tyler-tx.md) (9), [Edinburg](../cities/edinburg-tx.md) (8), [Amarillo](../cities/amarillo-tx.md) (7), [Fort Worth](../cities/fort-worth-tx.md) (7), [Lubbock](../cities/lubbock-tx.md) (7), [McAllen](../cities/mcallen-tx.md) (7), [Longview](../cities/longview-tx.md) (5), [Mesquite](../cities/mesquite-tx.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (418), [Medical receptionists](#medical-receptionists) (180), [Medical administrative assistants](#medical-administrative-assistants) (92), [Medical schedulers](#medical-schedulers) (75), [Health unit coordinators](#health-unit-coordinators) (55), [Medical coders](#medical-coders) (55), [Medical billers](#medical-billers) (25), [Health information technicians](#health-information-technicians) (23)
 
@@ -58,6 +58,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (418)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, Dallas and 9 more, TX |  | Dec 29 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Katy, Rowlett and 5 more, TX |  | Dec 29 |
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, Frisco and 4 more, TX |  | Dec 28 |
+| Texas Health Care | [Experienced Medical Receptionist](https://carejobs.now/jobs/texas-health-care/experienced-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Keller, TX | $18.50-$19.50/hour | Dec 22 |
+| Humana | [Float Medical Receptionist](https://carejobs.now/jobs/humana/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, TX | $39,000 - $49,400 per year | Dec 15 |
+| EyeCare Partners | [Medical Receptionist - Tyler, TX](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Nov 5 |
+| Southwest Dermatology & Vein | [Medical Receptionist](https://carejobs.now/jobs/southwest-dermatology-and-vein/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Manor, Austin and 2 more, TX | $16-$21/hr | Oct 29 |
+| One Behavioral | [Mental Health Medical Receptionist](https://carejobs.now/jobs/one-behavioral/mental-health-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Oct 29 |
+| Total Rehab | [Medical Receptionist / Office runner](https://carejobs.now/jobs/total-rehab/medical-receptionist-office-runner?utm_source=github&utm_medium=front-office-jobs-list) | Harlingen, TX |  | Feb 23, 2026 |
+| Primary Care Solutions | [Medical Receptionist - Front Office - \#](https://carejobs.now/jobs/primary-care-solutions/medical-receptionist-front-office?utm_source=github&utm_medium=front-office-jobs-list) | Granbury, TX |  | Dec 7 |
 | The Bartlett Skilled Nursing and Assisted Living | [Receptionist Part-Time](https://carejobs.now/jobs/the-bartlett-skilled-nursing-and-assisted-living/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | El Paso, TX | $13/hr | Dec 30 |
 | OrthoSynetics | [Orthodontic Front Desk Representative](https://carejobs.now/jobs/orthosynetics/orthodontic-front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Cedar Hill, TX | $19-$25/hr | Dec 29 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Amarillo, TX |  | Dec 29 |
@@ -67,13 +77,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (418)
 | Pain Specialists of America | [Front Desk Office Coordinator](https://carejobs.now/jobs/pain-specialists-of-america/front-desk-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Georgetown and Killeen, TX |  | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Bellaire, TX |  | Dec 29 |
 | StrideCare | [Front Office Associate](https://carejobs.now/jobs/stridecare/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, Sugar Land and 3 more, TX |  | Dec 29 |
-| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, Dallas and 9 more, TX |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Katy, Rowlett and 5 more, TX |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $38,000-$50,400/yr | Dec 29 |
 | Wellsential Health | [Receptionist](https://carejobs.now/jobs/wellsential-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mission, Cuero and 6 more, TX |  | Dec 28 |
 | 7 to 7 Dental & Orthodontics | [Full-Time Receptionist (Texas Dental)](https://carejobs.now/jobs/7-to-7-dental-and-orthodontics/full-time-receptionist-texas-dental?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $16-$18/hr | Dec 28 |
 | National Vision | [Front Desk Receptionist - Part Time - Bilingual Spanish](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time-bilingual-spanish?utm_source=github&utm_medium=front-office-jobs-list) | Carrollton, TX |  | Dec 28 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, Frisco and 4 more, TX |  | Dec 28 |
 | Avir at Commons | [Receptionist](https://carejobs.now/jobs/avir-at-commons/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Athens, TX |  | Dec 28 |
 | Avir at Pearland | [Weekend receptionist](https://carejobs.now/jobs/avir-at-pearland/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pearland, TX |  | Dec 28 |
 | Erickson Senior Living | [Front Desk / Receptionist](https://carejobs.now/jobs/erickson-senior-living/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX | $16/hr | Dec 28 |
@@ -81,13 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (418)
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, Arlington and 2 more, TX | $38,000-$50,400/yr | Dec 27 |
 | Texas Children's | [Front Office Specialist II/Medical Assistant - TC Urgent Care - Pearland](https://carejobs.now/jobs/texas-childrens/front-office-specialist-ii-medical-assistant-tc-urgent-care-pearland?utm_source=github&utm_medium=front-office-jobs-list) | Pearland, TX |  | Dec 26 |
 | Texas Children's | [Front Office Specialist I - TCP Float Pool](https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 25 |
-| Texas Children's | [Front Office Specialist I - TCP Gulfton](https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-gulfton?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 24 |
-| Valor Healthcare | [Medical Office Receptionist](https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Copperas Cove, New Braunfels and 1 more, TX |  | Dec 23 |
-| Texas Health Resources | [Medical Office Receptionist – Vascular Surgery Specialists – Full-Time, Days](https://carejobs.now/jobs/texas-health-resources/medical-office-receptionist-vascular-surgery-specialists-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fort Worth, TX |  | Dec 23 |
-| Avir at Fort Worth | [Activities Assistant - Receptionist](https://carejobs.now/jobs/avir-at-fort-worth/activities-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fort Worth, TX |  | Dec 23 |
-| Medical Center Hospital | [Front Desk Receptionist](https://carejobs.now/jobs/medical-center-hospital/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Odessa, TX | $12.5-$15.35/hr | Dec 23 |
-| The Joint Chiropractic | [Front Desk Coordinator](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 23 |
-| CHS (Community Health Systems) | [Receptionist - Orthopedic Clinic](https://carejobs.now/jobs/chs-community-health-systems/receptionist-orthopedic-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Longview, TX |  | Dec 22 |
 
 ## Medical administrative assistants
 

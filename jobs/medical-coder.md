@@ -7,7 +7,7 @@ description: "656 open jobs for medical coders, by state, with the pay each post
 
 **656 open in 43 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $28.00 and $38.21, with $31.98 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-coder?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -69,6 +69,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
+| BayCare Health System | [Medical Records Coder III Outpatient - Remote](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-remote?utm_source=github&utm_medium=front-office-jobs-list) | Clearwater and North Carolina, FL |  | Nov 5 |
+| BayCare Health System | [Medical Records Coder III Outpatient (PRN/REMOTE in FL)](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-prn-remote-in-fl?utm_source=github&utm_medium=front-office-jobs-list) | Florida, FL |  | Jul 21 |
 | Bitterroot Health | [Coding Specialist (122926.1) FULL TIME](https://carejobs.now/jobs/bitterroot-health/coding-specialist-122926-1-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton, MT |  | Dec 29 |
 | Children's Hospital of Philadelphia | [Certified Medical Coder](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/certified-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $28.05 - $35.05 Hourly | Dec 29 |
 | DHR Health | [Coder I - FT - Days - Coding](https://carejobs.now/jobs/dhr-health/coder-i-ft-days-coding?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX |  | Dec 29 |
@@ -266,6 +269,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Mayo Clinic | [Professional Coder-Remote](https://carejobs.now/jobs/mayo-clinic/professional-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $26.63-$35.98/hr | Dec 2 |
 | Memorial Healthcare System (South Florida) | [Hospital Based Inpatient Coder III - HIM - FT - Days - Remote Eligible](https://carejobs.now/jobs/memorial-healthcare-system/hospital-based-inpatient-coder-iii-him-ft-days-remote-eligible?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 2 |
 | Providence | [Senior Coder - Surgical](https://carejobs.now/jobs/providence/senior-coder-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $29.93-$46.46/hr | Dec 2 |
-| St. Josephs Candler | [Ambulatory Procedure Coding Specialist](https://carejobs.now/jobs/st-josephs-candler/ambulatory-procedure-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $21.63-$33.83/hr | Dec 2 |
-| University of Rochester Medical Center | [Medical Records Coder IV, Complex](https://carejobs.now/jobs/university-of-rochester-medical-center/medical-records-coder-iv-complex?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $25.14 - $35.24/hour | Dec 2 |
-| Auburn Community Hospital | [Outpatient Coder](https://carejobs.now/jobs/auburn-community-hospital/outpatient-coder?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, NY | $23.36 - $31.64/hour | Dec 1 |

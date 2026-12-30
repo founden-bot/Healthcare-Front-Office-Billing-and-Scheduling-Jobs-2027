@@ -5,7 +5,7 @@ description: "42 open healthcare front office, scheduling, billing and coding jo
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Alaska (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -41,11 +41,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LUX Infusion | [Medical Receptionist](https://carejobs.now/jobs/lux-infusion/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Juneau, AK | $22 - $26/hour | Dec 15 |
+| Bristol Bay Area Health Corporation | [Medical Receptionist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chignik Lake, Perryville and 3 more, AK |  | Dec 14 |
 | CHS (Community Health Systems) | [Receptionist Behavioral Health Clinic - Part Time](https://carejobs.now/jobs/chs-community-health-systems/receptionist-behavioral-health-clinic-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Palmer, AK |  | Dec 22 |
 | Surgery Partners | [Receptionist - Alaska Digestive Center](https://carejobs.now/jobs/surgery-partners/receptionist-alaska-digestive-center?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 18 |
 | Community Medical Services | [Medical Office Front Desk](https://carejobs.now/jobs/community-medical-services/medical-office-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $21-$22/hr | Dec 15 |
-| LUX Infusion | [Medical Receptionist](https://carejobs.now/jobs/lux-infusion/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Juneau, AK | $22 - $26/hour | Dec 15 |
-| Bristol Bay Area Health Corporation | [Medical Receptionist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chignik Lake, Perryville and 3 more, AK |  | Dec 14 |
 | PT Partners | [Front Office Assistant](https://carejobs.now/jobs/pt-partners/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $16-$20/hr | Nov 27 |
 | Bristol Bay Area Health Corporation | [Receptionist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dillingham, AK |  | Nov 5 |
 | Internal Medicine Associates | [Front Desk Receptionist](https://carejobs.now/jobs/internal-medicine-associates/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $18-$24/hr | Oct 19 |

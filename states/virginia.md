@@ -5,13 +5,13 @@ description: "293 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Virginia (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (17), [Norfolk](../cities/norfolk-va.md) (14), [Newport News](../cities/newport-news-va.md) (12), [Arlington](../cities/arlington-va.md) (7), [Virginia Beach](../cities/virginia-beach-va.md) (7), [Alexandria](../cities/alexandria-va.md) (5), [Charlottesville](../cities/charlottesville-va.md) (5), [Chesapeake](../cities/chesapeake-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (17), [Norfolk](../cities/norfolk-va.md) (13), [Newport News](../cities/newport-news-va.md) (12), [Virginia Beach](../cities/virginia-beach-va.md) (8), [Arlington](../cities/arlington-va.md) (7), [Alexandria](../cities/alexandria-va.md) (6), [Charlottesville](../cities/charlottesville-va.md) (5), [Chesapeake](../cities/chesapeake-va.md) (5), [Fairfax](../cities/fairfax-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (115), [Medical receptionists](#medical-receptionists) (99), [Medical administrative assistants](#medical-administrative-assistants) (28), [Medical schedulers](#medical-schedulers) (25), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (7), [Medical billers](#medical-billers) (5)
 
@@ -58,21 +58,25 @@ Jump to: [Patient access representatives](#patient-access-representatives) (115)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, Norfolk and 1 more, VA |  | Dec 29 |
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, VA |  | Dec 28 |
+| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax and Radford, VA |  | Dec 23 |
+| Aveanna Healthcare | [Medical Receptionist - Virginia Beach, VA](https://carejobs.now/jobs/aveanna-healthcare/medical-receptionist-virginia-beach-va?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA | $17-$19/hr | Nov 24 |
+| American Family Care | [Medical Receptionist-PRN](https://carejobs.now/jobs/american-family-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Dale City and Woodbridge, VA |  | Sep 23 |
+| Trusted Doctors | [Medical Receptionist](https://carejobs.now/jobs/trusted-doctors/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA | $19-$21/hr | Jun 4 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Alexandria, VA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-alexandria-va?utm_source=github&utm_medium=front-office-jobs-list) | Alexandria, VA |  | Oct 29 |
 | StrideCare | [Front Office Associate](https://carejobs.now/jobs/stridecare/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Henrico, VA |  | Dec 29 |
 | Allegro Senior Living | [Concierge / Receptionist](https://carejobs.now/jobs/allegro-senior-living/concierge-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlottesville and Orange, VA | $17-$18/hr | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, Norfolk and 1 more, VA |  | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, Virginia Beach and 1 more, VA |  | Dec 29 |
 | August Healthcare at Richmond | [Receptionist](https://carejobs.now/jobs/august-healthcare-at-richmond/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA |  | Dec 29 |
 | Saber Health Group | [Receptionist](https://carejobs.now/jobs/saber-health-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlottesville, VA | $14-$19/hr | Dec 29 |
 | Sentara Health | [Front Desk Registrar-Radiology Service Coordinator](https://carejobs.now/jobs/sentara-health/front-desk-registrar-radiology-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chesapeake, VA | $19.88-$29.18/hr | Dec 29 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, Alexandria and 2 more, VA |  | Dec 28 |
 | One Medical | [Medical Receptionist](https://carejobs.now/jobs/one-medical/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Reston, VA | $21.50 per hour | Dec 28 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, VA |  | Dec 28 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Richmond and Chesapeake, VA | $38,000-$50,400/yr | Dec 27 |
 | Avenues Recovery | [Receptionist](https://carejobs.now/jobs/avenues-recovery/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $17-$21/hr | Dec 24 |
 | Virginia Mennonite Retirement Community | [Receptionist (Oak Lea)- Evenings - Part Time](https://carejobs.now/jobs/virginia-mennonite-retirement-community/receptionist-oak-lea-evenings-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Harrisonburg, VA | $15.00-$17.79 per hour | Dec 23 |
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sterling, VA |  | Dec 23 |
-| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax and Radford, VA |  | Dec 23 |
 | Inova | [Inova Well Receptionist](https://carejobs.now/jobs/inova/inova-well-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Virginia | $18-$28.3/hr | Dec 23 |
 | The Joint Chiropractic | [Front Desk Coordinator](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Woodbridge and Bristow, VA |  | Dec 23 |
 | The Joint Chiropractic | [Front Desk Receptionist](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlottesville, VA |  | Dec 23 |
@@ -84,10 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (115)
 | Marathon Health | [PRN Medical Receptionist](https://carejobs.now/jobs/marathon-health/prn-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Glen Allen, VA | $19-$24/hr | Dec 22 |
 | Marquis Health Consulting Services | [Part-time Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $16/hr | Dec 22 |
 | Crossroads Treatment Centers | [Medical Receptionist - Duffield, VA](https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-duffield-va?utm_source=github&utm_medium=front-office-jobs-list) | Duffield, VA |  | Dec 18 |
-| Magnolia Post Acute | [Receptionist](https://carejobs.now/jobs/magnolia-post-acute/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Colonial Heights, VA | $15-$16/hr | Dec 18 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Ashburn, VA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-ashburn-va?utm_source=github&utm_medium=front-office-jobs-list) | Ashburn, VA |  | Dec 17 |
-| EVMS | [Medical Receptionist](https://carejobs.now/jobs/evms/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Norfolk, VA |  | Dec 17 |
-| Burke Health & Rehabilitation Center | [Receptionist / Service Ambassador](https://carejobs.now/jobs/burke-health-and-rehabilitation-center/receptionist-service-ambassador?utm_source=github&utm_medium=front-office-jobs-list) | Burke, VA |  | Dec 17 |
 
 ## Medical administrative assistants
 

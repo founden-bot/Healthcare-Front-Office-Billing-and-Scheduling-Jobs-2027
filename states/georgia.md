@@ -5,13 +5,13 @@ description: "315 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Georgia (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (35), [Savannah](../cities/savannah-ga.md) (17), [Gainesville](../cities/gainesville-ga.md) (8), [Augusta](../cities/augusta-ga.md) (7), [Thomasville](../cities/thomasville-ga.md) (7), [Tifton](../cities/tifton-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (34), [Savannah](../cities/savannah-ga.md) (17), [Gainesville](../cities/gainesville-ga.md) (8), [Augusta](../cities/augusta-ga.md) (7), [Thomasville](../cities/thomasville-ga.md) (7), [Tifton](../cities/tifton-ga.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (69), [Medical receptionists](#medical-receptionists) (127), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (31), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (23), [Medical billers](#medical-billers) (14), [Health information technicians](#health-information-technicians) (5)
 
@@ -58,6 +58,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Anne Arundel Dermatology | [Medical Receptionist - Cumming, GA](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-cumming-ga?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, GA |  | Nov 17 |
+| American Family Care | [Medical Receptionist- Woodstock](https://carejobs.now/jobs/american-family-care/medical-receptionist-woodstock?utm_source=github&utm_medium=front-office-jobs-list) | Kennesaw, GA |  | Nov 5 |
 | Physician Directed Partners | [Front Desk Coordinator](https://carejobs.now/jobs/physician-directed-partners/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Canton, GA |  | Dec 29 |
 | Ascend Medical | [Front Desk Specialist](https://carejobs.now/jobs/ascend-medical/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 29 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Marietta, GA |  | Dec 29 |
@@ -86,8 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | Anne Arundel Dermatology | [Front Desk Receptionist / Surgery Scheduler - LaGrange, GA](https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-surgery-scheduler-lagrange-ga?utm_source=github&utm_medium=front-office-jobs-list) | LaGrange, GA |  | Dec 17 |
 | PruittHealth | [Receptionist HCC](https://carejobs.now/jobs/pruitthealth/receptionist-hcc?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta and Warner Robins, GA |  | Dec 17 |
 | Therapy Partner Solutions Holdings | [Medical Front Office Coordinator - Floater](https://carejobs.now/jobs/therapy-partner-solutions-holdings/medical-front-office-coordinator-floater?utm_source=github&utm_medium=front-office-jobs-list) | Flowery Branch, GA | $16.5-$18/hr | Dec 16 |
-| EyeSouth Partners | [Front Desk Associate](https://carejobs.now/jobs/eyesouth-partners/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, Valdosta and 1 more, GA |  | Dec 16 |
-| Middle Flint Health & Wellness | [Front Desk Coordinator - Cordele, GA](https://carejobs.now/jobs/middle-flint-health-and-wellness/front-desk-coordinator-cordele-ga?utm_source=github&utm_medium=front-office-jobs-list) | Cordele, GA |  | Dec 16 |
 
 ## Medical administrative assistants
 

@@ -5,7 +5,7 @@ description: "638 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Pennsylvania (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,10 +58,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (296)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenixville, West Chester and 7 more, PA |  | Dec 29 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Trappe and Philadelphia, PA |  | Dec 23 |
+| Concentra | [Medical Receptionist](https://carejobs.now/jobs/concentra/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 8 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Jefferson, PA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-jefferson-pa?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson, South Park Township and 6 more, PA |  | Nov 13 |
+| Refocus Eye Health | [Medical Receptionist - Per Diem](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | King of Prussia, PA | $17-$20/hr | Nov 2 |
+| The Dermatology Specialists | [Medical Receptionist- Old City](https://carejobs.now/jobs/the-dermatology-specialists/medical-receptionist-old-city?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $18.50 per hour | Jan 6, 2025 |
+| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Flourtown, PA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-flourtown-pa?utm_source=github&utm_medium=front-office-jobs-list) | Flourtown, PA |  | Oct 30 |
 | CNS Companies | [Patient Services Coordinator – Medical Front Desk (Front Office)](https://carejobs.now/jobs/cns-companies/patient-services-coordinator-medical-front-desk-front-office?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Harrisburg, Mechanicsburg and 1 more, PA |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenixville, West Chester and 7 more, PA |  | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 29 |
 | Champion City Nursing & Rehabilitation | [Receptionist](https://carejobs.now/jobs/champion-city-nursing-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 29 |
 | Champion City Nursing & Rehabilitation | [Weekend Receptionist](https://carejobs.now/jobs/champion-city-nursing-and-rehabilitation/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 29 |
@@ -77,17 +83,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (296)
 | Dental365 | [Dental Front Desk Coordinator](https://carejobs.now/jobs/dental365/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hamburg and Wyomissing, PA | $20-$28/hr | Dec 24 |
 | Lehigh Valley Health Network | [Front Desk Specialist](https://carejobs.now/jobs/lehigh-valley-health-network/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 24 |
 | Valor Healthcare | [Medical Office Receptionist](https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomsburg, Cranberry Township and 1 more, PA |  | Dec 23 |
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Trappe and Philadelphia, PA |  | Dec 23 |
 | Allaire Health Services | [Receptionist](https://carejobs.now/jobs/allaire-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville and Carlisle, PA |  | Dec 23 |
 | Grandview Nursing & Rehabilitation | [Receptionist](https://carejobs.now/jobs/grandview-nursing-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville, PA |  | Dec 23 |
 | Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia and DDS, PA |  | Dec 22 |
 | St. Luke's University Health Network | [Full Time Front Desk Coordinator](https://carejobs.now/jobs/st-lukes-university-health-network/full-time-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Stroudsburg and Leesport, PA |  | Dec 22 |
 | Fresenius Medical Care | [Front Desk Coordinator - Philadelphia, PA](https://carejobs.now/jobs/fresenius-medical-care/front-desk-coordinator-philadelphia-pa?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 21 |
-| Manatawny Manor | [Front Desk Receptionist (PRN)](https://carejobs.now/jobs/manatawny-manor/front-desk-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Pottstown, PA |  | Dec 21 |
-| Rose Meadows Health and Rehab Center | [Receptionist](https://carejobs.now/jobs/rose-meadows-health-and-rehab-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $14-$16/hr | Dec 21 |
-| St. Luke's University Health Network | [Patient Concierge - Front Desk - Sellersville](https://carejobs.now/jobs/st-lukes-university-health-network/patient-concierge-front-desk-sellersville?utm_source=github&utm_medium=front-office-jobs-list) | Sellersville, PA |  | Dec 19 |
-| Temple Health | [Receptionist III, Radiology - Episcopal Hospital](https://carejobs.now/jobs/temple-health/receptionist-iii-radiology-episcopal-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 18 |
-| Family Allergy & Asthma | [Front Office Coordinator](https://carejobs.now/jobs/family-allergy-and-asthma/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Blue Bell, PA |  | Dec 17 |
 
 ## Medical administrative assistants
 

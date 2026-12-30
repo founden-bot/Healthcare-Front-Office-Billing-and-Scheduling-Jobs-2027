@@ -1,11 +1,11 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Columbus, OH (2027)"
-description: "31 open healthcare front office, scheduling, billing and coding jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
+description: "32 open healthcare front office, scheduling, billing and coding jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Columbus, OH (2027)
 
-**31 open healthcare front office, scheduling, billing and coding jobs in Columbus, OH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Ohio: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**32 open healthcare front office, scheduling, billing and coding jobs in Columbus, OH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Ohio: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "31 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| EyeCare Partners | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 1 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Nationwide Children's Hospital | [Coding Specialist-](https://carejobs.now/jobs/nationwide-childrens-hospital/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Saber Health Group | [Receptionist](https://carejobs.now/jobs/saber-health-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $14-$19/hr | Dec 29 |

@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Temple Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**9 open healthcare front office, scheduling, billing and coding jobs at Temple Health on this list. Updated Dec 30, 2026.** [Temple Health on CareJobs.Now](https://carejobs.now/employers/temple-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at Temple Health on this list. Updated Dec 30, 2026.** [Temple Health on CareJobs.Now](https://carejobs.now/employers/temple-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -19,6 +19,5 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [UNIT CLERK MRICU 35HR Rotating Shifts](https://carejobs.now/jobs/temple-health/unit-clerk-mricu-35hr-rotating-shifts?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 28 |
 | [Unit Clerk, 5A-Medical Surgical, Part-Time 14hr, 7a-3p (219026-00006919)](https://carejobs.now/jobs/temple-health/unit-clerk-5a-medical-surgical-part-time-14hr-7a-3p-219026-00006919?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 25 |
 | [UNIT SECRETARY 3A Med Surg 20HR Day Shift FCCC](https://carejobs.now/jobs/temple-health/unit-secretary-3a-med-surg-20hr-day-shift-fccc?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 23 |
-| [Receptionist III, Radiology - Episcopal Hospital](https://carejobs.now/jobs/temple-health/receptionist-iii-radiology-episcopal-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 18 |
 | [Remote Inpatient Coding Specialist - Temple Physician Inc](https://carejobs.now/jobs/temple-health/remote-inpatient-coding-specialist-temple-physician-inc?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 9 |
 | [Billing Representative-FT/ Cheltenham, PA /Hybrid](https://carejobs.now/jobs/temple-health/billing-representative-ft-cheltenham-pa-hybrid?utm_source=github&utm_medium=front-office-jobs-list) | Cheltenham Township, PA |  | Nov 12 |

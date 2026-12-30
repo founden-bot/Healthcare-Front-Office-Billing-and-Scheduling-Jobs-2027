@@ -13,11 +13,11 @@ description: "8 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Dartmouth Health | [Administrative Assistant - Neurology](https://carejobs.now/jobs/dartmouth-health/administrative-assistant-neurology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Dartmouth Health | [Clinical Secretary - Allergy & Clinical Immunology](https://carejobs.now/jobs/dartmouth-health/clinical-secretary-allergy-clinical-immunology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Jose E Peraza MD | [Front Desk Assistant I - Lebanon, NH](https://carejobs.now/jobs/jose-e-peraza-md/front-desk-assistant-i-lebanon-nh?utm_source=github&utm_medium=front-office-jobs-list) | $19-$21.5/hr | Dec 15 |
 | Dartmouth Health | [Master Scheduler - Cardiology-Cath Lab, Hybrid](https://carejobs.now/jobs/dartmouth-health/master-scheduler-cardiology-cath-lab-hybrid?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
-| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Dartmouth Health | [Master Scheduler - Surgical Central Scheduling, Hybrid](https://carejobs.now/jobs/dartmouth-health/master-scheduler-surgical-central-scheduling-hybrid?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 3 |
 | Alice Peck Day Memorial Hospital | [Clinical Secretary, Multi-Specialty Clinic Floor 2](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/clinical-secretary-multi-specialty-clinic-floor-2?utm_source=github&utm_medium=front-office-jobs-list) | $17.83 - $27.64/hour | Dec 1 |
 | Dartmouth Health | [Master Scheduler - Operating Room](https://carejobs.now/jobs/dartmouth-health/master-scheduler-operating-room?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 25 |

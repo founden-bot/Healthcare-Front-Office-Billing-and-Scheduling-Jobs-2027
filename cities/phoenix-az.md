@@ -13,9 +13,10 @@ description: "43 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
+| CommonSpirit Health | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22.19/hr | Dec 15 |
 | DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | One Medical | [Float Medical Receptionist - Biltmore](https://carejobs.now/jobs/one-medical/float-medical-receptionist-biltmore?utm_source=github&utm_medium=front-office-jobs-list) | $18.00 per hour | Dec 29 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | HonorHealth | [Admin Secretary - FT Days](https://carejobs.now/jobs/honorhealth/admin-secretary-ft-days?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | HonorHealth | [Registration Scheduler Ortho](https://carejobs.now/jobs/honorhealth/registration-scheduler-ortho?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Women's Health Arizona | [Patient Services Representative](https://carejobs.now/jobs/womens-health-arizona/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
@@ -32,7 +33,6 @@ description: "43 open healthcare front office, scheduling, billing and coding jo
 | Spero Health | [Front Desk Coordinator](https://carejobs.now/jobs/spero-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Mia Aesthetics Services | [Clinical Operations Specialist - Medical Receptionist (Bilingual-English/Spanish)](https://carejobs.now/jobs/mia-aesthetics-services/clinical-operations-specialist-medical-receptionist-bilingual-english-spanish?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 16 |
 | Banner Health | [Front Office Representative Family Medicine Clinic](https://carejobs.now/jobs/banner-health/front-office-representative-family-medicine-clinic?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 15 |
-| CommonSpirit Health | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22.19/hr | Dec 15 |
 | Atlas Healthcare Partners | [Certified Surgery Medical Coder](https://carejobs.now/jobs/atlas-healthcare-partners/certified-surgery-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | $23-$34.9/hr | Dec 10 |
 | Banner Health | [Health Unit Coordinator](https://carejobs.now/jobs/banner-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
 | Denova Collaborative Health | [Billing Representative-Insurance Collections](https://carejobs.now/jobs/denova-collaborative-health/billing-representative-insurance-collections?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 7 |

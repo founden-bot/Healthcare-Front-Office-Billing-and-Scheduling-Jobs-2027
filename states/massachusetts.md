@@ -5,7 +5,7 @@ description: "715 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Massachusetts (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,13 +58,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, Westborough and 14 more, MA |  | Dec 29 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, MA |  | Dec 29 |
+| Hilltown Community Health Center | [Medical Receptionist](https://carejobs.now/jobs/hilltown-community-health-center/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, MA | $17-$26/hr | Dec 10 |
+| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | North Andover, MA |  | Dec 9 |
+| UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Westborough, Framingham and 1 more, MA |  | Nov 6 |
+| Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA |  | Dec 23 |
 | CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Longmeadow, Sharon and 2 more, MA | $15-$25/hr | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, MA |  | Dec 29 |
-| ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, Westborough and 14 more, MA |  | Dec 29 |
 | Dental365 | [Front Desk Coordinator](https://carejobs.now/jobs/dental365/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $18-$28/hr | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Worcester and Ludlow, MA |  | Dec 29 |
 | Benchmark Senior Living | [Receptionist - Part time](https://carejobs.now/jobs/benchmark-senior-living/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Hanover, MA | $18/hr | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, MA |  | Dec 29 |
 | Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Beverly and Lancaster, MA | $17-$20/hr | Dec 29 |
 | Vantage at West Springfield | [Receptionist](https://carejobs.now/jobs/vantage-at-west-springfield/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | West Springfield, MA | $15-$17/hr | Dec 29 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Auburn and Lynn, MA |  | Dec 28 |
@@ -75,7 +79,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Dental365 | [Dental Front Desk Coordinator](https://carejobs.now/jobs/dental365/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Billerica and Abington, MA | $20-$28/hr | Dec 24 |
 | Wingate Living | [Receptionist](https://carejobs.now/jobs/wingate-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsfield and Needham, MA |  | Dec 24 |
 | Benchmark Senior Living | [Receptionist - Per Diem](https://carejobs.now/jobs/benchmark-senior-living/receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Newton, MA | $17-$19.25/hr | Dec 23 |
-| Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA |  | Dec 23 |
 | Excel Dental | [Dental Front Desk / Treatment Coordinator](https://carejobs.now/jobs/excel-dental/dental-front-desk-treatment-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chelsea, Billerica and 1 more, MA |  | Dec 22 |
 | Recovery Centers of America | [Receptionist](https://carejobs.now/jobs/recovery-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danvers and Westminster, MA | $18-$21/hr | Dec 21 |
 | Bay Cove Human Services | [Part-Time Front Desk Safety Coordinator - Bay Cove Treatment Center](https://carejobs.now/jobs/bay-cove-human-services/part-time-front-desk-safety-coordinator-bay-cove-treatment-center?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.81/hr | Dec 18 |
@@ -85,9 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Cape Cod Healthcare | [Urgent Care Receptionist (Falmouth)](https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-falmouth?utm_source=github&utm_medium=front-office-jobs-list) | Teaticket, MA |  | Dec 17 |
 | Cape Cod Healthcare | [Urgent Care Receptionist (Sandwich)](https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-sandwich?utm_source=github&utm_medium=front-office-jobs-list) | Sandwich, MA |  | Dec 17 |
 | Atria Senior Living | [Receptionist](https://carejobs.now/jobs/atria-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Newburyport and Burlington, MA | $13-$24/hr | Dec 17 |
-| River Mills Assisted Living at Chicopee Falls | [Receptionist](https://carejobs.now/jobs/river-mills-assisted-living-at-chicopee-falls/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chicopee, MA | $17/hr | Dec 16 |
-| Excel Dental | [Dental Front Desk / Treatment Coordinator - Experience Required](https://carejobs.now/jobs/excel-dental/dental-front-desk-treatment-coordinator-experience-required?utm_source=github&utm_medium=front-office-jobs-list) | Revere, MA |  | Dec 16 |
-| Medford Rehabilitation & Nursing Center | [Receptionist](https://carejobs.now/jobs/medford-rehabilitation-and-nursing-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Medford, MA | $16/hr | Dec 16 |
 
 ## Medical administrative assistants
 

@@ -7,7 +7,7 @@ description: "4,819 open jobs for patient access representatives, by state, with
 
 **4,819 open in 50 states and Washington, DC. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $20.69 and $26.39, with $23.11 in the middle. [All of them, with filters](https://carejobs.now/occupations/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -77,6 +77,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
+| Providence | [Lead Patient Services Specialist - General Surgery](https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Eureka and Fortuna, CA | $25-$37.98/hr | Nov 20 |
+| CommonSpirit Health | [Clinic Registrar Scheduler](https://carejobs.now/jobs/commonspirit-health/clinic-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25.25-$35.67/hr | Sep 23 |
 | Marshall Health Network | [Patient Service Representative - Urgent Care (Full Time) - 7149](https://carejobs.now/jobs/marshall-health-network/patient-service-representative-urgent-care-full-time-7149?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 30 |
 | Oswego Health | [Administrative Authorization Specialist, Orthopedics](https://carejobs.now/jobs/oswego-health/administrative-authorization-specialist-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Fulton, NY | $17.34 - $20.81/hour | Dec 30 |
 | St. Luke's University Health Network | [ED Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Coaldale, Easton and 2 more, PA |  | Dec 30 |
@@ -274,6 +277,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | CHRISTUS Health | [Patient Access Representative - Admitting - Port Arthur, TX](https://carejobs.now/jobs/christus-health/patient-access-representative-admitting-port-arthur-tx?utm_source=github&utm_medium=front-office-jobs-list) | Port Arthur, TX |  | Dec 28 |
 | CHRISTUS Health | [Patient Access Representative - Patient Access Center - Tyler, TX](https://carejobs.now/jobs/christus-health/patient-access-representative-patient-access-center-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Dec 28 |
 | CHS (Community Health Systems) | [Admitting Clerk](https://carejobs.now/jobs/chs-community-health-systems/admitting-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Milton, FL |  | Dec 28 |
-| CHS (Community Health Systems) | [ER Registrar (FT, Days)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Naples, FL |  | Dec 28 |
-| CHS (Community Health Systems) | [ER Registrar - FT Days - NMC - NEW](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-ft-days-nmc-new?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 28 |
-| CHS (Community Health Systems) | [ER Registrar - PRN Nights (as needed) NMC - NEW](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-prn-nights-as-needed-nmc-new?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 28 |

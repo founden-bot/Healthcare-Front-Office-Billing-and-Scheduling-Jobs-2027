@@ -13,9 +13,9 @@ description: "6 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22/hr | Dec 28 |
 | AdventHealth | [Registration Specialist](https://carejobs.now/jobs/adventhealth/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $18.17 - $29.06/hour | Dec 29 |
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
-| PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22/hr | Dec 28 |
 | Endeavor Health | [Patient Access Representative- Bolingbrook, IL](https://carejobs.now/jobs/endeavor-health/patient-access-representative-bolingbrook-il?utm_source=github&utm_medium=front-office-jobs-list) | $20.29 - $29.42/hour | Dec 23 |
 | Endeavor Health | [Patient Access Representative- Bolingbrook, IL (Part- Time)](https://carejobs.now/jobs/endeavor-health/patient-access-representative-bolingbrook-il-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $20.29 - $29.42/hour | Dec 23 |
 | Geode Health | [Practice Assistant (Float)](https://carejobs.now/jobs/geode-health/practice-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 8 |

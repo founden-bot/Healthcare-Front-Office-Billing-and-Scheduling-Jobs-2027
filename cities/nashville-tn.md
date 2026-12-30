@@ -13,6 +13,7 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Humana | [Medical Receptionist](https://carejobs.now/jobs/humana/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $38,000 - $45,800 per year | Oct 14 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $38,000-$50,400/yr | Dec 29 |
 | Humana | [IPA Consultative Coder - Nashville](https://carejobs.now/jobs/humana/ipa-consultative-coder-nashville?utm_source=github&utm_medium=front-office-jobs-list) | $59,300 - $80,900 per year | Dec 29 |
@@ -36,6 +37,5 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 | The US Oncology Network | [Scheduler, Remote](https://carejobs.now/jobs/the-us-oncology-network/scheduler-remote?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |
 | Vanderbilt University Medical Center | [Medical Receptionist (Cath Lab Holding Room) 6:00-18:30 (VUH)](https://carejobs.now/jobs/vanderbilt-university-medical-center/medical-receptionist-cath-lab-holding-room-6-00-18-30-vuh?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Bookmark Medical | [Coder, Clinical Documentation (Remote)](https://carejobs.now/jobs/bookmark-medical/coder-clinical-documentation-remote?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 11 |
-| Agentis Longevity | [Front Desk Lead](https://carejobs.now/jobs/agentis-longevity/front-desk-lead?utm_source=github&utm_medium=front-office-jobs-list) | $24-$28/hr | Nov 6 |
 | Vanderbilt University Medical Center | [Senior Coding Specialist, PRN](https://carejobs.now/jobs/vanderbilt-university-medical-center/senior-coding-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 6 |
 | AccentCare | [Scheduler Home Care](https://carejobs.now/jobs/accentcare/scheduler-home-care?utm_source=github&utm_medium=front-office-jobs-list) | $17.00-$19.00 / hourly | Jun 10 |

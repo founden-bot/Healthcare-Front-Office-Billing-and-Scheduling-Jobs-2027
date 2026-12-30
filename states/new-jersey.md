@@ -5,13 +5,13 @@ description: "542 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in New Jersey (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Camden](../cities/camden-nj.md) (8), [Morristown](../cities/morristown-nj.md) (7), [Newark](../cities/newark-nj.md) (6), [Marlton](../cities/marlton-nj.md) (5), [Paramus](../cities/paramus-nj.md) (5)
+By city: [Camden](../cities/camden-nj.md) (8), [Morristown](../cities/morristown-nj.md) (7), [Newark](../cities/newark-nj.md) (6), [Marlton](../cities/marlton-nj.md) (5), [Paramus](../cities/paramus-nj.md) (5), [Toms River Township](../cities/toms-river-township-nj.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (164), [Medical receptionists](#medical-receptionists) (117), [Medical administrative assistants](#medical-administrative-assistants) (79), [Medical schedulers](#medical-schedulers) (54), [Health unit coordinators](#health-unit-coordinators) (83), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (20), [Health information technicians](#health-information-technicians) (6)
 
@@ -58,12 +58,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (164)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Somerset, Succasunna and 3 more, NJ |  | Dec 29 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Elmwood Park and Marlton, NJ |  | Dec 23 |
+| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson Township, NJ |  | Dec 22 |
+| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Toms River Township, Moorestown Township and 1 more, NJ |  | Dec 16 |
+| EyeCare Partners | [Medical Receptionist - Toms River, NJ](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-toms-river-nj?utm_source=github&utm_medium=front-office-jobs-list) | Toms River Township, NJ |  | Nov 10 |
+| American Family Care | [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Skillman, NJ | $14-$22/hr | Oct 12 |
+| Carbon Health | [Medical Receptionist - Part Time](https://carejobs.now/jobs/carbon-health/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Wall Township, NJ |  | Oct 1 |
 | CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Parsippany and Whippany, NJ | $15-$25/hr | Dec 29 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cape May Court House, NJ |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | West Orange Township, Hillsborough Township and 1 more, NJ |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Paramus, NJ |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tinton Falls, NJ |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Somerset, Succasunna and 3 more, NJ |  | Dec 29 |
 | AristaCare At Norwood Terrace | [Receptionist](https://carejobs.now/jobs/aristacare-at-norwood-terrace/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Plainfield, NJ |  | Dec 29 |
 | Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Freehold Township, NJ | $17-$20/hr | Dec 29 |
 | Mid Atlantic Retina | [Front Desk](https://carejobs.now/jobs/mid-atlantic-retina/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Sewell and Vineland, NJ |  | Dec 29 |
@@ -72,8 +78,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (164)
 | National Vision | [Front Desk Receptionist - Part Time - Bilingual Spanish](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time-bilingual-spanish?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton Township, NJ |  | Dec 28 |
 | OCLI Vision | [Medical Receptionist](https://carejobs.now/jobs/ocli-vision/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ | $18-$24/hr | Dec 28 |
 | Dental365 | [Dental Front Desk Coordinator](https://carejobs.now/jobs/dental365/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Westfield, NJ | $20-$28/hr | Dec 24 |
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Elmwood Park and Marlton, NJ |  | Dec 23 |
-| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson Township, NJ |  | Dec 22 |
 | Hunterdon Health Care System | [Front Desk Coordinator](https://carejobs.now/jobs/hunterdon-health-care-system/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | White House Station, NJ | $18-$22.50/hr | Dec 22 |
 | Premise Health | [Medical Office Receptionist](https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ |  | Dec 22 |
 | RWJBarnabas Health | [Radiology Sched/Receptionist, Radiology Support Services](https://carejobs.now/jobs/rwjbarnabas-health/radiology-sched-receptionist-radiology-support-services?utm_source=github&utm_medium=front-office-jobs-list) | Livingston Township, NJ | $19.75 - $23.75 per hour | Dec 22 |
@@ -84,10 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (164)
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Ridgewood, NJ |  | Dec 17 |
 | Atria Senior Living | [Receptionist](https://carejobs.now/jobs/atria-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cranford Township, NJ | $13-$24/hr | Dec 17 |
 | American Family Care | [AFC Urgent Care Medical Receptionist Somerset New Jersey](https://carejobs.now/jobs/american-family-care/afc-urgent-care-medical-receptionist-somerset-new-jersey?utm_source=github&utm_medium=front-office-jobs-list) | Somerset, NJ | $18-$22/hr | Dec 17 |
-| American Family Care | [Full Time Medical Receptionist](https://carejobs.now/jobs/american-family-care/full-time-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lyndhurst Township, NJ | $17-$22/hr | Dec 17 |
-| Erickson Senior Living | [Front Desk](https://carejobs.now/jobs/erickson-senior-living/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Pompton Plains, NJ | $18.00/hour | Dec 17 |
-| PDS Management Services | [Dental Receptionist - Front Desk Coordinator ( Full Time) - Wyckoff, NJ](https://carejobs.now/jobs/pds-management-services/dental-receptionist-front-desk-coordinator-full-time-wyckoff-nj?utm_source=github&utm_medium=front-office-jobs-list) | Wyckoff Township, NJ | $20-$24/hr | Dec 17 |
-| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Toms River Township, Moorestown Township and 1 more, NJ |  | Dec 16 |
 
 ## Medical administrative assistants
 

@@ -5,13 +5,13 @@ description: "241 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Connecticut (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hartford](../cities/hartford-ct.md) (20), [Stamford](../cities/stamford-ct.md) (17), [New Haven](../cities/new-haven-ct.md) (9), [Waterbury](../cities/waterbury-ct.md) (6), [Hamden](../cities/hamden-ct.md) (5), [New London](../cities/new-london-ct.md) (5)
+By city: [Hartford](../cities/hartford-ct.md) (22), [Stamford](../cities/stamford-ct.md) (16), [New Haven](../cities/new-haven-ct.md) (9), [New London](../cities/new-london-ct.md) (6), [Waterbury](../cities/waterbury-ct.md) (6), [Hamden](../cities/hamden-ct.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (95), [Medical receptionists](#medical-receptionists) (55), [Medical administrative assistants](#medical-administrative-assistants) (25), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (28), [Medical coders](#medical-coders) (8), [Medical billers](#medical-billers) (6)
 
@@ -55,9 +55,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (95),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| U.S. Physical Therapy | [Medical Receptionist](https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
+| UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
+| Connecticut Skinhealth | [Medical Receptionist - Branford, CT](https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-branford-ct?utm_source=github&utm_medium=front-office-jobs-list) | Branford, CT | $18-$21/hr | Oct 2 |
+| Connecticut Children's | [Medical Receptionist 2 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-2-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, East Hartford and 2 more, CT |  | Jun 30 |
+| Connecticut Children's | [Medical Receptionist 1 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-1-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, East Hartford and 2 more, CT |  | Jan 13, 2025 |
+| Connecticut Skinhealth | [Medical Receptionist - New London, CT](https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-new-london-ct?utm_source=github&utm_medium=front-office-jobs-list) | New London, CT | $19-$21/hr | Nov 2 |
 | CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Southbury, CT | $15-$25/hr | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Danbury, CT |  | Dec 29 |
-| U.S. Physical Therapy | [Medical Receptionist](https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
 | U.S. Physical Therapy | [Front Desk Coordinator](https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
 | Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Waterbury, CT | $16.94-$19.25/hr | Dec 28 |
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hamden, CT |  | Dec 23 |
@@ -80,11 +85,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (95),
 | Oula | [Front Desk Associate](https://carejobs.now/jobs/oula/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Greenwich, CT | $18 - $20/hour | Nov 17 |
 | Apple Rehab Shelton Lakes | [Front Desk Receptionist](https://carejobs.now/jobs/apple-rehab-shelton-lakes/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Shelton, CT | $20/hr | Nov 16 |
 | Stamford Health | [Medical Assistant/Receptionist - Float Pool (MA Diploma Required)](https://carejobs.now/jobs/stamford-health/medical-assistant-receptionist-float-pool-ma-diploma-required?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, Wilton and 3 more, CT | $21.3-$26.55/hr | Nov 13 |
-| Villa at Stamford Premier Rehabilitation & Healthcare | [Receptionist](https://carejobs.now/jobs/villa-at-stamford-premier-rehabilitation-and-healthcare/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT | $18.25/hr | Nov 11 |
-| Yale New Haven Health | [Front Desk Receptionist](https://carejobs.now/jobs/yale-new-haven-health/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfield, CT | $17-$33.78/hr | Nov 10 |
-| Archway Dental Partners | [Treatment Coordinator / Dental Receptionist](https://carejobs.now/jobs/archway-dental-partners/treatment-coordinator-dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brookfield, New Milford and 3 more, CT | $20-$28/hr | Nov 6 |
-| UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
-| Ark Healthcare and Rehabilitation at Branford Hills | [PT Receptionist Monday -Friday 3pm-8pm](https://carejobs.now/jobs/ark-healthcare-and-rehabilitation-at-branford-hills/pt-receptionist-monday-friday-3pm-8pm?utm_source=github&utm_medium=front-office-jobs-list) | Branford, CT |  | Nov 3 |
 
 ## Medical administrative assistants
 

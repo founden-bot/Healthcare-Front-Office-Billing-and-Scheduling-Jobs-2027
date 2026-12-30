@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # McLaren Health Care: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**15 open healthcare front office, scheduling, billing and coding jobs at McLaren Health Care on this list. Updated Dec 30, 2026.** [McLaren Health Care on CareJobs.Now](https://carejobs.now/employers/mclaren-health-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**16 open healthcare front office, scheduling, billing and coding jobs at McLaren Health Care on this list. Updated Dec 30, 2026.** [McLaren Health Care on CareJobs.Now](https://carejobs.now/employers/mclaren-health-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Assistant Receptionist](https://carejobs.now/jobs/mclaren-health-care/medical-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Port Huron and Brown City, MI |  | Nov 6 |
 | [Coordinator Project Patient Access](https://carejobs.now/jobs/mclaren-health-care/coordinator-project-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Shelby Township, MI |  | Dec 29 |
 | [Medical Assistant / Receptionist - Infectious Disease Clinic](https://carejobs.now/jobs/mclaren-health-care/medical-assistant-receptionist-infectious-disease-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Petoskey, MI |  | Dec 29 |
 | [Receptionist - Clarkston Medical Group](https://carejobs.now/jobs/mclaren-health-care/receptionist-clarkston-medical-group?utm_source=github&utm_medium=front-office-jobs-list) | Clarkston, MI |  | Dec 29 |

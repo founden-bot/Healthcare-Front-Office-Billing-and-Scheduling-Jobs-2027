@@ -5,13 +5,13 @@ description: "186 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Colorado (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Denver](../cities/denver-co.md) (29), [Colorado Springs](../cities/colorado-springs-co.md) (13), [Englewood](../cities/englewood-co.md) (9), [Fort Collins](../cities/fort-collins-co.md) (6), [Rifle](../cities/rifle-co.md) (6), [Aurora](../cities/aurora-co.md) (5), [Littleton](../cities/littleton-co.md) (5), [Parker](../cities/parker-co.md) (5)
+By city: [Denver](../cities/denver-co.md) (28), [Colorado Springs](../cities/colorado-springs-co.md) (13), [Englewood](../cities/englewood-co.md) (8), [Rifle](../cities/rifle-co.md) (6), [Aurora](../cities/aurora-co.md) (5), [Boulder](../cities/boulder-co.md) (5), [Fort Collins](../cities/fort-collins-co.md) (5), [Littleton](../cities/littleton-co.md) (5), [Parker](../cities/parker-co.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (76), [Medical receptionists](#medical-receptionists) (44), [Medical administrative assistants](#medical-administrative-assistants) (16), [Medical schedulers](#medical-schedulers) (20), [Health unit coordinators](#health-unit-coordinators) (6), [Medical coders](#medical-coders) (8), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (10)
 
@@ -58,11 +58,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (76),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OnPoint Medical Group | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/onpoint-medical-group/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Castle Pines and Highlands Ranch, CO | $19-$23/hr | Dec 29 |
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salida, Frisco and 1 more, CO |  | Dec 28 |
+| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 18 |
+| American Family Care | [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $14-$22/hr | Oct 12 |
+| American Family Care | [Medical Receptionist Urgent Care](https://carejobs.now/jobs/american-family-care/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Grand Junction, CO | $18-$22/hr | Sep 23 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, CO |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Littleton, CO |  | Dec 29 |
-| OnPoint Medical Group | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/onpoint-medical-group/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Castle Pines and Highlands Ranch, CO | $19-$23/hr | Dec 29 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salida, Frisco and 1 more, CO |  | Dec 28 |
 | Avenues Recovery | [Receptionist](https://carejobs.now/jobs/avenues-recovery/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fort Collins, CO | $17-$21/hr | Dec 24 |
 | Fresenius Medical Care | [Front Desk Coordinator Part Time - Denver, CO](https://carejobs.now/jobs/fresenius-medical-care/front-desk-coordinator-part-time-denver-co?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $19.00 - $29.00/hour | Dec 23 |
 | University of Colorado | [Admin III – Front Desk Lead](https://carejobs.now/jobs/university-of-colorado/admin-iii-front-desk-lead?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, CO | $50,856 - $61,020 per year | Dec 23 |
@@ -71,7 +74,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (76),
 | PACS Group | [Receptionist - Part-time-](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO |  | Dec 21 |
 | Thornton Care Center | [Receptionist - Denver, CO](https://carejobs.now/jobs/thornton-care-center/receptionist-denver-co?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $17-$19/hr | Dec 21 |
 | Panorama Eye Care | [Patient Experience Representative - Front Desk](https://carejobs.now/jobs/panorama-eye-care/patient-experience-representative-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Fort Collins, CO | $17-$18/hr | Dec 20 |
-| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 18 |
 | American Family Care | [Front Desk Receptionist](https://carejobs.now/jobs/american-family-care/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Centennial and Englewood, CO | $19-$20.50/hr | Dec 18 |
 | Risas Dental and Braces | [Front Office Assistant](https://carejobs.now/jobs/risas-dental-and-braces/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $19.84/hr | Dec 18 |
 | Epic4 Specialty Partners | [Front Office Coordinator](https://carejobs.now/jobs/epic4-specialty-partners/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lone Tree, CO | $18 - $22/hour | Dec 17 |
@@ -86,8 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (76),
 | BoulderCentre for Orthopedics | [Front Desk Receptionist - Physical Therapy Department](https://carejobs.now/jobs/bouldercentre-for-orthopedics/front-desk-receptionist-physical-therapy-department?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $19-$26/hr | Dec 7 |
 | Marathon Health | [Medical Receptionist](https://carejobs.now/jobs/marathon-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Greenwood Village, CO | $20-$25/hr | Dec 2 |
 | Erickson Senior Living | [Front Desk Per Diem Front Desk Associate and Communication Specialist](https://carejobs.now/jobs/erickson-senior-living/front-desk-per-diem-front-desk-associate-and-communication-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Highlands Ranch, CO | $18.00 - $22.00/hour | Nov 30 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Greeley, CO](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-greeley-co?utm_source=github&utm_medium=front-office-jobs-list) | Fort Collins and Greeley, CO | $18-$21/hr | Nov 23 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist (Per Diem) - Englewood, CO](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-per-diem-englewood-co?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, Denver and 1 more, CO | $20-$23.5/hr | Nov 20 |
 
 ## Medical administrative assistants
 

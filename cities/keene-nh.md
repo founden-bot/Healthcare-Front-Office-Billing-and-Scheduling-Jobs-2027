@@ -13,10 +13,10 @@ description: "7 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Covenant Living | [Weekend Receptionist](https://carejobs.now/jobs/covenant-living/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $15.50 - $20.48 per hour | Dec 18 |
 | Cheshire Medical Center | [Primary Care Secretary - Family Medicine](https://carejobs.now/jobs/cheshire-medical-center/primary-care-secretary-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | $18.73 - $29.04/hour | Dec 11 |
 | Cheshire Medical Center | [Receptionist Registrar - Outpatient Rehab Med](https://carejobs.now/jobs/cheshire-medical-center/receptionist-registrar-outpatient-rehab-med?utm_source=github&utm_medium=front-office-jobs-list) | $17.00 - $26.35/hour | Dec 11 |
-| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Cheshire Medical Center | [Health Unit Coordinator (HUC)- Med Surg, Evenings](https://carejobs.now/jobs/cheshire-medical-center/health-unit-coordinator-huc-med-surg-evenings?utm_source=github&utm_medium=front-office-jobs-list) | $17.83 - $27.64/hour | Nov 19 |
 | Cheshire Medical Center | [Master Scheduler - Surgical Central Scheduling](https://carejobs.now/jobs/cheshire-medical-center/master-scheduler-surgical-central-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | $18.28 - $28.33/hour | Nov 19 |
 | Monadnock Family Services | [Administrative Support Receptionist](https://carejobs.now/jobs/monadnock-family-services/administrative-support-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Sep 29 |

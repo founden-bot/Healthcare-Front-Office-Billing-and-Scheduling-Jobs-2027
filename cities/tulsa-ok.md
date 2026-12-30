@@ -13,10 +13,10 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Therapitas | [Bilingual (Spanish-English) Medical Receptionist](https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $14-$15/hr | Dec 22 |
 | Saint Francis Health System | [Clinical Secretary - Cardiac Specialty Stepdown](https://carejobs.now/jobs/saint-francis-health-system/clinical-secretary-cardiac-specialty-stepdown?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Ascension | [Front Office Assistant Surgery-Orthopedic-Scoliosis and Spine](https://carejobs.now/jobs/ascension/front-office-assistant-surgery-orthopedic-scoliosis-and-spine?utm_source=github&utm_medium=front-office-jobs-list) | $17.39-$23.53/hr | Dec 28 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
-| Therapitas | [Bilingual (Spanish-English) Medical Receptionist](https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $14-$15/hr | Dec 22 |
 | OSU Medical Center | [Patient Service Representative - Orthopedic Clinic](https://carejobs.now/jobs/osu-medical-center/patient-service-representative-orthopedic-clinic?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | Oklahoma Surgical Hospital | [SCHEDULER - Mon-Fri 8:30am - 5pm](https://carejobs.now/jobs/oklahoma-surgical-hospital/scheduler-mon-fri-8-30am-5pm?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |

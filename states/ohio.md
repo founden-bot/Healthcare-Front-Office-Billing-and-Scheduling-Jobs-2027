@@ -5,13 +5,13 @@ description: "558 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Ohio (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (31), [Cincinnati](../cities/cincinnati-oh.md) (26), [Cleveland](../cities/cleveland-oh.md) (14), [Akron](../cities/akron-oh.md) (9), [Lima](../cities/lima-oh.md) (8), [Toledo](../cities/toledo-oh.md) (7), [Norwood](../cities/norwood-oh.md) (6), [Youngstown](../cities/youngstown-oh.md) (6), [Westerville](../cities/westerville-oh.md) (5)
+By city: [Columbus](../cities/columbus-oh.md) (32), [Cincinnati](../cities/cincinnati-oh.md) (23), [Cleveland](../cities/cleveland-oh.md) (16), [Akron](../cities/akron-oh.md) (9), [Lima](../cities/lima-oh.md) (8), [Toledo](../cities/toledo-oh.md) (7), [Norwood](../cities/norwood-oh.md) (6), [Youngstown](../cities/youngstown-oh.md) (6), [Dayton](../cities/dayton-oh.md) (5), [Westerville](../cities/westerville-oh.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (222), [Medical receptionists](#medical-receptionists) (103), [Medical administrative assistants](#medical-administrative-assistants) (66), [Medical schedulers](#medical-schedulers) (68), [Health unit coordinators](#health-unit-coordinators) (46), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (27), [Health information technicians](#health-information-technicians) (7)
 
@@ -58,8 +58,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (222)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Danbury Senior Living | [Receptionist](https://carejobs.now/jobs/danbury-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brunswick and Cuyahoga Falls, OH | $14-$15/hr | Dec 30 |
 | Optima Dermatology | [Medical Receptionist](https://carejobs.now/jobs/optima-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Macedonia, OH |  | Dec 29 |
+| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
+| EyeCare Partners | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
+| Southwest Ohio ENT Specialists | [Medical Receptionist (Voice Center)](https://carejobs.now/jobs/southwest-ohio-ent-specialists/medical-receptionist-voice-center?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, OH | $16-$18/hr | Oct 19 |
+| Danbury Senior Living | [Receptionist](https://carejobs.now/jobs/danbury-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brunswick and Cuyahoga Falls, OH | $14-$15/hr | Dec 30 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Akron and Columbus, OH |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Toledo and Dayton, OH |  | Dec 29 |
 | Face Forward Aesthetics | [Front Desk Coordinator - Kenwood](https://carejobs.now/jobs/face-forward-aesthetics/front-desk-coordinator-kenwood?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH | $17.00 to $19.00 per hour | Dec 29 |
@@ -85,9 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (222)
 | Holzer Health System | [Receptionist - Ambulatory](https://carejobs.now/jobs/holzer-health-system/receptionist-ambulatory?utm_source=github&utm_medium=front-office-jobs-list) | Thurman and Gallipolis, OH | $13.89/hr | Dec 22 |
 | National Church Residences | [Front Desk Clerk-Commons at South Cumminsville](https://carejobs.now/jobs/national-church-residences/front-desk-clerk-commons-at-south-cumminsville?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 22 |
 | Canal Pointe Nursing and Rehabilitation Center | [Receptionist \*Part Time](https://carejobs.now/jobs/canal-pointe-nursing-and-rehabilitation-center/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Akron, OH |  | Dec 21 |
-| Wallick Communities | [Receptionist - Cincinnati, OH](https://carejobs.now/jobs/wallick-communities/receptionist-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 21 |
-| IVX Health | [FT Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/ft-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 18 |
-| HealthSource of Ohio | [Dental Receptionist](https://carejobs.now/jobs/healthsource-of-ohio/dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Orab and Cincinnati, OH |  | Dec 17 |
 
 ## Medical administrative assistants
 
@@ -95,8 +95,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (222)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The Toledo Clinic | [Medical Office Assistant/Cardio (Oregon OH) T/TH/F](https://carejobs.now/jobs/the-toledo-clinic/medical-office-assistant-cardio-oregon-oh-t-th-f?utm_source=github&utm_medium=front-office-jobs-list) | Oregon, OH |  | Dec 28 |
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Float Pool](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 28 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 20 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Geriatric Psych](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-geriatric-psych?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Nov 29 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Med/Surg & Telemetry](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-med-surg-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Oct 8 |
+| The Toledo Clinic | [Medical Office Assistant/Cardio (Oregon OH) T/TH/F](https://carejobs.now/jobs/the-toledo-clinic/medical-office-assistant-cardio-oregon-oh-t-th-f?utm_source=github&utm_medium=front-office-jobs-list) | Oregon, OH |  | Dec 28 |
 | University Hospitals | [Provider Administrative Assistant, Pediatric Critical Care](https://carejobs.now/jobs/university-hospitals/provider-administrative-assistant-pediatric-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 24 |
 | The Ohio State University Wexner Medical Center | [Administrative Assistant 3 - Radiology - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/administrative-assistant-3-radiology-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 23 |
 | Pomerene Hospital | [PMG Office Assistant](https://carejobs.now/jobs/pomerene-hospital/pmg-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Millersburg, OH |  | Dec 22 |
@@ -105,7 +108,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (222)
 | Mercy Health (Ohio and Kentucky) | [Secretary - Elyria Cancer Center](https://carejobs.now/jobs/mercy-health-ohio-kentucky/secretary-elyria-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Elyria, OH |  | Dec 21 |
 | Mercy Health (Ohio and Kentucky) | [Secretary - Elyria Cancer Center (PRN)](https://carejobs.now/jobs/mercy-health-ohio-kentucky/secretary-elyria-cancer-center-prn?utm_source=github&utm_medium=front-office-jobs-list) | Elyria, OH |  | Dec 21 |
 | OhioHealth | [Administrative Specialist](https://carejobs.now/jobs/ohiohealth/administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $20.50 - $23.70 Per hour | Dec 21 |
-| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 20 |
 | Soleo Health | [Administrative Assistant - Specialty Infusion Pharmacy](https://carejobs.now/jobs/soleo-health/administrative-assistant-specialty-infusion-pharmacy?utm_source=github&utm_medium=front-office-jobs-list) | Dublin, OH |  | Dec 18 |
 | University Hospitals | [Senior Provider Administrative Assistant, Surgery](https://carejobs.now/jobs/university-hospitals/senior-provider-administrative-assistant-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 18 |
 | Kettering Health | [Medical Office Assistant-HOSPITALISTS](https://carejobs.now/jobs/kettering-health/medical-office-assistant-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, OH |  | Dec 17 |
@@ -123,8 +125,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (222)
 | The Toledo Clinic | [Medical Secretary - Ambulatory Surgery Center](https://carejobs.now/jobs/the-toledo-clinic/medical-secretary-ambulatory-surgery-center?utm_source=github&utm_medium=front-office-jobs-list) | Toledo, OH |  | Dec 1 |
 | University Otolaryngologists | [Clinical Administrative Assistant - ENT](https://carejobs.now/jobs/university-otolaryngologists/clinical-administrative-assistant-ent?utm_source=github&utm_medium=front-office-jobs-list) | Dublin and Columbus, OH |  | Nov 30 |
 | UPMC | [Office Assistant - Twin City Medical Group (Dennison, OH)](https://carejobs.now/jobs/upmc/office-assistant-twin-city-medical-group-dennison-oh?utm_source=github&utm_medium=front-office-jobs-list) | Dennison, OH |  | Nov 25 |
-| Achievement Center for Children | [Therapy Administrative Assistant - Part Time](https://carejobs.now/jobs/achievement-center-for-children/therapy-administrative-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Highland Hills, OH | $16-$17/hr | Nov 23 |
-| Cincinnati Children's Hospital Medical Center | [Administrative Assistant, Clinical Management and Research Support Core (CMRSC)](https://carejobs.now/jobs/cincinnati-childrens/administrative-assistant-clinical-management-and-research-support-core-cmrsc?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH | $21.14 - $26.47/hour | Nov 20 |
 
 ## Medical schedulers
 

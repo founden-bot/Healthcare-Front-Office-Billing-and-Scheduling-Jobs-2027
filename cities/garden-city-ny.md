@@ -13,9 +13,9 @@ description: "6 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | $90000-$145000/yr | Nov 11 |
 | Affirmed Home Care | [Scheduling Coordinator](https://carejobs.now/jobs/affirmed-home-care/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $60000-$70000/yr | Dec 29 |
 | Dental365 | [Front Desk Coordinator](https://carejobs.now/jobs/dental365/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $18-$28/hr | Dec 29 |
 | NYU Langone Health | [Secretary I - Intake/Scheduler, FGP - Pulmonary - Garden City](https://carejobs.now/jobs/nyu-langone-health/secretary-i-intake-scheduler-fgp-pulmonary-garden-city?utm_source=github&utm_medium=front-office-jobs-list) | $59716.91/yr | Dec 29 |
 | NYU Langone Health | [Secretary III/Administrative Secretary - Women's Health - Garden City](https://carejobs.now/jobs/nyu-langone-health/secretary-iii-administrative-secretary-women-s-health-garden-city?utm_source=github&utm_medium=front-office-jobs-list) | $69,870-$73,364/yr | Dec 29 |
-| Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | $90000-$145000/yr | Nov 11 |
 | Northwell Health | [Senior Coder - Orthopedics - On-Site](https://carejobs.now/jobs/northwell-health/senior-coder-orthopedics-on-site?utm_source=github&utm_medium=front-office-jobs-list) | $66300-$108311/yr | Nov 3 |

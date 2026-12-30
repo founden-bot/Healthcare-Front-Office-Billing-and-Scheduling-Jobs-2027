@@ -13,8 +13,8 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Westminster, MD | $16.00 - 19.00/hour | Dec 5 |
+| [Medical Receptionist - Cumming, GA](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-cumming-ga?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, GA |  | Nov 17 |
 | [Front Desk Receptionist / Surgery Scheduler - LaGrange, GA](https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-surgery-scheduler-lagrange-ga?utm_source=github&utm_medium=front-office-jobs-list) | LaGrange, GA |  | Dec 17 |
-| [Front Desk Receptionist (Dermatology) / Shallotte, NC](https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-dermatology-shallotte-nc?utm_source=github&utm_medium=front-office-jobs-list) | Shallotte, NC |  | Dec 16 |
 | [Medical Receptionist - Westminster, MD](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-westminster-md?utm_source=github&utm_medium=front-office-jobs-list) | Westminster, MD | $17.00 -20.00/hr | Dec 15 |
 | [Front Desk Receptionist (Part Time)](https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Annapolis, MD | $18-21/hr | Dec 10 |
-| [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Westminster, MD | $16.00 - 19.00/hour | Dec 5 |

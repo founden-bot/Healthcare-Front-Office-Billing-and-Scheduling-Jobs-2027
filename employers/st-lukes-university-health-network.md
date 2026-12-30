@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # St. Luke's University Health Network: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at St. Luke's University Health Network on this list. Updated Dec 30, 2026.** [St. Luke's University Health Network on CareJobs.Now](https://carejobs.now/employers/st-lukes-university-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at St. Luke's University Health Network on this list. Updated Dec 30, 2026.** [St. Luke's University Health Network on CareJobs.Now](https://carejobs.now/employers/st-lukes-university-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -18,7 +18,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Easton and Bethlehem, PA |  | Dec 30 |
 | [OP Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Clinton and Belvidere, NJ |  | Dec 23 |
 | [Full Time Front Desk Coordinator](https://carejobs.now/jobs/st-lukes-university-health-network/full-time-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Stroudsburg and Leesport, PA |  | Dec 22 |
-| [Patient Concierge - Front Desk - Sellersville](https://carejobs.now/jobs/st-lukes-university-health-network/patient-concierge-front-desk-sellersville?utm_source=github&utm_medium=front-office-jobs-list) | Sellersville, PA |  | Dec 19 |
 | [Coding Specialist](https://carejobs.now/jobs/st-lukes-university-health-network/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Allentown, PA |  | Dec 18 |
 | [ED Patient Access Representative (Part Time, Nights)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Phillipsburg, NJ |  | Dec 18 |
 | [Financial Counselor](https://carejobs.now/jobs/st-lukes-university-health-network/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Phillipsburg, NJ |  | Dec 18 |

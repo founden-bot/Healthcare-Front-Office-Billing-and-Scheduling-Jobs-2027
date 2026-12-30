@@ -7,7 +7,7 @@ description: "1,310 open jobs for medical schedulers, by state, with the pay eac
 
 **1,310 open in 43 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $21.04 and $25.89, with $23.39 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-scheduler?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -69,6 +69,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Valley View Manor | [Nursing Scheduler and Medical records](https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, NY | $22-$28/hr | Nov 11 |
+| Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
+| Eaton County Health and Rehabilitation Services | [Nursing Scheduler](https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI | $19-$23/hr | Oct 1 |
 | IU Health | [Scheduler](https://carejobs.now/jobs/iu-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, IN |  | Dec 30 |
 | Temple Health | [RMC SCHEDULER, Nursing Resources 36HR Day Shift (10am-10:30pm)](https://carejobs.now/jobs/temple-health/rmc-scheduler-nursing-resources-36hr-day-shift-10am-10-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | 7 to 7 Dental & Orthodontics | [Scheduling Specialist (Full-time)](https://carejobs.now/jobs/7-to-7-dental-and-orthodontics/scheduling-specialist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $17-$18/hr | Dec 29 |
@@ -266,6 +269,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Tidelands Health | [Patient Scheduler ll](https://carejobs.now/jobs/tidelands-health/patient-scheduler-ll?utm_source=github&utm_medium=front-office-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
 | Trinity Health | [Surgery Scheduler - Cardiovascular & Thoracic Surgery Ann Arbor Campus](https://carejobs.now/jobs/trinity-health/surgery-scheduler-cardiovascular-thoracic-surgery-ann-arbor-campus?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI |  | Dec 21 |
 | UT Health San Antonio | [Scheduler Senior -CBH Biggs Alzheimer’s Department](https://carejobs.now/jobs/ut-health-san-antonio/scheduler-senior-cbh-biggs-alzheimer-s-department?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 21 |
-| UW Health | [Patient Scheduling Representative - Urgent Care](https://carejobs.now/jobs/uw-health/patient-scheduling-representative-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.02-$24.54/hr | Dec 21 |
-| UW Health | [Patient Scheduling Specialist, Transplant](https://carejobs.now/jobs/uw-health/patient-scheduling-specialist-transplant?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.58-$26.5/hr | Dec 21 |
-| UnitedHealth Group | [Imaging Resource Specialist II (Scheduler)](https://carejobs.now/jobs/unitedhealth-group/imaging-resource-specialist-ii-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, MA | $18 to $32 per hour | Dec 21 |

@@ -5,7 +5,7 @@ description: "121 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Oregon (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,11 +58,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tigard, OR |  | Dec 16 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albany, OR |  | Dec 29 |
 | Touchmark | [Front Desk Overnight Shift](https://carejobs.now/jobs/touchmark/front-desk-overnight-shift?utm_source=github&utm_medium=front-office-jobs-list) | Bend, OR |  | Dec 29 |
 | Virginia Garcia Memorial Health Center | [Receptionist Extra Function](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/receptionist-extra-function?utm_source=github&utm_medium=front-office-jobs-list) | McMinnville, OR |  | Dec 29 |
 | Legacy Health | [Clinic Services Specialist 2 - Medical Receptionist](https://carejobs.now/jobs/legacy-health/clinic-services-specialist-2-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lake Oswego, Portland and 1 more, OR | $21.25-$30.39/hr | Dec 17 |
-| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tigard, OR |  | Dec 16 |
 | Praxis Health | [Medical Assistant / Front Desk – Float (Multi-Clinic) - Salem, OR](https://carejobs.now/jobs/praxis-health/medical-assistant-front-desk-float-multi-clinic-salem-or?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR |  | Dec 15 |
 | Rimrock Trails Treatment Services | [Outpatient Front Office Coordinator](https://carejobs.now/jobs/rimrock-trails-treatment-services/outpatient-front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Prineville, OR | $27.25/hr | Dec 12 |
 | Clatsop Care Center Health District | [Interim Receptionist CCC](https://carejobs.now/jobs/clatsop-care-center-health-district/interim-receptionist-ccc?utm_source=github&utm_medium=front-office-jobs-list) | Astoria, OR | $18-$24/hr | Dec 10 |

@@ -1,11 +1,11 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Hartford, CT (2027)"
-description: "20 open healthcare front office, scheduling, billing and coding jobs in Hartford, Connecticut, with the pay each posting states. Updated every day."
+description: "22 open healthcare front office, scheduling, billing and coding jobs in Hartford, Connecticut, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Hartford, CT (2027)
 
-**20 open healthcare front office, scheduling, billing and coding jobs in Hartford, CT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Connecticut: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open healthcare front office, scheduling, billing and coding jobs in Hartford, CT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Connecticut: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/connecticut?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,8 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Connecticut Children's | [Medical Receptionist 2 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-2-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) |  | Jun 30 |
+| Connecticut Children's | [Medical Receptionist 1 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-1-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) |  | Jan 13, 2025 |
 | Trinity Health | [Unit Secretary 32 hours day shift - ER](https://carejobs.now/jobs/trinity-health/unit-secretary-32-hours-day-shift-er?utm_source=github&utm_medium=front-office-jobs-list) | $17.50 - $23.80/hour | Dec 29 |
 | Trinity Health | [Patient Financial Counselor - Hospital](https://carejobs.now/jobs/trinity-health/patient-financial-counselor-hospital?utm_source=github&utm_medium=front-office-jobs-list) | $18.50-$25/hr | Dec 28 |
 | Hartford HealthCare | [Surgical Services Scheduler - Urology](https://carejobs.now/jobs/hartford-healthcare/surgical-services-scheduler-urology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |

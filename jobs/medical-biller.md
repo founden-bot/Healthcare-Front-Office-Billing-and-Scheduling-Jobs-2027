@@ -7,7 +7,7 @@ description: "413 open jobs for medical billers, by state, with the pay each pos
 
 **413 open in 28 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $20.74 and $25.20, with $23.33 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-biller?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 

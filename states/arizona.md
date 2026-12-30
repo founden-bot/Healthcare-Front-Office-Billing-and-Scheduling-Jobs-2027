@@ -5,13 +5,13 @@ description: "273 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Arizona (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (43), [Tucson](../cities/tucson-az.md) (26), [Mesa](../cities/mesa-az.md) (14), [Gilbert](../cities/gilbert-az.md) (13), [Chandler](../cities/chandler-az.md) (8), [Scottsdale](../cities/scottsdale-az.md) (8), [Kingman](../cities/kingman-az.md) (7), [Peoria](../cities/peoria-az.md) (6), [Tempe](../cities/tempe-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (43), [Tucson](../cities/tucson-az.md) (25), [Mesa](../cities/mesa-az.md) (14), [Gilbert](../cities/gilbert-az.md) (13), [Chandler](../cities/chandler-az.md) (8), [Scottsdale](../cities/scottsdale-az.md) (8), [Kingman](../cities/kingman-az.md) (7), [Peoria](../cities/peoria-az.md) (6), [Prescott](../cities/prescott-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (89), [Medical receptionists](#medical-receptionists) (81), [Medical administrative assistants](#medical-administrative-assistants) (19), [Medical schedulers](#medical-schedulers) (35), [Health unit coordinators](#health-unit-coordinators) (12), [Medical coders](#medical-coders) (13), [Medical billers](#medical-billers) (16), [Health information technicians](#health-information-technicians) (8)
 
@@ -58,20 +58,22 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Buckeye, Mesa and 1 more, AZ |  | Dec 29 |
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 28 |
+| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert, AZ |  | Dec 22 |
+| CommonSpirit Health | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18-$22.19/hr | Dec 15 |
+| CommonSpirit Health | [Medical Receptionist Cardiology](https://carejobs.now/jobs/commonspirit-health/medical-receptionist-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Prescott Valley and Prescott, AZ | $18-$22.19/hr | Oct 7 |
 | Optima Medical | [Front Desk Representative](https://carejobs.now/jobs/optima-medical/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert, Tucson and 5 more, AZ |  | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Peoria, AZ |  | Dec 29 |
 | One Medical | [Float Medical Receptionist - Biltmore](https://carejobs.now/jobs/one-medical/float-medical-receptionist-biltmore?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18.00 per hour | Dec 29 |
 | One Medical | [Float Medical Receptionist](https://carejobs.now/jobs/one-medical/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Queen Creek, AZ | $18.00 per hour | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Dec 29 |
-| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Buckeye, Mesa and 1 more, AZ |  | Dec 29 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chandler, AZ |  | Dec 28 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, Peoria and 2 more, AZ | $38,000-$50,400/yr | Dec 27 |
 | American Indian Association of Tucson | [Medical Receptionist](https://carejobs.now/jobs/american-indian-association-of-tucson/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ | $16.83-$23.56/hr | Dec 23 |
 | Exalt Health Rehabilitation Hospital Scottsdale | [Receptionist Inpatient Rehab Hospital](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-scottsdale/receptionist-inpatient-rehab-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Dec 23 |
 | Native Health | [Front Office Receptionist - Behavioral Health](https://carejobs.now/jobs/native-health/front-office-receptionist-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 23 |
 | PACS Group | [Weekend Receptionist - Palm Valley Post Acute](https://carejobs.now/jobs/pacs-group/weekend-receptionist-palm-valley-post-acute?utm_source=github&utm_medium=front-office-jobs-list) | Goodyear, AZ |  | Dec 23 |
-| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert, AZ |  | Dec 22 |
 | Community Medical Services | [Front Desk Client Services Coordinator](https://carejobs.now/jobs/community-medical-services/front-desk-client-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, AZ |  | Dec 22 |
 | Marana Health | [Medical - Front Office Receptionist](https://carejobs.now/jobs/marana-health/medical-front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Oro Valley and Marana, AZ | $15.97-$19.56/hr | Dec 22 |
 | Mosaic Health | [Medical Receptionist (US)](https://carejobs.now/jobs/mosaic-health/medical-receptionist-us?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ | $18.00 - $27.00/hour | Dec 22 |
@@ -86,8 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 | Sono Bello | [Front Desk - Cosmetic Surgery Center (Training Provided!)](https://carejobs.now/jobs/sono-bello/front-desk-cosmetic-surgery-center-training-provided?utm_source=github&utm_medium=front-office-jobs-list) | Goodyear, AZ | $45,000/year | Dec 15 |
 | LCS (Life Care Services) | [Receptionist- PT](https://carejobs.now/jobs/lcs-life-care-services/receptionist-pt?utm_source=github&utm_medium=front-office-jobs-list) | Tempe, AZ | $15.25-$18.98/hr | Dec 15 |
 | Banner Health | [Front Office Representative Family Medicine Clinic](https://carejobs.now/jobs/banner-health/front-office-representative-family-medicine-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 15 |
-| CommonSpirit Health | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18-$22.19/hr | Dec 15 |
-| Banner Health | [Front Office Representative Multispecialty Clinic](https://carejobs.now/jobs/banner-health/front-office-representative-multispecialty-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 14 |
 
 ## Medical administrative assistants
 
@@ -119,6 +119,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
 | HonorHealth | [Registration & Scheduler](https://carejobs.now/jobs/honorhealth/registration-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Dec 29 |
 | HonorHealth | [Registration Scheduler Ortho](https://carejobs.now/jobs/honorhealth/registration-scheduler-ortho?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | Banner Health | [Surgery Scheduler Operating Room](https://carejobs.now/jobs/banner-health/surgery-scheduler-operating-room?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 23 |
@@ -138,7 +139,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 | BrightSpring Health Services | [Scheduler - Home Health/Home Infusion](https://carejobs.now/jobs/brightspring-health-services/scheduler-home-health-home-infusion?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $21-$28/hr | Nov 19 |
 | Tenet Healthcare | [Surgery Scheduler - Hand Surgery](https://carejobs.now/jobs/tenet-healthcare/surgery-scheduler-hand-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Nov 10 |
 | Genesis OB/GYN | [Surgery Scheduler](https://carejobs.now/jobs/genesis-ob-gyn/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, AZ |  | Nov 9 |
-| Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
 | Atlas Healthcare Partners | [Scheduling Representative Per Diem](https://carejobs.now/jobs/atlas-healthcare-partners/scheduling-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Queen Creek, AZ | $27/hr | Nov 2 |
 | Genesis OB/GYN | [Front Office Scheduler / Patient Check In/Out](https://carejobs.now/jobs/genesis-ob-gyn/front-office-scheduler-patient-check-in-out?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Oct 29 |
 | AccentCare | [Scheduling Coordinator](https://carejobs.now/jobs/accentcare/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $19.25 /hourly | Oct 23 |

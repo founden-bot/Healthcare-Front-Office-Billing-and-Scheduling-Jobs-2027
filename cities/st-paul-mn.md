@@ -13,6 +13,7 @@ description: "13 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | $24.00/hour | May 20 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | HealthPartners | [Ambulatory Reception Scheduler Coordinator](https://carejobs.now/jobs/healthpartners/ambulatory-reception-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $20.13-$30.19/hr | Dec 21 |
 | Allina Health | [Scheduling Coordinator, Part Time](https://carejobs.now/jobs/allina-health/scheduling-coordinator-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $22.04 to $30.01 per hour | Dec 18 |
@@ -25,4 +26,3 @@ description: "13 open healthcare front office, scheduling, billing and coding jo
 | Fairview Health Services | [Coder 3](https://carejobs.now/jobs/fairview-health-services/coder-3?utm_source=github&utm_medium=front-office-jobs-list) | $27.88-$39.36/hr | Nov 11 |
 | HealthPartners | [Health Unit Coordinator](https://carejobs.now/jobs/healthpartners/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $20.13-$30.19/hr | Oct 15 |
 | Fairview Health Services | [Coder 4](https://carejobs.now/jobs/fairview-health-services/coder-4?utm_source=github&utm_medium=front-office-jobs-list) | $29.29-$41.35/hr | Oct 7 |
-| Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | $24.00/hour | May 20 |

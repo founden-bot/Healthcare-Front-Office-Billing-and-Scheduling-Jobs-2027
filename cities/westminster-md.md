@@ -13,9 +13,9 @@ description: "6 open healthcare front office, scheduling, billing and coding job
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Anne Arundel Dermatology | [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $16.00 - 19.00/hour | Dec 5 |
 | Sheppard Pratt | [Administrative Assistant I (Outpatient Clinic - Westminster) - Westminster, MD](https://carejobs.now/jobs/sheppard-pratt/administrative-assistant-i-outpatient-clinic-westminster-westminster-md?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | RadNet | [Patient Service Representative](https://carejobs.now/jobs/radnet/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | $16-$25/hr | Dec 16 |
 | Anne Arundel Dermatology | [Medical Receptionist - Westminster, MD](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-westminster-md?utm_source=github&utm_medium=front-office-jobs-list) | $17.00 -20.00/hr | Dec 15 |
 | Select Medical | [Office Assistant, Float](https://carejobs.now/jobs/select-medical/office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | $16-$19/hr | Dec 10 |
-| Anne Arundel Dermatology | [Medical Receptionist (Part-Time)](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $16.00 - 19.00/hour | Dec 5 |
 | MedStar Health | [Operative Scheduling Coordinator (Orthopedics)](https://carejobs.now/jobs/medstar-health/operative-scheduling-coordinator-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | $18.70 - $32.72 /Hr | Oct 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Norfolk, VA (2027)"
-description: "14 open healthcare front office, scheduling, billing and coding jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
+description: "13 open healthcare front office, scheduling, billing and coding jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Norfolk, VA (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs in Norfolk, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open healthcare front office, scheduling, billing and coding jobs in Norfolk, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -20,7 +20,6 @@ description: "14 open healthcare front office, scheduling, billing and coding jo
 | Sentara Health | [Patient Services Coordinator](https://carejobs.now/jobs/sentara-health/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $21.88-$31.68/hr | Dec 18 |
 | EVMS | [Administrative Assistant](https://carejobs.now/jobs/evms/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | EVMS | [Administrative Secretary](https://carejobs.now/jobs/evms/administrative-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
-| EVMS | [Medical Receptionist](https://carejobs.now/jobs/evms/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | EVMS | [Surgical Scheduling Clerk](https://carejobs.now/jobs/evms/surgical-scheduling-clerk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Children's Hospital of The King's Daughters | [Unit Secretary](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | $17.01-$25.52/hr | Dec 8 |
 | The US Oncology Network | [Telephone Scheduler](https://carejobs.now/jobs/the-us-oncology-network/telephone-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $18.75/hr - $27.70/hr | Nov 25 |

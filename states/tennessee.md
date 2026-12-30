@@ -1,17 +1,17 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)"
-description: "300 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at LifePoint Health, Covenant Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "300 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at Covenant Health, LifePoint Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Knoxville](../cities/knoxville-tn.md) (26), [Nashville](../cities/nashville-tn.md) (26), [Memphis](../cities/memphis-tn.md) (23), [Franklin](../cities/franklin-tn.md) (11), [Germantown](../cities/germantown-tn.md) (7), [Chattanooga](../cities/chattanooga-tn.md) (6), [Cookeville](../cities/cookeville-tn.md) (6), [Johnson City](../cities/johnson-city-tn.md) (5)
+By city: [Knoxville](../cities/knoxville-tn.md) (26), [Nashville](../cities/nashville-tn.md) (26), [Memphis](../cities/memphis-tn.md) (23), [Franklin](../cities/franklin-tn.md) (11), [Cookeville](../cities/cookeville-tn.md) (7), [Germantown](../cities/germantown-tn.md) (7), [Chattanooga](../cities/chattanooga-tn.md) (6), [Johnson City](../cities/johnson-city-tn.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (128), [Medical receptionists](#medical-receptionists) (47), [Medical administrative assistants](#medical-administrative-assistants) (19), [Medical schedulers](#medical-schedulers) (29), [Health unit coordinators](#health-unit-coordinators) (33), [Medical coders](#medical-coders) (32), [Medical billers](#medical-billers) (12)
 
@@ -58,10 +58,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (128)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hixson, Ooltewah and 6 more, TN |  | Dec 29 |
+| Blood Assurance | [Medical Receptionist - Cookeville](https://carejobs.now/jobs/blood-assurance/medical-receptionist-cookeville?utm_source=github&utm_medium=front-office-jobs-list) | Cookeville, TN | $15/hour | Oct 23 |
+| Humana | [Medical Receptionist](https://carejobs.now/jobs/humana/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $38,000 - $45,800 per year | Oct 14 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, TN |  | Dec 29 |
 | The Aspenwood Company | [Front Desk Concierge / $2,000 Sign on Bonus!](https://carejobs.now/jobs/the-aspenwood-company/front-desk-concierge-2-000-sign-on-bonus?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 29 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN | $15-$19.50/hr | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hixson, Ooltewah and 6 more, TN |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $38,000-$50,400/yr | Dec 29 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Ooltewah, Cleveland and 1 more, TN |  | Dec 28 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bellevue and Madison, TN | $38,000-$50,400/yr | Dec 27 |
@@ -86,8 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (128)
 | IVX Health | [Front Desk Coordinator - Cool Springs](https://carejobs.now/jobs/ivx-health/front-desk-coordinator-cool-springs?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Nov 25 |
 | Hillcrest Healthcare | [Receptionist](https://carejobs.now/jobs/hillcrest-healthcare/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN | $14-$15/hr | Nov 20 |
 | SGA Dental Partners | [Front Office Associate - Periodontal Associates of Memphis](https://carejobs.now/jobs/sga-dental-partners/front-office-associate-periodontal-associates-of-memphis?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN | $21 - 23 / hr | Nov 13 |
-| LifePoint Health | [Receptionist - Family Wellness](https://carejobs.now/jobs/lifepoint-health/receptionist-family-wellness?utm_source=github&utm_medium=front-office-jobs-list) | Monteagle, TN |  | Nov 7 |
-| Agentis Longevity | [Front Desk Lead](https://carejobs.now/jobs/agentis-longevity/front-desk-lead?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $24-$28/hr | Nov 6 |
 
 ## Medical administrative assistants
 

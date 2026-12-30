@@ -5,7 +5,7 @@ description: "154 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Oklahoma (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,10 +58,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (82),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Therapitas | [Bilingual (Spanish-English) Medical Receptionist](https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK | $14-$15/hr | Dec 22 |
 | Ascension | [Front Office Assistant Surgery-Orthopedic-Scoliosis and Spine](https://carejobs.now/jobs/ascension/front-office-assistant-surgery-orthopedic-scoliosis-and-spine?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK | $17.39-$23.53/hr | Dec 28 |
 | Integrity Care Group | [Medical Receptionist - Full Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Ponca City, OK |  | Dec 28 |
 | Home of Hope | [RECEPTIONIST](https://carejobs.now/jobs/home-of-hope/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Vinita, OK |  | Dec 23 |
-| Therapitas | [Bilingual (Spanish-English) Medical Receptionist](https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK | $14-$15/hr | Dec 22 |
 | Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK |  | Dec 18 |
 | The Joint Chiropractic | [Front Desk Coordinator - Midwest City, OK](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-midwest-city-ok?utm_source=github&utm_medium=front-office-jobs-list) | Midwest City, OK | $13/hr | Dec 10 |
 | The Joint Chiropractic | [Front Desk Receptionist - Edmond, OK](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-receptionist-edmond-ok?utm_source=github&utm_medium=front-office-jobs-list) | Edmond, OK | $13/hr | Dec 10 |

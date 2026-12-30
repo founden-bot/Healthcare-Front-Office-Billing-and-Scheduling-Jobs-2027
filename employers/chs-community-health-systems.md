@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CHS (Community Health Systems): healthcare front office, scheduling, billing and coding jobs (2027)
 
-**59 open healthcare front office, scheduling, billing and coding jobs at CHS (Community Health Systems) on this list. Updated Dec 30, 2026.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**58 open healthcare front office, scheduling, billing and coding jobs at CHS (Community Health Systems) on this list. Updated Dec 30, 2026.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -29,7 +29,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Registrar - PRN Varied (as needed) NMC - NEW](https://carejobs.now/jobs/chs-community-health-systems/registrar-prn-varied-as-needed-nmc-new?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 28 |
 | [Registrar ER](https://carejobs.now/jobs/chs-community-health-systems/registrar-er?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 28 |
 | [Scheduling Specialist - Alabama Cardiovascular Group](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-alabama-cardiovascular-group?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 23 |
-| [Receptionist - Orthopedic Clinic](https://carejobs.now/jobs/chs-community-health-systems/receptionist-orthopedic-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Longview, TX |  | Dec 22 |
 | [Receptionist Behavioral Health Clinic - Part Time](https://carejobs.now/jobs/chs-community-health-systems/receptionist-behavioral-health-clinic-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Palmer, AK |  | Dec 22 |
 | [Registrar](https://carejobs.now/jobs/chs-community-health-systems/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Valparaiso, IN |  | Dec 22 |
 | [Clinic Office Assistant - Cardiology Clinic](https://carejobs.now/jobs/chs-community-health-systems/clinic-office-assistant-cardiology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Victoria, TX |  | Dec 21 |

@@ -7,7 +7,7 @@ description: "1,777 open jobs for medical administrative assistants, by state, w
 
 **1,777 open in 43 states and Washington, DC. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $20.53 and $25.29, with $23.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -70,6 +70,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Float Pool](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 28 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 20 |
+| Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Newburgh, IN |  | Dec 9 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Geriatric Psych](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-geriatric-psych?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Nov 29 |
+| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Med/Surg & Telemetry](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-med-surg-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Oct 8 |
 | Fresenius Medical Care | [Clinic Administrative Assistant - Lake Havasu City, AZ](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-lake-havasu-city-az?utm_source=github&utm_medium=front-office-jobs-list) | Lake Havasu City, AZ |  | Dec 30 |
 | Fresenius Medical Care | [Healthcare Administrative Assistant - Albany, NY](https://carejobs.now/jobs/fresenius-medical-care/healthcare-administrative-assistant-albany-ny?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $14.00 - $23.00/hour | Dec 30 |
 | Oswego Health | [Administrative Assistant-Center for Orthopedics](https://carejobs.now/jobs/oswego-health/administrative-assistant-center-for-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Fulton, NY | $17.34 - $20.81/hour | Dec 30 |
@@ -152,7 +157,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Catawba Valley Health System | [Administrative Assistant / Occupational Health / Full Time](https://carejobs.now/jobs/catawba-valley-health-system/administrative-assistant-occupational-health-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Conover, NC |  | Dec 28 |
 | Children's Wisconsin | [Senior Administrative Assistant, Children's Specialty Group (CSG)](https://carejobs.now/jobs/childrens-wisconsin/senior-administrative-assistant-children-s-specialty-group-csg?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI |  | Dec 28 |
 | Children's of Alabama | [Office Assistant II - Vestavia, AL](https://carejobs.now/jobs/childrens-of-alabama/office-assistant-ii-vestavia-al?utm_source=github&utm_medium=front-office-jobs-list) | Vestavia Hills, AL |  | Dec 28 |
-| Cleveland Clinic | [Nursing Department Assistant (NDA) III - Float Pool](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 28 |
 | Cook Children's | [Secretary, Senior, Center for Nursing Excellence](https://carejobs.now/jobs/cook-childrens/secretary-senior-center-for-nursing-excellence?utm_source=github&utm_medium=front-office-jobs-list) | Fort Worth, TX |  | Dec 28 |
 | Erickson Senior Living | [Secretary](https://carejobs.now/jobs/erickson-senior-living/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Glen Mills, PA | $20.00-$24.50 per hour | Dec 28 |
 | Franciscan Health | [Secretary](https://carejobs.now/jobs/franciscan-health/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, IN |  | Dec 28 |
@@ -266,7 +270,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Luminis Health | [Office Assistant - Lead](https://carejobs.now/jobs/luminis-health/office-assistant-lead?utm_source=github&utm_medium=front-office-jobs-list) | Annapolis, MD | $19 - $23.83/hour | Dec 22 |
 | MUSC Health | [Administrative Assistant II - Ambulatory Leadership](https://carejobs.now/jobs/musc-health/administrative-assistant-ii-ambulatory-leadership?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Dec 22 |
 | MUSC Health | [Medical Office Assistant](https://carejobs.now/jobs/musc-health/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | PPCP Nexton Family Practice, Florence and 3 more, SC |  | Dec 22 |
-| Pomerene Hospital | [PMG Office Assistant](https://carejobs.now/jobs/pomerene-hospital/pmg-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Millersburg, OH |  | Dec 22 |
-| Premise Health | [Administrative Assistant](https://carejobs.now/jobs/premise-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | North Andover, MA | $20.00 - $25.00 per hour | Dec 22 |
-| RWJBarnabas Health | [Secretary](https://carejobs.now/jobs/rwjbarnabas-health/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Belleville Township, NJ | $20.81/hr | Dec 22 |
-| Riverside Health | [Office Assistant](https://carejobs.now/jobs/riverside-health/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Virginia | $17.50 - $22.75/Hourly | Dec 22 |

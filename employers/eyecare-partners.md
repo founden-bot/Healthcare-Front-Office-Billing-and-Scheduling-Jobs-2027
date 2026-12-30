@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # EyeCare Partners: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**15 open healthcare front office, scheduling, billing and coding jobs at EyeCare Partners on this list. Updated Dec 30, 2026.** [EyeCare Partners on CareJobs.Now](https://carejobs.now/employers/eyecare-partners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**21 open healthcare front office, scheduling, billing and coding jobs at EyeCare Partners on this list. Updated Dec 30, 2026.** [EyeCare Partners on CareJobs.Now](https://carejobs.now/employers/eyecare-partners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,16 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Receptionist - Largo, FL](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 19 |
+| [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
+| [Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list) | Walker, MI |  | Dec 13 |
+| [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
+| [Medical Receptionist - Birmingham, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-birmingham-mi?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, MI |  | Nov 12 |
+| [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
+| [Medical Receptionist - Toms River, NJ](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-toms-river-nj?utm_source=github&utm_medium=front-office-jobs-list) | Toms River Township, NJ |  | Nov 10 |
+| [Medical Receptionist - PRN - Elizabethtown, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-prn-elizabethtown-ky?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, KY |  | Nov 5 |
+| [Medical Receptionist - Tyler, TX](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Nov 5 |
+| [Medical Receptionist - Wyandotte, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-wyandotte-mi?utm_source=github&utm_medium=front-office-jobs-list) | Wyandotte, MI |  | Oct 16 |
 | [Front Office Specialist - Fayetteville, NC](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-fayetteville-nc?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, NC |  | Dec 23 |
 | [Front Office Specialist - Mobile, AL](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-mobile-al?utm_source=github&utm_medium=front-office-jobs-list) | Mobile, AL |  | Dec 23 |
 | [Front Office Specialist - Raleigh, NC](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-raleigh-nc?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 23 |
@@ -20,11 +30,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Surgery Scheduler - Willing to Train! - Largo, FL](https://carejobs.now/jobs/eyecare-partners/surgery-scheduler-willing-to-train-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 20 |
 | [Medical Receptionist - Des Peres, MO](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-des-peres-mo?utm_source=github&utm_medium=front-office-jobs-list) | Des Peres, MO |  | Dec 16 |
 | [Medical Receptionist - Willing to Train! - Ashland, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-ashland-ky?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY |  | Dec 16 |
-| [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | [Front Office Specialist - Pelham, AL](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-pelham-al?utm_source=github&utm_medium=front-office-jobs-list) | Pelham, AL |  | Dec 15 |
-| [Patient Coordinator - Medical Receptionist - Day Shift, Full-Time - Royal Oak, MI](https://carejobs.now/jobs/eyecare-partners/patient-coordinator-medical-receptionist-day-shift-full-time-royal-oak-mi?utm_source=github&utm_medium=front-office-jobs-list) | Royal Oak, MI |  | Dec 15 |
-| [Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list) | Walker, MI |  | Dec 13 |
 | [Front Office Specialist - Northport, AL](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-northport-al?utm_source=github&utm_medium=front-office-jobs-list) | Northport, AL |  | Nov 30 |
 | [Coding Specialist - Grand Rapids, MI](https://carejobs.now/jobs/eyecare-partners/coding-specialist-grand-rapids-mi?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Nov 20 |
 | [Medical Receptionist - Float - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-float-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
-| [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |

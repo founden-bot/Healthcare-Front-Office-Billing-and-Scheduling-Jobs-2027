@@ -1813,6 +1813,34 @@
    "url": "https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/assistant-registrar?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Lead Patient Services Specialist - General Surgery",
+   "employer": "Providence",
+   "kinds": [
+    "patient-access-representative"
+   ],
+   "where": "Eureka and Fortuna, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$25-$37.98/hr",
+   "posted_on": "2026-11-20",
+   "url": "https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Clinic Registrar Scheduler",
+   "employer": "CommonSpirit Health",
+   "kinds": [
+    "patient-access-representative"
+   ],
+   "where": "Glendale, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$25.25-$35.67/hr",
+   "posted_on": "2026-09-23",
+   "url": "https://carejobs.now/jobs/commonspirit-health/clinic-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Authorization Coordinator, Full-time, Day Shift",
    "employer": "Adventist Health",
    "kinds": [
@@ -2187,34 +2215,6 @@
    "pay": "$25-$34.41/hr",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/providence/patient-services-specialist-radiology?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Access Representative (Outpatient), Full-time, Day Shift",
-   "employer": "Adventist Health",
-   "kinds": [
-    "patient-access-representative"
-   ],
-   "where": "Sonora and San Luis Obispo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$25–$29.56/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/adventist-health/patient-access-representative-outpatient-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Service Representative - FT - Eves - Patient Access @LG",
-   "employer": "El Camino Health",
-   "kinds": [
-    "patient-access-representative"
-   ],
-   "where": "Mountain View, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$40.42 - $51.10 Hour",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/el-camino-health/patient-service-representative-ft-eves-patient-access-lg?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Patient Service Representative",
@@ -9806,6 +9806,20 @@
    "url": "https://carejobs.now/jobs/inspira-health/registrar-patient-registration-part-time-varied-day-and-evening-shifts-bridgeton?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Patient Services Specialist - GENERAL SURGERY",
+   "employer": "Providence",
+   "kinds": [
+    "patient-access-representative"
+   ],
+   "where": "Hobbs, NM",
+   "states": [
+    "NM"
+   ],
+   "pay": "$16.25-$24.36/hr",
+   "posted_on": "2026-12-04",
+   "url": "https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Patient Access Advocate I-PresNow-ABQ",
    "employer": "Presbyterian Healthcare Services",
    "kinds": [
@@ -9934,20 +9948,6 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/christus-health/patient-access-representative-patient-access-center-santa-fe-nm?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Services Specialist - GENERAL SURGERY",
-   "employer": "Providence",
-   "kinds": [
-    "patient-access-representative"
-   ],
-   "where": "Hobbs, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$16.25-$24.36/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Patient Access Representative Lead - Patient Access Center - Alamogordo, NM",
@@ -14941,6 +14941,61 @@
    "url": "https://carejobs.now/jobs/campbell-county-health/registration-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist",
+   "employer": "American Family Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Athens and Huntsville, AL",
+   "states": [
+    "AL",
+    "GA",
+    "MA",
+    "MD",
+    "MO",
+    "NC",
+    "NE",
+    "NJ",
+    "OH",
+    "PA",
+    "TN",
+    "TX",
+    "VA"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "ArchWell Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Birmingham, AL",
+   "states": [
+    "AL",
+    "FL",
+    "NC",
+    "NE"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist-PRN",
+   "employer": "American Family Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Mobile, AL",
+   "states": [
+    "AL",
+    "VA"
+   ],
+   "posted_on": "2026-09-23",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Receptionist - Grandview Clinic Location",
    "employer": "Alabama Oncology",
    "kinds": [
@@ -14999,31 +15054,6 @@
    "url": "https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "American Family Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Athens and Huntsville, AL",
-   "states": [
-    "AL",
-    "GA",
-    "MA",
-    "MD",
-    "MO",
-    "NC",
-    "NE",
-    "NJ",
-    "OH",
-    "PA",
-    "TN",
-    "TX",
-    "VA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Receptionist - Overnight Weekends",
    "employer": "Brookdale Senior Living",
    "kinds": [
@@ -15045,7 +15075,6 @@
    "where": "Montgomery, AL",
    "states": [
     "AL",
-    "FL",
     "GA"
    ],
    "posted_on": "2026-12-28",
@@ -15077,7 +15106,6 @@
     "MD",
     "MI",
     "NC",
-    "NY",
     "PA",
     "VA",
     "VT"
@@ -15209,20 +15237,6 @@
    "pay": "$17-$19/hr",
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/christ-health-center/front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "ArchWell Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Birmingham, AL",
-   "states": [
-    "AL",
-    "NE"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist - Dothan Surgical Services",
@@ -15375,17 +15389,31 @@
    "url": "https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Records / Receptionist",
-   "employer": "Stonehaven Health and Rehabilitation Center",
+   "title": "Medical Receptionist",
+   "employer": "LUX Infusion",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Bessemer, AL",
+   "where": "Juneau, AK",
    "states": [
-    "AL"
+    "AK"
    ],
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/stonehaven-health-and-rehabilitation-center/medical-records-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$22 - $26/hour",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/lux-infusion/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Bristol Bay Area Health Corporation",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Chignik Lake, Perryville and 3 more, AK",
+   "states": [
+    "AK"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist Behavioral Health Clinic - Part Time",
@@ -15429,33 +15457,6 @@
    "url": "https://carejobs.now/jobs/community-medical-services/medical-office-front-desk?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "LUX Infusion",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Juneau, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": "$22 - $26/hour",
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/lux-infusion/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "Bristol Bay Area Health Corporation",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Chignik Lake, Perryville and 3 more, AK",
-   "states": [
-    "AK"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Front Office Assistant",
    "employer": "PT Partners",
    "kinds": [
@@ -15496,6 +15497,87 @@
    "pay": "$18-$24/hr",
    "posted_on": "2026-10-19",
    "url": "https://carejobs.now/jobs/internal-medicine-associates/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Pediatric Associates Family of Companies",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Buckeye, Mesa and 1 more, AZ",
+   "states": [
+    "AZ",
+    "CA",
+    "FL",
+    "TX"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Epiphany Dermatology",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ",
+    "CO",
+    "GA",
+    "IA",
+    "MO",
+    "MT",
+    "NM",
+    "TX",
+    "VA"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "United Vein & Vascular Centers",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Gilbert, AZ",
+   "states": [
+    "AZ",
+    "FL",
+    "IL",
+    "NJ"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "CommonSpirit Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$18-$22.19/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist Cardiology",
+   "employer": "CommonSpirit Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Prescott Valley and Prescott, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$18-$22.19/hr",
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/commonspirit-health/medical-receptionist-cardiology?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Representative",
@@ -15560,22 +15642,6 @@
    "url": "https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "Pediatric Associates Family of Companies",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Buckeye, Mesa and 1 more, AZ",
-   "states": [
-    "AZ",
-    "CA",
-    "FL",
-    "TX"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Receptionist",
    "employer": "Life Care Centers of America",
    "kinds": [
@@ -15597,27 +15663,6 @@
    "url": "https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "Epiphany Dermatology",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ",
-    "CO",
-    "GA",
-    "IA",
-    "MO",
-    "MT",
-    "NM",
-    "TX",
-    "VA"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Receptionist",
    "employer": "Humana",
    "kinds": [
@@ -15626,7 +15671,6 @@
    "where": "Mesa, Peoria and 2 more, AZ",
    "states": [
     "AZ",
-    "FL",
     "GA",
     "KY",
     "LA",
@@ -15693,21 +15737,6 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/pacs-group/weekend-receptionist-palm-valley-post-acute?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "United Vein & Vascular Centers",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Gilbert, AZ",
-   "states": [
-    "AZ",
-    "IL",
-    "NJ"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Client Services Coordinator",
@@ -15832,7 +15861,6 @@
     "KY",
     "LA",
     "MD",
-    "MI",
     "MO",
     "NJ",
     "TN"
@@ -15914,33 +15942,6 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/banner-health/front-office-representative-family-medicine-clinic?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "CommonSpirit Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$18-$22.19/hr",
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Office Representative Multispecialty Clinic",
-   "employer": "Banner Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/banner-health/front-office-representative-multispecialty-clinic?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist-Float",
@@ -16329,6 +16330,63 @@
    "url": "https://carejobs.now/jobs/sage-health/patient-experience-associate-front-desk-little-rock-market?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist / Translator",
+   "employer": "Colusa Indian Community Council",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Colusa, CA",
+   "states": [
+    "CA"
+   ],
+   "posted_on": "2026-09-08",
+   "url": "https://carejobs.now/jobs/colusa-indian-community-council/medical-receptionist-translator?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Integrated Dermatology",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Roseville and Thousand Oaks, CA",
+   "states": [
+    "CA",
+    "DC",
+    "VA",
+    "VT"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Acuity Eye Group",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "La Palma and Palm Springs, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$23-$25/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/acuity-eye-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Cardiology-San Ramon - Full Time - 8 Hour - Days",
+   "employer": "John Muir Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "San Ramon, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$25.74 - $34.74 Hourly",
+   "posted_on": "2026-11-22",
+   "url": "https://carejobs.now/jobs/john-muir-health/medical-receptionist-cardiology-san-ramon-full-time-8-hour-days?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Front Desk Coordinator",
    "employer": "Spring Fertility",
    "kinds": [
@@ -16609,22 +16667,6 @@
    "url": "https://carejobs.now/jobs/boldage-pace/clinic-receptionist-bilingual-hmong?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "Integrated Dermatology",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Roseville and Thousand Oaks, CA",
-   "states": [
-    "CA",
-    "DC",
-    "VA",
-    "VT"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "On Call Receptionist",
    "employer": "St. Paul's Senior Services",
    "kinds": [
@@ -16680,50 +16722,64 @@
    "url": "https://carejobs.now/jobs/medical-oncology-associates-of-san-diego/front-desk-receptionist-la-jolla?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Office Receptionist",
-   "employer": "Premise Health",
+   "title": "Medical Receptionist - Urgent Care",
+   "employer": "OnPoint Medical Group",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Pleasanton, CA",
+   "where": "Castle Pines and Highlands Ranch, CO",
    "states": [
-    "CA",
-    "IA",
-    "IL",
-    "NJ",
-    "NV",
-    "SC"
+    "CO"
    ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$19-$23/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/onpoint-medical-group/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist-Part Time Weekends",
-   "employer": "LCS (Life Care Services)",
+   "title": "Medical Receptionist - Patient Experience Specialist",
+   "employer": "Sono Bello",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "San Diego, CA",
+   "where": "Denver, CO",
    "states": [
-    "CA"
+    "CO",
+    "GA",
+    "MO",
+    "OK",
+    "UT"
    ],
-   "pay": "$18.00 - $23.00/hour",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/lcs-life-care-services/receptionist-part-time-weekends?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Emergency Physicians Urgent Care",
+   "title": "Medical Receptionist-Full time",
+   "employer": "American Family Care",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Los Angeles, CA",
+   "where": "Boulder, CO",
    "states": [
-    "CA"
+    "CO",
+    "NJ"
    ],
-   "pay": "$25/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/emergency-physicians-urgent-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$14–$22/hr",
+   "posted_on": "2026-10-12",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist Urgent Care",
+   "employer": "American Family Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Grand Junction, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$18-$22/hr",
+   "posted_on": "2026-09-23",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Lead Receptionist",
@@ -16740,20 +16796,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Urgent Care",
-   "employer": "OnPoint Medical Group",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Castle Pines and Highlands Ranch, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$19-$23/hr",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/onpoint-medical-group/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -16865,23 +16907,6 @@
    "pay": "$17-$18/hr",
    "posted_on": "2026-12-20",
    "url": "https://carejobs.now/jobs/panorama-eye-care/patient-experience-representative-front-desk?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Patient Experience Specialist",
-   "employer": "Sono Bello",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Denver, CO",
-   "states": [
-    "CO",
-    "GA",
-    "MO",
-    "OK",
-    "UT"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Receptionist",
@@ -17066,32 +17091,86 @@
    "url": "https://carejobs.now/jobs/erickson-senior-living/front-desk-per-diem-front-desk-associate-and-communication-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist - Greeley, CO",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "title": "Medical Receptionist",
+   "employer": "U.S. Physical Therapy",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Fort Collins and Greeley, CO",
+   "where": "Stonington, CT",
    "states": [
-    "CO"
+    "CT"
    ],
-   "pay": "$18-$21/hr",
-   "posted_on": "2026-11-23",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-greeley-co?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$17 - $20/hour",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist (Per Diem) - Englewood, CO",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "title": "Medical Receptionist",
+   "employer": "UnitedHealth Group",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Englewood, Denver and 1 more, CO",
+   "where": "Bethel and Torrington, CT",
    "states": [
-    "CO"
+    "CT",
+    "MA"
    ],
-   "pay": "$20-$23.5/hr",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-per-diem-englewood-co?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-11-06",
+   "url": "https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Branford, CT",
+   "employer": "Connecticut Skinhealth",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Branford, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$18-$21/hr",
+   "posted_on": "2026-10-02",
+   "url": "https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-branford-ct?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist 2 - Hartford County",
+   "employer": "Connecticut Children's",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Hartford, East Hartford and 2 more, CT",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2026-06-30",
+   "url": "https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-2-hartford-county?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist 1 - Hartford County",
+   "employer": "Connecticut Children's",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Hartford, East Hartford and 2 more, CT",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2025-01-13",
+   "url": "https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-1-hartford-county?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - New London, CT",
+   "employer": "Connecticut Skinhealth",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New London, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$19-$21/hr",
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-new-london-ct?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -17126,20 +17205,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "U.S. Physical Therapy",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Stonington, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$17 - $20/hour",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Coordinator",
@@ -17434,74 +17499,6 @@
    "url": "https://carejobs.now/jobs/stamford-health/medical-assistant-receptionist-float-pool-ma-diploma-required?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Villa at Stamford Premier Rehabilitation & Healthcare",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Stamford, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$18.25/hr",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/villa-at-stamford-premier-rehabilitation-and-healthcare/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist",
-   "employer": "Yale New Haven Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fairfield, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$17-$33.78/hr",
-   "posted_on": "2026-11-10",
-   "url": "https://carejobs.now/jobs/yale-new-haven-health/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Treatment Coordinator / Dental Receptionist",
-   "employer": "Archway Dental Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Brookfield, New Milford and 3 more, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$20–$28/hr",
-   "posted_on": "2026-11-06",
-   "url": "https://carejobs.now/jobs/archway-dental-partners/treatment-coordinator-dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "UnitedHealth Group",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Bethel and Torrington, CT",
-   "states": [
-    "CT"
-   ],
-   "posted_on": "2026-11-06",
-   "url": "https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "PT Receptionist Monday -Friday 3pm-8pm",
-   "employer": "Ark Healthcare and Rehabilitation at Branford Hills",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Branford, CT",
-   "states": [
-    "CT"
-   ],
-   "posted_on": "2026-11-03",
-   "url": "https://carejobs.now/jobs/ark-healthcare-and-rehabilitation-at-branford-hills/pt-receptionist-monday-friday-3pm-8pm?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Front Desk Coordinator",
    "employer": "Peachy",
    "kinds": [
@@ -17542,6 +17539,176 @@
    "pay": "$20-$22/hr",
    "posted_on": "2026-05-01",
    "url": "https://carejobs.now/jobs/newliving-healthcare/front-desk-intake-specialist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Front Desk Receptionist / Medical Assistant",
+   "employer": "DNA Comprehensive Therapy Services",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Vero Beach and Winter Haven, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Boca Raton, FL",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Boynton Beach and Boca Raton, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-boca-raton-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Largo, FL",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Largo, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-19",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-largo-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist (Part Time)- Debary/Orange City, FL",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "DeLand, Orange City and 1 more, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-part-time-debary-orange-city-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "020 - Front Office - (01) Primary Care - Medical Receptionist",
+   "employer": "Pediatric Associates Family of Companies",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Hollywood, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/pediatric-associates-family-of-companies/020-front-office-01-primary-care-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Lutz, FL",
+   "employer": "Sunshine Pediatrics of Florida",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Lutz, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-08-17",
+   "url": "https://carejobs.now/jobs/sunshine-pediatrics-of-florida/medical-receptionist-lutz-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist-Part Time - Wesley Chapel, FL",
+   "employer": "ENT and Allergy of FL",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Wesley Chapel, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-07-01",
+   "url": "https://carejobs.now/jobs/ent-and-allergy-of-fl/medical-receptionist-part-time-wesley-chapel-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Bluebird Kids Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Jacksonville, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-02-23",
+   "url": "https://carejobs.now/jobs/bluebird-kids-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Retina Group of Florida",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Jupiter and Sarasota, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2021-12-09",
+   "url": "https://carejobs.now/jobs/retina-group-of-florida/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "McIver Urological Clinic",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Jacksonville and St Johns, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/mciver-urological-clinic/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Assistant/ Front Desk Receptionist",
+   "employer": "DNA Comprehensive Therapy Services",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bradenton, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-16",
+   "url": "https://carejobs.now/jobs/dna-comprehensive-therapy-services/medical-assistant-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist- Punta Gorda, FL.",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Punta Gorda, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-punta-gorda-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist- Bokeelia, FL.",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bokeelia, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-bokeelia-fl?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Orthodontic Front Desk Representative",
@@ -17692,186 +17859,30 @@
    "url": "https://carejobs.now/jobs/kidney-partner/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Front Office Specialist",
-   "employer": "Clarkson Eyecare",
+   "title": "Medical Receptionist - Cumming, GA",
+   "employer": "Anne Arundel Dermatology",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Miramar Beach, Fort Walton Beach and 1 more, FL",
+   "where": "Cumming, GA",
    "states": [
-    "FL",
-    "GA",
-    "KY",
-    "MO",
-    "NC",
-    "NJ",
-    "OH",
-    "VA"
+    "GA"
    ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-cumming-ga?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Coordinator, Front Desk",
-   "employer": "Humana",
+   "title": "Medical Receptionist- Woodstock",
+   "employer": "American Family Care",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Deerfield Beach, Tamarac and 1 more, FL",
+   "where": "Kennesaw, GA",
    "states": [
-    "FL"
+    "GA"
    ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/humana/coordinator-front-desk?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "PainPoint Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fort Lauderdale, FL",
-   "states": [
-    "FL",
-    "IL"
-   ],
-   "pay": "$18–$22/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Front Office Assistant",
-   "employer": "AdventHealth",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Tampa, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15.84 - $25.34/hour",
-   "posted_on": "2026-12-25",
-   "url": "https://carejobs.now/jobs/adventhealth/medical-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist- Fort Myers, FL.",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fort Myers, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-fort-myers-fl?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist (Part Time) - Heathrow, FL",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Heathrow, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-part-time-heathrow-fl?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist- Punta Gorda, FL.",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Punta Gorda, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-punta-gorda-fl?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Office Coordinator",
-   "employer": "Clear Sight Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "St. Petersburg, Plant City and 2 more, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/clear-sight-partners/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Women's Health",
-   "employer": "Family Health Centers of Southwest Florida",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fort Myers, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$19.00+/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/family-health-centers-of-southwest-florida/medical-receptionist-women-s-health?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Pediatrics",
-   "employer": "Family Health Centers of Southwest Florida",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Port Charlotte, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15-$18 per hour",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/family-health-centers-of-southwest-florida/medical-receptionist-pediatrics?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Front Desk",
-   "employer": "Florida ENT Associates",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Pembroke Pines, Winter Haven and 3 more, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/florida-ent-associates/medical-front-desk?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist - Weekends",
-   "employer": "Courtyard Rehabilitation",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Marianna, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/courtyard-rehabilitation/front-desk-receptionist-weekends?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Evening Receptionist",
-   "employer": "PACS Group",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Lakeland, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/pacs-group/evening-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist-woodstock?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Coordinator",
@@ -17940,6 +17951,25 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-gynecologic-oncology-vinings-health-park?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Front Office Specialist",
+   "employer": "Clarkson Eyecare",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Austell, GA",
+   "states": [
+    "GA",
+    "KY",
+    "MO",
+    "NC",
+    "NJ",
+    "OH",
+    "VA"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Concierge/Front Desk - Peachtree City, GA",
@@ -18056,7 +18086,6 @@
    "states": [
     "GA",
     "NV",
-    "TX",
     "VA",
     "WA"
    ],
@@ -18144,35 +18173,6 @@
    "pay": "$16.5-$18/hr",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/therapy-partner-solutions-holdings/medical-front-office-coordinator-floater?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Associate",
-   "employer": "EyeSouth Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Atlanta, Valdosta and 1 more, GA",
-   "states": [
-    "GA",
-    "KY",
-    "MI",
-    "NC"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/eyesouth-partners/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator - Cordele, GA",
-   "employer": "Middle Flint Health & Wellness",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Cordele, GA",
-   "states": [
-    "GA"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/middle-flint-health-and-wellness/front-desk-coordinator-cordele-ga?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Office Receptionist - Priest River",
@@ -18322,6 +18322,47 @@
    ],
    "posted_on": "2025-08-18",
    "url": "https://carejobs.now/jobs/bingham-memorial-hospital/clinic-front-desk-clerk?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "PainPoint Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bolingbrook, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$18–$22/hr",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist – Internal Medicine & Pulmonology - Granite City, IL",
+   "employer": "Gateway Regional Medical Center",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Granite City, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.2-$24.3/hr",
+   "posted_on": "2026-07-09",
+   "url": "https://carejobs.now/jobs/gateway-regional-medical-center/medical-receptionist-internal-medicine-pulmonology-granite-city-il?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist/Medical Assistant",
+   "employer": "American Family Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Naperville, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-06-23",
+   "url": "https://carejobs.now/jobs/american-family-care/medical-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Receptionist (Waukegan)",
@@ -18550,6 +18591,23 @@
    "url": "https://carejobs.now/jobs/dentologie/dental-front-desk?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Office Receptionist",
+   "employer": "Premise Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Lisle, IL",
+   "states": [
+    "IA",
+    "IL",
+    "NJ",
+    "NV",
+    "SC"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Receptionist - ACCESS Rogers Park",
    "employer": "ACCESS Community Health Network",
    "kinds": [
@@ -18633,35 +18691,17 @@
    "url": "https://carejobs.now/jobs/silverado/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Tutera Senior Living & Health Care",
+   "title": "Medical Receptionist/Scheduler",
+   "employer": "Beacon Health System",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Crystal Lake, Arlington Heights and 1 more, IL",
+   "where": "South Bend, IN",
    "states": [
-    "IA",
-    "IL",
-    "IN",
-    "KS"
+    "IN"
    ],
-   "pay": "$13.50–$20/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/tutera-senior-living-and-health-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "LCS (Life Care Services)",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Chicago, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$19.50-$20.50 per hour",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/lcs-life-care-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/beacon-health-system/medical-receptionist-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Physical Therapy Medical Receptionist",
@@ -18807,19 +18847,6 @@
    "url": "https://carejobs.now/jobs/life-care-centers-of-america/receptionist-ap-clerk?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist/Scheduler",
-   "employer": "Beacon Health System",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "South Bend, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/beacon-health-system/medical-receptionist-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Receptionist",
    "employer": "The Wyndmoor Assisted Living",
    "kinds": [
@@ -18883,6 +18910,22 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/good-samaritan-hospital-vincennes/receptionist-gspn-pediatrics?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Receptionist",
+   "employer": "Tutera Senior Living & Health Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bloomington, IN",
+   "states": [
+    "IA",
+    "IN",
+    "KS"
+   ],
+   "pay": "$13.50–$20/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/tutera-senior-living-and-health-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist - Urgent Care Evansville N Green River",
@@ -19214,6 +19257,19 @@
    "url": "https://carejobs.now/jobs/medical-associates-clinic/receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist - Willing to Train! - Leawood, KS",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Leawood, KS",
+   "states": [
+    "KS"
+   ],
+   "posted_on": "2026-11-12",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Medical Receptionist - Full Time",
    "employer": "Integrity Care Group",
    "kinds": [
@@ -19338,19 +19394,6 @@
    "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-float-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist - Willing to Train! - Leawood, KS",
-   "employer": "EyeCare Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Leawood, KS",
-   "states": [
-    "KS"
-   ],
-   "posted_on": "2026-11-12",
-   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Receptionist - PRN",
    "employer": "KVC Health Systems",
    "kinds": [
@@ -19404,6 +19447,71 @@
    ],
    "posted_on": "2026-04-07",
    "url": "https://carejobs.now/jobs/citizens-health/medical-receptionist-fchc?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Willing to Train! - Louisville, KY",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Louisville, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - PRN - Elizabethtown, KY",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Elizabethtown, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-prn-elizabethtown-ky?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Ortho Louisville",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Louisville, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-11-03",
+   "url": "https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "OrthoCincy",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Louisville and Edgewood, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-11-03",
+   "url": "https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - PRN",
+   "employer": "Mercy Urgent Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Owensboro, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-08-29",
+   "url": "https://carejobs.now/jobs/mercy-urgent-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -19480,8 +19588,7 @@
    ],
    "where": "Louisville, KY",
    "states": [
-    "KY",
-    "PA"
+    "KY"
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/family-allergy-and-asthma/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
@@ -19514,17 +19621,18 @@
    "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-ashland-ky?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist - Willing to Train! - Louisville, KY",
-   "employer": "EyeCare Partners",
+   "title": "Front Desk Associate",
+   "employer": "EyeSouth Partners",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Louisville, KY",
+   "where": "Morehead, Lexington and 1 more, KY",
    "states": [
-    "KY"
+    "KY",
+    "NC"
    ],
    "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list"
+   "url": "https://carejobs.now/jobs/eyesouth-partners/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist, Norton Children's Medical Group - Audiology, 9a-5:30p",
@@ -19644,60 +19752,6 @@
    ],
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/ellis-and-badenhausen-ortho/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator",
-   "employer": "Smile Doctors",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Ashland, KY",
-   "states": [
-    "KY",
-    "VT"
-   ],
-   "posted_on": "2026-11-05",
-   "url": "https://carejobs.now/jobs/smile-doctors/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "Ortho Louisville",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Louisville, KY",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-11-03",
-   "url": "https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "OrthoCincy",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Louisville and Edgewood, KY",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-11-03",
-   "url": "https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Office Support Receptionist",
-   "employer": "BrightStar Care of Louisville",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Louisville, KY",
-   "states": [
-    "KY"
-   ],
-   "pay": "$16-$18/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/brightstar-care-of-louisville/office-support-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk R",
@@ -20016,6 +20070,20 @@
    "pay": "$16.00 - $18.00 /Hr",
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/national-health-care-associates/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist (Part-Time)",
+   "employer": "Anne Arundel Dermatology",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Westminster, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$16.00 - 19.00/hour",
+   "posted_on": "2026-12-05",
+   "url": "https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Associate - The Pediatric Center of Frederick",
@@ -20349,20 +20417,6 @@
    "url": "https://carejobs.now/jobs/university-of-maryland-medical-system/front-office-coordinator-urology?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist (Part-Time)",
-   "employer": "Anne Arundel Dermatology",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Westminster, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$16.00 - 19.00/hour",
-   "posted_on": "2026-12-05",
-   "url": "https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Medical Receptionist - Bilingual Spanish",
    "employer": "Mercy Medical Center Baltimore",
    "kinds": [
@@ -20389,6 +20443,47 @@
    "pay": "$17.89 to $23.25 hourly",
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/concentra/front-office-specialist-830am-to-5pm?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Hilltown Community Health Center",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Huntington, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$17-$26/hr",
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/hilltown-community-health-center/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Urgent Care",
+   "employer": "ConvenientMD",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "North Andover, MA",
+   "states": [
+    "MA",
+    "NH"
+   ],
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Practice Medical Receptionist",
+   "employer": "Cambridge Health Alliance",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Cambridge, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Coordinator",
@@ -20550,19 +20645,6 @@
    "url": "https://carejobs.now/jobs/benchmark-senior-living/receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Practice Medical Receptionist",
-   "employer": "Cambridge Health Alliance",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Cambridge, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Dental Front Desk / Treatment Coordinator",
    "employer": "Excel Dental",
    "kinds": [
@@ -20657,45 +20739,135 @@
    "url": "https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-sandwich?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "River Mills Assisted Living at Chicopee Falls",
+   "title": "Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI",
+   "employer": "EyeCare Partners",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Chicopee, MA",
+   "where": "Walker, MI",
    "states": [
-    "MA"
+    "MI"
    ],
-   "pay": "$17/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/river-mills-assisted-living-at-chicopee-falls/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-12-13",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Dental Front Desk / Treatment Coordinator - Experience Required",
-   "employer": "Excel Dental",
+   "title": "Medical Receptionist/Patient Care Coordinator",
+   "employer": "Orthopaedic Rehab Specialists",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Revere, MA",
+   "where": "Jackson and Holt, MI",
    "states": [
-    "MA"
+    "MI"
    ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/excel-dental/dental-front-desk-treatment-coordinator-experience-required?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-11-13",
+   "url": "https://carejobs.now/jobs/orthopaedic-rehab-specialists/medical-receptionist-patient-care-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Medford Rehabilitation & Nursing Center",
+   "title": "Medical Receptionist - Birmingham, MI",
+   "employer": "EyeCare Partners",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Medford, MA",
+   "where": "Birmingham, MI",
    "states": [
-    "MA"
+    "MI"
    ],
-   "pay": "$16/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/medford-rehabilitation-and-nursing-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-11-12",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-birmingham-mi?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Receptionist",
+   "employer": "McLaren Health Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Port Huron and Brown City, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-11-06",
+   "url": "https://carejobs.now/jobs/mclaren-health-care/medical-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist WBIMC",
+   "employer": "Beacon Health System",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Kalamazoo, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/beacon-health-system/medical-receptionist-wbimc?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Memorial Healthcare",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Owosso and Bay City, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-10-22",
+   "url": "https://carejobs.now/jobs/memorial-healthcare/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Wyandotte, MI",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Wyandotte, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-10-16",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-wyandotte-mi?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Lead Medical Receptionist",
+   "employer": "PainPoint Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Sterling Heights, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$19-$20/hr",
+   "posted_on": "2026-11-18",
+   "url": "https://carejobs.now/jobs/painpoint-health/lead-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Executive Health Services",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Dearborn, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-09-04",
+   "url": "https://carejobs.now/jobs/executive-health-services/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Lansing, MI",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Lansing, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-09-21",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-lansing-mi?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Receptionist (Battle Creek)",
@@ -20897,114 +21069,60 @@
    "url": "https://carejobs.now/jobs/dermatology-associates-of-west-michigan/front-desk?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Clinic Receptionist - Primary Care",
-   "employer": "Sanford Health",
+   "title": "Medical Receptionist Float",
+   "employer": "Tareen Dermatology Pa",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Iron Mountain, MI",
+   "where": "Lakeville, MN",
    "states": [
-    "MI",
-    "WI"
+    "MN"
    ],
-   "pay": "$16.65 - $21.92/hour",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/sanford-health/clinic-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$19-$22/hr",
+   "posted_on": "2026-11-19",
+   "url": "https://carejobs.now/jobs/tareen-dermatology-pa/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "27-11590 Switchboard Receptionist/CSU",
-   "employer": "CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health)",
+   "title": "Medical Receptionist (Per Diem)",
+   "employer": "Herself Health",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Lansing, MI",
+   "where": "St. Paul, MN",
    "states": [
-    "MI"
+    "MN"
    ],
-   "pay": "$17.62 - $19.73 per hour",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-11590-switchboard-receptionist-csu?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$24.00/hour",
+   "posted_on": "2026-05-20",
+   "url": "https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "27-11593 Switchboard Receptionist/CSU",
-   "employer": "CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health)",
+   "title": "Medical Receptionist III, Women's Services",
+   "employer": "HealthPartners",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Lansing, MI",
+   "where": "Burnsville, MN",
    "states": [
-    "MI"
+    "MN"
    ],
-   "pay": "$17.62 - $19.73 per hour",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-11593-switchboard-receptionist-csu?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$20.13-$30.19/hr",
+   "posted_on": "2026-11-20",
+   "url": "https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-women-s-services?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Leisure Living",
+   "title": "Medical Receptionist III, Gastroenterology",
+   "employer": "HealthPartners",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Cascade Township, MI",
+   "where": "Minneapolis, MN",
    "states": [
-    "MI"
+    "MN"
    ],
-   "pay": "$15 per hour",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/leisure-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "Covenant Living",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Grand Rapids, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$14.00 - $18.34 per hour",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/covenant-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Coordinator / Medical Receptionist - Day Shift, Full-Time",
-   "employer": "Associated Retinal Consultants",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Royal Oak, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/associated-retinal-consultants/patient-coordinator-medical-receptionist-day-shift-full-time?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Coordinator - Medical Receptionist - Day Shift, Full-Time - Royal Oak, MI",
-   "employer": "EyeCare Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Royal Oak, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/eyecare-partners/patient-coordinator-medical-receptionist-day-shift-full-time-royal-oak-mi?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI",
-   "employer": "EyeCare Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Walker, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-13",
-   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$20.13-$30.19/hr",
+   "posted_on": "2026-09-24",
+   "url": "https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical II Receptionist",
@@ -21243,20 +21361,6 @@
    "url": "https://carejobs.now/jobs/north-ridge-health-and-rehab/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist Float",
-   "employer": "Tareen Dermatology Pa",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Lakeville, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$19-$22/hr",
-   "posted_on": "2026-11-19",
-   "url": "https://carejobs.now/jobs/tareen-dermatology-pa/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Front Desk Attendant",
    "employer": "Fairview Health Services",
    "kinds": [
@@ -21339,47 +21443,6 @@
    "pay": "$18-$20/hr",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-bloomington-mn?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator - Eagan, MN",
-   "employer": "The Joint Chiropractic",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Eagan, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$18-$20 per hour",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-eagan-mn?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist (Per Diem)",
-   "employer": "Herself Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "St. Paul, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$24.00/hour",
-   "posted_on": "2026-05-20",
-   "url": "https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Concierge/Receptionist",
-   "employer": "Walker Methodist",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Edina, MN",
-   "states": [
-    "MN"
-   ],
-   "posted_on": "2017-09-11",
-   "url": "https://carejobs.now/jobs/walker-methodist/concierge-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist - Endocrinology",
@@ -21523,6 +21586,19 @@
    ],
    "posted_on": "2026-10-09",
    "url": "https://carejobs.now/jobs/singing-river-health-system/receptionist-singing-river-surgical-clinic-gulfport?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Training Provided!",
+   "employer": "Clarkson Eyecare",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Eureka, St. Charles and 1 more, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/clarkson-eyecare/medical-receptionist-training-provided?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist- Part Time",
@@ -21724,19 +21800,6 @@
    "pay": "$16.42-$18.82/hr",
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/community-counseling-center-ccc/behavioral-health-receptionist-floater-cape-girardeau-mo?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Training Provided!",
-   "employer": "Clarkson Eyecare",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Eureka, St. Charles and 1 more, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-01",
-   "url": "https://carejobs.now/jobs/clarkson-eyecare/medical-receptionist-training-provided?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Patient Care Coordinator/Receptionist",
@@ -22119,6 +22182,19 @@
    "url": "https://carejobs.now/jobs/absolute-dental/experience-coordinator-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist - Primary Care",
+   "employer": "ConvenientMD",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Portsmouth and Manchester, NH",
+   "states": [
+    "NH"
+   ],
+   "posted_on": "2026-11-27",
+   "url": "https://carejobs.now/jobs/convenientmd/medical-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Medical Receptionist",
    "employer": "Optima Dermatology",
    "kinds": [
@@ -22225,19 +22301,6 @@
    ],
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/benchmark-senior-living/receptionist-comm?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Urgent Care",
-   "employer": "ConvenientMD",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Lebanon, Keene and 1 more, NH",
-   "states": [
-    "NH"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Front Desk Receptionist: FLOATER",
@@ -22373,6 +22436,47 @@
    "url": "https://carejobs.now/jobs/monadnock-family-services/administrative-support-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist",
+   "employer": "The US Oncology Network",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Toms River Township, Moorestown Township and 1 more, NJ",
+   "states": [
+    "NJ",
+    "OH",
+    "OR"
+   ],
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Toms River, NJ",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Toms River Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-toms-river-nj?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Part Time",
+   "employer": "Carbon Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Wall Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/carbon-health/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Receptionist",
    "employer": "AristaCare At Norwood Terrace",
    "kinds": [
@@ -22478,8 +22582,7 @@
    ],
    "where": "Paramus, NJ",
    "states": [
-    "NJ",
-    "OH"
+    "NJ"
    ],
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/ivx-health/ft-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
@@ -22526,60 +22629,17 @@
    "url": "https://carejobs.now/jobs/american-family-care/afc-urgent-care-medical-receptionist-somerset-new-jersey?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Full Time Medical Receptionist",
-   "employer": "American Family Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Lyndhurst Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$17-$22/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/american-family-care/full-time-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk",
-   "employer": "Erickson Senior Living",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Pompton Plains, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$18.00/hour",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/erickson-senior-living/front-desk?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Dental Receptionist - Front Desk Coordinator ( Full Time) - Wyckoff, NJ",
-   "employer": "PDS Management Services",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Wyckoff Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$20-$24/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/pds-management-services/dental-receptionist-front-desk-coordinator-full-time-wyckoff-nj?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Medical Receptionist",
-   "employer": "The US Oncology Network",
+   "employer": "Eye Associates of New Mexico",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Toms River Township, Moorestown Township and 1 more, NJ",
+   "where": "Albuquerque and Santa Fe, NM",
    "states": [
-    "NJ",
-    "OR"
+    "NM"
    ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist - TCRH Family Clinic 241- FT",
@@ -22606,19 +22666,6 @@
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/chs-community-health-systems/receptionist-mountainview-pulmonology-and-sleep-lab?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "Eye Associates of New Mexico",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Albuquerque and Santa Fe, NM",
-   "states": [
-    "NM"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Bilingual Receptionist (Central)",
@@ -22695,7 +22742,8 @@
    ],
    "where": "Las Vegas, NM",
    "states": [
-    "NM"
+    "NM",
+    "TX"
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/primary-care-solutions/medical-receptionist-front-office?utm_source=github&utm_medium=front-office-jobs-list"
@@ -22889,6 +22937,239 @@
    "url": "https://carejobs.now/jobs/presbyterian-healthcare-services/medical-group-front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist",
+   "employer": "Community Medical and Dental Care",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Monsey, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18-$26/hr",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/community-medical-and-dental-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Buffalo, NY",
+   "employer": "OWM Integrative Wellness",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Buffalo, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$24-$26/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/owm-integrative-wellness/medical-receptionist-buffalo-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Keyhani Eye Associates",
+   "employer": "Refocus Eye Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Yorktown Heights, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18-$23/hr",
+   "posted_on": "2026-11-18",
+   "url": "https://carejobs.now/jobs/refocus-eye-health/medical-receptionist-keyhani-eye-associates?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - FlexStaff",
+   "employer": "Northwell Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New Hyde Park, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$20/hr",
+   "posted_on": "2026-10-28",
+   "url": "https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Brooklyn, NY",
+   "employer": "Rendr",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/rendr/medical-receptionist-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Advanced Dermatology",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New York and Albertson, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$21-$23/hr",
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/advanced-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist – FlexStaff (Temp)",
+   "employer": "Northwell Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$20/hr",
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff-temp?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist (Temp) FlexStaff",
+   "employer": "Northwell Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New York, Staten Island and 4 more, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$20/hr",
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/northwell-health/medical-receptionist-temp-flexstaff?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - New York, NY",
+   "employer": "Gotham Podiatry",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$50000-$55000/yr",
+   "posted_on": "2026-09-28",
+   "url": "https://carejobs.now/jobs/gotham-podiatry/medical-receptionist-new-york-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Full Time/Part Time - Brooklyn, NY",
+   "employer": "Rendr",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-09-15",
+   "url": "https://carejobs.now/jobs/rendr/medical-receptionist-full-time-part-time-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist Saratoga",
+   "employer": "The Center for Rheumatology Llp",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Saratoga Springs, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18-$19/hr",
+   "posted_on": "2026-06-04",
+   "url": "https://carejobs.now/jobs/the-center-for-rheumatology-llp/medical-receptionist-saratoga?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Dermatology Medical Receptionist - Nassau County",
+   "employer": "The Dermatology Specialists",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bellmore, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18.50 per hour",
+   "posted_on": "2025-12-22",
+   "url": "https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-nassau-county?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Dermatology Medical Receptionist - New Rochelle",
+   "employer": "The Dermatology Specialists",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New Rochelle, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18.50 per hour",
+   "posted_on": "2025-08-14",
+   "url": "https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-new-rochelle?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Flushing, NY",
+   "employer": "Rendr",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Queens, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/rendr/medical-receptionist-flushing-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Part Time - Brooklyn, NY",
+   "employer": "Rendr",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-08-04",
+   "url": "https://carejobs.now/jobs/rendr/medical-receptionist-part-time-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Full Time - Flushing, NY",
+   "employer": "Rendr",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Queens, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-06-25",
+   "url": "https://carejobs.now/jobs/rendr/medical-receptionist-full-time-flushing-ny?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Dermatology Medical Receptionist - Manhattan",
+   "employer": "The Dermatology Specialists",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18.50 per hour",
+   "posted_on": "2025-01-06",
+   "url": "https://carejobs.now/jobs/the-dermatology-specialists/dermatology-medical-receptionist-manhattan?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Front Desk Coordinator (N. Patchogue-Part Time)",
    "employer": "U.S. Physical Therapy",
    "kinds": [
@@ -22971,230 +23252,6 @@
    "pay": "$17 - $20/hour",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator-plainview-full-time?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator (Full Time)",
-   "employer": "U.S. Physical Therapy",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Brooklyn, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$17 - $20/hour",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator-full-time?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist (Experienced)",
-   "employer": "OCLI Vision",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Hawthorne, NY",
-   "states": [
-    "NY",
-    "PA"
-   ],
-   "pay": "$18–$26/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/ocli-vision/medical-receptionist-experienced?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "Blossom Healthcare Center",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$16.88-$18.92/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/blossom-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist",
-   "employer": "Community Medical and Dental Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Monsey, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$18-$26/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/community-medical-and-dental-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Registration - Imaging Office",
-   "employer": "Trinity Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Troy, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$19.15 - $24.55/hour",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/trinity-health/front-desk-registration-imaging-office?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Office Receptionist",
-   "employer": "Valor Healthcare",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Glens Falls and Ithaca, NY",
-   "states": [
-    "NY",
-    "PA",
-    "TX"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator (Pediatrics)",
-   "employer": "Premier Care Dental Management",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "North Massapequa, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$17/HR - $23/HR",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/premier-care-dental-management/front-desk-coordinator-pediatrics?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist - NY",
-   "employer": "Centers Health Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "New York",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/centers-health-care/receptionist-ny?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist - NY",
-   "employer": "Centers Health Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "New York",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/centers-health-care/front-desk-receptionist-ny?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Babylon",
-   "employer": "ENT and Allergy Associates",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Babylon, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$21/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/ent-and-allergy-associates/medical-receptionist-babylon?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator (Pediatric/Orthodontic)",
-   "employer": "Premier Care Dental Management",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Rye Brook, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$23/hr - $25/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/premier-care-dental-management/front-desk-coordinator-pediatric-orthodontic?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Coordinator (Pediatric/Orthodontic)",
-   "employer": "Dental365",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Rye Brook, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$23/hr - $25/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/dental365/front-desk-coordinator-pediatric-orthodontic?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist",
-   "employer": "Bronx Center",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Bronx, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$18/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/bronx-center/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "Brooklyn Center",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Brooklyn, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$18.87/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/brooklyn-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Associate (Full-Time) Bellerose, NY",
-   "employer": "PM Pediatric Care",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Bellerose, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$18 - $25/hour",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/pm-pediatric-care/front-desk-associate-full-time-bellerose-ny?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Plainview",
-   "employer": "ENT and Allergy Associates",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Plainview, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$21/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/ent-and-allergy-associates/medical-receptionist-plainview?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist",
@@ -23456,19 +23513,6 @@
    "url": "https://carejobs.now/jobs/laurel-park-rehabilitation-and-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Front Desk Receptionist (Dermatology) | Shallotte, NC",
-   "employer": "Anne Arundel Dermatology",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Shallotte, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-dermatology-shallotte-nc?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Front Desk Representative",
    "employer": "Touchmark",
    "kinds": [
@@ -23508,6 +23552,33 @@
    ],
    "posted_on": "2026-08-27",
    "url": "https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Willing to Train! - Columbus, OH",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Columbus, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist (Voice Center)",
+   "employer": "Southwest Ohio ENT Specialists",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Dayton, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$16-$18/hr",
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/southwest-ohio-ent-specialists/medical-receptionist-voice-center?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -23715,30 +23786,18 @@
    "url": "https://carejobs.now/jobs/canal-pointe-nursing-and-rehabilitation-center/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist - Cincinnati, OH",
-   "employer": "Wallick Communities",
+   "title": "Bilingual (Spanish-English) Medical Receptionist",
+   "employer": "Therapitas",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Cincinnati, OH",
+   "where": "Tulsa, OK",
    "states": [
-    "OH"
+    "OK"
    ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/wallick-communities/receptionist-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Dental Receptionist",
-   "employer": "HealthSource of Ohio",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Mount Orab and Cincinnati, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/healthsource-of-ohio/dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$14-$15/hr",
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Office Assistant Surgery-Orthopedic-Scoliosis and Spine",
@@ -23766,20 +23825,6 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/home-of-hope/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Bilingual (Spanish-English) Medical Receptionist",
-   "employer": "Therapitas",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Tulsa, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$14-$15/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/therapitas/bilingual-spanish-english-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Front Desk Coordinator - Midwest City, OK",
@@ -24137,6 +24182,73 @@
    "url": "https://carejobs.now/jobs/samaritan-health-services/clinic-med-office-receptionist-coastal-float-pool?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist",
+   "employer": "Concentra",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Pittsburgh, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-08",
+   "url": "https://carejobs.now/jobs/concentra/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Jefferson, PA",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Jefferson, South Park Township and 6 more, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-11-13",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-jefferson-pa?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Per Diem",
+   "employer": "Refocus Eye Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "King of Prussia, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$17-$20/hr",
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/refocus-eye-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist- Old City",
+   "employer": "The Dermatology Specialists",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Philadelphia, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$18.50 per hour",
+   "posted_on": "2025-01-06",
+   "url": "https://carejobs.now/jobs/the-dermatology-specialists/medical-receptionist-old-city?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Flourtown, PA",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Flourtown, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-10-30",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-flourtown-pa?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Patient Services Coordinator – Medical Front Desk (Front Office)",
    "employer": "CNS Companies",
    "kinds": [
@@ -24216,6 +24328,20 @@
    "url": "https://carejobs.now/jobs/the-orthopedic-institute-of-pennsylvania/front-office-clerk?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist (Experienced)",
+   "employer": "OCLI Vision",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "West Mifflin, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$18–$26/hr",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/ocli-vision/medical-receptionist-experienced?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Receptionist",
    "employer": "Merrill Gardens at West Chester",
    "kinds": [
@@ -24253,6 +24379,19 @@
    ],
    "posted_on": "2026-12-24",
    "url": "https://carejobs.now/jobs/lehigh-valley-health-network/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Office Receptionist",
+   "employer": "Valor Healthcare",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Bloomsburg, Cranberry Township and 1 more, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -24305,59 +24444,6 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/fresenius-medical-care/front-desk-coordinator-philadelphia-pa?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist (PRN)",
-   "employer": "Manatawny Manor",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Pottstown, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/manatawny-manor/front-desk-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "Rose Meadows Health and Rehab Center",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Pittsburgh, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$14-$16/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/rose-meadows-health-and-rehab-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Concierge - Front Desk - Sellersville",
-   "employer": "St. Luke's University Health Network",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Sellersville, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-19",
-   "url": "https://carejobs.now/jobs/st-lukes-university-health-network/patient-concierge-front-desk-sellersville?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist III, Radiology - Episcopal Hospital",
-   "employer": "Temple Health",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/temple-health/receptionist-iii-radiology-episcopal-hospital?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist",
@@ -24813,6 +24899,34 @@
    "url": "https://carejobs.now/jobs/musc-health/clinical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist - Cookeville",
+   "employer": "Blood Assurance",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Cookeville, TN",
+   "states": [
+    "TN"
+   ],
+   "pay": "$15/hour",
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/blood-assurance/medical-receptionist-cookeville?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Humana",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Nashville, TN",
+   "states": [
+    "TN"
+   ],
+   "pay": "$38,000 - $45,800 per year",
+   "posted_on": "2026-10-14",
+   "url": "https://carejobs.now/jobs/humana/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Front Desk Concierge | $2,000 Sign on Bonus!",
    "employer": "The Aspenwood Company",
    "kinds": [
@@ -25014,31 +25128,85 @@
    "url": "https://carejobs.now/jobs/sga-dental-partners/front-office-associate-periodontal-associates-of-memphis?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist - Family Wellness",
-   "employer": "LifePoint Health",
+   "title": "Experienced Medical Receptionist",
+   "employer": "Texas Health Care",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Monteagle, TN",
+   "where": "Keller, TX",
    "states": [
-    "TN"
+    "TX"
    ],
-   "posted_on": "2026-11-07",
-   "url": "https://carejobs.now/jobs/lifepoint-health/receptionist-family-wellness?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$18.50–$19.50/hour",
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/texas-health-care/experienced-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Front Desk Lead",
-   "employer": "Agentis Longevity",
+   "title": "Float Medical Receptionist",
+   "employer": "Humana",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Nashville, TN",
+   "where": "Garland, TX",
    "states": [
-    "TN"
+    "TX"
    ],
-   "pay": "$24-$28/hr",
-   "posted_on": "2026-11-06",
-   "url": "https://carejobs.now/jobs/agentis-longevity/front-desk-lead?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$39,000 - $49,400 per year",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/humana/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Tyler, TX",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Tyler, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Southwest Dermatology & Vein",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Manor, Austin and 2 more, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$16–$21/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/southwest-dermatology-and-vein/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Mental Health Medical Receptionist",
+   "employer": "One Behavioral",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/one-behavioral/mental-health-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist / Office runner",
+   "employer": "Total Rehab",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Harlingen, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-02-23",
+   "url": "https://carejobs.now/jobs/total-rehab/medical-receptionist-office-runner?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist Part-Time",
@@ -25159,72 +25327,6 @@
    ],
    "posted_on": "2026-12-25",
    "url": "https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-float-pool?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Office Specialist I - TCP Gulfton",
-   "employer": "Texas Children's",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-gulfton?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Office Receptionist – Vascular Surgery Specialists – Full-Time, Days",
-   "employer": "Texas Health Resources",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fort Worth, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/texas-health-resources/medical-office-receptionist-vascular-surgery-specialists-full-time-days?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Activities Assistant - Receptionist",
-   "employer": "Avir at Fort Worth",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Fort Worth, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/avir-at-fort-worth/activities-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Front Desk Receptionist",
-   "employer": "Medical Center Hospital",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Odessa, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$12.5-$15.35/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/medical-center-hospital/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist - Orthopedic Clinic",
-   "employer": "CHS (Community Health Systems)",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Longview, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/chs-community-health-systems/receptionist-orthopedic-clinic?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist-FT-Ear Nose Throat",
@@ -25444,6 +25546,19 @@
    "url": "https://carejobs.now/jobs/springfield-center-for-living-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Front Desk Coordinator",
+   "employer": "Smile Doctors",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Williston, VT",
+   "states": [
+    "VT"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/smile-doctors/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Weekend Receptionist",
    "employer": "Rutland Center for Living and Rehabilitation",
    "kinds": [
@@ -25510,6 +25625,47 @@
    ],
    "posted_on": "2023-05-18",
    "url": "https://carejobs.now/jobs/affinity-dental-management/apply-and-join-affinity-s-dental-receptionist-talent-community?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Virginia Beach, VA",
+   "employer": "Aveanna Healthcare",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Virginia Beach, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/aveanna-healthcare/medical-receptionist-virginia-beach-va?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist",
+   "employer": "Trusted Doctors",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Fairfax, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$19-$21/hr",
+   "posted_on": "2026-06-04",
+   "url": "https://carejobs.now/jobs/trusted-doctors/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Alexandria, VA",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Alexandria, VA",
+   "states": [
+    "VA"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-alexandria-va?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Concierge / Receptionist",
@@ -25678,57 +25834,18 @@
    "url": "https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-duffield-va?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Receptionist",
-   "employer": "Magnolia Post Acute",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Colonial Heights, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$15-$16/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/magnolia-post-acute/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Ashburn, VA",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Ashburn, VA",
-   "states": [
-    "VA"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-ashburn-va?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Medical Receptionist",
-   "employer": "EVMS",
+   "employer": "Three Rivers Therapy",
    "kinds": [
     "medical-receptionist"
    ],
-   "where": "Norfolk, VA",
+   "where": "Kennewick, WA",
    "states": [
-    "VA"
+    "WA"
    ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/evms/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist / Service Ambassador",
-   "employer": "Burke Health & Rehabilitation Center",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Burke, VA",
-   "states": [
-    "VA"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/burke-health-and-rehabilitation-center/receptionist-service-ambassador?utm_source=github&utm_medium=front-office-jobs-list"
+   "pay": "$18-$25/hr",
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist",
@@ -26022,20 +26139,6 @@
    "url": "https://carejobs.now/jobs/universal-health-services/front-desk-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Receptionist",
-   "employer": "Three Rivers Therapy",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Kennewick, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$18-$25/hr",
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "201113 - WMCH-Phlebotomist-Receptionist",
    "employer": "WVU Medicine",
    "kinds": [
@@ -26193,6 +26296,19 @@
    "url": "https://carejobs.now/jobs/3ms-services/wv-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist - New Wisconsin Rapids Location",
+   "employer": "GastroIntestinal Associates, S.C.",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Wisconsin Rapids, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-05-19",
+   "url": "https://carejobs.now/jobs/gastrointestinal-associates-sc/medical-receptionist-new-wisconsin-rapids-location?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Front Desk Receptionist – All Kind Smiles",
    "employer": "Ascendent Health Partners",
    "kinds": [
@@ -26259,6 +26375,20 @@
    "pay": "$14/hr",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/aria-at-mitchell-manor/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Clinic Receptionist - Primary Care",
+   "employer": "Sanford Health",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Florence, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$16.65 - $21.92/hour",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/sanford-health/clinic-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Receptionist - Per Diem",
@@ -26474,20 +26604,6 @@
    "pay": "$15-$16/hr",
    "posted_on": "2026-11-11",
    "url": "https://carejobs.now/jobs/bedrock-healthcare/pm-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Weekend Receptionist",
-   "employer": "Bedrock Healthcare",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Watertown, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$15-$17/hr",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/bedrock-healthcare/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Part Time Administrative Assistant - Ambulatory Infusion Center",
@@ -29369,6 +29485,20 @@
    "url": "https://carejobs.now/jobs/uchicago-medicine/administrative-assistant-i-full-time-day?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Office Assistant Urgent Care-PRN",
+   "employer": "Deaconess Health System",
+   "kinds": [
+    "medical-secretary"
+   ],
+   "where": "Evansville and Newburgh, IN",
+   "states": [
+    "IN",
+    "KY"
+   ],
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Medical Office Assistant Float",
    "employer": "Deaconess Health System",
    "kinds": [
@@ -29985,19 +30115,6 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/ephraim-mcdowell-health/office-assistant-danville-family-physicians-full-time-1st-shift?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Office Assistant Urgent Care-PRN",
-   "employer": "Deaconess Health System",
-   "kinds": [
-    "medical-secretary"
-   ],
-   "where": "Henderson and Owensboro, KY",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Administrative Assistant - Adults Downtown",
@@ -33560,19 +33677,6 @@
    "url": "https://carejobs.now/jobs/cone-health/nursing-secretary-monitor-technician-nt?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "Medical Office Assistant/Cardio (Oregon OH) T/TH/F",
-   "employer": "The Toledo Clinic",
-   "kinds": [
-    "medical-secretary"
-   ],
-   "where": "Oregon, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/the-toledo-clinic/medical-office-assistant-cardio-oregon-oh-t-th-f?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Nursing Department Assistant (NDA) III - Float Pool",
    "employer": "Cleveland Clinic",
    "kinds": [
@@ -33584,6 +33688,58 @@
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-float-pool?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery",
+   "employer": "Cleveland Clinic",
+   "kinds": [
+    "medical-secretary"
+   ],
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Nursing Department Assistant (NDA) III - Geriatric Psych",
+   "employer": "Cleveland Clinic",
+   "kinds": [
+    "medical-secretary"
+   ],
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-11-29",
+   "url": "https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-geriatric-psych?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Nursing Department Assistant (NDA) III - Med/Surg & Telemetry",
+   "employer": "Cleveland Clinic",
+   "kinds": [
+    "medical-secretary"
+   ],
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-08",
+   "url": "https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-med-surg-telemetry?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Office Assistant/Cardio (Oregon OH) T/TH/F",
+   "employer": "The Toledo Clinic",
+   "kinds": [
+    "medical-secretary"
+   ],
+   "where": "Oregon, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/the-toledo-clinic/medical-office-assistant-cardio-oregon-oh-t-th-f?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Provider Administrative Assistant, Pediatric Critical Care",
@@ -33689,19 +33845,6 @@
    "pay": "$20.50 - $23.70 Per hour",
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/ohiohealth/administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery",
-   "employer": "Cleveland Clinic",
-   "kinds": [
-    "medical-secretary"
-   ],
-   "where": "Cleveland, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-20",
-   "url": "https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Senior Provider Administrative Assistant, Surgery",
@@ -33912,34 +34055,6 @@
    ],
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/upmc/office-assistant-twin-city-medical-group-dennison-oh?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Therapy Administrative Assistant - Part Time",
-   "employer": "Achievement Center for Children",
-   "kinds": [
-    "medical-secretary"
-   ],
-   "where": "Highland Hills, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$16-$17/hr",
-   "posted_on": "2026-11-23",
-   "url": "https://carejobs.now/jobs/achievement-center-for-children/therapy-administrative-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Administrative Assistant, Clinical Management and Research Support Core (CMRSC)",
-   "employer": "Cincinnati Children's Hospital Medical Center",
-   "kinds": [
-    "medical-secretary"
-   ],
-   "where": "Cincinnati, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$21.14 - $26.47/hour",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/cincinnati-childrens/administrative-assistant-clinical-management-and-research-support-core-cmrsc?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Clinical Secretary - Cardiac Specialty Stepdown",
@@ -36776,6 +36891,19 @@
    "url": "https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Outpatient Scheduler (Full Time) - Centralized Scheduling",
+   "employer": "Kingman Regional Medical Center",
+   "kinds": [
+    "medical-scheduler"
+   ],
+   "where": "Kingman, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-09",
+   "url": "https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Registration & Scheduler",
    "employer": "HonorHealth",
    "kinds": [
@@ -37028,19 +37156,6 @@
    ],
    "posted_on": "2026-11-09",
    "url": "https://carejobs.now/jobs/genesis-ob-gyn/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Outpatient Scheduler (Full Time) - Centralized Scheduling",
-   "employer": "Kingman Regional Medical Center",
-   "kinds": [
-    "medical-scheduler"
-   ],
-   "where": "Kingman, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-11-09",
-   "url": "https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Scheduling Representative Per Diem",
@@ -41193,6 +41308,20 @@
    "url": "https://carejobs.now/jobs/berkshire-health-systems/pre-registration-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Nursing Scheduler",
+   "employer": "Eaton County Health and Rehabilitation Services",
+   "kinds": [
+    "medical-scheduler"
+   ],
+   "where": "Charlotte, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$19-$23/hr",
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Home Care Scheduler / Administrative Assistant",
    "employer": "Visiting Angels South Central Michigan",
    "kinds": [
@@ -41546,20 +41675,6 @@
    ],
    "posted_on": "2026-10-08",
    "url": "https://carejobs.now/jobs/flatrock-manor/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Nursing Scheduler",
-   "employer": "Eaton County Health and Rehabilitation Services",
-   "kinds": [
-    "medical-scheduler"
-   ],
-   "where": "Charlotte, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$19-$23/hr",
-   "posted_on": "2026-10-01",
-   "url": "https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Patient Representative Central Scheduling (On-site)",
@@ -43306,6 +43421,20 @@
    "url": "https://carejobs.now/jobs/christus-health/scheduler-chemotherapy-santa-fe-nm?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Nursing Scheduler and Medical records",
+   "employer": "Valley View Manor",
+   "kinds": [
+    "medical-scheduler"
+   ],
+   "where": "Norwich, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$22-$28/hr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Scheduling Coordinator",
    "employer": "Americare",
    "kinds": [
@@ -43691,19 +43820,6 @@
    "pay": "$18.67 - $20.76 per hour",
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/helio-health/centralized-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Scheduling Coordinator",
-   "employer": "St. John's Riverside Hospital",
-   "kinds": [
-    "medical-scheduler"
-   ],
-   "where": "Yonkers, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-01",
-   "url": "https://carejobs.now/jobs/st-johns-riverside-hospital/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Scheduler III",
@@ -56245,6 +56361,32 @@
    "url": "https://carejobs.now/jobs/yale-new-haven-health/outpatient-senior-coder-remote?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Records Coder III Outpatient - Remote",
+   "employer": "BayCare Health System",
+   "kinds": [
+    "medical-coder"
+   ],
+   "where": "Clearwater and North Carolina, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-remote?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Records Coder III Outpatient (PRN/REMOTE in FL)",
+   "employer": "BayCare Health System",
+   "kinds": [
+    "medical-coder"
+   ],
+   "where": "Florida, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-07-21",
+   "url": "https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-prn-remote-in-fl?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "IPA Consultative Coder - Ft. Myers",
    "employer": "Humana",
    "kinds": [
@@ -56590,32 +56732,6 @@
    ],
    "posted_on": "2026-10-13",
    "url": "https://carejobs.now/jobs/uf-health/physician-billing-coder?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Inpatient Coding Specialist - Remote",
-   "employer": "Broward Health",
-   "kinds": [
-    "medical-coder"
-   ],
-   "where": "Fort Lauderdale, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-10-09",
-   "url": "https://carejobs.now/jobs/broward-health/inpatient-coding-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Physician Services Coding Auditor Baptist Jacksonville",
-   "employer": "Baptist Health (Jacksonville)",
-   "kinds": [
-    "medical-coder"
-   ],
-   "where": "Florida",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://carejobs.now/jobs/baptist-health-jacksonville/physician-services-coding-auditor-baptist-jacksonville?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "IPA Consultative Coder - Atlanta",
@@ -59245,6 +59361,20 @@
    "url": "https://carejobs.now/jobs/clearsky-health/medical-coder?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "(RN) Registered Nurse Coding Auditor - HCS-D, COS-C",
+   "employer": "Northwell Health",
+   "kinds": [
+    "medical-coder"
+   ],
+   "where": "Garden City, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$90000-$145000/yr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Coder - Outpatient - Rochester, NY",
    "employer": "Rochester Regional Health",
    "kinds": [
@@ -59424,20 +59554,6 @@
    "pay": "$20.00 to $36.00 per hour",
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/unitedhealth-group/medical-coder-pro-fee-ed?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "(RN) Registered Nurse Coding Auditor - HCS-D, COS-C",
-   "employer": "Northwell Health",
-   "kinds": [
-    "medical-coder"
-   ],
-   "where": "Garden City, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$90000-$145000/yr",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Certified Coder",

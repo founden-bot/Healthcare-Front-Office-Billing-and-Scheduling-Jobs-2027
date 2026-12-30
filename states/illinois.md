@@ -5,13 +5,13 @@ description: "565 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Illinois (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (30), [Rockford](../cities/rockford-il.md) (8), [Bolingbrook](../cities/bolingbrook-il.md) (6), [Springfield](../cities/springfield-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (29), [Rockford](../cities/rockford-il.md) (8), [Bolingbrook](../cities/bolingbrook-il.md) (6), [Springfield](../cities/springfield-il.md) (6)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (253), [Medical receptionists](#medical-receptionists) (120), [Medical administrative assistants](#medical-administrative-assistants) (70), [Medical schedulers](#medical-schedulers) (53), [Health unit coordinators](#health-unit-coordinators) (37), [Medical coders](#medical-coders) (20), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (5)
 
@@ -58,6 +58,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $18-$22/hr | Dec 28 |
+| Gateway Regional Medical Center | [Medical Receptionist – Internal Medicine & Pulmonology - Granite City, IL](https://carejobs.now/jobs/gateway-regional-medical-center/medical-receptionist-internal-medicine-pulmonology-granite-city-il?utm_source=github&utm_medium=front-office-jobs-list) | Granite City, IL | $16.2-$24.3/hr | Jul 9 |
+| American Family Care | [Medical Receptionist/Medical Assistant](https://carejobs.now/jobs/american-family-care/medical-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL |  | Jun 23 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Orland Park and Vernon Hills, IL |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL |  | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Glenview, IL |  | Dec 29 |
@@ -67,7 +70,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Premise Health | [Receptionist](https://carejobs.now/jobs/premise-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, IL | $14.40 - $18.00 per hour | Dec 29 |
 | WellNow Urgent Care | [Receptionist](https://carejobs.now/jobs/wellnow-urgent-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Norridge, Plainfield and 4 more, IL | $17-$18/hr | Dec 29 |
 | United Dental Partners | [Traveling Front Desk/Dental Assistant](https://carejobs.now/jobs/united-dental-partners/traveling-front-desk-dental-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, Berwyn and 6 more, IL | $24-$28/hr | Dec 28 |
-| PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $18-$22/hr | Dec 28 |
 | PainPoint Health | [Medical Receptionist – Pain Management](https://carejobs.now/jobs/painpoint-health/medical-receptionist-pain-management?utm_source=github&utm_medium=front-office-jobs-list) | Joliet, IL | $18-$20/hr | Dec 28 |
 | Chateau Nursing and Rehab | [Receptionist](https://carejobs.now/jobs/chateau-nursing-and-rehab/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Willowbrook, IL | $16.5/hr | Dec 27 |
 | Mercyhealth | [Medical Receptionist](https://carejobs.now/jobs/mercyhealth/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Savanna, IL | $16.89 - $25.33/hour | Dec 24 |
@@ -86,8 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Good Samaritan Hospital (Vincennes) | [Receptionist - GSPN TBIL (Lawrenceville, IL)](https://carejobs.now/jobs/good-samaritan-hospital-vincennes/receptionist-gspn-tbil-lawrenceville-il?utm_source=github&utm_medium=front-office-jobs-list) | Illinois |  | Dec 17 |
 | Endeavor Health | [Medical Office Receptionist - Primary Care](https://carejobs.now/jobs/endeavor-health/medical-office-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Rolling Meadows and Arlington Heights, IL | $18.76 - $27.20/hour | Dec 17 |
 | Silverado | [Part Time Receptionist](https://carejobs.now/jobs/silverado/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Charles, IL | $17 - $17/hour | Dec 16 |
-| Tutera Senior Living & Health Care | [Receptionist](https://carejobs.now/jobs/tutera-senior-living-and-health-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Crystal Lake, Arlington Heights and 1 more, IL | $13.50-$20/hr | Dec 16 |
-| LCS (Life Care Services) | [Receptionist](https://carejobs.now/jobs/lcs-life-care-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $19.50-$20.50 per hour | Dec 16 |
 
 ## Medical administrative assistants
 

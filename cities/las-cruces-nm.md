@@ -13,8 +13,8 @@ description: "16 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CHS (Community Health Systems) | [Receptionist- MountainView Pulmonology and Sleep Lab](https://carejobs.now/jobs/chs-community-health-systems/receptionist-mountainview-pulmonology-and-sleep-lab?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
+| CHS (Community Health Systems) | [Receptionist- MountainView Pulmonology and Sleep Lab](https://carejobs.now/jobs/chs-community-health-systems/receptionist-mountainview-pulmonology-and-sleep-lab?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Front Desk Representative](https://carejobs.now/jobs/lifepoint-health/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Three Crosses Regional Hospital | [Medical Receptionist - TCRH Family Clinic 241- FT](https://carejobs.now/jobs/three-crosses-regional-hospital/medical-receptionist-tcrh-family-clinic-241-ft?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Ernest Health | [Unit Secretary](https://carejobs.now/jobs/ernest-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 16 |

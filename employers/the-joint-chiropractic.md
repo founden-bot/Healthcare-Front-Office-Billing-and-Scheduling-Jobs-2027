@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The Joint Chiropractic: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**30 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Dec 30, 2026.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**29 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Dec 30, 2026.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -32,7 +32,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Front Desk Coordinator - Apple Valley](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-apple-valley?utm_source=github&utm_medium=front-office-jobs-list) | Apple Valley, MN | $18 - $20 per hour | Oct 29 |
 | [Front Desk Coordinator - Bloomington, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-bloomington-mn?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $18-$20/hr | Oct 29 |
 | [Front Desk Coordinator - Conway, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-conway-ar?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR | $15 - $17/ hr | Oct 29 |
-| [Front Desk Coordinator - Eagan, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-eagan-mn?utm_source=github&utm_medium=front-office-jobs-list) | Eagan, MN | $18-$20 per hour | Oct 29 |
 | [Front Desk Coordinator - Fayetteville, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-fayetteville-ar?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, AR |  | Oct 29 |
 | [Front Desk Coordinator - Fort Smith, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-fort-smith-ar?utm_source=github&utm_medium=front-office-jobs-list) | Fort Smith, AR | $18 - $20/hr | Oct 29 |
 | [Front Desk Coordinator - Lafayette, LA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-lafayette-la?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Oct 29 |

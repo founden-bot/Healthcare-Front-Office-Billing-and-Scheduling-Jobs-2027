@@ -5,13 +5,13 @@ description: "140 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in New Hampshire (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Concord](../cities/concord-nh.md) (10), [Nashua](../cities/nashua-nh.md) (9), [Lebanon](../cities/lebanon-nh.md) (8), [Exeter](../cities/exeter-nh.md) (7), [Keene](../cities/keene-nh.md) (7), [Manchester](../cities/manchester-nh.md) (7), [Dover](../cities/dover-nh.md) (6), [Littleton](../cities/littleton-nh.md) (6)
+By city: [Concord](../cities/concord-nh.md) (10), [Nashua](../cities/nashua-nh.md) (9), [Lebanon](../cities/lebanon-nh.md) (8), [Manchester](../cities/manchester-nh.md) (8), [Exeter](../cities/exeter-nh.md) (7), [Keene](../cities/keene-nh.md) (7), [Dover](../cities/dover-nh.md) (6), [Littleton](../cities/littleton-nh.md) (6), [Portsmouth](../cities/portsmouth-nh.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (51), [Medical receptionists](#medical-receptionists) (25), [Medical administrative assistants](#medical-administrative-assistants) (41), [Medical schedulers](#medical-schedulers) (9), [Health unit coordinators](#health-unit-coordinators) (7), [Medical coders](#medical-coders) (7)
 
@@ -48,12 +48,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (51),
 
 ## Medical receptionists
 
-**25 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.07 and $21.17, with $19.19 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.07 and $21.17, with $19.19 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Optima Dermatology | [Medical Receptionist](https://carejobs.now/jobs/optima-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashua and Bedford, NH |  | Dec 29 |
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Manchester, Exeter and 5 more, NH |  | Dec 29 |
+| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, Keene and 1 more, NH |  | Dec 9 |
+| ConvenientMD | [Medical Receptionist - Primary Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Portsmouth and Manchester, NH |  | Nov 27 |
+| Optima Dermatology | [Medical Receptionist](https://carejobs.now/jobs/optima-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashua and Bedford, NH |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Concord, NH |  | Dec 29 |
 | Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rye and Bedford, NH | $16.94-$19.25/hr | Dec 28 |
 | Benchmark Senior Living | [Receptionist - Per Diem](https://carejobs.now/jobs/benchmark-senior-living/receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Rye, NH | $17-$19.25/hr | Dec 23 |
@@ -65,7 +67,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (51),
 | ConvenientMD | [Urgent Care - Medical Receptionist](https://carejobs.now/jobs/convenientmd/urgent-care-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Littleton, NH |  | Dec 11 |
 | Cheshire Medical Center | [Receptionist Registrar - Outpatient Rehab Med](https://carejobs.now/jobs/cheshire-medical-center/receptionist-registrar-outpatient-rehab-med?utm_source=github&utm_medium=front-office-jobs-list) | Keene, NH | $17.00 - $26.35/hour | Dec 11 |
 | Benchmark Senior Living | [Receptionist - Comm](https://carejobs.now/jobs/benchmark-senior-living/receptionist-comm?utm_source=github&utm_medium=front-office-jobs-list) | Salem, NH |  | Dec 10 |
-| ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, Keene and 1 more, NH |  | Dec 9 |
 | DMC Primary Care | [Medical Front Desk Receptionist: FLOATER](https://carejobs.now/jobs/dmc-primary-care/medical-front-desk-receptionist-floater?utm_source=github&utm_medium=front-office-jobs-list) | New Hampshire |  | Dec 2 |
 | Langdon Place of Dover | [Weekend Receptionist](https://carejobs.now/jobs/langdon-place-of-dover/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dover, NH | $16/hr | Nov 30 |
 | RiverWoods Exeter | [Part Time Front Desk Receptionist](https://carejobs.now/jobs/riverwoods-exeter/part-time-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Exeter, NH |  | Nov 25 |

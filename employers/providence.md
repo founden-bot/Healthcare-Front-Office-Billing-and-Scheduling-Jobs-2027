@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Providence: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**31 open healthcare front office, scheduling, billing and coding jobs at Providence on this list. Updated Dec 30, 2026.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**32 open healthcare front office, scheduling, billing and coding jobs at Providence on this list. Updated Dec 30, 2026.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,8 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
+| [Lead Patient Services Specialist - General Surgery](https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Eureka and Fortuna, CA | $25-$37.98/hr | Nov 20 |
 | [Health Unit Coordinator - Medical Surgical FT Day Shift](https://carejobs.now/jobs/providence/health-unit-coordinator-medical-surgical-ft-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $25-$28.95/hr | Dec 30 |
 | [Associate Patient Services Specialist - Urgent Care](https://carejobs.now/jobs/providence/associate-patient-services-specialist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Lubbock, TX | $14.2-$21.28/hr | Dec 29 |
 | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $15.40-$41.39/hr | Dec 29 |
@@ -40,7 +42,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Health Unit Coordinator - Transitional Care](https://carejobs.now/jobs/providence/health-unit-coordinator-transitional-care?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $21.3-$30.31/hr | Dec 11 |
 | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 9 |
 | [Patient Scheduler - PACE](https://carejobs.now/jobs/providence/patient-scheduler-pace?utm_source=github&utm_medium=front-office-jobs-list) | Kent, WA | $21.3-$31.54/hr | Dec 4 |
-| [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
 | [Senior Coder - Surgical](https://carejobs.now/jobs/providence/senior-coder-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $29.93-$46.46/hr | Dec 2 |
 | [Lead Patient Services Specialist](https://carejobs.now/jobs/providence/lead-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $23.81-$36.44/hr | Nov 10 |
 | [Patient Services Specialist - Remote](https://carejobs.now/jobs/providence/patient-services-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Montana | $18.53 - $24.35/hour | Oct 10 |

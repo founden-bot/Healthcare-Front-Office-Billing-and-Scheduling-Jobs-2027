@@ -5,13 +5,13 @@ description: "241 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Minnesota (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (21), [St. Paul](../cities/st-paul-mn.md) (13), [Rochester](../cities/rochester-mn.md) (10), [Duluth](../cities/duluth-mn.md) (9), [Bloomington](../cities/bloomington-mn.md) (8), [St. Louis Park](../cities/st-louis-park-mn.md) (8), [Edina](../cities/edina-mn.md) (7), [Woodbury](../cities/woodbury-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (22), [St. Paul](../cities/st-paul-mn.md) (13), [Rochester](../cities/rochester-mn.md) (10), [Duluth](../cities/duluth-mn.md) (9), [Bloomington](../cities/bloomington-mn.md) (8), [St. Louis Park](../cities/st-louis-park-mn.md) (8), [Edina](../cities/edina-mn.md) (6), [Burnsville](../cities/burnsville-mn.md) (5), [Woodbury](../cities/woodbury-mn.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (90), [Medical receptionists](#medical-receptionists) (35), [Medical administrative assistants](#medical-administrative-assistants) (21), [Medical schedulers](#medical-schedulers) (35), [Health unit coordinators](#health-unit-coordinators) (23), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (6)
 
@@ -58,6 +58,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tareen Dermatology Pa | [Medical Receptionist Float](https://carejobs.now/jobs/tareen-dermatology-pa/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Lakeville, MN | $19-$22/hr | Nov 19 |
+| Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $24.00/hour | May 20 |
+| HealthPartners | [Medical Receptionist III, Women's Services](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-women-s-services?utm_source=github&utm_medium=front-office-jobs-list) | Burnsville, MN | $20.13-$30.19/hr | Nov 20 |
+| HealthPartners | [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.13-$30.19/hr | Sep 24 |
 | HealthPartners | [Medical II Receptionist](https://carejobs.now/jobs/healthpartners/medical-ii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.54-$29.32/hr | Dec 29 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Golden Valley, Lake Elmo and 1 more, MN | $15-$19.50/hr | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albert Lea, Minneapolis and 7 more, MN |  | Dec 29 |
@@ -78,16 +82,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 | Minnesota Masonic Home | [Receptionist](https://carejobs.now/jobs/minnesota-masonic-home/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $19.09/hr | Dec 1 |
 | The Waters | [Concierge/Front Desk Part Time](https://carejobs.now/jobs/the-waters/concierge-front-desk-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $17-$17.5/hr | Dec 1 |
 | North Ridge Health and Rehab | [Receptionist](https://carejobs.now/jobs/north-ridge-health-and-rehab/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $19/hr | Nov 25 |
-| Tareen Dermatology Pa | [Medical Receptionist Float](https://carejobs.now/jobs/tareen-dermatology-pa/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Lakeville, MN | $19-$22/hr | Nov 19 |
 | Fairview Health Services | [Front Desk Attendant](https://carejobs.now/jobs/fairview-health-services/front-desk-attendant?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $18.88-$26.66/hr | Nov 18 |
 | Sholom | [Guest Services Receptionist](https://carejobs.now/jobs/sholom/guest-services-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.09-$19.5/hr | Nov 17 |
 | United Hospital District | [Part Time Hospital Registration and Switchboard Receptionist](https://carejobs.now/jobs/united-hospital-district/part-time-hospital-registration-and-switchboard-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Blue Earth, MN | $15.69-$23.53/hr | Nov 12 |
 | RAYUS Radiology | [Float Front Office Associate](https://carejobs.now/jobs/rayus-radiology/float-front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $17.14 - $24.78/hour | Nov 5 |
 | The Joint Chiropractic | [Front Desk Coordinator - Apple Valley](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-apple-valley?utm_source=github&utm_medium=front-office-jobs-list) | Apple Valley, MN | $18 - $20 per hour | Oct 29 |
 | The Joint Chiropractic | [Front Desk Coordinator - Bloomington, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-bloomington-mn?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $18-$20/hr | Oct 29 |
-| The Joint Chiropractic | [Front Desk Coordinator - Eagan, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-eagan-mn?utm_source=github&utm_medium=front-office-jobs-list) | Eagan, MN | $18-$20 per hour | Oct 29 |
-| Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $24.00/hour | May 20 |
-| Walker Methodist | [Concierge/Receptionist](https://carejobs.now/jobs/walker-methodist/concierge-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Edina, MN |  | Sep 11, 2017 |
 
 ## Medical administrative assistants
 

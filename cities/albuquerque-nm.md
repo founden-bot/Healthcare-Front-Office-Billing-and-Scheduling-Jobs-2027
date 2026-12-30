@@ -13,13 +13,13 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
+| Eye Associates of New Mexico | [Medical Receptionist](https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Albuquerque Health Care for the Homeless | [Administrative Assistant](https://carejobs.now/jobs/albuquerque-health-care-for-the-homeless/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | $18.81-$19.71/hr | Dec 29 |
 | DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
-| Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Dental Dreams | [Bilingual Receptionist (Central)](https://carejobs.now/jobs/dental-dreams/bilingual-receptionist-central?utm_source=github&utm_medium=front-office-jobs-list) | $15-$18/hr | Dec 23 |
 | Dental Dreams | [Dental Receptionist (Bilingual)](https://carejobs.now/jobs/dental-dreams/dental-receptionist-bilingual?utm_source=github&utm_medium=front-office-jobs-list) | $15-$17/hr | Dec 23 |
-| Eye Associates of New Mexico | [Medical Receptionist](https://carejobs.now/jobs/eye-associates-of-new-mexico/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | UNM Health | [Patient Services Representative](https://carejobs.now/jobs/unm-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Ardent Health | [Ambulatory Surgery Scheduler Plastic Surgery](https://carejobs.now/jobs/ardent-health/ambulatory-surgery-scheduler-plastic-surgery?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |

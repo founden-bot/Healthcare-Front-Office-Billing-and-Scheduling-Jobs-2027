@@ -5,7 +5,7 @@ description: "405 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Missouri (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,6 +58,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (186)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 18 |
+| Clarkson Eyecare | [Medical Receptionist - Training Provided!](https://carejobs.now/jobs/clarkson-eyecare/medical-receptionist-training-provided?utm_source=github&utm_medium=front-office-jobs-list) | Eureka, St. Charles and 1 more, MO |  | Dec 1 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | PACS Group | [Receptionist-H](https://carejobs.now/jobs/pacs-group/receptionist-h?utm_source=github&utm_medium=front-office-jobs-list) | Florissant, MO |  | Dec 29 |
 | KVC Health Systems | [Receptionist- Part Time](https://carejobs.now/jobs/kvc-health-systems/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 28 |
@@ -67,7 +69,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (186)
 | The Boulevard Senior Living | [Resident Services Assistant/Receptionist 7a-3:30p $20.50-22.50 (Full Time)](https://carejobs.now/jobs/the-boulevard-senior-living/resident-services-assistant-receptionist-7a-3-30p-20-50-22-50-full-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Charles, MO | $20.50 - $22.50 per hour | Dec 28 |
 | The Quarters at Des Peres | [Receptionist](https://carejobs.now/jobs/the-quarters-at-des-peres/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Des Peres, MO |  | Dec 23 |
 | Grace Reliant Health Services | [Receptionist](https://carejobs.now/jobs/grace-reliant-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO | $17-$18/hr | Dec 22 |
-| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 18 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lee's Summit, Brentwood and 1 more, MO |  | Dec 17 |
 | EyeCare Partners | [Medical Receptionist - Des Peres, MO](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-des-peres-mo?utm_source=github&utm_medium=front-office-jobs-list) | Des Peres, MO |  | Dec 16 |
 | Mia Aesthetics Services | [Clinical Operations Specialist - Medical Receptionist (Bilingual-English/Spanish)](https://carejobs.now/jobs/mia-aesthetics-services/clinical-operations-specialist-medical-receptionist-bilingual-english-spanish?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 16 |
@@ -83,7 +84,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (186)
 | RAYUS Radiology | [Front Office Associate](https://carejobs.now/jobs/rayus-radiology/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Creve Coeur, MO |  | Dec 8 |
 | Betty Jean Kerr People's Health Centers | [Front Office Associate](https://carejobs.now/jobs/betty-jean-kerr-peoples-health-centers/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 7 |
 | Community Counseling Center (CCC) | [Behavioral Health Receptionist (Floater) - Cape Girardeau, MO](https://carejobs.now/jobs/community-counseling-center-ccc/behavioral-health-receptionist-floater-cape-girardeau-mo?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO | $16.42-$18.82/hr | Dec 3 |
-| Clarkson Eyecare | [Medical Receptionist - Training Provided!](https://carejobs.now/jobs/clarkson-eyecare/medical-receptionist-training-provided?utm_source=github&utm_medium=front-office-jobs-list) | Eureka, St. Charles and 1 more, MO |  | Dec 1 |
 | Shared Practices Group | [Patient Care Coordinator/Receptionist](https://carejobs.now/jobs/shared-practices-group/patient-care-coordinator-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO | $18-$22/hr | Dec 1 |
 | PT Partners | [Front Office Assistant](https://carejobs.now/jobs/pt-partners/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chesterfield, MO | $16-$20/hr | Nov 27 |
 | Freeman Health System | [Receptionist, Clinic - FLOAT](https://carejobs.now/jobs/freeman-health-system/receptionist-clinic-float?utm_source=github&utm_medium=front-office-jobs-list) | Missouri |  | Nov 17 |

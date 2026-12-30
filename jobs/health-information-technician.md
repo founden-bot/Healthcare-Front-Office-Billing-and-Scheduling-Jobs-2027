@@ -7,7 +7,7 @@ description: "257 open jobs for health information technicians, by state, with t
 
 **257 open in 20 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $19.50 and $23.90, with $21.50 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 

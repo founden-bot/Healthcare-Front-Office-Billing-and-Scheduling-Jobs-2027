@@ -13,6 +13,7 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
 | Alabama Oncology | [Receptionist - Grandview Clinic Location](https://carejobs.now/jobs/alabama-oncology/receptionist-grandview-clinic-location?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | CHS (Community Health Systems) | [Registrar ER](https://carejobs.now/jobs/chs-community-health-systems/registrar-er?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | CHS (Community Health Systems) | [Scheduling Specialist - Alabama Cardiovascular Group](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-alabama-cardiovascular-group?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
@@ -27,7 +28,6 @@ description: "26 open healthcare front office, scheduling, billing and coding jo
 | CHS (Community Health Systems) | [Scheduling Specialist - Colon and Rectal Specialists](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-colon-and-rectal-specialists?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |
 | Christ Health Center | [Front Office Receptionist](https://carejobs.now/jobs/christ-health-center/front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $17-$19/hr | Dec 11 |
 | UAB Medicine | [Administrative Associate - Hematology/Oncology](https://carejobs.now/jobs/uab-medicine/administrative-associate-hematology-oncology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |
-| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
 | Christ Health Center | [Bilingual Front Office Receptionist](https://carejobs.now/jobs/christ-health-center/bilingual-front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $17-$18/hr | Dec 9 |
 | Bradford Health Services | [Billing Specialist](https://carejobs.now/jobs/bradford-health-services/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $42000-$52000/yr | Dec 8 |
 | UAB Medicine | [Administrative Associate - Surgical Pathology Lab - AM (100)](https://carejobs.now/jobs/uab-medicine/administrative-associate-surgical-pathology-lab-am-100?utm_source=github&utm_medium=front-office-jobs-list) | $18.35- $29.80 / hour | Dec 4 |

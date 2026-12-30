@@ -5,7 +5,7 @@ description: "273 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Washington (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -58,6 +58,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (135)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Three Rivers Therapy | [Medical Receptionist](https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Kennewick, WA | $18-$25/hr | Oct 19 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | College Place and Poulsbo, WA |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lacey, WA |  | Dec 29 |
 | Careage | [Receptionist](https://carejobs.now/jobs/careage/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | DuPont, WA | $18-$21/hr | Dec 29 |
@@ -87,7 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (135)
 | Mosaic Dental Collective | [Front Office Coordinator - Ottosen & Nygard Endodontics (Temporary)](https://carejobs.now/jobs/mosaic-dental-collective/front-office-coordinator-ottosen-nygard-endodontics-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Wenatchee, WA | $23-$28.16 per hour | Oct 29 |
 | Universal Health Services | [Front Desk Receptionist - Per Diem](https://carejobs.now/jobs/universal-health-services/front-desk-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Kirkland, WA | $20-$30.1/hr | Oct 26 |
 | Clear Choice Dermatology | [Front Desk Receptionist](https://carejobs.now/jobs/clear-choice-dermatology/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Federal Way and Tacoma, WA |  | Oct 20 |
-| Three Rivers Therapy | [Medical Receptionist](https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Kennewick, WA | $18-$25/hr | Oct 19 |
 
 ## Medical administrative assistants
 

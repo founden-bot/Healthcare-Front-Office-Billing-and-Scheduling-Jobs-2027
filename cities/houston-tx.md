@@ -13,6 +13,7 @@ description: "27 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| One Behavioral | [Mental Health Medical Receptionist](https://carejobs.now/jobs/one-behavioral/mental-health-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 29 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $38,000-$50,400/yr | Dec 29 |
 | Memorial Hermann Health System | [Physician Practice Patient Access Representative II - Workforce Health/Employer Solutions](https://carejobs.now/jobs/memorial-hermann/physician-practice-patient-access-representative-ii-workforce-health-employer-solutions?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
@@ -23,7 +24,6 @@ description: "27 open healthcare front office, scheduling, billing and coding jo
 | Memorial Hermann Health System | [Physician Practice Patient Access Representative II - Mischer Neuroscience Assoc - Referrals](https://carejobs.now/jobs/memorial-hermann/physician-practice-patient-access-representative-ii-mischer-neuroscience-assoc-referrals?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Texas Children's | [Patient Access Coordinator](https://carejobs.now/jobs/texas-childrens/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 26 |
 | Texas Children's | [Front Office Specialist I - TCP Float Pool](https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-float-pool?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 25 |
-| Texas Children's | [Front Office Specialist I - TCP Gulfton](https://carejobs.now/jobs/texas-childrens/front-office-specialist-i-tcp-gulfton?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 24 |
 | Houston Methodist | [Coding Specialist - Remote (Must Reside In TX) - Houston, TX](https://carejobs.now/jobs/houston-methodist/coding-specialist-remote-must-reside-in-tx-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | St. Josephs Medical Center | [Unit Secretary- Labor and Delivery - Houston, TX](https://carejobs.now/jobs/st-josephs-medical-center/unit-secretary-labor-and-delivery-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Houston Methodist | [Unit Administrative Assistant - Houston, TX](https://carejobs.now/jobs/houston-methodist/unit-administrative-assistant-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |

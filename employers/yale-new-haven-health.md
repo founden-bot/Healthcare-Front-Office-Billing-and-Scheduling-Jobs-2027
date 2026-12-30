@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Yale New Haven Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**20 open healthcare front office, scheduling, billing and coding jobs at Yale New Haven Health on this list. Updated Dec 30, 2026.** [Yale New Haven Health on CareJobs.Now](https://carejobs.now/employers/yale-new-haven-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**19 open healthcare front office, scheduling, billing and coding jobs at Yale New Haven Health on this list. Updated Dec 30, 2026.** [Yale New Haven Health on CareJobs.Now](https://carejobs.now/employers/yale-new-haven-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -22,7 +22,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Practice Administrative Associate-Primary Care](https://carejobs.now/jobs/yale-new-haven-health/practice-administrative-associate-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Pawcatuck, CT | $17-$33.78/hr | Nov 25 |
 | [Home Health Float Scheduler](https://carejobs.now/jobs/yale-new-haven-health/home-health-float-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Milford, CT | $18.36-$41.52/hr | Nov 23 |
 | [Secretary](https://carejobs.now/jobs/yale-new-haven-health/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Greenwich, CT | $17-$27.49/hr | Nov 20 |
-| [Front Desk Receptionist](https://carejobs.now/jobs/yale-new-haven-health/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfield, CT | $17-$33.78/hr | Nov 10 |
 | [HUC - Float Pool](https://carejobs.now/jobs/yale-new-haven-health/huc-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | New London, CT | $17-$28.47/hr | Oct 23 |
 | [Health Unit Coordinator - Inpatient Psych](https://carejobs.now/jobs/yale-new-haven-health/health-unit-coordinator-inpatient-psych?utm_source=github&utm_medium=front-office-jobs-list) | Westerly, RI | $18.59-$32.78/hr | Oct 21 |
 | [MFM Scheduler](https://carejobs.now/jobs/yale-new-haven-health/mfm-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | New Haven, CT | $17-$28.04/hr | Oct 21 |

@@ -13,8 +13,8 @@ description: "19 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
+| Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | StrideCare | [Front Office Associate](https://carejobs.now/jobs/stridecare/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Erickson Senior Living | [Front Desk / Receptionist](https://carejobs.now/jobs/erickson-senior-living/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $16/hr | Dec 28 |
 | Humana | [IPA Consultative Coder - Dallas](https://carejobs.now/jobs/humana/ipa-consultative-coder-dallas?utm_source=github&utm_medium=front-office-jobs-list) | $59,300 - $80,900 per year | Dec 28 |

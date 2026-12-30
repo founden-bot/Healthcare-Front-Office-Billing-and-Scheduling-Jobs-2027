@@ -13,6 +13,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
 | [Part Time Administrative Assistant - Ambulatory Infusion Center](https://carejobs.now/jobs/unitedhealth-group/part-time-administrative-assistant-ambulatory-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Northport, AL | $18 - $32 hourly | Dec 29 |
 | [Patient Service Representative II](https://carejobs.now/jobs/unitedhealth-group/patient-service-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $18 to $32 per hour | Dec 29 |
 | [Patient Services Representative](https://carejobs.now/jobs/unitedhealth-group/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Middletown, West Nyack and 1 more, NY | $16.00 to $29.00 per hour | Dec 29 |
@@ -51,7 +52,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Coder - Pro-Fee ED](https://carejobs.now/jobs/unitedhealth-group/medical-coder-pro-fee-ed?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $20.00 to $36.00 per hour | Nov 17 |
 | [Release of Information Technician](https://carejobs.now/jobs/unitedhealth-group/release-of-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Novato, CA | $18.00 to $32.00 per hour | Nov 13 |
 | [Verification Authorization Coordinator](https://carejobs.now/jobs/unitedhealth-group/verification-authorization-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA | $16.00 to $22.85 per hour | Nov 7 |
-| [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
 | [Patient Services Coordinator and Home Health Scheduler](https://carejobs.now/jobs/unitedhealth-group/patient-services-coordinator-and-home-health-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, TN | $16.00 to $22.75 per hour | Nov 6 |
 | [Medical Coder - Surgical](https://carejobs.now/jobs/unitedhealth-group/medical-coder-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY | $20 - $36 per hour | Oct 23 |
 | [Care Coordinator/Scheduler- Hospice Home Office- Flagstaff, AZ](https://carejobs.now/jobs/unitedhealth-group/care-coordinator-scheduler-hospice-home-office-flagstaff-az?utm_source=github&utm_medium=front-office-jobs-list) | Flagstaff, AZ | $16.05 to $24.05 per hour | Oct 14 |

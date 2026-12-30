@@ -10,7 +10,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/ann-arbor-mi.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/annapolis-md.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/appleton-wi.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/arlington-heights-il.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/arlington-va.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/asheboro-nc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/atlanta-ga.html
@@ -35,9 +34,10 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/bolingbrook-il.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/boone-nc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/boston-ma.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/bronx-ny.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/boulder-co.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/brooklyn-ny.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/burlington-vt.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/burnsville-mn.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/cambridge-ma.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/camden-nj.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/cape-girardeau-mo.html
@@ -62,6 +62,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/conway-sc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/cookeville-tn.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/dallas-tx.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/dayton-oh.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/denver-co.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/des-moines-ia.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/detroit-mi.html
@@ -73,16 +74,19 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/edina-mn.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/edinburg-tx.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/edmond-ok.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/elizabethtown-ky.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/englewood-co.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/evansville-in.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/everett-wa.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/exeter-nh.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fairbanks-ak.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fairfax-va.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fall-river-ma.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fargo-nd.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fayetteville-nc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/flint-mi.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/florence-sc.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/florida-fl.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fort-collins-co.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fort-lauderdale-fl.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/fort-wayne-in.html
@@ -112,6 +116,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/helena-mt.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/hendersonville-nc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/hickory-nc.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/hollywood-fl.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/honolulu-hi.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/hot-springs-ar.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/houston-tx.html
@@ -132,7 +137,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lafayette-in.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lafayette-la.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lake-charles-la.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lakeland-fl.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lancaster-pa.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/lansing-mi.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/las-cruces-nm.html
@@ -179,6 +183,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/new-york-ny.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/newark-de.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/newark-nj.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/newburgh-in.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/newport-beach-ca.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/newport-news-va.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/norfolk-va.html
@@ -203,8 +208,11 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/plymouth-ma.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/portland-me.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/portland-or.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/portsmouth-nh.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/prairie-village-ks.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/prescott-az.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/providence-ri.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/queens-ny.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/raleigh-nc.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/rapid-city-sd.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/reno-nv.html
@@ -223,6 +231,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/san-diego-ca.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/san-francisco-ca.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/santa-fe-nm.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/sarasota-fl.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/saratoga-springs-ny.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/savannah-ga.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/scottsdale-az.html
@@ -256,6 +265,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/thomasville-ga.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/tifton-ga.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/toledo-oh.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/toms-river-township-nj.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/topeka-ks.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/traverse-city-mi.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/cities/tucson-az.html
@@ -324,7 +334,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/brightspring-health-services.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/bronson-healthcare.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/brookdale-senior-living.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/broward-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/brown-university-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/bryan-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/cape-cod-healthcare.html
@@ -346,9 +355,11 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/comforcare.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/commonspirit-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/communicare-health-services.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/concentra.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/concord-hospital.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/cone-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/connecticut-childrens.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/convenientmd.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/conway-medical-center.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/conway-regional-health-system.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/cooper-university-health-care.html
@@ -374,8 +385,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/erickson-senior-living.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/ernest-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/essentia-health.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/evms.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/excel-dental.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/eyecare-partners.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/fairview-health-services.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/fast-pace-health.html
@@ -473,6 +482,7 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/overlake-medical-center.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/owensboro-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/pacs-group.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/painpoint-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/pam-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/parkview-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/penn-state-health.html
@@ -484,6 +494,8 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/radnet.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/randolph-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/rayus-radiology.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/refocus-eye-health.html
+https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/rendr.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/renown-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/riverside-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/rochester-regional-health.html
@@ -522,7 +534,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/sutter-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/tampa-general-hospital.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/temple-health.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/texas-childrens.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/the-christ-hospital-health-network.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/the-joint-chiropractic.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/the-toledo-clinic.html
@@ -564,7 +575,6 @@ https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Job
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/university-physicians-association.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/uofl-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/upmc.html
-https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/us-physical-therapy.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/usa-health.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/ut-health-san-antonio.html
 https://founden-bot.github.io/Healthcare-Front-Office-Billing-and-Scheduling-Jobs-2027/employers/utmb-health.html

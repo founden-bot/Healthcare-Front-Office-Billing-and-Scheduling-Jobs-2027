@@ -5,13 +5,13 @@ description: "204 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Kentucky (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (49), [Owensboro](../cities/owensboro-ky.md) (13), [Lexington](../cities/lexington-ky.md) (11), [Edgewood](../cities/edgewood-ky.md) (5)
+By city: [Louisville](../cities/louisville-ky.md) (48), [Owensboro](../cities/owensboro-ky.md) (14), [Lexington](../cities/lexington-ky.md) (11), [Edgewood](../cities/edgewood-ky.md) (5), [Elizabethtown](../cities/elizabethtown-ky.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (61), [Medical receptionists](#medical-receptionists) (37), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (31), [Health unit coordinators](#health-unit-coordinators) (8), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (9)
 
@@ -58,6 +58,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| EyeCare Partners | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
+| EyeCare Partners | [Medical Receptionist - PRN - Elizabethtown, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-prn-elizabethtown-ky?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, KY |  | Nov 5 |
+| Ortho Louisville | [Medical Receptionist](https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 3 |
+| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Edgewood, KY |  | Nov 3 |
+| Mercy Urgent Care | [Medical Receptionist - PRN](https://carejobs.now/jobs/mercy-urgent-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Aug 29 |
 | Bardstown Health & Rehabilitation | [Receptionist](https://carejobs.now/jobs/bardstown-health-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bardstown, KY | $13/hr | Dec 29 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mayfield and Shepherdsville, KY |  | Dec 28 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Frankfort, KY | $38,000-$50,400/yr | Dec 27 |
@@ -69,7 +74,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 | Visionworks | [Retail Receptionist Part Time](https://carejobs.now/jobs/visionworks/retail-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, Louisville and 2 more, KY | $9.95-$14.10/hr | Dec 17 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Prospect, KY |  | Dec 17 |
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Ashland, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-ashland-ky?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY |  | Dec 16 |
-| EyeCare Partners | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | Fast Pace Health | [Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville and Hodgenville, KY |  | Dec 16 |
 | EyeSouth Partners | [Front Desk Associate](https://carejobs.now/jobs/eyesouth-partners/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Morehead, Lexington and 1 more, KY |  | Dec 16 |
 | Norton Healthcare | [Receptionist, Norton Children's Medical Group - Audiology, 9a-5:30p](https://carejobs.now/jobs/norton-healthcare/receptionist-norton-children-s-medical-group-audiology-9a-5-30p?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 15 |
@@ -84,10 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Paris, KY |  | Nov 14 |
 | Affordable Dentures & Implants | [Dental Front Office Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Florence, KY |  | Nov 13 |
 | Ellis and Badenhausen Ortho | [Front Desk Coordinator](https://carejobs.now/jobs/ellis-and-badenhausen-ortho/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 5 |
-| Smile Doctors | [Front Desk Coordinator](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY |  | Nov 5 |
-| Ortho Louisville | [Medical Receptionist](https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 3 |
-| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Edgewood, KY |  | Nov 3 |
-| BrightStar Care of Louisville | [Office Support Receptionist](https://carejobs.now/jobs/brightstar-care-of-louisville/office-support-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY | $16-$18/hr | Oct 29 |
 
 ## Medical administrative assistants
 
@@ -95,6 +95,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Henderson and Owensboro, KY |  | Dec 9 |
 | Baptist Health (Kentucky) | [Office Assistant Weekend Full Time](https://carejobs.now/jobs/baptist-health-kentucky/office-assistant-weekend-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, KY |  | Dec 28 |
 | Owensboro Health | [Medical Office Assistant - Cardiology Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-cardiology-owensboro?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | Owensboro Health | [Medical Office Assistant - Family Medicine Breckenridge](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-family-medicine-breckenridge?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
@@ -105,7 +106,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 | Norton Healthcare | [Department Secretary, Endoscopy, 6a-2:30p](https://carejobs.now/jobs/norton-healthcare/department-secretary-endoscopy-6a-2-30p?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 15 |
 | Ephraim McDowell Health | [Office Assistant - Advanced Women's Care - Full Time - 1st Shift](https://carejobs.now/jobs/ephraim-mcdowell-health/office-assistant-advanced-women-s-care-full-time-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Danville, KY |  | Dec 15 |
 | Ephraim McDowell Health | [Office Assistant - Danville Family Physicians - Full Time - 1st Shift](https://carejobs.now/jobs/ephraim-mcdowell-health/office-assistant-danville-family-physicians-full-time-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Danville, KY |  | Dec 15 |
-| Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Henderson and Owensboro, KY |  | Dec 9 |
 | Seven Counties Services | [Administrative Assistant - Adults Downtown](https://carejobs.now/jobs/seven-counties-services/administrative-assistant-adults-downtown?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 9 |
 | St. Elizabeth Healthcare | [Clinical Office Assistant](https://carejobs.now/jobs/st-elizabeth-healthcare/clinical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fort Thomas, KY |  | Dec 8 |
 | St. Elizabeth Healthcare | [Clinical Office Assistant - Medical Oncology Clinic](https://carejobs.now/jobs/st-elizabeth-healthcare/clinical-office-assistant-medical-oncology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Edgewood, KY |  | Dec 5 |

@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Erickson Senior Living: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**12 open healthcare front office, scheduling, billing and coding jobs at Erickson Senior Living on this list. Updated Dec 30, 2026.** [Erickson Senior Living on CareJobs.Now](https://carejobs.now/employers/erickson-senior-living?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**11 open healthcare front office, scheduling, billing and coding jobs at Erickson Senior Living on this list. Updated Dec 30, 2026.** [Erickson Senior Living on CareJobs.Now](https://carejobs.now/employers/erickson-senior-living?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -17,7 +17,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Secretary](https://carejobs.now/jobs/erickson-senior-living/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Glen Mills, PA | $20.00-$24.50 per hour | Dec 28 |
 | [Centralized Medical Office Assistant](https://carejobs.now/jobs/erickson-senior-living/centralized-medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $20.00 - $22.50 per hour | Dec 24 |
 | [Front Desk Associate](https://carejobs.now/jobs/erickson-senior-living/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA | $21, Per hour | Dec 22 |
-| [Front Desk](https://carejobs.now/jobs/erickson-senior-living/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Pompton Plains, NJ | $18.00/hour | Dec 17 |
 | [Unit Secretary - Continuing Care](https://carejobs.now/jobs/erickson-senior-living/unit-secretary-continuing-care?utm_source=github&utm_medium=front-office-jobs-list) | Highlands Ranch, CO | $21 - $25/hour | Dec 16 |
 | [Unit Secretary - Memory Care](https://carejobs.now/jobs/erickson-senior-living/unit-secretary-memory-care?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD | $20 - $24 per hour | Dec 16 |
 | [Unit Secretary - Part Time](https://carejobs.now/jobs/erickson-senior-living/unit-secretary-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Ashburn, VA | $20/hour - $25/hour | Dec 16 |

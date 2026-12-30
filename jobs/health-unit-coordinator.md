@@ -7,7 +7,7 @@ description: "972 open jobs for health unit coordinators, by state, with the pay
 
 **972 open in 42 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $20.13 and $24.15, with $22.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 

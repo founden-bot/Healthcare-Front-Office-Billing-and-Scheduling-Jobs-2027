@@ -13,12 +13,12 @@ description: "13 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Bookmark Medical | [Patient Services Specialist](https://carejobs.now/jobs/bookmark-medical/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Ironwood Cancer & Research Centers | [Authorization Specialist- Urology](https://carejobs.now/jobs/ironwood-cancer-and-research-centers/authorization-specialist-urology?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Optima Medical | [Front Desk Representative](https://carejobs.now/jobs/optima-medical/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Women's Health Arizona | [Patient Services Representative](https://carejobs.now/jobs/womens-health-arizona/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Women's Health Arizona | [Medical Billing Specialist](https://carejobs.now/jobs/womens-health-arizona/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
-| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Nutex Health | [Patient Services Representative](https://carejobs.now/jobs/nutex-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
 | Banner Health | [Oncology Scheduling Specialist](https://carejobs.now/jobs/banner-health/oncology-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 19 |
 | Atlas Healthcare Partners | [Patient Registration Representative Full-Time](https://carejobs.now/jobs/atlas-healthcare-partners/patient-registration-representative-full-time?utm_source=github&utm_medium=front-office-jobs-list) | $19.23-$28.85/hr | Dec 17 |

@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # AdventHealth: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**15 open healthcare front office, scheduling, billing and coding jobs at AdventHealth on this list. Updated Dec 30, 2026.** [AdventHealth on CareJobs.Now](https://carejobs.now/employers/adventhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at AdventHealth on this list. Updated Dec 30, 2026.** [AdventHealth on CareJobs.Now](https://carejobs.now/employers/adventhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -18,7 +18,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Registration Representative](https://carejobs.now/jobs/adventhealth/registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lake Mary, FL | $15.61 - $24.97/hour | Dec 29 |
 | [Registration Specialist](https://carejobs.now/jobs/adventhealth/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook and Glendale Heights, IL | $18.17 - $29.06/hour | Dec 29 |
 | [Hospital unit coordinator dayshift Inpatient rehabilitation](https://carejobs.now/jobs/adventhealth/hospital-unit-coordinator-dayshift-inpatient-rehabilitation?utm_source=github&utm_medium=front-office-jobs-list) | Winter Park, FL | $16.02 - $25.63/hour | Dec 28 |
-| [Medical Front Office Assistant](https://carejobs.now/jobs/adventhealth/medical-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL | $15.84 - $25.34/hour | Dec 25 |
 | [Medical Office Assistant](https://carejobs.now/jobs/adventhealth/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, GA | $15.14 - $24.22/hour | Dec 23 |
 | [Patient Access Representative](https://carejobs.now/jobs/adventhealth/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | La Grange, IL | $18.17 - $29.06/hour | Dec 23 |
 | [Financial Counselor](https://carejobs.now/jobs/adventhealth/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Calhoun, GA | $18.03 - $28.85/hour | Dec 22 |

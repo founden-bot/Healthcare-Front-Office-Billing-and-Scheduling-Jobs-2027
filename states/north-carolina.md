@@ -5,13 +5,13 @@ description: "352 open healthcare front office, scheduling, billing and coding j
 
 # Healthcare Front Office, Billing and Scheduling Jobs in North Carolina (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Raleigh](../cities/raleigh-nc.md) (12), [Durham](../cities/durham-nc.md) (11), [Fayetteville](../cities/fayetteville-nc.md) (8), [Greensboro](../cities/greensboro-nc.md) (8), [Gastonia](../cities/gastonia-nc.md) (7), [Hickory](../cities/hickory-nc.md) (7), [Statesville](../cities/statesville-nc.md) (7), [Asheboro](../cities/asheboro-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Pinehurst](../cities/pinehurst-nc.md) (6), [Boone](../cities/boone-nc.md) (5), [Charlotte](../cities/charlotte-nc.md) (5), [Hendersonville](../cities/hendersonville-nc.md) (5), [Wilmington](../cities/wilmington-nc.md) (5), [Winston-Salem](../cities/winston-salem-nc.md) (5)
+By city: [Raleigh](../cities/raleigh-nc.md) (12), [Durham](../cities/durham-nc.md) (11), [Fayetteville](../cities/fayetteville-nc.md) (8), [Greensboro](../cities/greensboro-nc.md) (8), [Gastonia](../cities/gastonia-nc.md) (7), [Hickory](../cities/hickory-nc.md) (7), [Statesville](../cities/statesville-nc.md) (7), [Asheboro](../cities/asheboro-nc.md) (6), [Charlotte](../cities/charlotte-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Pinehurst](../cities/pinehurst-nc.md) (6), [Boone](../cities/boone-nc.md) (5), [Hendersonville](../cities/hendersonville-nc.md) (5), [Wilmington](../cities/wilmington-nc.md) (5), [Winston-Salem](../cities/winston-salem-nc.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (139), [Medical receptionists](#medical-receptionists) (77), [Medical administrative assistants](#medical-administrative-assistants) (34), [Medical schedulers](#medical-schedulers) (40), [Health unit coordinators](#health-unit-coordinators) (13), [Medical coders](#medical-coders) (22), [Medical billers](#medical-billers) (18), [Health information technicians](#health-information-technicians) (9)
 
@@ -58,9 +58,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (139)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, Cary and 3 more, NC |  | Dec 29 |
 | Piedmont HealthCare PA | [Medical Receptionist](https://carejobs.now/jobs/piedmont-healthcare-pa/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Statesville and Mooresville, NC |  | Dec 29 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hickory, Durham and 9 more, NC |  | Dec 29 |
+| ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, NC |  | Dec 10 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, Cary and 3 more, NC |  | Dec 29 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salisbury, Fayetteville and 1 more, NC |  | Dec 29 |
 | Pineville Rehab & Living Center | [Receptionist](https://carejobs.now/jobs/pineville-rehab-and-living-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pineville, NC |  | Dec 29 |
 | Saber Health Group | [Receptionist](https://carejobs.now/jobs/saber-health-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cornelius, Lillington and 3 more, NC | $14-$19/hr | Dec 29 |
@@ -87,7 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (139)
 | Laurel Park Rehabilitation and Healthcare Center | [Receptionist](https://carejobs.now/jobs/laurel-park-rehabilitation-and-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth City, NC |  | Dec 17 |
 | Fast Pace Health | [Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wilson and Creedmoor, NC |  | Dec 16 |
 | EyeSouth Partners | [Front Desk Associate](https://carejobs.now/jobs/eyesouth-partners/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 16 |
-| Anne Arundel Dermatology | [Front Desk Receptionist (Dermatology) / Shallotte, NC](https://carejobs.now/jobs/anne-arundel-dermatology/front-desk-receptionist-dermatology-shallotte-nc?utm_source=github&utm_medium=front-office-jobs-list) | Shallotte, NC |  | Dec 16 |
 
 ## Medical administrative assistants
 

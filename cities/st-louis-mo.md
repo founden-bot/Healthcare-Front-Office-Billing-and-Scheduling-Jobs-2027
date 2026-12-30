@@ -13,11 +13,11 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | SSM Health | [Patient Access Representative](https://carejobs.now/jobs/ssm-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | SSM Health | [Patient Access Representative I](https://carejobs.now/jobs/ssm-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | KVC Health Systems | [Receptionist- Part Time](https://carejobs.now/jobs/kvc-health-systems/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Pediatric Home Service | [Scheduling Coordinator- Home Care Nursing](https://carejobs.now/jobs/pediatric-home-service/scheduling-coordinator-home-care-nursing?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
-| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | Mercy | [Scheduler, Full-Time](https://carejobs.now/jobs/mercy/scheduler-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Select Medical | [Patient Service Specialist](https://carejobs.now/jobs/select-medical/patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$24/hr | Dec 17 |
 | BJC HealthCare | [Professional I Coder](https://carejobs.now/jobs/bjc-healthcare/professional-i-coder?utm_source=github&utm_medium=front-office-jobs-list) | $18.25-$29.26/hr | Dec 16 |
