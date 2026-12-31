@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Johns Hopkins Medicine: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at Johns Hopkins Medicine on this list. Updated Dec 30, 2026.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at Johns Hopkins Medicine on this list. Updated Dec 31, 2026.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PATIENT ACCESS SPEC II -Ambulatory Services - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/patient-access-spec-ii-ambulatory-services-baltimore-md?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD |  | Dec 29 |
+| [Patient Access Specialist III (Bethesda) - Bethesda, MD](https://carejobs.now/jobs/johns-hopkins-medicine/patient-access-specialist-iii-bethesda-bethesda-md?utm_source=github&utm_medium=front-office-jobs-list) | Bethesda, MD |  | Dec 30 |
 | [Medical Office Assistant I - Rockville, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-office-assistant-i-rockville-md?utm_source=github&utm_medium=front-office-jobs-list) | Rockville, MD |  | Dec 28 |
 | [Receptionist - Glen Burnie, MD](https://carejobs.now/jobs/johns-hopkins-medicine/receptionist-glen-burnie-md?utm_source=github&utm_medium=front-office-jobs-list) | Glen Burnie, MD |  | Dec 24 |
 | [Pharmacy Patient Access Specialist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/pharmacy-patient-access-specialist-baltimore-md?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD |  | Dec 23 |

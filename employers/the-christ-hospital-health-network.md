@@ -5,14 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The Christ Hospital Health Network: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**9 open healthcare front office, scheduling, billing and coding jobs at The Christ Hospital Health Network on this list. Updated Dec 30, 2026.** [The Christ Hospital Health Network on CareJobs.Now](https://carejobs.now/employers/the-christ-hospital-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at The Christ Hospital Health Network on this list. Updated Dec 31, 2026.** [The Christ Hospital Health Network on CareJobs.Now](https://carejobs.now/employers/the-christ-hospital-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [SCHEDULER I - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/scheduler-i-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 30 |
 | [Health Unit Coordinator- HV Medical Stepdown - Part time- Nights - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/health-unit-coordinator-hv-medical-stepdown-part-time-nights-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 23 |
 | [Health Unit Coordinator/Centralized Monitor Reader- Liberty ED- Full Time- Days - Liberty Township, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/health-unit-coordinator-centralized-monitor-reader-liberty-ed-full-time-days-liberty?utm_source=github&utm_medium=front-office-jobs-list) | Liberty Township, OH |  | Dec 22 |
 | [TCHP CODER - Norwood, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/tchp-coder-norwood-oh?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, OH |  | Dec 22 |

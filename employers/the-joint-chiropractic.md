@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The Joint Chiropractic: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**29 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Dec 30, 2026.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**30 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Dec 31, 2026.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -29,15 +29,16 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Full Time Front Desk Coordinator - Olathe](https://carejobs.now/jobs/the-joint-chiropractic/full-time-front-desk-coordinator-olathe?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS | $17-$19/hr | Nov 5 |
 | [Front Desk Coordinator (Cover Letter Required)](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-cover-letter-required?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, SC |  | Oct 29 |
 | [Front Desk Coordinator - Albuquerque, NM](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-albuquerque-nm?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Oct 29 |
+| [Front Desk Coordinator - Anderson, SC](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-anderson-sc?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC |  | Oct 29 |
 | [Front Desk Coordinator - Apple Valley](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-apple-valley?utm_source=github&utm_medium=front-office-jobs-list) | Apple Valley, MN | $18 - $20 per hour | Oct 29 |
 | [Front Desk Coordinator - Bloomington, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-bloomington-mn?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $18-$20/hr | Oct 29 |
 | [Front Desk Coordinator - Conway, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-conway-ar?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR | $15 - $17/ hr | Oct 29 |
+| [Front Desk Coordinator - Eagan, MN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-eagan-mn?utm_source=github&utm_medium=front-office-jobs-list) | Eagan, MN | $18-$20 per hour | Oct 29 |
 | [Front Desk Coordinator - Fayetteville, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-fayetteville-ar?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, AR |  | Oct 29 |
 | [Front Desk Coordinator - Fort Smith, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-fort-smith-ar?utm_source=github&utm_medium=front-office-jobs-list) | Fort Smith, AR | $18 - $20/hr | Oct 29 |
 | [Front Desk Coordinator - Lafayette, LA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-lafayette-la?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Oct 29 |
 | [Front Desk Coordinator - Missoula, MT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-missoula-mt?utm_source=github&utm_medium=front-office-jobs-list) | Missoula, MT | $16 - $18/hr | Oct 29 |
 | [Front Desk Coordinator - Nashua/Salem, NH](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-nashua-salem-nh?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Oct 29 |
-| [Front Desk Coordinator - Powdersville, SC](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-powdersville-sc?utm_source=github&utm_medium=front-office-jobs-list) | Powdersville, SC | $14-$16/hr | Oct 29 |
 | [Front Desk Coordinator - St. George, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-st-george-ut?utm_source=github&utm_medium=front-office-jobs-list) | St. George, UT | $14-$16/hr | Oct 29 |
 | [Front Desk Coordinator - WA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-wa?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $18/hr | Oct 29 |
 | [Front Desk Coordinator - West Jordan, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-west-jordan-ut?utm_source=github&utm_medium=front-office-jobs-list) | West Jordan, UT | $14-16/hr | Oct 29 |

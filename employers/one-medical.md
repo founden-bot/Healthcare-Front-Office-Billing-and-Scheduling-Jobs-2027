@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # One Medical: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at One Medical on this list. Updated Dec 30, 2026.** [One Medical on CareJobs.Now](https://carejobs.now/employers/one-medical?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at One Medical on this list. Updated Dec 31, 2026.** [One Medical on CareJobs.Now](https://carejobs.now/employers/one-medical?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Float Medical Receptionist](https://carejobs.now/jobs/one-medical/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Queen Creek, AZ | $18.00 per hour | Dec 29 |
+| [Float Medical Receptionist](https://carejobs.now/jobs/one-medical/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Queen Creek, AZ | $18-$21.50/hr | Dec 30 |
 | [Float Medical Receptionist - Biltmore](https://carejobs.now/jobs/one-medical/float-medical-receptionist-biltmore?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18.00 per hour | Dec 29 |
 | [Float Phlebotomist / Administrative Assistant (Murray Hill)](https://carejobs.now/jobs/one-medical/float-phlebotomist-administrative-assistant-murray-hill?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $25.75 to $27.75 per hour | Dec 29 |
 | [Float Phlebotomist / Administrative Assistant (Upper West Side)](https://carejobs.now/jobs/one-medical/float-phlebotomist-administrative-assistant-upper-west-side?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $25.75 to $27.75 per hour | Dec 29 |

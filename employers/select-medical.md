@@ -5,16 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Select Medical: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**18 open healthcare front office, scheduling, billing and coding jobs at Select Medical on this list. Updated Dec 30, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**18 open healthcare front office, scheduling, billing and coding jobs at Select Medical on this list. Updated Dec 31, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery and Millbrook, AL |  | Dec 17 |
-| [Patient Service Specialist](https://carejobs.now/jobs/select-medical/patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Warrenton, St. Louis and 3 more, MO | $18-$24/hr | Dec 17 |
 | [Office Assistant](https://carejobs.now/jobs/select-medical/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, Columbia and 2 more, MD | $15-$23/hr | Dec 16 |
 | [Patient Billing Representative](https://carejobs.now/jobs/select-medical/patient-billing-representative?utm_source=github&utm_medium=front-office-jobs-list) | Camp Hill, PA | $17.50+/hour | Dec 16 |
 | [Unit Secretary - FT Night](https://carejobs.now/jobs/select-medical/unit-secretary-ft-night?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $21.00-27.00 per hour | Dec 16 |
@@ -31,3 +30,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Receptionist / PRN](https://carejobs.now/jobs/select-medical/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $17.50-$20/hr | Nov 20 |
 | [Centralized Scheduler (KORT) - Louisville, KY](https://carejobs.now/jobs/select-medical/centralized-scheduler-kort-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY | $17-$18/hr | Nov 10 |
 | [Unit Secretary - PRN Days](https://carejobs.now/jobs/select-medical/unit-secretary-prn-days?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $24.00 per hour | Oct 31 |
+| [Centralized Scheduler](https://carejobs.now/jobs/select-medical/centralized-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Oct 24 |

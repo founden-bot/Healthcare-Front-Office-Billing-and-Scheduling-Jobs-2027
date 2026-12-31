@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Roper St. Francis Healthcare: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**9 open healthcare front office, scheduling, billing and coding jobs at Roper St. Francis Healthcare on this list. Updated Dec 30, 2026.** [Roper St. Francis Healthcare on CareJobs.Now](https://carejobs.now/employers/roper-st-francis-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**9 open healthcare front office, scheduling, billing and coding jobs at Roper St. Francis Healthcare on this list. Updated Dec 31, 2026.** [Roper St. Francis Healthcare on CareJobs.Now](https://carejobs.now/employers/roper-st-francis-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Patient Services Representative - Primary Care - Trolley Road](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-primary-care-trolley-road?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, SC |  | Dec 29 |
+| [Patient Services Representative - Partners OBGYN - Berkeley Medical Office Building](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-partners-obgyn-berkeley-medical-office-building?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, SC |  | Dec 30 |
 | [Patient Services Representative - Coastal Cardiology - West Ashley](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-coastal-cardiology-west-ashley?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 28 |
 | [Patient Services Representative - Oncology - Multiple Locations](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-oncology-multiple-locations?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant and Charleston, SC |  | Dec 28 |
 | [MD Receptionist - Express Care - Bees Ferry](https://carejobs.now/jobs/roper-st-francis-healthcare/md-receptionist-express-care-bees-ferry?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 14 |

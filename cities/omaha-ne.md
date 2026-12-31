@@ -5,23 +5,23 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Omaha, NE (2027)
 
-**25 open healthcare front office, scheduling, billing and coding jobs in Omaha, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open healthcare front office, scheduling, billing and coding jobs in Omaha, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
+| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
+| Nebraska Medicine | [Sr Patient Access Specialist - Part Time Evenings - Emergency Dept](https://carejobs.now/jobs/nebraska-medicine/sr-patient-access-specialist-part-time-evenings-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Boys Town | [Patient Access - Full Time](https://carejobs.now/jobs/boys-town/patient-access-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Nebraska Medicine | [Contact Center Scheduling Associate](https://carejobs.now/jobs/nebraska-medicine/contact-center-scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Nebraska Methodist Health System | [Patient Access Professional - 25 hours/week](https://carejobs.now/jobs/nebraska-methodist-health-system/patient-access-professional-25-hours-week?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
-| Nebraska Methodist Health System | [Patient Access Professional I - Casual/PRN](https://carejobs.now/jobs/nebraska-methodist-health-system/patient-access-professional-i-casual-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Think Whole Person Healthcare | [Patient Access Representative / Part-Time](https://carejobs.now/jobs/think-whole-person-healthcare/patient-access-representative-part-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Nebraska Methodist Health System | [Diagnostic Scheduler - 32 Hours/Week - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/diagnostic-scheduler-32-hours-week-days?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
-| Florence Home | [Receptionist Florence Home PRN](https://carejobs.now/jobs/florence-home/receptionist-florence-home-prn?utm_source=github&utm_medium=front-office-jobs-list) | $15.00 per hour | Dec 18 |
 | Nebraska Medicine | [Radiology Tech Scheduler, 32 hrs/wk](https://carejobs.now/jobs/nebraska-medicine/radiology-tech-scheduler-32-hrs-wk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
 | PainPoint Health | [Medical Front Desk Receptionist](https://carejobs.now/jobs/painpoint-health/medical-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $20-$25/hr | Dec 17 |
 | CommonSpirit Health | [Patient Access Representative](https://carejobs.now/jobs/commonspirit-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | $15.67-$35.58/hr | Dec 16 |
@@ -36,5 +36,5 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 | Nebraska Medicine | [Senior Scheduling Associate - Endoscopy](https://carejobs.now/jobs/nebraska-medicine/senior-scheduling-associate-endoscopy?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 4 |
 | Agentis Longevity | [Front Desk (Patient Concierge)](https://carejobs.now/jobs/agentis-longevity/front-desk-patient-concierge?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22/hr | Nov 25 |
 | Affordable Dentures & Implants | [Dental Front Office Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 13 |
-| Nebraska Methodist Health System | [Certified Surgical Coder](https://carejobs.now/jobs/nebraska-methodist-health-system/certified-surgical-coder?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 28 |
+| Nebraska Methodist Health System | [Certified Surgical Coder](https://carejobs.now/jobs/nebraska-methodist-health-system/certified-surgical-coder?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 29 |
 | Nebraska Methodist Health System | [Hospital Inpatient Coder](https://carejobs.now/jobs/nebraska-methodist-health-system/hospital-inpatient-coder?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 6 |

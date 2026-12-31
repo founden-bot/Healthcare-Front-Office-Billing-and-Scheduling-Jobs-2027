@@ -1,15 +1,15 @@
 ---
 title: "Health Unit Coordinator Jobs by State (2027)"
-description: "972 open jobs for health unit coordinators, by state, with the pay each posting states. Updated every day."
+description: "969 open jobs for health unit coordinators, by state, with the pay each posting states. Updated every day."
 ---
 
 # Health Unit Coordinator Jobs by State (2027)
 
-**972 open in 42 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $20.13 and $24.15, with $22.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list).
+**969 open in 40 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $20.00 and $24.15, with $22.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,45 +21,43 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 19 |  |
 | [Arizona](../states/arizona.md) | 12 |  |
-| [California](../states/california.md) | 64 | $24.65 to $30.07 |
+| [California](../states/california.md) | 60 | $24.43 to $30.69 |
 | [Colorado](../states/colorado.md) | 6 | $20.00 to $23.00 |
 | [Connecticut](../states/connecticut.md) | 28 | $20.65 to $25.22 |
 | [Delaware](../states/delaware.md) | 5 |  |
-| [Florida](../states/florida.md) | 55 | $18.85 to $21.00 |
-| [Georgia](../states/georgia.md) | 14 | $18.78 to $21.07 |
+| [Florida](../states/florida.md) | 54 |  |
+| [Georgia](../states/georgia.md) | 18 | $18.78 to $21.07 |
 | [Hawaii](../states/hawaii.md) | 11 | $24.56 to $27.31 |
-| [Illinois](../states/illinois.md) | 37 | $21.38 to $24.15 |
-| [Indiana](../states/indiana.md) | 17 |  |
+| [Illinois](../states/illinois.md) | 40 | $21.38 to $24.15 |
+| [Indiana](../states/indiana.md) | 14 |  |
 | [Iowa](../states/iowa.md) | 6 |  |
-| [Kansas](../states/kansas.md) | 13 |  |
+| [Kansas](../states/kansas.md) | 14 | $18.88 to $21.53 |
 | [Kentucky](../states/kentucky.md) | 8 |  |
 | [Louisiana](../states/louisiana.md) | 10 |  |
 | [Maine](../states/maine.md) | 6 |  |
-| [Maryland](../states/maryland.md) | 15 | $20.93 to $21.80 |
-| [Massachusetts](../states/massachusetts.md) | 88 | $22.11 to $23.20 |
-| [Michigan](../states/michigan.md) | 45 |  |
-| [Minnesota](../states/minnesota.md) | 23 | $22.50 to $25.16 |
-| [Mississippi](../states/mississippi.md) | 5 |  |
-| [Missouri](../states/missouri.md) | 24 | $18.31 to $18.32 |
+| [Maryland](../states/maryland.md) | 14 | $20.93 to $22.00 |
+| [Massachusetts](../states/massachusetts.md) | 87 | $22.11 to $23.20 |
+| [Michigan](../states/michigan.md) | 47 |  |
+| [Minnesota](../states/minnesota.md) | 22 | $22.53 to $25.83 |
+| [Missouri](../states/missouri.md) | 21 | $18.31 to $18.32 |
 | [Montana](../states/montana.md) | 6 |  |
 | [Nevada](../states/nevada.md) | 8 |  |
 | [New Hampshire](../states/new-hampshire.md) | 7 |  |
-| [New Jersey](../states/new-jersey.md) | 83 | $18.65 to $21.14 |
+| [New Jersey](../states/new-jersey.md) | 82 | $18.65 to $21.14 |
 | [New Mexico](../states/new-mexico.md) | 5 |  |
-| [New York](../states/new-york.md) | 47 | $20.19 to $25.74 |
+| [New York](../states/new-york.md) | 42 | $20.19 to $25.74 |
 | [North Carolina](../states/north-carolina.md) | 13 | $18.05 to $19.47 |
-| [Ohio](../states/ohio.md) | 46 | $19.10 to $19.97 |
-| [Oklahoma](../states/oklahoma.md) | 6 |  |
+| [Ohio](../states/ohio.md) | 49 | $19.10 to $19.97 |
+| [Oklahoma](../states/oklahoma.md) | 10 |  |
 | [Oregon](../states/oregon.md) | 7 | $23.55 to $24.54 |
-| [Pennsylvania](../states/pennsylvania.md) | 60 | $17.49 to $22.00 |
+| [Pennsylvania](../states/pennsylvania.md) | 61 | $16.97 to $22.00 |
 | [Rhode Island](../states/rhode-island.md) | 9 |  |
-| [South Carolina](../states/south-carolina.md) | 13 |  |
+| [South Carolina](../states/south-carolina.md) | 12 |  |
 | [Tennessee](../states/tennessee.md) | 33 |  |
-| [Texas](../states/texas.md) | 55 | $18.49 to $19.68 |
-| [Vermont](../states/vermont.md) | 5 |  |
-| [Virginia](../states/virginia.md) | 14 | $18.95 to $21.91 |
-| [Washington](../states/washington.md) | 21 | $25.10 to $30.45 |
-| [West Virginia](../states/west-virginia.md) | 17 |  |
+| [Texas](../states/texas.md) | 56 | $18.49 to $19.68 |
+| [Virginia](../states/virginia.md) | 14 | $19.17 to $21.69 |
+| [Washington](../states/washington.md) | 22 | $25.25 to $30.45 |
+| [West Virginia](../states/west-virginia.md) | 15 |  |
 | [Wisconsin](../states/wisconsin.md) | 28 | $21.75 to $24.00 |
 
 ## Jobs
@@ -68,11 +66,51 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northwell Health | [Unit Secretary-PART TIME](https://carejobs.now/jobs/northwell-health/unit-secretary-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Riverhead, NY | $28.26-$29.25/hr | Dec 31 |
+| Parrish Medical Center | [Unit Secretary](https://carejobs.now/jobs/parrish-medical-center/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Titusville, FL |  | Dec 31 |
+| Baptist Health Care (Pensacola) | [Unit Coordinator - Labor & Delivery](https://carejobs.now/jobs/baptist-health-care-pensacola/unit-coordinator-labor-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Pensacola, FL |  | Dec 30 |
+| Brookside Healthcare and Rehabilitation Center | [Unit Clerk](https://carejobs.now/jobs/brookside-healthcare-and-rehabilitation-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Roslyn, PA |  | Dec 30 |
+| CHS (Community Health Systems) | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Powell, TN |  | Dec 30 |
+| Children's Healthcare of Atlanta | [Unit Secretary / Full-Time / 7a - 7p & 8a - 8p (Variable Days) / Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-full-time-7a-7p-8a-8p-variable-days-scottish-rite?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 30 |
+| ClearSky Health | [Unit Secretary (FT)](https://carejobs.now/jobs/clearsky-health/unit-secretary-ft?utm_source=github&utm_medium=front-office-jobs-list) | Harker Heights, TX |  | Dec 30 |
+| Cleveland Clinic | [Health Unit Coordinator - Medical Telemetry](https://carejobs.now/jobs/cleveland-clinic/health-unit-coordinator-medical-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Canton, OH |  | Dec 30 |
+| Cleveland Clinic | [Surgery/Special Unit Coordinator – Cardiovascular Medicine](https://carejobs.now/jobs/cleveland-clinic/surgery-special-unit-coordinator-cardiovascular-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 30 |
+| Corewell Health | [Unit Secretary](https://carejobs.now/jobs/corewell-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
+| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
+| Corewell Health | [Unit Secretary PICU](https://carejobs.now/jobs/corewell-health/unit-secretary-picu?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
+| Endeavor Health | [Emergency Services Care Assistant - Unit Secretary - Night](https://carejobs.now/jobs/endeavor-health/emergency-services-care-assistant-unit-secretary-night?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $19.71 - $28.58/hour | Dec 30 |
+| Endeavor Health | [Emergency Services Care Assistant/Unit Secretary - ED - PRN](https://carejobs.now/jobs/endeavor-health/emergency-services-care-assistant-unit-secretary-ed-prn?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $19.71 - $28.58/hour | Dec 30 |
+| Harrison County Hospital | [Ward Clerk/Tech, ER PRN](https://carejobs.now/jobs/harrison-county-hospital/ward-clerk-tech-er-prn?utm_source=github&utm_medium=front-office-jobs-list) | Corydon, IN |  | Dec 30 |
+| Mayo Clinic | [Health Unit Coordinator - Inpatient Specialties Full time- HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-inpatient-specialties-full-time-huc?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $22.12-$31.21/hr | Dec 30 |
+| Mayo Clinic | [Health Unit Coordinator - Inpatient Specialties Part time- HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-inpatient-specialties-part-time-huc?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $22.12-$31.21/hr | Dec 30 |
+| McLaren Health Care | [Health Unit Coordinator Critical Care](https://carejobs.now/jobs/mclaren-health-care/health-unit-coordinator-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Petoskey, MI |  | Dec 30 |
+| NYU Langone Health | [Unit Clerk Part Time Evenings Neuro Rehab (14hrs) - LOH](https://carejobs.now/jobs/nyu-langone-health/unit-clerk-part-time-evenings-neuro-rehab-14hrs-loh?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $27.95-$29.71/hr | Dec 30 |
+| Nationwide Children's Hospital | [Unit Coordinator - C4A NICU - Nights](https://carejobs.now/jobs/nationwide-childrens-hospital/unit-coordinator-c4a-nicu-nights?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 30 |
+| Nationwide Healthcare Services | [Unit Clerk](https://carejobs.now/jobs/nationwide-healthcare-services/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Roslyn, PA |  | Dec 30 |
+| Nemours Children's Health | [Unit Clerk- NICU (NIGHTS)](https://carejobs.now/jobs/nemours/unit-clerk-nicu-nights?utm_source=github&utm_medium=front-office-jobs-list) | Orlando, FL |  | Dec 30 |
+| Northeast Georgia Health System | [Unit Secretary - Medical Acute Care - Full time Nights](https://carejobs.now/jobs/northeast-georgia-health-system/unit-secretary-medical-acute-care-full-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 30 |
+| Northeast Georgia Health System | [Unit Secretary - Medical Acute Care - Full time days](https://carejobs.now/jobs/northeast-georgia-health-system/unit-secretary-medical-acute-care-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 30 |
+| Northwell Health | [Ward Clerk (Nursing)](https://carejobs.now/jobs/northwell-health/ward-clerk-nursing?utm_source=github&utm_medium=front-office-jobs-list) | Bay Shore, NY | $26.08-$27.73/hr | Dec 30 |
+| OSU Medical Center | [Unit Clerk (Weekend Option Days) - 8W PCU](https://carejobs.now/jobs/osu-medical-center/unit-clerk-weekend-option-days-8w-pcu?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK |  | Dec 30 |
+| OU Health | [HUC - Health Unit Coordinator - Pediatric Hem/Onc - Part Time - Nights](https://carejobs.now/jobs/ou-health/huc-health-unit-coordinator-pediatric-hem-onc-part-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| OU Health | [HUC - Health Unit Coordinator - Pediatric Surgical Unit - Part Time - Days](https://carejobs.now/jobs/ou-health/huc-health-unit-coordinator-pediatric-surgical-unit-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| OU Health | [Health Unit Coordinator / HUC, Edmond Medical Center, Full-Time, Nights](https://carejobs.now/jobs/ou-health/health-unit-coordinator-huc-edmond-medical-center-full-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Edmond, OK |  | Dec 30 |
 | Providence | [Health Unit Coordinator - Medical Surgical FT Day Shift](https://carejobs.now/jobs/providence/health-unit-coordinator-medical-surgical-ft-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $25-$28.95/hr | Dec 30 |
+| Providence | [Health Unit Coordinator - Renal Medical](https://carejobs.now/jobs/providence/health-unit-coordinator-renal-medical?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $21.57-$30.69/hr | Dec 30 |
+| Terrebonne General Health System | [Unit Secretary/Monitor Tech](https://carejobs.now/jobs/terrebonne-general-health-system/unit-secretary-monitor-tech?utm_source=github&utm_medium=front-office-jobs-list) | Houma, LA |  | Dec 30 |
+| TriHealth | [Unit Coordinator/Infant Feeding Tech - NICU](https://carejobs.now/jobs/trihealth/unit-coordinator-infant-feeding-tech-nicu?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 30 |
+| UAB Medicine | [Unit Secretary - Medical Critical Care Unit - Part Time - AM (920)](https://carejobs.now/jobs/uab-medicine/unit-secretary-medical-critical-care-unit-part-time-am-920?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL | $15.00 - $19.50 / hour | Dec 30 |
+| UChicago Medicine | [Unit Secretary - Telemetry - Part-Time, Days](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-telemetry-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 30 |
+| University of Iowa Health Care | [Nursing Unit Clerk - Stead Family Children's Hospital NICU - 75% - Day/Evening](https://carejobs.now/jobs/university-of-iowa-health-care/nursing-unit-clerk-stead-family-children-s-hospital-nicu-75-day-evening?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Dec 30 |
+| VCU Health | [Unit Secretary - Medicine Specialty Unit - Nights](https://carejobs.now/jobs/vcu-health/unit-secretary-medicine-specialty-unit-nights?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 30 |
+| VitalCore Health Strategies | [Ward Clerk](https://carejobs.now/jobs/vitalcore-health-strategies/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | El Dorado, KS | $20.2-$24.9/hr | Dec 30 |
+| Wellstar Health System | [Perinatal Unit Secretary- Fulltime Nightshift](https://carejobs.now/jobs/wellstar-health-system/perinatal-unit-secretary-fulltime-nightshift?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
+| Wellstar Health System | [Unit Secretary WMCG - Perinatal - PRN - Night](https://carejobs.now/jobs/wellstar-health-system/unit-secretary-wmcg-perinatal-prn-night?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
+| Wellstar Health System | [WMCG Unit Secretary - CVICU - Full Time - Night Shift](https://carejobs.now/jobs/wellstar-health-system/wmcg-unit-secretary-cvicu-full-time-night-shift?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
 | Albany Med Health System | [Unit Coordinator-PACU: 40hrs/wk, Days](https://carejobs.now/jobs/albany-med-health-system/unit-coordinator-pacu-40hrs-wk-days?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $46,215.00 - $60,080.00/year | Dec 29 |
 | Allegheny Health Network | [Unit Secretary - Preadmissions - SVH - Full Time - Day - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/unit-secretary-preadmissions-svh-full-time-day-erie-pa?utm_source=github&utm_medium=front-office-jobs-list) | Erie, PA |  | Dec 29 |
 | Aspirus Health | [Health Unit Coordinator - 7W Med](https://carejobs.now/jobs/aspirus/health-unit-coordinator-7w-med?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN | $18.70 - $27.11 Hourly | Dec 29 |
-| Baptist Health South Florida | [Unit Clerk/Admin Partner, Intensive Care Unit, FT, 7A-7:30P](https://carejobs.now/jobs/baptist-health-south-florida/unit-clerk-admin-partner-intensive-care-unit-ft-7a-7-30p?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 29 |
+| Baptist Health South Florida | [Unit Clerk/Admin Partner, Intensive Care Unit, FT, 7A-7:30P](https://carejobs.now/jobs/baptist-health-south-florida/unit-clerk-admin-partner-intensive-care-unit-ft-7a-7-30p?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL | $16.61 - $21.09 / hour | Dec 29 |
 | Bon Secours | [Unit Secretary - Adult Emergency Department - St. Mary's Hospital](https://carejobs.now/jobs/bon-secours/unit-secretary-adult-emergency-department-st-mary-s-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $16.76 - $20.70/hour | Dec 29 |
 | Brown University Health | [Health Unit Coordinator - Fall River, MA](https://carejobs.now/jobs/brown-university-health/health-unit-coordinator-fall-river-ma?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, MA |  | Dec 29 |
 | Brown University Health | [Unit Secretary - Providence, RI](https://carejobs.now/jobs/brown-university-health/unit-secretary-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 29 |
@@ -80,7 +118,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | CHS (Community Health Systems) | [Unit Secretary- FT Day](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
 | Cleveland Clinic | [Health Unit Coordinator - Internal Medicine](https://carejobs.now/jobs/cleveland-clinic/health-unit-coordinator-internal-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 29 |
 | Coalinga Regional Medical Center | [Unit Clerk](https://carejobs.now/jobs/coalinga-regional-medical-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Coalinga, CA | $23/hr | Dec 29 |
-| Corewell Health | [Unit Secretary](https://carejobs.now/jobs/corewell-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids and St. Joseph, MI |  | Dec 29 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 29 |
 | Fuquay Health & Rehabilitation Center | [Unit Clerk](https://carejobs.now/jobs/fuquay-health-and-rehabilitation-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Fuquay-Varina, NC |  | Dec 29 |
 | Hawaii Health Systems | [Health Unit Coordinator I or II](https://carejobs.now/jobs/hawaii-health-systems/health-unit-coordinator-i-or-ii?utm_source=github&utm_medium=front-office-jobs-list) | Big Island, HI |  | Dec 29 |
@@ -89,37 +126,34 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Kaiser Permanente | [Unit Secretary](https://carejobs.now/jobs/kaiser-permanente/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, CA | $28.22-$31.13/hr | Dec 29 |
 | Kingman Regional Medical Center | [Unit Coordinator Med Surg Full Time Nights-6010](https://carejobs.now/jobs/kingman-regional-medical-center/unit-coordinator-med-surg-full-time-nights-6010?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Dec 29 |
 | MUSC Health | [Unit Secretary I](https://carejobs.now/jobs/musc-health/unit-secretary-i?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 29 |
-| Memorial Healthcare System (South Florida) | [Health Unit Coordinator - FT - Days - MHP](https://carejobs.now/jobs/memorial-healthcare-system/health-unit-coordinator-ft-days-mhp?utm_source=github&utm_medium=front-office-jobs-list) | Pembroke Pines, FL |  | Dec 29 |
 | Mercy | [Unit Secretary - Radiology - PRN](https://carejobs.now/jobs/mercy/unit-secretary-radiology-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, MO |  | Dec 29 |
 | MultiCare Health System | [Health Unit Coordinator (HUC) - Pediatric Med Surg](https://carejobs.now/jobs/multicare-health-system/health-unit-coordinator-huc-pediatric-med-surg?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $23.18 - $35.25/hour | Dec 29 |
 | Munson Healthcare | [Night shift Unit Clerk-Maternity](https://carejobs.now/jobs/munson-healthcare/night-shift-unit-clerk-maternity?utm_source=github&utm_medium=front-office-jobs-list) | Traverse City, MI |  | Dec 29 |
 | Northwestern Medicine | [Unit Secretary-Inpatient Dialysis Part-time Days](https://carejobs.now/jobs/northwestern-medicine/unit-secretary-inpatient-dialysis-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 29 |
+| Ochsner Health | [Unit Secretary - Med Surg - PRN](https://carejobs.now/jobs/ochsner-health/unit-secretary-med-surg-prn?utm_source=github&utm_medium=front-office-jobs-list) | Slidell, LA |  | Dec 29 |
 | Pinnacle Health & Rehab at Canton | [Unit Coordinator](https://carejobs.now/jobs/pinnacle-health-and-rehab-at-canton/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Canton, ME |  | Dec 29 |
+| RWJBarnabas Health | [Unit Secretary](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, Toms River Township and 3 more, NJ | $16.36-$20.14/hr | Dec 29 |
 | Randolph Health | [Unit Secretary](https://carejobs.now/jobs/randolph-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Asheboro, NC |  | Dec 29 |
 | Sutter Health | [Unit Secretary, Nursing](https://carejobs.now/jobs/sutter-health/unit-secretary-nursing?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $34.78 to $48.69 / hour | Dec 29 |
 | Trinity Health | [Unit Secretary 32 hours day shift - ER](https://carejobs.now/jobs/trinity-health/unit-secretary-32-hours-day-shift-er?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80/hour | Dec 29 |
-| UChicago Medicine | [Unit Secretary - Inpatient Psychiatry - Full-Time, Evening](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-psychiatry-full-time-evening?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 29 |
 | UChicago Medicine | [Unit Secretary - Inpatient Psychiatry - Part-Time, Day Shift](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-psychiatry-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $39.33-$57.96/hr | Dec 29 |
 | UChicago Medicine | [Unit Secretary - Inpatient Rehab, Full-Time (36 Hours), Day Shift - 6:15am - 6:45pm](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-rehab-full-time-36-hours-day-shift-6-15am-6-45pm?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 29 |
+| Union Health | [Unit Secretary-Emergency Room](https://carejobs.now/jobs/union-health/unit-secretary-emergency-room?utm_source=github&utm_medium=front-office-jobs-list) | Terre Haute, IN |  | Dec 29 |
 | University of Iowa Health Care | [Nursing Unit Clerk - Postpartum & Newborn Unit (7JPP) - 50% Evening/Night](https://carejobs.now/jobs/university-of-iowa-health-care/nursing-unit-clerk-postpartum-newborn-unit-7jpp-50-evening-night?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Dec 29 |
 | University of Miami | [Unit Secretary, Full Time](https://carejobs.now/jobs/university-of-miami/unit-secretary-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 29 |
 | Virtua Health | [Unit Secretary, Cardiology, Full-Time Days, Camden](https://carejobs.now/jobs/virtua-health/unit-secretary-cardiology-full-time-days-camden?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ |  | Dec 29 |
 | WVU Medicine | [UHC Unit Secretary-CCU](https://carejobs.now/jobs/wvu-medicine/uhc-unit-secretary-ccu?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, WV |  | Dec 29 |
-| AdventHealth | [Hospital unit coordinator dayshift Inpatient rehabilitation](https://carejobs.now/jobs/adventhealth/hospital-unit-coordinator-dayshift-inpatient-rehabilitation?utm_source=github&utm_medium=front-office-jobs-list) | Winter Park, FL | $16.02 - $25.63/hour | Dec 28 |
 | Baptist Health Montgomery | [Unit Clerk CDU FT 2nd Shift](https://carejobs.now/jobs/baptist-health-montgomery/unit-clerk-cdu-ft-2nd-shift?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 28 |
 | Blessing Hospital | [Unit Secretary](https://carejobs.now/jobs/blessing-hospital/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL | $17.11 - $23.10/hour | Dec 28 |
-| Catholic Health (Buffalo) | [Unit Clerk B Emergency Department MHB](https://carejobs.now/jobs/catholic-health-buffalo/unit-clerk-b-emergency-department-mhb?utm_source=github&utm_medium=front-office-jobs-list) | Buffalo, NY |  | Dec 28 |
 | Children's Healthcare of Atlanta | [Unit Secretary / Full-Time / 7a - 7p (Variable Days) / Arthur M. Blank](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-full-time-7a-7p-variable-days-arthur-m-blank?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 28 |
 | Children's Wisconsin | [Health Unit Coordinator -.6, Day](https://carejobs.now/jobs/childrens-wisconsin/health-unit-coordinator-6-day?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI |  | Dec 28 |
 | Everent Health | [PT Weekend Hospice Unit Secretary](https://carejobs.now/jobs/everent-health/pt-weekend-hospice-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 28 |
 | EvergreenHealth Monroe | [Health Unit Coordinator - Outpatient](https://carejobs.now/jobs/evergreenhealth-monroe/health-unit-coordinator-outpatient?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, WA | $24.61 - $36.54 per hour | Dec 28 |
+| Hartford HealthCare | [Unit Secretary](https://carejobs.now/jobs/hartford-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport and New Britain, CT |  | Dec 28 |
 | Hartford HealthCare | [Unit Secretary - Surgical Service](https://carejobs.now/jobs/hartford-healthcare/unit-secretary-surgical-service?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, CT |  | Dec 28 |
 | Hialeah Hospital | [Unit Secretary, Emergency Department, Full Time, Variable Shifts - Hialeah, FL](https://carejobs.now/jobs/hialeah-hospital/unit-secretary-emergency-department-full-time-variable-shifts-hialeah-fl?utm_source=github&utm_medium=front-office-jobs-list) | Hialeah, FL |  | Dec 28 |
-| Jefferson Health | [Unit Clerk - Observation Unit - Full Time, Day - Jefferson Frankford](https://carejobs.now/jobs/jefferson-health/unit-clerk-observation-unit-full-time-day-jefferson-frankford?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 28 |
 | Lucy Corr | [Unit Secretary](https://carejobs.now/jobs/lucy-corr/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Chesterfield, VA | $22-$24/hr | Dec 28 |
-| MUSC Health | [Unit Secretary MUSC Leatherman Adult Empath - PRN Days](https://carejobs.now/jobs/musc-health/unit-secretary-musc-leatherman-adult-empath-prn-days?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Dec 28 |
 | Mass General Brigham | [Unit Secretary](https://carejobs.now/jobs/mass-general-brigham/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge and Salem, MA |  | Dec 28 |
-| Methodist Le Bonheur Healthcare | [Unit Coordinator](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 28 |
 | Nationwide Children's Hospital | [Unit Coordinator - C4B NICU - Days](https://carejobs.now/jobs/nationwide-childrens-hospital/unit-coordinator-c4b-nicu-days?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 28 |
 | Northwestern Medicine | [Unit Secretary-Heart Failure Pulmonary 10G Part-time Weekend Days](https://carejobs.now/jobs/northwestern-medicine/unit-secretary-heart-failure-pulmonary-10g-part-time-weekend-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 28 |
 | ProMedica | [Ward Clerk - Monroe Regional Hospital - Cardiac Intermediate](https://carejobs.now/jobs/promedica/ward-clerk-monroe-regional-hospital-cardiac-intermediate?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, MI |  | Dec 28 |
@@ -132,15 +166,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Trinity Health | [Unit Clerk II Medical Intensive Care Unit](https://carejobs.now/jobs/trinity-health/unit-clerk-ii-medical-intensive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 28 |
 | VCU Health | [Unit Secretary - Transplant - Days](https://carejobs.now/jobs/vcu-health/unit-secretary-transplant-days?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 28 |
 | Brown University Health | [Unit Secretary - Emergency Department - Providence, RI](https://carejobs.now/jobs/brown-university-health/unit-secretary-emergency-department-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 26 |
-| Cleveland Clinic | [Health Unit Coordinator - OR](https://carejobs.now/jobs/cleveland-clinic/health-unit-coordinator-or?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 25 |
 | Temple Health | [Unit Clerk, 5A-Medical Surgical, Part-Time 14hr, 7a-3p (219026-00006919)](https://carejobs.now/jobs/temple-health/unit-clerk-5a-medical-surgical-part-time-14hr-7a-3p-219026-00006919?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 25 |
 | Allegheny Health Network | [Unit Secretary, ARU, Part Time, AVH - Natrona Heights, PA](https://carejobs.now/jobs/allegheny-health-network/unit-secretary-aru-part-time-avh-natrona-heights-pa?utm_source=github&utm_medium=front-office-jobs-list) | Natrona Heights, PA |  | Dec 24 |
 | CareOne | [Unit Secretary](https://carejobs.now/jobs/careone/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Newton, MA |  | Dec 24 |
 | GBMC HealthCare | [Unit Secretary - Night Shift - Full-Time](https://carejobs.now/jobs/gbmc-healthcare/unit-secretary-night-shift-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $16.86 - $25.00/hour | Dec 24 |
 | Hunterdon Health Care System | [Unit Coordinator](https://carejobs.now/jobs/hunterdon-health-care-system/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $20-$25/hr | Dec 24 |
-| Jackson Health System | [Hospital Unit Secretary, Medical Surgical, Per Diem, Variable shift](https://carejobs.now/jobs/jackson-health-system/hospital-unit-secretary-medical-surgical-per-diem-variable-shift?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 24 |
 | Mass General Brigham | [Ortho Unit Coordinator BWH](https://carejobs.now/jobs/mass-general-brigham/ortho-unit-coordinator-bwh?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $18.58 - $26.58/Hourly | Dec 24 |
-| McLaren Health Care | [Health Unit Coordinator Critical Care](https://carejobs.now/jobs/mclaren-health-care/health-unit-coordinator-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Petoskey, MI |  | Dec 24 |
 | Northwestern Medicine | [Health Unit Coordinator Emergency Department Part Time Evenings](https://carejobs.now/jobs/northwestern-medicine/health-unit-coordinator-emergency-department-part-time-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Huntley and Winfield, IL |  | Dec 24 |
 | RWJBarnabas Health | [Unit Secretary, Labor and Delivery](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-labor-and-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth, NJ | $19.56/hr | Dec 24 |
 | Tomah Health | [Health Unit Coordinator / Technician](https://carejobs.now/jobs/tomah-health/health-unit-coordinator-technician?utm_source=github&utm_medium=front-office-jobs-list) | Tomah, WI |  | Dec 24 |
@@ -153,7 +184,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Beth Israel Lahey Health | [Unit Coordinator - Labor and Delivery](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-labor-and-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $20.00 - $26.92/hour | Dec 23 |
 | Beth Israel Lahey Health | [Unit Coordinator - Medical Surgical, Part Time, Day Shift](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-medical-surgical-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, MA | $20.00 - $26.92/hour | Dec 23 |
 | Beth Israel Lahey Health | [Unit Coordinator/ Cardiac ICU/ part time](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-cardiac-icu-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.50 - $27.59/hour | Dec 23 |
-| Children's Healthcare of Atlanta | [Unit Secretary / Part-Time / 7p - 7a (Wed & Sat) / Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-part-time-7p-7a-wed-sat-scottish-rite?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 23 |
+| Carpenter Health Network | [Ward Clerk - Weekends](https://carejobs.now/jobs/carpenter-health-network/ward-clerk-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 23 |
 | Essentia Health | [Health Unit Coordinator - Virginia, MN](https://carejobs.now/jobs/essentia-health/health-unit-coordinator-virginia-mn?utm_source=github&utm_medium=front-office-jobs-list) | Virginia, MN |  | Dec 23 |
 | Essentia Health | [Health Unit Coordinator-Miller Hill - Duluth, MN](https://carejobs.now/jobs/essentia-health/health-unit-coordinator-miller-hill-duluth-mn?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN |  | Dec 23 |
 | Harrison County Hospital | [Unit Secretary, MS/TCU, FT Nights](https://carejobs.now/jobs/harrison-county-hospital/unit-secretary-ms-tcu-ft-nights?utm_source=github&utm_medium=front-office-jobs-list) | Corydon, IN |  | Dec 23 |
@@ -169,7 +200,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Temple Health | [UNIT SECRETARY 3A Med Surg 20HR Day Shift FCCC](https://carejobs.now/jobs/temple-health/unit-secretary-3a-med-surg-20hr-day-shift-fccc?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 23 |
 | The Christ Hospital Health Network | [Health Unit Coordinator- HV Medical Stepdown - Part time- Nights - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/health-unit-coordinator-hv-medical-stepdown-part-time-nights-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 23 |
 | The Wesley Community | [Unit Clerk](https://carejobs.now/jobs/the-wesley-community/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Saratoga Springs, NY | $19-$21.38/hr | Dec 23 |
-| UVM Health | [Unit Secretary - Surgical Waiting Area](https://carejobs.now/jobs/uvm-health/unit-secretary-surgical-waiting-area?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, VT | $21.64 - $31.54/hour | Dec 23 |
+| UPMC | [Unit Clerk - Comprehensive Recovery Services (Part-time 20hrs/wk) / Western Psychiatric Hospital](https://carejobs.now/jobs/upmc/unit-clerk-comprehensive-recovery-services-part-time-20hrs-wk-western-psychiatric-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $16.95/hr | Dec 23 |
 | Virtua Health | [Unit Secretary, NICU, Part Time Night, Voorhees](https://carejobs.now/jobs/virtua-health/unit-secretary-nicu-part-time-night-voorhees?utm_source=github&utm_medium=front-office-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | WVU Medicine | [Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 23 |
 | Albany Med Health System | [UNIT COORDINATOR: Neonatal ICU, per diem, minium of 24 hours/month, weekend and holiday commitment](https://carejobs.now/jobs/albany-med-health-system/unit-coordinator-neonatal-icu-per-diem-minium-of-24-hours-month-weekend-and-holiday?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $46,215.00 - $60,080.00/year | Dec 22 |
@@ -191,7 +222,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | New York Cancer & Blood Specialists | [Healthcare Unit Coordinator](https://carejobs.now/jobs/new-york-cancer-and-blood-specialists/healthcare-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Smithtown and Poughkeepsie, NY | $24-$25/hr | Dec 22 |
 | Ohana Pacific Health | [Unit Coordinator](https://carejobs.now/jobs/ohana-pacific-health/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Honolulu and Kaneohe, HI |  | Dec 22 |
 | PACS Group | [Unit Secretary-Ward Clerk](https://carejobs.now/jobs/pacs-group/unit-secretary-ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Napa, CA |  | Dec 22 |
-| Providence | [Health Unit Coordinator - FT - Day](https://carejobs.now/jobs/providence/health-unit-coordinator-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $25-$28.95/hr | Dec 22 |
 | Sauk Prairie Healthcare | [Unit Secretary - Acute Care (Nights)](https://carejobs.now/jobs/sauk-prairie-healthcare/unit-secretary-acute-care-nights?utm_source=github&utm_medium=front-office-jobs-list) | Prairie du Sac, WI |  | Dec 22 |
 | St. Josephs Medical Center | [Unit Secretary- Labor and Delivery - Houston, TX](https://carejobs.now/jobs/st-josephs-medical-center/unit-secretary-labor-and-delivery-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 22 |
 | Sturdy Health | [Unit Secretary - Emergency Department (Per Diem)](https://carejobs.now/jobs/sturdy-health/unit-secretary-emergency-department-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Attleboro, MA | $17.64 - $26.58/hour | Dec 22 |
@@ -199,7 +229,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | TriHealth | [Unit Coordinator - Labor & Delivery](https://carejobs.now/jobs/trihealth/unit-coordinator-labor-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, OH |  | Dec 22 |
 | Trinity Health | [Unit Secretary/Telemetry Technician](https://carejobs.now/jobs/trinity-health/unit-secretary-telemetry-technician?utm_source=github&utm_medium=front-office-jobs-list) | Dubuque, IA |  | Dec 22 |
 | UPMC | [Unit Coordinator](https://carejobs.now/jobs/upmc/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Steubenville, OH |  | Dec 22 |
-| UVM Health | [Unit Secretary - NICU](https://carejobs.now/jobs/uvm-health/unit-secretary-nicu?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, VT | $21.64 - $31.54/hour | Dec 22 |
 | University of Miami | [Unit Secretary, Per Diem](https://carejobs.now/jobs/university-of-miami/unit-secretary-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 22 |
 | University of Miami | [Unit Secretary- Specialty, Full Time](https://carejobs.now/jobs/university-of-miami/unit-secretary-specialty-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 22 |
 | Albany Med Health System | [Unit Coordinator: C3E/E3 (Med/Surg), 36 hrs/week, Days](https://carejobs.now/jobs/albany-med-health-system/unit-coordinator-c3e-e3-med-surg-36-hrs-week-days?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $46,215.00 - $60,080.00/year | Dec 21 |
@@ -208,7 +237,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | CHRISTUS Health | [Unit Secretary - Acute Orthopedics - Santa Fe, NM](https://carejobs.now/jobs/christus-health/unit-secretary-acute-orthopedics-santa-fe-nm?utm_source=github&utm_medium=front-office-jobs-list) | Santa Fe, NM |  | Dec 21 |
 | Children's of Alabama | [Unit Clerk CCU](https://carejobs.now/jobs/childrens-of-alabama/unit-clerk-ccu?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 21 |
 | Cincinnati Children's Hospital Medical Center | [Health Unit Coordinator](https://carejobs.now/jobs/cincinnati-childrens/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH | $17.80 - $21.51/hour | Dec 21 |
-| Cleveland Clinic | [Health Unit Coordinator - Neuro Transitional Care Unit](https://carejobs.now/jobs/cleveland-clinic/health-unit-coordinator-neuro-transitional-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 21 |
 | CoxHealth | [Unit Secretary - Cardiac 300 West Tower South - Day Shift](https://carejobs.now/jobs/coxhealth/unit-secretary-cardiac-300-west-tower-south-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 21 |
 | ECU Health | [Unit Secretary-3 South](https://carejobs.now/jobs/ecu-health/unit-secretary-3-south?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, NC | $16.00 - $22.42/hour | Dec 21 |
 | Jackson Health System | [Hospital Unit Secretary, JMH- Central 7 (Surgical IMCU), Full Time, Days](https://carejobs.now/jobs/jackson-health-system/hospital-unit-secretary-jmh-central-7-surgical-imcu-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 21 |
@@ -218,20 +246,16 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Ochsner Health | [Unit Secretary - Women's Services - Ochsner Westbank](https://carejobs.now/jobs/ochsner-health/unit-secretary-women-s-services-ochsner-westbank?utm_source=github&utm_medium=front-office-jobs-list) | Terrytown, LA |  | Dec 21 |
 | Parkview Health | [Unit Clerk](https://carejobs.now/jobs/parkview-health/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Fort Wayne, IN |  | Dec 21 |
 | Providence | [Health Unit Coordinator - Emergency Services](https://carejobs.now/jobs/providence/health-unit-coordinator-emergency-services?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $15.62-$27.10/hr | Dec 21 |
-| RWJBarnabas Health | [Unit Secretary, Cardiac Post CTICU](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-cardiac-post-cticu?utm_source=github&utm_medium=front-office-jobs-list) | Newark, NJ | $21.14/hr | Dec 21 |
 | ScionHealth | [Unit Secretary Days PRN](https://carejobs.now/jobs/scionhealth/unit-secretary-days-prn?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 21 |
 | Seattle Children's | [Unit Coordinator ( 3:30 pm- 11pm) part time](https://carejobs.now/jobs/seattle-childrens/unit-coordinator-3-30-pm-11pm-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $22.18 - $33.27 per hour | Dec 21 |
 | TriHealth | [Unit Coordinator - MSICU/PCU](https://carejobs.now/jobs/trihealth/unit-coordinator-msicu-pcu?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, OH |  | Dec 21 |
 | Trinity Health | [Unit Secretary Main Operating Room FT Day](https://carejobs.now/jobs/trinity-health/unit-secretary-main-operating-room-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80 per hour | Dec 21 |
 | Trinity Health | [Unit Secretary PT Days](https://carejobs.now/jobs/trinity-health/unit-secretary-pt-days?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80 per hour | Dec 21 |
-| IU Health | [Unit Secretary - Ball Memorial Adult Orthopedic Surgical Unit - Weekends Only](https://carejobs.now/jobs/iu-health/unit-secretary-ball-memorial-adult-orthopedic-surgical-unit-weekends-only?utm_source=github&utm_medium=front-office-jobs-list) | Muncie, IN |  | Dec 20 |
 | Cape Cod Healthcare | [Unit Secretary, Emergency Services](https://carejobs.now/jobs/cape-cod-healthcare/unit-secretary-emergency-services?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 19 |
 | AdventHealth | [Unit Coordinator](https://carejobs.now/jobs/adventhealth/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Glendale Heights, IL | $17.33 - $27.73/hour | Dec 18 |
 | Archbold Medical Center | [Unit Secretary IV](https://carejobs.now/jobs/archbold-medical-center/unit-secretary-iv?utm_source=github&utm_medium=front-office-jobs-list) | Cairo and Thomasville, GA |  | Dec 18 |
 | Avalon Rehabilitation & Care Center | [Unit Clerk](https://carejobs.now/jobs/avalon-rehabilitation-and-care-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wayne Township, NJ | $19-$21/hr | Dec 18 |
 | Baptist Health (Kentucky) | [Unit Secretary](https://carejobs.now/jobs/baptist-health-kentucky/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Lexington, KY |  | Dec 18 |
-| CHS (Community Health Systems) | [Unit Clerk](https://carejobs.now/jobs/chs-community-health-systems/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Flowood, MS |  | Dec 18 |
-| CHS (Community Health Systems) | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 18 |
 | CHS (Community Health Systems) | [Unit Secretary Full Time Days](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 18 |
 | GBMC HealthCare | [Unit Secretary 11p-7:30am, unit 35 Med/Tele third shift](https://carejobs.now/jobs/gbmc-healthcare/unit-secretary-11p-7-30am-unit-35-med-tele-third-shift?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $16.86 - $25.00/hour | Dec 18 |
 | MU Health Care | [Unit Clerk Operating Room PRN](https://carejobs.now/jobs/mu-health-care/unit-clerk-operating-room-prn?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, MO | $15.00 per hour | Dec 18 |
@@ -242,29 +266,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | PIH Health | [Patient Care Unit Clerk, Labor and Delivery, Full time, 7pm-7:30am](https://carejobs.now/jobs/pih-health/patient-care-unit-clerk-labor-and-delivery-full-time-7pm-7-30am?utm_source=github&utm_medium=front-office-jobs-list) | Whittier, CA |  | Dec 18 |
 | PIH Health | [Unit Clerk/Monitor Technician - Med/Surg - Full-Time - 6:00 PM - 6:30 AM](https://carejobs.now/jobs/pih-health/unit-clerk-monitor-technician-med-surg-full-time-6-00-pm-6-30-am?utm_source=github&utm_medium=front-office-jobs-list) | Downey, CA |  | Dec 18 |
 | St. Clair Hospital | [Unit Secretary \#8724](https://carejobs.now/jobs/st-clair-hospital/unit-secretary-8724?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 18 |
-| Sutter Health | [Ward Clerk](https://carejobs.now/jobs/sutter-health/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $31.82 to $42.55 / hour | Dec 18 |
-| TriHealth | [Unit Coordinator and Monitor Technician](https://carejobs.now/jobs/trihealth/unit-coordinator-and-monitor-technician?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 18 |
-| Trinity Health | [Unit Coordinator-Medical Intermediate Care/Intensive Care Unit](https://carejobs.now/jobs/trinity-health/unit-coordinator-medical-intermediate-care-intensive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Dublin, OH |  | Dec 18 |
-| UC Health (Cincinnati) | [Health Unit Coordinator (HUC), Obstetric Services, Full-time, Night Shift](https://carejobs.now/jobs/uc-health-cincinnati/health-unit-coordinator-huc-obstetric-services-full-time-night-shift?utm_source=github&utm_medium=front-office-jobs-list) | West Chester Township, OH |  | Dec 18 |
-| UMass Memorial Health | [Unit Secretary, 7 East, Trauma/Orthopedics, 32 Hour, Evenings](https://carejobs.now/jobs/umass-memorial-health/unit-secretary-7-east-trauma-orthopedics-32-hour-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $19.74 - $26.96/hour | Dec 18 |
-| University Health (Kansas City) | [Unit Coordinator - NICU - Truman Medical Center (PT 6:45pm - 7:15am) (Sat/Sun)](https://carejobs.now/jobs/university-health-kansas-city/unit-coordinator-nicu-truman-medical-center-pt-6-45pm-7-15am-sat-sun?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 18 |
-| VCU Health | [Unit Secretary - Clinical Decision Unit - Rotating](https://carejobs.now/jobs/vcu-health/unit-secretary-clinical-decision-unit-rotating?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 18 |
-| VCU Health | [Unit Secretary - Comprehensive Liver Intermediate Care - Nights](https://carejobs.now/jobs/vcu-health/unit-secretary-comprehensive-liver-intermediate-care-nights?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 18 |
-| Waverly Heights | [Unit Clerk - Every Other Weekend](https://carejobs.now/jobs/waverly-heights/unit-clerk-every-other-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Gladwyne, PA | $18-$20/hr | Dec 18 |
-| Williamson Health | [Rehab Tech Unit Secretary - Physical Therapy - Full Time Days Mon.-Fri.](https://carejobs.now/jobs/williamson-health/rehab-tech-unit-secretary-physical-therapy-full-time-days-mon-fri?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 18 |
-| Advocate Health | [Health Unit Coordinator - HUC - Surgical ICU](https://carejobs.now/jobs/advocate-health/health-unit-coordinator-huc-surgical-icu?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI | $19.8-$29.7/hr | Dec 17 |
-| Allina Health | [Health Unit Coordinator](https://carejobs.now/jobs/allina-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $20.79 to $28.31 per hour | Dec 17 |
-| Children's Healthcare of Atlanta | [Unit Secretary](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 17 |
-| Corewell Health | [Unit Secretary Adult Blood and Marrow Transplant](https://carejobs.now/jobs/corewell-health/unit-secretary-adult-blood-and-marrow-transplant?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 17 |
-| Covenant Health | [HUC I](https://carejobs.now/jobs/covenant-health/huc-i?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
-| Emory Healthcare | [Unit Clerk](https://carejobs.now/jobs/emory-healthcare/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Johns Creek, GA | $18.00/Hr | Dec 17 |
-| Hartford HealthCare | [Unit Secretary](https://carejobs.now/jobs/hartford-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | New Britain, CT |  | Dec 17 |
-| IU Health | [Unit Secretary - Riley NICU - Part Time Nights-Neonatal Progressive Care](https://carejobs.now/jobs/iu-health/unit-secretary-riley-nicu-part-time-nights-neonatal-progressive-care?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 17 |
-| Legacy Health | [Unit Clerk](https://carejobs.now/jobs/legacy-health/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR | $19.83-$26.86/hr | Dec 17 |
-| Nationwide Children's Hospital | [Unit Coordinator - Psychiatric Crisis Department (Nights)](https://carejobs.now/jobs/nationwide-childrens-hospital/unit-coordinator-psychiatric-crisis-department-nights?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $19.10/hr | Dec 17 |
-| North Kansas City Hospital | [Nursing Unit Secretary](https://carejobs.now/jobs/north-kansas-city-hospital/nursing-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | North Kansas City, MO |  | Dec 17 |
-| OHSU | [Health Unit Coordinator](https://carejobs.now/jobs/ohsu/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR |  | Dec 17 |
-| Ochsner Health | [Unit Secretary - Ochsner Baptist - NICU - F/T](https://carejobs.now/jobs/ochsner-health/unit-secretary-ochsner-baptist-nicu-f-t?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 17 |
-| PAM Health | [Hospital Unit Secretary (HUC) - FT Nights / Stoughton Specialty](https://carejobs.now/jobs/pam-health/hospital-unit-secretary-huc-ft-nights-stoughton-specialty?utm_source=github&utm_medium=front-office-jobs-list) | Stoughton, MA | $17-$22/hr | Dec 17 |
-| PAM Health | [Hospital Unit Secretary (HUC) - PRN Rotating / Dover Rehab](https://carejobs.now/jobs/pam-health/hospital-unit-secretary-huc-prn-rotating-dover-rehab?utm_source=github&utm_medium=front-office-jobs-list) | Dover, DE |  | Dec 17 |
-| PAM Health | [Hospital Unit Secretary (HUC) - PRN / Victoria Southeast](https://carejobs.now/jobs/pam-health/hospital-unit-secretary-huc-prn-victoria-southeast?utm_source=github&utm_medium=front-office-jobs-list) | Victoria, TX |  | Dec 17 |

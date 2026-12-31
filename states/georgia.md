@@ -1,26 +1,28 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Georgia (2027)"
-description: "315 open healthcare front office, scheduling, billing and coding jobs in Georgia, at Northeast Georgia Health System, St. Josephs Candler, Emory Healthcare and others, with the pay each posting states. Updated every day."
+description: "315 open healthcare front office, scheduling, billing and coding jobs in Georgia, at Northeast Georgia Health System, St. Josephs Candler, Wellstar Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Georgia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (34), [Savannah](../cities/savannah-ga.md) (17), [Gainesville](../cities/gainesville-ga.md) (8), [Augusta](../cities/augusta-ga.md) (7), [Thomasville](../cities/thomasville-ga.md) (7), [Tifton](../cities/tifton-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (33), [Savannah](../cities/savannah-ga.md) (17), [Gainesville](../cities/gainesville-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Thomasville](../cities/thomasville-ga.md) (7), [Marietta](../cities/marietta-ga.md) (5), [Tifton](../cities/tifton-ga.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (69), [Medical receptionists](#medical-receptionists) (127), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (31), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (23), [Medical billers](#medical-billers) (14), [Health information technicians](#health-information-technicians) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (68), [Medical receptionists](#medical-receptionists) (129), [Medical administrative assistants](#medical-administrative-assistants) (27), [Medical schedulers](#medical-schedulers) (31), [Health unit coordinators](#health-unit-coordinators) (18), [Medical coders](#medical-coders) (23), [Medical billers](#medical-billers) (14), [Health information technicians](#health-information-technicians) (5)
 
 ## Patient access representatives
 
-**69 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.00 and $23.97, with $20.24 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**68 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $23.51, with $20.24 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hinesville and Dublin, GA |  | Dec 30 |
+| Northeast Georgia Health System | [ED-Outpatient Patient Access Rep Mon-Fri 10 am - 6:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/ed-outpatient-patient-access-rep-mon-fri-10-am-6-30-pm?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 30 |
 | Wellstar Health System | [Patient Access Specialist I PRN](https://carejobs.now/jobs/wellstar-health-system/patient-access-specialist-i-prn?utm_source=github&utm_medium=front-office-jobs-list) | LaGrange, GA |  | Dec 30 |
 | Quest Diagnostics | [PSC Registration Representative](https://carejobs.now/jobs/quest-diagnostics/psc-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sandy Springs, Peachtree City and 1 more, GA | $17.20-$23.70/hr | Dec 29 |
 | Archbold Medical Center | [Patient Access Education Coord](https://carejobs.now/jobs/archbold-medical-center/patient-access-education-coord?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA |  | Dec 28 |
@@ -29,7 +31,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | St. Josephs Candler | [Pre-Registration Representative](https://carejobs.now/jobs/st-josephs-candler/pre-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $16.09-$24.39/hr | Dec 28 |
 | Metro Vein Centers | [Patient Service Representative](https://carejobs.now/jobs/metro-vein-centers/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Buckhead, GA |  | Dec 26 |
 | Wellstar Health System | [Patient Access Specialist I](https://carejobs.now/jobs/wellstar-health-system/patient-access-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Grovetown, GA |  | Dec 26 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hinesville and Dublin, GA |  | Dec 23 |
 | Trinity Health | [Patient Access Rep I](https://carejobs.now/jobs/trinity-health/patient-access-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Athens, GA |  | Dec 23 |
 | OrthoAtlanta | [Patient Services Representative](https://carejobs.now/jobs/orthoatlanta/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Conyers, Peachtree City and 2 more, GA |  | Dec 22 |
 | AdventHealth | [Financial Counselor](https://carejobs.now/jobs/adventhealth/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Calhoun, GA | $18.03 - $28.85/hour | Dec 22 |
@@ -39,8 +40,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | Tift Regional Health System | [Patient Access Specialist](https://carejobs.now/jobs/tift-regional-health-system/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Tifton, GA |  | Dec 22 |
 | Claratel Behavioral Health | [PSR Paraprofessional](https://carejobs.now/jobs/claratel-behavioral-health/psr-paraprofessional?utm_source=github&utm_medium=front-office-jobs-list) | Chamblee and Atlanta, GA |  | Dec 21 |
 | Northeast Georgia Health System | [Patient Access Outpatient Representative PRN - Days, Nights, & Weekends - Gainesville & Cumming](https://carejobs.now/jobs/northeast-georgia-health-system/patient-access-outpatient-representative-prn-days-nights-weekends-gainesville-cumming?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 21 |
-| Northeast Georgia Health System | [PRN Patient Access Rep - Gainesville & Dawsonville - Shifts Vary](https://carejobs.now/jobs/northeast-georgia-health-system/prn-patient-access-rep-gainesville-dawsonville-shifts-vary?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 21 |
-| Wellstar Health System | [Patient Access Spec I WMCG](https://carejobs.now/jobs/wellstar-health-system/patient-access-spec-i-wmcg?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 17 |
 | Emory Healthcare | [Patient Access Engagement Specialist](https://carejobs.now/jobs/emory-healthcare/patient-access-engagement-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $19.85/Hr | Dec 17 |
 | Emory Healthcare | [Patient Services Specialist](https://carejobs.now/jobs/emory-healthcare/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Dacula, GA | $18.90/Hr | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Norcross, Tucker and 2 more, GA |  | Dec 17 |
@@ -51,36 +50,37 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | PT Solutions | [Patient Access Coordinator](https://carejobs.now/jobs/pt-solutions/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Canton, Fort Oglethorpe and 2 more, GA | $16-$22/hr | Dec 16 |
 | Advocate Health | [Patient Service Representative](https://carejobs.now/jobs/advocate-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Cartersville, GA | $19.80-$31.20/hr | Dec 16 |
 | Augusta Oncology Associates | [Patient Services Representative](https://carejobs.now/jobs/augusta-oncology-associates/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 15 |
+| Upson Regional Medical Center | [Patient Access Specialist](https://carejobs.now/jobs/upson-regional-medical-center/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Thomaston, GA |  | Dec 15 |
 
 ## Medical receptionists
 
-**127 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.50 and $18.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**129 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.50 and $18.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Anne Arundel Dermatology | [Medical Receptionist - Cumming, GA](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-cumming-ga?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, GA |  | Nov 17 |
 | American Family Care | [Medical Receptionist- Woodstock](https://carejobs.now/jobs/american-family-care/medical-receptionist-woodstock?utm_source=github&utm_medium=front-office-jobs-list) | Kennesaw, GA |  | Nov 5 |
+| American Dental Companies | [Dental Front Office Coordinator- Covington Family Dentistry - Covington, GA](https://carejobs.now/jobs/american-dental-companies/dental-front-office-coordinator-covington-family-dentistry-covington-ga?utm_source=github&utm_medium=front-office-jobs-list) | Covington, GA | $20-$25/hr | Dec 30 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Marietta, GA |  | Dec 30 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morrow and Savannah, GA | $38,000-$50,400/yr | Dec 30 |
+| Wellstar Health System | [Front Office Specialist - Columbia County Medical Office](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-columbia-county-medical-office?utm_source=github&utm_medium=front-office-jobs-list) | Grovetown, GA |  | Dec 30 |
+| Wellstar Health System | [Front Office Specialist - Kennestone Outpatient Urogynecology](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-kennestone-outpatient-urogynecology?utm_source=github&utm_medium=front-office-jobs-list) | Marietta, GA |  | Dec 30 |
+| Wellstar Health System | [Front Office Specialist - Urogynecology, Vinings Health Park](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-urogynecology-vinings-health-park?utm_source=github&utm_medium=front-office-jobs-list) | Smyrna, GA |  | Dec 30 |
 | Physician Directed Partners | [Front Desk Coordinator](https://carejobs.now/jobs/physician-directed-partners/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Canton, GA |  | Dec 29 |
 | Ascend Medical | [Front Desk Specialist](https://carejobs.now/jobs/ascend-medical/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Marietta, GA |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $38,000-$50,400/yr | Dec 29 |
 | Tift Regional Health System | [Receptionist](https://carejobs.now/jobs/tift-regional-health-system/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tifton, GA |  | Dec 29 |
-| Wellstar Health System | [Front Office Specialist - Gynecologic Oncology - Vinings Health Park](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-gynecologic-oncology-vinings-health-park?utm_source=github&utm_medium=front-office-jobs-list) | Smyrna, GA |  | Dec 29 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Austell, GA |  | Dec 28 |
 | DNA Comprehensive Therapy Services | [Front Desk Receptionist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Statesboro, GA |  | Dec 28 |
 | Bridge Senior Living | [Concierge/Front Desk - Peachtree City, GA](https://carejobs.now/jobs/bridge-senior-living/concierge-front-desk-peachtree-city-ga?utm_source=github&utm_medium=front-office-jobs-list) | Peachtree City, GA |  | Dec 28 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Alpharetta, GA |  | Dec 28 |
 | Harmony Senior Services | [Concierge/Receptionist - PRN](https://carejobs.now/jobs/harmony-senior-services/concierge-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA |  | Dec 28 |
 | Metro Infectious Disease Consultants | [Medical Assistant/Front Desk Receptionist](https://carejobs.now/jobs/metro-infectious-disease-consultants/medical-assistant-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, GA | $23/hour | Dec 28 |
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morrow and Savannah, GA | $38,000-$50,400/yr | Dec 27 |
-| Wellstar Health System | [Front Office Specialist - Internal Medicine Dallas](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-internal-medicine-dallas?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, GA |  | Dec 24 |
 | Eye Consultants of Atlanta | [Medical Front Desk Representative - Brookhaven - Atlanta, GA](https://carejobs.now/jobs/eye-consultants-of-atlanta/medical-front-desk-representative-brookhaven-atlanta-ga?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 23 |
-| Harborview Thomaston | [Receptionist](https://carejobs.now/jobs/harborview-thomaston/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Thomaston, GA |  | Dec 23 |
 | SGA Dental Partners | [Front Office Associate - Dental Partners Americus](https://carejobs.now/jobs/sga-dental-partners/front-office-associate-dental-partners-americus?utm_source=github&utm_medium=front-office-jobs-list) | Americus, GA |  | Dec 23 |
 | SGA Dental Partners | [Front Office Associate - Part Time - Dental Partners Stonewall](https://carejobs.now/jobs/sga-dental-partners/front-office-associate-part-time-dental-partners-stonewall?utm_source=github&utm_medium=front-office-jobs-list) | Dawson, GA |  | Dec 23 |
 | The Joint Chiropractic | [Front Desk Coordinator](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, Suwanee and 2 more, GA |  | Dec 23 |
 | Pandya Medical Center | [Medical Office Front Desk](https://carejobs.now/jobs/pandya-medical-center/medical-office-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Alpharetta, GA | $18-$20/hr | Dec 22 |
-| Wellstar Health System | [Front Office Specialist - Douglasville Gastroenterology](https://carejobs.now/jobs/wellstar-health-system/front-office-specialist-douglasville-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Douglasville, GA |  | Dec 22 |
 | ChenMed | [Front Desk Receptionist](https://carejobs.now/jobs/chenmed/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $14.6 - $20.83 Hourly | Dec 21 |
 | Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Buckhead, GA |  | Dec 18 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 17 |
@@ -91,23 +91,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 
 ## Medical administrative assistants
 
-**32 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.46 and $23.24, with $20.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**27 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.43 and $23.41, with $21.45 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Atlanta Womens Healthcare | [Medical Secretary](https://carejobs.now/jobs/atlanta-womens-healthcare/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vidalia, GA |  | Dec 29 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vidalia, GA |  | Dec 30 |
 | Northeast Georgia Health System | [Medical Office Assistant MOA - Northeast Georgia Physicians Group NGPG - Surgical Associates - Fulltime Days](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-moa-northeast-georgia-physicians-group-ngpg-surgical-associates?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 29 |
 | One Medical | [Phlebotomist/Administrative Assistant (Belvedere)](https://carejobs.now/jobs/one-medical/phlebotomist-administrative-assistant-belvedere?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, GA | $19 to $21 per hour | Dec 28 |
 | Northeast Georgia Health System | [Medical Office Assistant MOA - Northeast Georgia Physicians Group NGPG - Resource Pool - PRN Days](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-moa-northeast-georgia-physicians-group-ngpg-resource-pool-prn?utm_source=github&utm_medium=front-office-jobs-list) | Oakwood, GA |  | Dec 28 |
 | Northeast Georgia Health System | [Medical Office Assistant - The Longstreet Clinic - Pediatrics](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-the-longstreet-clinic-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Braselton and Gainesville, GA |  | Dec 28 |
-| AdventHealth | [Medical Office Assistant](https://carejobs.now/jobs/adventhealth/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, GA | $15.14 - $24.22/hour | Dec 23 |
 | Harmony Senior Services | [Administrative Assistant / Full Time](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant-full-time?utm_source=github&utm_medium=front-office-jobs-list) | McDonough and Savannah, GA |  | Dec 22 |
 | Ethica Health | [Administrative Assistant - PRN](https://carejobs.now/jobs/ethica-health/administrative-assistant-prn?utm_source=github&utm_medium=front-office-jobs-list) | Dahlonega, GA | $15.24/hour | Dec 16 |
 | OrthoAtlanta | [Business Office Assistant](https://carejobs.now/jobs/orthoatlanta/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Sandy Springs, GA |  | Dec 14 |
 | Ethica Health | [Administrative Assistant - Evening/Weekend Shift](https://carejobs.now/jobs/ethica-health/administrative-assistant-evening-weekend-shift?utm_source=github&utm_medium=front-office-jobs-list) | Newnan, GA | $15.24/hour | Dec 14 |
 | Tanner Health | [Administrative Assistant - Willowbrooke (Days)](https://carejobs.now/jobs/tanner-health/administrative-assistant-willowbrooke-days?utm_source=github&utm_medium=front-office-jobs-list) | Carrollton, GA |  | Dec 11 |
-| Home Dialysis Services and Dialysis Care Center | [Administrative Assistant - Clinic](https://carejobs.now/jobs/home-dialysis-services-and-dialysis-care-center/administrative-assistant-clinic?utm_source=github&utm_medium=front-office-jobs-list) | LaGrange, GA |  | Dec 10 |
 | Emory Healthcare | [Administrative Assistant, Exec](https://carejobs.now/jobs/emory-healthcare/administrative-assistant-exec?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $27.93/Hr | Dec 8 |
 | Piedmont Healthcare | [Certified Clinical Office Assistant - PPG Inman Park](https://carejobs.now/jobs/piedmont-healthcare/certified-clinical-office-assistant-ppg-inman-park?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Nov 24 |
 | OrthoAtlanta | [Business Office Assistant - Float](https://carejobs.now/jobs/orthoatlanta/business-office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Nov 23 |
@@ -122,7 +119,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 
 ## Medical schedulers
 
-**31 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.06 and $21.26, with $20.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**31 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.06 and $21.26, with $20.50 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -138,12 +135,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | BrightSpring Health Services | [Scheduler - Home Health](https://carejobs.now/jobs/brightspring-health-services/scheduler-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, GA |  | Dec 17 |
 | Eye Consultants of Atlanta | [Surgery Scheduler-(Surgery Scheduling Experience Required) - Fayetteville, GA](https://carejobs.now/jobs/eye-consultants-of-atlanta/surgery-scheduler-surgery-scheduling-experience-required-fayetteville-ga?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, GA |  | Dec 16 |
 | Middle Flint Health & Wellness | [Centralized Clinic Scheduler - Americus, GA](https://carejobs.now/jobs/middle-flint-health-and-wellness/centralized-clinic-scheduler-americus-ga?utm_source=github&utm_medium=front-office-jobs-list) | Americus, GA |  | Dec 15 |
-| CHS (Community Health Systems) | [Scheduling Specialist - ONSITE](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Statesboro, GA |  | Dec 14 |
 | Emory Healthcare | [PCC - Complex Scheduler](https://carejobs.now/jobs/emory-healthcare/pcc-complex-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $21.88/Hr | Dec 12 |
 | All Ways Caring HomeCare | [Scheduler](https://carejobs.now/jobs/all-ways-caring-homecare/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Valdosta, GA | $16-$18/hr | Dec 10 |
 | Wellstar Health System | [Surgery Scheduler - Cardiovascular Medicine - Marietta](https://carejobs.now/jobs/wellstar-health-system/surgery-scheduler-cardiovascular-medicine-marietta?utm_source=github&utm_medium=front-office-jobs-list) | Marietta, GA |  | Dec 9 |
 | St. Josephs Candler | [Scheduling Specialist](https://carejobs.now/jobs/st-josephs-candler/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $16.09-$24.39/hr | Dec 9 |
-| Archbold Medical Center | [SCHEDULER](https://carejobs.now/jobs/archbold-medical-center/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA |  | Dec 2 |
 | Archbold Medical Center | [Surgery Scheduler](https://carejobs.now/jobs/archbold-medical-center/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA |  | Dec 2 |
 | Children's Healthcare of Atlanta | [Surgery Scheduler Coordinator](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/surgery-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brookhaven, GA |  | Nov 21 |
 | Pandya Medical Center | [Experienced Medical Scheduler](https://carejobs.now/jobs/pandya-medical-center/experienced-medical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, GA | $19-$21/hr | Nov 11 |
@@ -155,32 +150,37 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | St. Josephs Candler | [OB/GYN Scheduling Specialist](https://carejobs.now/jobs/st-josephs-candler/ob-gyn-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $17.09-$25.94/hr | Oct 2 |
 | Ennoble Care | [Scheduling Coordinator (Atlanta)](https://carejobs.now/jobs/ennoble-care/scheduling-coordinator-atlanta?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $18.00/hour | Oct 1 |
 | Coastal Care Partners | [Scheduler - In-Home Care](https://carejobs.now/jobs/coastal-care-partners/scheduler-in-home-care?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA |  | Sep 28 |
+| Archbold Medical Center | [SCHEDULER](https://carejobs.now/jobs/archbold-medical-center/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA |  | Aug 12 |
 | Comfort Keepers | [Client Care Coordinator/Scheduler Full Time (Johns Creek, GA)](https://carejobs.now/jobs/comfort-keepers/client-care-coordinator-scheduler-full-time-johns-creek-ga?utm_source=github&utm_medium=front-office-jobs-list) | John Creek, GA |  | Oct 29, 2021 |
 
 ## Health unit coordinators
 
-**14 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.78 and $21.07, with $19.64 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.78 and $21.07, with $19.64 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Children's Healthcare of Atlanta | [Unit Secretary / Full-Time / 7a - 7p & 8a - 8p (Variable Days) / Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-full-time-7a-7p-8a-8p-variable-days-scottish-rite?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 30 |
+| Northeast Georgia Health System | [Unit Secretary - Medical Acute Care - Full time days](https://carejobs.now/jobs/northeast-georgia-health-system/unit-secretary-medical-acute-care-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 30 |
+| Northeast Georgia Health System | [Unit Secretary - Medical Acute Care - Full time Nights](https://carejobs.now/jobs/northeast-georgia-health-system/unit-secretary-medical-acute-care-full-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 30 |
+| Wellstar Health System | [Perinatal Unit Secretary- Fulltime Nightshift](https://carejobs.now/jobs/wellstar-health-system/perinatal-unit-secretary-fulltime-nightshift?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
+| Wellstar Health System | [Unit Secretary WMCG - Perinatal - PRN - Night](https://carejobs.now/jobs/wellstar-health-system/unit-secretary-wmcg-perinatal-prn-night?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
+| Wellstar Health System | [WMCG Unit Secretary - CVICU - Full Time - Night Shift](https://carejobs.now/jobs/wellstar-health-system/wmcg-unit-secretary-cvicu-full-time-night-shift?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, GA |  | Dec 30 |
 | Children's Healthcare of Atlanta | [Unit Secretary / Full-Time / 7a - 7p (Variable Days) / Arthur M. Blank](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-full-time-7a-7p-variable-days-arthur-m-blank?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 28 |
-| Children's Healthcare of Atlanta | [Unit Secretary / Part-Time / 7p - 7a (Wed & Sat) / Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary-part-time-7p-7a-wed-sat-scottish-rite?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 23 |
 | Archbold Medical Center | [Unit Secretary IV](https://carejobs.now/jobs/archbold-medical-center/unit-secretary-iv?utm_source=github&utm_medium=front-office-jobs-list) | Cairo and Thomasville, GA |  | Dec 18 |
 | Emory Healthcare | [Unit Clerk](https://carejobs.now/jobs/emory-healthcare/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Johns Creek, GA | $18.00/Hr | Dec 17 |
 | Prime Healthcare | [Unit Secretary](https://carejobs.now/jobs/prime-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Riverdale, GA |  | Dec 17 |
-| Children's Healthcare of Atlanta | [Unit Secretary](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 17 |
 | St. Josephs Candler | [Unit Clerk/Monitor Tech](https://carejobs.now/jobs/st-josephs-candler/unit-clerk-monitor-tech?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $16.09-$24.39/hr | Dec 17 |
 | Archbold Medical Center | [Unit Secretary III](https://carejobs.now/jobs/archbold-medical-center/unit-secretary-iii?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA |  | Dec 10 |
 | LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Athens, GA |  | Nov 25 |
 | Tanner Health | [Unit Secretary - Surgical Unit (Days)](https://carejobs.now/jobs/tanner-health/unit-secretary-surgical-unit-days?utm_source=github&utm_medium=front-office-jobs-list) | Carrollton, GA |  | Nov 9 |
 | Chestnut Ridge Nursing & Rehabilitation Center | [Unit Clerk](https://carejobs.now/jobs/chestnut-ridge-nursing-and-rehabilitation-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, GA |  | Oct 29 |
-| St. Josephs Candler | [Unit Clerk](https://carejobs.now/jobs/st-josephs-candler/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $15.17-$22.9/hr | Oct 27 |
+| St. Josephs Candler | [Unit Clerk](https://carejobs.now/jobs/st-josephs-candler/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $15.17-$22.9/hr | Oct 7 |
 | Advocate Health | [Unit Secretary- Rehab- PRN](https://carejobs.now/jobs/advocate-health/unit-secretary-rehab-prn?utm_source=github&utm_medium=front-office-jobs-list) | Rome, GA | $18.85-$28.3/hr | Sep 29 |
 | KidsPeace Childrens Hospital | [60800-Unit Clerk](https://carejobs.now/jobs/kidspeace-childrens-hospital/60800-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Bowdon, GA |  | Jan 15, 2026 |
 
 ## Medical coders
 
-**23 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.73 and $35.66, with $28.86 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.73 and $35.66, with $28.86 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -194,7 +194,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 | Piedmont Healthcare | [Specialty Coder - PHYS](https://carejobs.now/jobs/piedmont-healthcare/specialty-coder-phys?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 8 |
 | St. Josephs Candler | [Ambulatory Procedure Coding Specialist](https://carejobs.now/jobs/st-josephs-candler/ambulatory-procedure-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Savannah, GA | $21.63-$33.83/hr | Dec 2 |
 | Northside Hospital | [Outpatient Coding Specialist](https://carejobs.now/jobs/northside-hospital/outpatient-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Nov 25 |
-| Allegheny Health Network | [Hierarchical Condition Category (HCC) Coding Specialist](https://carejobs.now/jobs/allegheny-health-network/hierarchical-condition-category-hcc-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Georgia |  | Oct 30 |
+| Children's Healthcare of Atlanta | [Senior Coder Inpatient](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/senior-coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Nov 13 |
 | Children's Healthcare of Atlanta | [Remote Inpatient Coder - $7,500.00 Sign-On Bonus](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/remote-inpatient-coder-7-500-00-sign-on-bonus?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Oct 23 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Georgia |  | Oct 18 |
 | Piedmont Healthcare | [Surgical Coder - PHYS](https://carejobs.now/jobs/piedmont-healthcare/surgical-coder-phys?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Oct 15 |
@@ -209,7 +209,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 
 ## Medical billers
 
-**14 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.38 and $22.00, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.38 and $22.00, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -230,7 +230,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (69),
 
 ## Health information technicians
 
-**5 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/georgia?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Georgia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/georgia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

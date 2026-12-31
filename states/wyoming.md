@@ -7,7 +7,7 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Patient access representatives
 
-**13 open in Wyoming. Updated Dec 30, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open in Wyoming. Updated Dec 31, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,13 +28,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 | Campbell County Health | [Patient Access Representative](https://carejobs.now/jobs/campbell-county-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Gillette, WY |  | Oct 19 |
 | Banner Health | [Patient Access Services Scheduler/Registration Representative Per Diem](https://carejobs.now/jobs/banner-health/patient-access-services-scheduler-registration-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Casper, WY |  | Oct 15 |
 | ScionHealth | [Financial Counselor, PRN](https://carejobs.now/jobs/scionhealth/financial-counselor-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lander, WY |  | Oct 6 |
-| Memorial Hospital of Sweetwater County | [Patient Financial Counselor](https://carejobs.now/jobs/memorial-hospital-of-sweetwater-county/patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Rock Springs, WY |  | Jul 29 |
 | Sheridan Memorial Hospital | [Patient Access Registrar](https://carejobs.now/jobs/sheridan-memorial-hospital/patient-access-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Sheridan, WY |  | Jul 8 |
 | Campbell County Health | [Registration Specialist / PRN](https://carejobs.now/jobs/campbell-county-health/registration-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Gillette, WY |  | May 8 |
+| Memorial Hospital of Sweetwater County | [Patient Financial Counselor](https://carejobs.now/jobs/memorial-hospital-of-sweetwater-county/patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Rock Springs, WY |  | Mar 13 |
 
 ## Medical administrative assistants
 
-**7 open in Wyoming. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Wyoming. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

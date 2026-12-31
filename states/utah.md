@@ -1,27 +1,26 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Utah (2027)"
-description: "47 open healthcare front office, scheduling, billing and coding jobs in Utah, at Granger Medical Clinic, Intermountain Health, Revere Health and others, with the pay each posting states. Updated every day."
+description: "48 open healthcare front office, scheduling, billing and coding jobs in Utah, at Granger Medical Clinic, Intermountain Health, Revere Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Utah (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (8), [West Valley City](../cities/west-valley-city-ut.md) (5)
+By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (8), [Provo](../cities/provo-ut.md) (5), [West Valley City](../cities/west-valley-city-ut.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (16), [Medical receptionists](#medical-receptionists) (20), [Medical schedulers](#medical-schedulers) (5), [Medical coders](#medical-coders) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (16), [Medical receptionists](#medical-receptionists) (21), [Medical schedulers](#medical-schedulers) (6), [Medical coders](#medical-coders) (5)
 
 ## Patient access representatives
 
-**16 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.25 and $22.44, with $18.00 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/utah?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Utah. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.25 and $22.44, with $18.00 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/utah?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Intermountain Health | [Patient Service Representative](https://carejobs.now/jobs/intermountain-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, Sandy and 1 more, UT | $18.31-$25.61/hr | Dec 29 |
 | Shriners Children's | [Patient Services Representative](https://carejobs.now/jobs/shriners-childrens/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 29 |
 | Surgery Partners | [Patient Service Rep - Utah](https://carejobs.now/jobs/surgery-partners/patient-service-rep-utah?utm_source=github&utm_medium=front-office-jobs-list) | Provo, UT |  | Dec 18 |
 | Granger Medical Clinic | [Patient Service Representative I - Tooele - Family Medicine](https://carejobs.now/jobs/granger-medical-clinic/patient-service-representative-i-tooele-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Tooele, UT | $15-$18/hr | Dec 17 |
@@ -32,16 +31,19 @@ Jump to: [Patient access representatives](#patient-access-representatives) (16),
 | Granger Medical Clinic | [Patient Service Representative - Draper Family Medicine](https://carejobs.now/jobs/granger-medical-clinic/patient-service-representative-draper-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Draper, UT | $17-$19/hr | Dec 7 |
 | University of Utah Health | [Nutrition Care Patient Services Representative](https://carejobs.now/jobs/university-of-utah-health/nutrition-care-patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 5 |
 | Balance Health | [Float Patient Services Representative](https://carejobs.now/jobs/balance-health/float-patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 3 |
+| Intermountain Health | [Patient Service Representative](https://carejobs.now/jobs/intermountain-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Provo, American Fork and 5 more, UT | $18.31-$25.61/hr | Dec 2 |
 | University of Utah Health | [Emergency General Surgery Registrar](https://carejobs.now/jobs/university-of-utah-health/emergency-general-surgery-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Nov 4 |
 | LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Price, UT |  | Oct 23 |
 | Surgery Partners | [Patient Service Representative](https://carejobs.now/jobs/surgery-partners/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ogden, UT |  | Oct 13 |
 
 ## Medical receptionists
 
-**20 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.00 and $18.88, with $17.25 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/utah?utm_source=github&utm_medium=front-office-jobs-list).
+**21 open in Utah. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.00 and $18.50, with $17.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/utah?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Vernal and Price, UT |  | Dec 30 |
+| Wee Care Pediatrics | [Medical Receptionist - Full Time](https://carejobs.now/jobs/wee-care-pediatrics/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | South Jordan, UT | $16-$20/hr | Dec 30 |
 | Revere Health | [Receptionist-FT-Ear Nose Throat](https://carejobs.now/jobs/revere-health/receptionist-ft-ear-nose-throat?utm_source=github&utm_medium=front-office-jobs-list) | American Fork, UT |  | Dec 23 |
 | Wee Care Pediatrics | [Bilingual Medical Receptionist - Full Time](https://carejobs.now/jobs/wee-care-pediatrics/bilingual-medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | West Jordan, UT | $16-$19/hr | Dec 22 |
 | Revere Health | [Receptionist-FT-Physical Therapy](https://carejobs.now/jobs/revere-health/receptionist-ft-physical-therapy?utm_source=github&utm_medium=front-office-jobs-list) | Salem, UT |  | Dec 21 |
@@ -53,20 +55,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (16),
 | RAYUS Radiology | [Front Office Associate](https://carejobs.now/jobs/rayus-radiology/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Taylorsville, UT |  | Dec 8 |
 | The Orthopedic Partners - Utah | [Patient Representative – Front Desk & Call Center](https://carejobs.now/jobs/the-orthopedic-partners-utah/patient-representative-front-desk-call-center?utm_source=github&utm_medium=front-office-jobs-list) | Park City, UT |  | Dec 5 |
 | Utah Valley Pediatrics LC | [Receptionist - Part Time](https://carejobs.now/jobs/utah-valley-pediatrics-lc/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Saratoga Springs, UT |  | Nov 19 |
-| LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Vernal and Price, UT |  | Nov 14 |
 | SGA Dental Partners | [Front Office Associate - Nelson & Tillmann Dentistry](https://carejobs.now/jobs/sga-dental-partners/front-office-associate-nelson-tillmann-dentistry?utm_source=github&utm_medium=front-office-jobs-list) | Murray, UT | $20 - 22 / hr | Nov 12 |
 | Ernest Health | [Receptionist - Part Time](https://carejobs.now/jobs/ernest-health/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Provo, UT |  | Oct 30 |
 | The Joint Chiropractic | [Front Desk Coordinator - St. George, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-st-george-ut?utm_source=github&utm_medium=front-office-jobs-list) | St. George, UT | $14-$16/hr | Oct 29 |
 | The Joint Chiropractic | [Front Desk Coordinator - West Jordan, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-west-jordan-ut?utm_source=github&utm_medium=front-office-jobs-list) | West Jordan, UT | $14-16/hr | Oct 29 |
 | The Joint Chiropractic | [Front Desk Coordinator - West Valley, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-west-valley-ut?utm_source=github&utm_medium=front-office-jobs-list) | West Valley City, UT | $14-$16/hr | Oct 29 |
-| The Orthopedic Partners - Utah | [Front Desk & Appointment Scheduler](https://carejobs.now/jobs/the-orthopedic-partners-utah/front-desk-appointment-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Cottonwood Heights, UT |  | Aug 21 |
+| The Orthopedic Partners - Utah | [Front Desk & Appointment Scheduler](https://carejobs.now/jobs/the-orthopedic-partners-utah/front-desk-appointment-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Cottonwood Heights, UT |  | Oct 19 |
 
 ## Medical schedulers
 
-**5 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.75 and $25.66, with $22.33 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/utah?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Utah. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.75 and $25.66, with $22.33 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/utah?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Shriners Children's | [Scheduling Coordinator](https://carejobs.now/jobs/shriners-childrens/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 30 |
 | Intermountain Health | [Enhanced Imaging Scheduler](https://carejobs.now/jobs/intermountain-health/enhanced-imaging-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | St George, UT | $20.35 - $30.97/hour | Dec 29 |
 | Intermountain Health | [Enhanced Scheduler](https://carejobs.now/jobs/intermountain-health/enhanced-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Murray, UT | $20.35 - $30.97/hour | Dec 22 |
 | Granger Medical Clinic | [Breast Imaging Scheduler - West Valley - Full-Time](https://carejobs.now/jobs/granger-medical-clinic/breast-imaging-scheduler-west-valley-full-time?utm_source=github&utm_medium=front-office-jobs-list) | West Valley City, UT | $19/hr | Dec 14 |
@@ -75,7 +77,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (16),
 
 ## Medical coders
 
-**6 open in Utah. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/utah?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Utah. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/utah?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -83,6 +85,5 @@ Jump to: [Patient access representatives](#patient-access-representatives) (16),
 | Stella Mental Health | [Medical Coding & Billing Specialist-Hybrid (Murray, UT / Local Candidates Only)](https://carejobs.now/jobs/stella-mental-health/medical-coding-billing-specialist-hybrid-murray-ut-local-candidates-only?utm_source=github&utm_medium=front-office-jobs-list) | Murray, UT |  | Dec 17 |
 | Intermountain Health | [PB Coder](https://carejobs.now/jobs/intermountain-health/pb-coder?utm_source=github&utm_medium=front-office-jobs-list) | West Valley City, UT | $28.06 - $44.20/hour | Dec 3 |
 | University of Utah Health | [Outpatient/Provider Coder II](https://carejobs.now/jobs/university-of-utah-health/outpatient-provider-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Nov 9 |
-| Allegheny Health Network | [Hierarchical Condition Category (HCC) Coding Specialist](https://carejobs.now/jobs/allegheny-health-network/hierarchical-condition-category-hcc-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Utah, UT |  | Oct 30 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Utah, UT |  | Oct 18 |
 

@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # University of Colorado: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**7 open healthcare front office, scheduling, billing and coding jobs at University of Colorado on this list. Updated Dec 30, 2026.** [University of Colorado on CareJobs.Now](https://carejobs.now/employers/university-of-colorado?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**7 open healthcare front office, scheduling, billing and coding jobs at University of Colorado on this list. Updated Dec 31, 2026.** [University of Colorado on CareJobs.Now](https://carejobs.now/employers/university-of-colorado?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

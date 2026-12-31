@@ -5,9 +5,9 @@ description: "8 open healthcare front office, scheduling, billing and coding job
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Big Island, HI (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs in Big Island, HI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Hawaii: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open healthcare front office, scheduling, billing and coding jobs in Big Island, HI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Hawaii: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Hawaii](../states/hawaii.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

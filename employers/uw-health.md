@@ -5,18 +5,18 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # UW Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**11 open healthcare front office, scheduling, billing and coding jobs at UW Health on this list. Updated Dec 30, 2026.** [UW Health on CareJobs.Now](https://carejobs.now/employers/uw-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**11 open healthcare front office, scheduling, billing and coding jobs at UW Health on this list. Updated Dec 31, 2026.** [UW Health on CareJobs.Now](https://carejobs.now/employers/uw-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Patient Access Rep, Ambulatory](https://carejobs.now/jobs/uw-health/patient-access-rep-ambulatory?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI |  | Dec 29 |
-| [Patient Scheduling Representative - Pediatrics](https://carejobs.now/jobs/uw-health/patient-scheduling-representative-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI |  | Dec 29 |
+| [Patient Access Rep, Ambulatory](https://carejobs.now/jobs/uw-health/patient-access-rep-ambulatory?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.58-$26.5/hr | Dec 29 |
+| [Patient Scheduling Representative - Pediatrics](https://carejobs.now/jobs/uw-health/patient-scheduling-representative-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.02-$24.54/hr | Dec 29 |
 | [Medical Coding Specialist II](https://carejobs.now/jobs/uw-health/medical-coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $28.35-$41.12/hr | Dec 24 |
-| [Financial Counselor](https://carejobs.now/jobs/uw-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $21.7-$31.79/hr | Dec 22 |
+| [Financial Counselor](https://carejobs.now/jobs/uw-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $21.7-$31.79/hr | Dec 22 |
 | [Patient Scheduling Representative - Urgent Care](https://carejobs.now/jobs/uw-health/patient-scheduling-representative-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.02-$24.54/hr | Dec 21 |
 | [Patient Scheduling Specialist, Transplant](https://carejobs.now/jobs/uw-health/patient-scheduling-specialist-transplant?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI | $20.58-$26.5/hr | Dec 21 |
 | [Reimbursement Specialist – Pharmacy](https://carejobs.now/jobs/uw-health/reimbursement-specialist-pharmacy?utm_source=github&utm_medium=front-office-jobs-list) | Middleton, WI | $21.15-$28.63/hr | Dec 3 |

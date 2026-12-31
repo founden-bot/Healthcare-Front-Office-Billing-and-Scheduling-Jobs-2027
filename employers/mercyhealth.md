@@ -5,14 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Mercyhealth: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**7 open healthcare front office, scheduling, billing and coding jobs at Mercyhealth on this list. Updated Dec 30, 2026.** [Mercyhealth on CareJobs.Now](https://carejobs.now/employers/mercyhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at Mercyhealth on this list. Updated Dec 31, 2026.** [Mercyhealth on CareJobs.Now](https://carejobs.now/employers/mercyhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Registrar - 1st Shift](https://carejobs.now/jobs/mercyhealth/patient-registrar-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.23 - $27.97/hour | Dec 30 |
 | [Scheduler/Transfer Center Tech- Days](https://carejobs.now/jobs/mercyhealth/scheduler-transfer-center-tech-days?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.92 - $25.99/hour | Dec 29 |
 | [Scheduler/Transfer Center Tech-Nights](https://carejobs.now/jobs/mercyhealth/scheduler-transfer-center-tech-nights?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.92 - $25.99/hour | Dec 29 |
 | [Receptionist, JMC](https://carejobs.now/jobs/mercyhealth/receptionist-jmc?utm_source=github&utm_medium=front-office-jobs-list) | Janesville, WI |  | Dec 27 |

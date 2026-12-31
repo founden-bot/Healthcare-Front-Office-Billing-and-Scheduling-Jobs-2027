@@ -1,69 +1,70 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Massachusetts (2027)"
-description: "715 open healthcare front office, scheduling, billing and coding jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, Cape Cod Healthcare and others, with the pay each posting states. Updated every day."
+description: "716 open healthcare front office, scheduling, billing and coding jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, UMass Memorial Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (29), [Barnstable](../cities/barnstable-ma.md) (10), [Worcester](../cities/worcester-ma.md) (9), [Lowell](../cities/lowell-ma.md) (7), [Attleboro](../cities/attleboro-ma.md) (6), [Fall River](../cities/fall-river-ma.md) (6), [Cambridge](../cities/cambridge-ma.md) (5), [Lawrence](../cities/lawrence-ma.md) (5), [Plymouth](../cities/plymouth-ma.md) (5), [Somerville](../cities/somerville-ma.md) (5), [Weymouth](../cities/weymouth-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-ma.md) (11), [Barnstable](../cities/barnstable-ma.md) (9), [Cambridge](../cities/cambridge-ma.md) (7), [Lowell](../cities/lowell-ma.md) (7), [Attleboro](../cities/attleboro-ma.md) (6), [Brockton](../cities/brockton-ma.md) (5), [Fall River](../cities/fall-river-ma.md) (5), [Plymouth](../cities/plymouth-ma.md) (5), [Weymouth](../cities/weymouth-ma.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (161), [Medical receptionists](#medical-receptionists) (92), [Medical administrative assistants](#medical-administrative-assistants) (256), [Medical schedulers](#medical-schedulers) (74), [Health unit coordinators](#health-unit-coordinators) (88), [Medical coders](#medical-coders) (18), [Medical billers](#medical-billers) (16), [Health information technicians](#health-information-technicians) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (162), [Medical receptionists](#medical-receptionists) (90), [Medical administrative assistants](#medical-administrative-assistants) (260), [Medical schedulers](#medical-schedulers) (73), [Health unit coordinators](#health-unit-coordinators) (87), [Medical coders](#medical-coders) (16), [Medical billers](#medical-billers) (17), [Health information technicians](#health-information-technicians) (11)
 
 ## Patient access representatives
 
-**161 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.50 and $24.29, with $24.05 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**162 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.13 and $24.32, with $24.05 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bookmark Medical | [Patient Services Specialist](https://carejobs.now/jobs/bookmark-medical/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chestnut Hill, Taunton and 1 more, MA |  | Dec 29 |
+| VITRA Health | [Authorization Specialist](https://carejobs.now/jobs/vitra-health/authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Braintree, MA | $32-$34/hr | Dec 30 |
+| Bookmark Medical | [Patient Services Specialist](https://carejobs.now/jobs/bookmark-medical/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chestnut Hill, Taunton and 1 more, MA |  | Dec 30 |
+| CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA |  | Dec 30 |
+| Beth Israel Lahey Health | [Patient Financial Counselor](https://carejobs.now/jobs/beth-israel-lahey-health/patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $21.53 - $28.98/hour | Dec 30 |
+| Boston Medical Center | [ED Patient Access Representative](https://carejobs.now/jobs/boston-medical-center/ed-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $21.47 - $27.77/hour | Dec 30 |
+| Hebrew SeniorLife | [Insurance Verification & Authorization Coordinator](https://carejobs.now/jobs/hebrew-seniorlife/insurance-verification-authorization-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Dedham, MA | $59,135.04 - $88,703.08/year | Dec 30 |
+| Shriners Children's | [Patient Registrar](https://carejobs.now/jobs/shriners-childrens/patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA |  | Dec 30 |
+| Signature Healthcare | [Registrar/Scheduler - Radiology](https://carejobs.now/jobs/signature-healthcare/registrar-scheduler-radiology?utm_source=github&utm_medium=front-office-jobs-list) | Brockton, MA | $16.5-$25/hr | Dec 30 |
+| UMass Memorial Health | [Patient Access Schedule, Agent Partially Remote, M-F 8:00AM - 4:30PM](https://carejobs.now/jobs/umass-memorial-health/patient-access-schedule-agent-partially-remote-m-f-8-00am-4-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $20.94 - $29.27/hour | Dec 30 |
+| UMass Memorial Health | [Registration Representative, Per-Diem Days (7:00am-3:30Pm)](https://carejobs.now/jobs/umass-memorial-health/registration-representative-per-diem-days-7-00am-3-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $15.81 - $28.45/hour | Dec 30 |
 | Beth Israel Lahey Health | [Patient Service Coordinator](https://carejobs.now/jobs/beth-israel-lahey-health/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Milton, MA | $20.50 - $27.59/hour | Dec 29 |
 | Mass General Brigham | [Prior Authorization Specialist](https://carejobs.now/jobs/mass-general-brigham/prior-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, MA | $22.22 - $31.71/Hourly | Dec 29 |
 | South Shore Health | [Diagnostic Imaging Registrar](https://carejobs.now/jobs/south-shore-health/diagnostic-imaging-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Kingston and Norwell, MA | $19.10 - $27.30/hour | Dec 29 |
-| UMass Memorial Health | [Patient Access Schedule Agent, Partially Remote, M-F 8:00AM - 4:30PM](https://carejobs.now/jobs/umass-memorial-health/patient-access-schedule-agent-partially-remote-m-f-8-00am-4-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $20.94 - $29.27/hour | Dec 29 |
 | UnitedHealth Group | [Patient Service Representative II](https://carejobs.now/jobs/unitedhealth-group/patient-service-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $18 to $32 per hour | Dec 29 |
 | Emerson Hospital | [Patient Access Associate I](https://carejobs.now/jobs/emerson-hospital/patient-access-associate-i?utm_source=github&utm_medium=front-office-jobs-list) | Concord, MA | $19-$27.68/hr | Dec 28 |
 | Mass General Brigham | [Birth Certificate Registrar](https://carejobs.now/jobs/mass-general-brigham/birth-certificate-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Newton, MA | $17.71 - $25.28/Hourly | Dec 28 |
 | Mass General Brigham | [PAS Registration Coordinator - Evenings 40 Hours Mon-Fri](https://carejobs.now/jobs/mass-general-brigham/pas-registration-coordinator-evenings-40-hours-mon-fri?utm_source=github&utm_medium=front-office-jobs-list) | Salem, MA | $19.81 - $28.30/Hourly | Dec 28 |
+| UMass Memorial Health | [Patient Access Schedule Agent, Partially Remote, M-F 9:30AM-6:00PM](https://carejobs.now/jobs/umass-memorial-health/patient-access-schedule-agent-partially-remote-m-f-9-30am-6-00pm?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $20.94 - $29.27/hour | Dec 28 |
 | Berkshire Health Systems | [Unit Assistant / Registrar](https://carejobs.now/jobs/berkshire-health-systems/unit-assistant-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Pittsfield, MA | $24.63-$30.62/hr | Dec 24 |
 | Brown University Health | [MH Patient Access Coordinator - Taunton, MA](https://carejobs.now/jobs/brown-university-health/mh-patient-access-coordinator-taunton-ma?utm_source=github&utm_medium=front-office-jobs-list) | Taunton, MA |  | Dec 24 |
 | Beth Israel Lahey Health | [Patient Service Representative - Pain Management Center 8am - 4:30pm](https://carejobs.now/jobs/beth-israel-lahey-health/patient-service-representative-pain-management-center-8am-4-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $20.50 - $27.59/hour | Dec 23 |
 | Brown University Health | [Patient Access Coordinator - Taunton, MA](https://carejobs.now/jobs/brown-university-health/patient-access-coordinator-taunton-ma?utm_source=github&utm_medium=front-office-jobs-list) | Taunton, MA |  | Dec 23 |
 | Emerson Hospital | [Patient Services Representative-Radiology](https://carejobs.now/jobs/emerson-hospital/patient-services-representative-radiology?utm_source=github&utm_medium=front-office-jobs-list) | Concord, MA | $20.7-$23/hr | Dec 23 |
 | Tufts Medicine | [Patient Access Navigator](https://carejobs.now/jobs/tufts-medicine/patient-access-navigator?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, MA | $20.12 - $25.15/hour | Dec 23 |
-| UMass Memorial Health | [Marlborough ED Registration Representative 8-hour Days Every Other Weekend](https://carejobs.now/jobs/umass-memorial-health/marlborough-ed-registration-representative-8-hour-days-every-other-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Marlborough, MA | $16.24 - $29.23/hour | Dec 23 |
 | UnitedHealth Group | [Part Time Patient Service Representative](https://carejobs.now/jobs/unitedhealth-group/part-time-patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $16 - $29 hourly | Dec 23 |
 | UnitedHealth Group | [Patient Service Representative](https://carejobs.now/jobs/unitedhealth-group/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, Quincy and 2 more, MA | $16-$32/hr | Dec 23 |
-| CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA |  | Dec 22 |
 | Holyoke Medical Center | [Insurance Verification Representative](https://carejobs.now/jobs/holyoke-medical-center/insurance-verification-representative?utm_source=github&utm_medium=front-office-jobs-list) | Holyoke, MA | $18.13-$25.66/hr | Dec 22 |
 | MerrimackHealth | [Patient Service Representative II](https://carejobs.now/jobs/merrimackhealth/patient-service-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $21.92-$30.69/hr | Dec 22 |
-| UMass Memorial Health | [Marlborough Registration Representative Per Diem First/Second/Third Shift Available](https://carejobs.now/jobs/umass-memorial-health/marlborough-registration-representative-per-diem-first-second-third-shift-available?utm_source=github&utm_medium=front-office-jobs-list) | Marlborough, MA | $16.24 - $29.23/hour | Dec 22 |
 | Innovive Health | [Patient Services Coordinator](https://carejobs.now/jobs/innovive-health/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brockton, MA | $20-$23/hr | Dec 21 |
-| Beth Israel Lahey Health | [Patient Access Rep - Radiology Scheduling - Milton](https://carejobs.now/jobs/beth-israel-lahey-health/patient-access-rep-radiology-scheduling-milton?utm_source=github&utm_medium=front-office-jobs-list) | Milton, MA | $20.50 - $27.59/hour | Dec 18 |
 | Boston Medical Center | [Patient Service Specialist/Medical Assistant - OBGYN - 40 Hours, Days (Brockton)](https://carejobs.now/jobs/boston-medical-center/patient-service-specialist-medical-assistant-obgyn-40-hours-days-brockton?utm_source=github&utm_medium=front-office-jobs-list) | Brockton, MA | $17.79 - $25.00/hour | Dec 18 |
-| MerrimackHealth | [Patient Access Representative](https://carejobs.now/jobs/merrimackhealth/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $18.05-$27.07/hr | Dec 18 |
-| Harbor Health Services | [Patient Access Representative](https://carejobs.now/jobs/harbor-health-services/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | South Dennis, MA | $19.22-$28.83/hr | Dec 17 |
-| Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Westfield, Raynham and 2 more, MA |  | Dec 17 |
-| Southcoast Health System | [Patient Access Representative](https://carejobs.now/jobs/southcoast-health-system/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, Dartmouth and 2 more, MA | $18.04-$29.05/hr | Dec 17 |
-| Dental Care Alliance | [Patient Service Representative](https://carejobs.now/jobs/dental-care-alliance/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sturbridge, Westfield and 6 more, MA |  | Dec 17 |
 
 ## Medical receptionists
 
-**92 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $23.10, with $20.81 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**90 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $23.00, with $20.81 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, MA |  | Dec 30 |
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, Westborough and 14 more, MA |  | Dec 29 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, MA |  | Dec 29 |
 | Hilltown Community Health Center | [Medical Receptionist](https://carejobs.now/jobs/hilltown-community-health-center/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, MA | $17-$26/hr | Dec 10 |
 | ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | North Andover, MA |  | Dec 9 |
 | UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Westborough, Framingham and 1 more, MA |  | Nov 6 |
 | Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA |  | Dec 23 |
+| Northbridge Communities | [Receptionist - Part-Time Temporary](https://carejobs.now/jobs/northbridge-communities/receptionist-part-time-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Wayland, MA |  | Dec 31 |
 | CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Longmeadow, Sharon and 2 more, MA | $15-$25/hr | Dec 29 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, MA |  | Dec 29 |
 | Dental365 | [Front Desk Coordinator](https://carejobs.now/jobs/dental365/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $18-$28/hr | Dec 29 |
@@ -85,26 +86,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Bay Cove Human Services | [Per Diem Front Desk Safety Coordinator - Bay Cove Treatment Center](https://carejobs.now/jobs/bay-cove-human-services/per-diem-front-desk-safety-coordinator-bay-cove-treatment-center?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.81/hr | Dec 18 |
 | Hathorne Hill Rehabilitation and Healthcare Center | [Receptionist](https://carejobs.now/jobs/hathorne-hill-rehabilitation-and-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danvers, MA |  | Dec 18 |
 | Spero Health | [Front Desk Coordinator](https://carejobs.now/jobs/spero-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA |  | Dec 17 |
+| Excel Dental | [Dental Front Desk / Treatment Coordinator - Experience Required](https://carejobs.now/jobs/excel-dental/dental-front-desk-treatment-coordinator-experience-required?utm_source=github&utm_medium=front-office-jobs-list) | Revere, MA |  | Dec 17 |
 | Cape Cod Healthcare | [Urgent Care Receptionist (Falmouth)](https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-falmouth?utm_source=github&utm_medium=front-office-jobs-list) | Teaticket, MA |  | Dec 17 |
-| Cape Cod Healthcare | [Urgent Care Receptionist (Sandwich)](https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-sandwich?utm_source=github&utm_medium=front-office-jobs-list) | Sandwich, MA |  | Dec 17 |
-| Atria Senior Living | [Receptionist](https://carejobs.now/jobs/atria-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Newburyport and Burlington, MA | $13-$24/hr | Dec 17 |
 
 ## Medical administrative assistants
 
-**256 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.38 and $24.63, with $23.54 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**260 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.46 and $24.63, with $23.54 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $19-$26/hr | Dec 30 |
+| Beth Israel Lahey Health | [Medical Assistant/Medical Secretary (MA/MS), Endocrinology](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
+| Beth Israel Lahey Health | [Medical Assistant/Medical Secretary (MA/MS), Orthopedic & Spine](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-orthopedic-spine?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
+| Beth Israel Lahey Health | [Medical Secretary](https://carejobs.now/jobs/beth-israel-lahey-health/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, Belmont and 1 more, MA | $20.00 - $26.92/hour | Dec 30 |
+| Favorite Staffing | [Administrative Assistant - Waltham, MA](https://carejobs.now/jobs/favorite-staffing/administrative-assistant-waltham-ma?utm_source=github&utm_medium=front-office-jobs-list) | Waltham, MA | $25/hr | Dec 30 |
+| Mass General Brigham | [Administrative Assistant - Neurotherapeutics, per diem](https://carejobs.now/jobs/mass-general-brigham/administrative-assistant-neurotherapeutics-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Belmont, MA | $17.71 - $24.28/Hourly | Dec 30 |
+| Mass General Brigham | [Clinic/Practice Assistant II](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Everett, Boston and 3 more, MA |  | Dec 30 |
 | Excel Orthopaedic Specialists | [Medical Secretary- Orthopedic Private Practice](https://carejobs.now/jobs/excel-orthopaedic-specialists/medical-secretary-orthopedic-private-practice?utm_source=github&utm_medium=front-office-jobs-list) | Woburn, MA | $22-$26/hr | Dec 29 |
-| Beth Israel Lahey Health | [Administrative Associate Healthcare Associate - Primary Care](https://carejobs.now/jobs/beth-israel-lahey-health/administrative-associate-healthcare-associate-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $22.71 - $30.57/hour | Dec 29 |
 | Cape Cod Healthcare | [Oncology Secretary/Scheduler](https://carejobs.now/jobs/cape-cod-healthcare/oncology-secretary-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 29 |
 | Mass General Brigham | [Clinic/Practice Assistant, Orthopedics](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Wellesley, Boston and 2 more, MA | $17.71-$27.71/hr | Dec 29 |
-| Mass General Brigham | [Per Diem Admin Practice Assistant II](https://carejobs.now/jobs/mass-general-brigham/per-diem-admin-practice-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $17.71 - $24.94/Hourly | Dec 29 |
-| Mass General Brigham | [Per Diem Practice Assistant II, Orthopaedics](https://carejobs.now/jobs/mass-general-brigham/per-diem-practice-assistant-ii-orthopaedics?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $17.71 - $24.94/Hourly | Dec 29 |
-| UMass Memorial Health | [Secretary, Medical Admin Sr-SHARE](https://carejobs.now/jobs/umass-memorial-health/secretary-medical-admin-sr-share?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $19.74 - $29.27/hour | Dec 29 |
 | UMass Memorial Health | [Secretary, Medical Admin Sr-SHARE (Surgical Oncology) - 40 hours, days](https://carejobs.now/jobs/umass-memorial-health/secretary-medical-admin-sr-share-surgical-oncology-40-hours-days?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $20.32 - $32.87/hour | Dec 29 |
-| Beth Israel Lahey Health | [Administrative Associate, 24 hours/week, day shift - A3](https://carejobs.now/jobs/beth-israel-lahey-health/administrative-associate-24-hours-week-day-shift-a3?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, MA | $19.50 - $26.24/hour | Dec 28 |
-| Beth Israel Lahey Health | [Clinical Practice Assistant Dermatology Boston](https://carejobs.now/jobs/beth-israel-lahey-health/clinical-practice-assistant-dermatology-boston?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $21.00 - $28.26/hour | Dec 28 |
 | Holyoke Medical Center | [Office Assistant](https://carejobs.now/jobs/holyoke-medical-center/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Holyoke and Springfield, MA | $20-$31/hr | Dec 23 |
 | Sturdy Health | [Administrative Assistant - Orthopedics](https://carejobs.now/jobs/sturdy-health/administrative-assistant-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Attleboro, MA | $18.71 - $28.26/hour | Dec 23 |
 | Cape Cod Healthcare | [Lead Oncology Secretary/Schedu](https://carejobs.now/jobs/cape-cod-healthcare/lead-oncology-secretary-schedu?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 22 |
@@ -112,42 +113,42 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Dana-Farber Cancer Institute | [Administrative Specialist - Cancer Biology](https://carejobs.now/jobs/dana-farber-cancer-institute/administrative-specialist-cancer-biology?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $50,070.00 - $60,730.00/year | Dec 21 |
 | Dana-Farber Cancer Institute | [Administrative Specialist - Nursing and Patient Care Services](https://carejobs.now/jobs/dana-farber-cancer-institute/administrative-specialist-nursing-and-patient-care-services?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $56,310.00 - $69,930.00/year | Dec 21 |
 | Dana-Farber Cancer Institute | [Clinical Administrative Specialist](https://carejobs.now/jobs/dana-farber-cancer-institute/clinical-administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $50,070.00 - $60,730.00/year | Dec 21 |
+| GLC Group (GLC On-The-Go) | [Administrative Assistant - Needham, MA](https://carejobs.now/jobs/glc-on-the-go/administrative-assistant-needham-ma?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA |  | Dec 18 |
+| GLC Group (GLC On-The-Go) | [Practice Assistant Administrative - Newton, MA](https://carejobs.now/jobs/glc-on-the-go/practice-assistant-administrative-newton-ma?utm_source=github&utm_medium=front-office-jobs-list) | Newton, MA |  | Dec 18 |
 | Cape Cod Healthcare | [Secretary/Scheduler, Oncology](https://carejobs.now/jobs/cape-cod-healthcare/secretary-scheduler-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 18 |
 | Monarch Communities | [Wellness Administrative Assistant (Scheduler) Sunday - Thursday](https://carejobs.now/jobs/monarch-communities/wellness-administrative-assistant-scheduler-sunday-thursday?utm_source=github&utm_medium=front-office-jobs-list) | Weymouth, MA | $47000 - $52000/year | Dec 16 |
 | Erickson Senior Living | [Medical Office Assistant](https://carejobs.now/jobs/erickson-senior-living/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hingham, MA | $21-$25/hr | Dec 14 |
 | UMass Memorial Health | [Medical Admin Secretary, Cardiology, 40 Hour Days](https://carejobs.now/jobs/umass-memorial-health/medical-admin-secretary-cardiology-40-hour-days?utm_source=github&utm_medium=front-office-jobs-list) | Southbridge, MA | $17.06 - $30.70/hour | Dec 14 |
+| UMass Memorial Health | [Secretary, Medical Admin Sr, Neurology, Milford, Days, 24 hours](https://carejobs.now/jobs/umass-memorial-health/secretary-medical-admin-sr-neurology-milford-days-24-hours?utm_source=github&utm_medium=front-office-jobs-list) | Milford, MA | $17.91 - $32.23/hour | Dec 14 |
 | Sturdy Health | [Administrative Assistant - Gastroenterology](https://carejobs.now/jobs/sturdy-health/administrative-assistant-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Attleboro, MA | $18.71 - $28.26/hour | Dec 10 |
 | Sturdy Health | [Administrative Assistant - Temporary (3-6 months)](https://carejobs.now/jobs/sturdy-health/administrative-assistant-temporary-3-6-months?utm_source=github&utm_medium=front-office-jobs-list) | Attleboro, MA | $18.71 - $28.26/hour | Dec 10 |
 | Fresenius Medical Care | [Clinic Administrative Assistant - Saugus, MA](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-saugus-ma?utm_source=github&utm_medium=front-office-jobs-list) | Saugus, MA | $16.00 - $27.00/hour | Dec 8 |
 | Cambridge Health Alliance | [Clinical Practice Assistant - House Calls Program](https://carejobs.now/jobs/cambridge-health-alliance/clinical-practice-assistant-house-calls-program?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, MA |  | Dec 8 |
 | ComForCare | [Administrative Assistant Flexible Schedule Plymouth MA 24hr](https://carejobs.now/jobs/comforcare/administrative-assistant-flexible-schedule-plymouth-ma-24hr?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA | $24/hr | Dec 8 |
-| Cambridge Health Alliance | [Clinical Practice Assistant](https://carejobs.now/jobs/cambridge-health-alliance/clinical-practice-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, Somerville and 1 more, MA |  | Dec 7 |
-| Brown University Health | [SAH Department Secretary - Swansea, MA](https://carejobs.now/jobs/brown-university-health/sah-department-secretary-swansea-ma?utm_source=github&utm_medium=front-office-jobs-list) | Swansea, MA |  | Dec 4 |
-| Greater Springfield Senior Services, Inc. (GSSSI) | [Client Services Administrative Assistant](https://carejobs.now/jobs/greater-springfield-senior-services-inc-gsssi/client-services-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MA | $21.33/hr | Dec 1 |
-| Holyoke Medical Center | [Office Assistant - Primary Care](https://carejobs.now/jobs/holyoke-medical-center/office-assistant-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Holyoke, MA | $20-$29.14/hr | Nov 30 |
 
 ## Medical schedulers
 
-**74 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.80 and $25.25, with $23.84 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**73 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.74 and $25.25, with $23.69 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Guardian Angel Senior Services | [BIL - Scheduling Coordinator - Billerica, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-scheduling-coordinator-billerica-ma?utm_source=github&utm_medium=front-office-jobs-list) | Billerica, MA | $22-$25/hr | Dec 30 |
+| Guardian Angel Senior Services | [PLY Cape - Scheduling Coordinator - Plymouth, MA](https://carejobs.now/jobs/guardian-angel-senior-services/ply-cape-scheduling-coordinator-plymouth-ma?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA |  | Dec 30 |
+| Mass General Brigham | [Radiology Scheduler](https://carejobs.now/jobs/mass-general-brigham/radiology-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA |  | Dec 30 |
+| UMass Memorial Health | [Patient Coord/Scheduler MRMC - Radiology - 40 hrs Days](https://carejobs.now/jobs/umass-memorial-health/patient-coord-scheduler-mrmc-radiology-40-hrs-days?utm_source=github&utm_medium=front-office-jobs-list) | Milford, MA | $16.18 - $29.13/hour | Dec 30 |
 | EPOCH Senior Living | [Wellness Coordinator (Scheduler)](https://carejobs.now/jobs/epoch-senior-living/wellness-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Andover, MA | $23/hr | Dec 28 |
 | Excel Dental | [Dental Scheduling Coordinator - Experience Required](https://carejobs.now/jobs/excel-dental/dental-scheduling-coordinator-experience-required?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $22-$27/hr | Dec 28 |
-| Guardian Angel Senior Services | [BIL - Scheduling Coordinator - Billerica, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-scheduling-coordinator-billerica-ma?utm_source=github&utm_medium=front-office-jobs-list) | Billerica, MA | $22-$25/hr | Dec 28 |
+| Maxim Healthcare Services | [Scheduling Coordinator](https://carejobs.now/jobs/maxim-healthcare-services/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA | $22-$26/hr | Dec 28 |
 | AdaptHealth | [Scheduling Coordinator](https://carejobs.now/jobs/adapthealth/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, MA | $18-$21/hr | Dec 23 |
 | Holyoke Medical Center | [Surgical Scheduler](https://carejobs.now/jobs/holyoke-medical-center/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Springfield and Amherst, MA | $20.57-$30.69/hr | Dec 23 |
 | Tufts Medicine | [Staff Scheduling Coordinator Per Diem](https://carejobs.now/jobs/tufts-medicine/staff-scheduling-coordinator-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Melrose, MA | $21.53 - $26.91/hour | Dec 23 |
 | Beth Israel Lahey Health | [Registration and Scheduling Specialist-Family Practice-Lynnfield](https://carejobs.now/jobs/beth-israel-lahey-health/registration-and-scheduling-specialist-family-practice-lynnfield?utm_source=github&utm_medium=front-office-jobs-list) | Lynnfield, MA | $20.00 - $26.92/hour | Dec 22 |
-| Mass General Brigham | [Radiology Scheduler](https://carejobs.now/jobs/mass-general-brigham/radiology-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA |  | Dec 22 |
 | Associated Home Care | [Home Care Scheduling Coordinator](https://carejobs.now/jobs/associated-home-care/home-care-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Malden, MA | $22-$24/hr | Dec 21 |
 | Dana-Farber Cancer Institute | [Protocol Scheduler I](https://carejobs.now/jobs/dana-farber-cancer-institute/protocol-scheduler-i?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $45,500.00 - $54,400.00/year | Dec 21 |
 | Mass General Brigham | [Surgical Scheduler, Orthopedics](https://carejobs.now/jobs/mass-general-brigham/surgical-scheduler-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $17.71 - $24.94/Hourly | Dec 21 |
-| UnitedHealth Group | [Imaging Resource Specialist II (Scheduler)](https://carejobs.now/jobs/unitedhealth-group/imaging-resource-specialist-ii-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, MA | $18 to $32 per hour | Dec 21 |
 | Beth Israel Lahey Health | [OR Scheduler](https://carejobs.now/jobs/beth-israel-lahey-health/or-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $22.05 - $29.68/hour | Dec 18 |
 | Tufts Medicine | [Staff Scheduling Coordinator- Full Time](https://carejobs.now/jobs/tufts-medicine/staff-scheduling-coordinator-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Lowell, MA | $21.53 - $26.91/hour | Dec 17 |
 | Excel Dental | [Dental Scheduling Coordinator](https://carejobs.now/jobs/excel-dental/dental-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Revere, MA | $22-$26/hr | Dec 15 |
-| Guardian Angel Senior Services | [PLY Cape - Scheduling Coordinator - Plymouth, MA](https://carejobs.now/jobs/guardian-angel-senior-services/ply-cape-scheduling-coordinator-plymouth-ma?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA |  | Dec 15 |
 | Autism Behavioral Center | [Scheduling Coordinator - Berlin, MA](https://carejobs.now/jobs/autism-behavioral-center/scheduling-coordinator-berlin-ma?utm_source=github&utm_medium=front-office-jobs-list) | Berlin, MA | $18-$22/hr | Dec 14 |
 | Tufts Medicine | [Clinical Scheduling Coordinator, Full-Time, Day Shift](https://carejobs.now/jobs/tufts-medicine/clinical-scheduling-coordinator-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Lowell, MA | $21.53 - $26.91/hour | Dec 14 |
 | Berkshire Health Systems | [Surgical Services Scheduling Coordinator](https://carejobs.now/jobs/berkshire-health-systems/surgical-services-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Pittsfield, MA | $20.88-$31.32/hr | Dec 11 |
@@ -155,7 +156,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Brown University Health | [Medical Imaging Scheduling Coordinator - Fall River, MA](https://carejobs.now/jobs/brown-university-health/medical-imaging-scheduling-coordinator-fall-river-ma?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, MA |  | Dec 10 |
 | UMass Memorial Health | [Department Coordinator - Scheduler/OR Milford Regional - 24 hours, Days](https://carejobs.now/jobs/umass-memorial-health/department-coordinator-scheduler-or-milford-regional-24-hours-days?utm_source=github&utm_medium=front-office-jobs-list) | Milford, MA | $16.18 - $29.13/hour | Dec 10 |
 | Boston Children's Hospital | [Surgical Scheduler I - Ophthalmology](https://carejobs.now/jobs/boston-childrens-hospital/surgical-scheduler-i-ophthalmology?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA | $20.63-$31.46/hr | Dec 9 |
-| Maxim Healthcare Services | [Scheduling Coordinator](https://carejobs.now/jobs/maxim-healthcare-services/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA | $22-$26/hr | Dec 9 |
 | RAYUS Radiology | [Scheduling Specialist](https://carejobs.now/jobs/rayus-radiology/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chelmsford and Dedham, MA |  | Dec 9 |
 | Excel Dental | [Dental Scheduling Coordinator – Central Office](https://carejobs.now/jobs/excel-dental/dental-scheduling-coordinator-central-office?utm_source=github&utm_medium=front-office-jobs-list) | Revere and Lawrence, MA | $22-$27/hr | Dec 7 |
 | Beth Israel Lahey Health | [OR Scheduler, 40 hours](https://carejobs.now/jobs/beth-israel-lahey-health/or-scheduler-40-hours?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, MA | $21.00 - $28.26/hour | Dec 7 |
@@ -165,7 +165,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Health unit coordinators
 
-**88 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.11 and $23.20, with $22.62 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**87 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.11 and $23.20, with $22.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -202,12 +202,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Medical coders
 
-**18 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.45 and $31.71, with $29.78 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.45 and $31.71, with $29.78 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mass General Brigham | [Coding Specialist II, Anesthesia](https://carejobs.now/jobs/mass-general-brigham/coding-specialist-ii-anesthesia?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, MA | $22.22 - $31.71/Hourly | Dec 29 |
-| Cape Cod Healthcare | [Medical Coder (Remote Candidates Considered)](https://carejobs.now/jobs/cape-cod-healthcare/medical-coder-remote-candidates-considered?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 25 |
 | Tufts Medicine | [Coder II](https://carejobs.now/jobs/tufts-medicine/coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Lowell, MA | $21.53 - $26.91/hour | Dec 23 |
 | Mass General Brigham | [Surgical Coding Specialist, Remote](https://carejobs.now/jobs/mass-general-brigham/surgical-coding-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, MA | $25.50 - $36.49/Hourly | Dec 15 |
 | South Shore Health | [Professional Coder](https://carejobs.now/jobs/south-shore-health/professional-coder?utm_source=github&utm_medium=front-office-jobs-list) | Weymouth, MA | $26.30 - $37.60/hour | Dec 11 |
@@ -218,16 +217,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Beth Israel Lahey Health | [Coder, Orthopedics Department](https://carejobs.now/jobs/beth-israel-lahey-health/coder-orthopedics-department?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $26.50 - $33.61/hour | Nov 17 |
 | Cape Cod Healthcare | [Medical Coder, Per Diem (Hybrid Candidates Considered)](https://carejobs.now/jobs/cape-cod-healthcare/medical-coder-per-diem-hybrid-candidates-considered?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Nov 13 |
 | UMass Memorial Health | [Outpatient Coder II](https://carejobs.now/jobs/umass-memorial-health/outpatient-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $23.81 - $35.08/hour | Nov 3 |
-| Allegheny Health Network | [Hierarchical Condition Category (HCC) Coding Specialist](https://carejobs.now/jobs/allegheny-health-network/hierarchical-condition-category-hcc-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Massachusetts |  | Oct 30 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Massachusetts |  | Oct 18 |
 | UMass Memorial Health | [Coding Specialist II, Professional Billing](https://carejobs.now/jobs/umass-memorial-health/coding-specialist-ii-professional-billing?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $23.81 - $35.08/hour | Jun 26 |
 
 ## Medical billers
 
-**16 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $28.48, with $25.98 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $28.33, with $26.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UMass Memorial Health | [Lead Medical Billing AR Specialist II](https://carejobs.now/jobs/umass-memorial-health/lead-medical-billing-ar-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $22.29 - $32.04/hour | Dec 30 |
 | Family Service Association - Fall River | [Billing Specialist](https://carejobs.now/jobs/family-service-association-fall-river/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, MA | $25/hr | Dec 18 |
 | University Orthopedics | [Billing Specialist - Physician](https://carejobs.now/jobs/university-orthopedics/billing-specialist-physician?utm_source=github&utm_medium=front-office-jobs-list) | Mansfield, MA | $22-$25/hr | Nov 23 |
 | Acadia Healthcare | [Billing Specialist](https://carejobs.now/jobs/acadia-healthcare/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Malden, MA |  | Nov 20 |
@@ -247,7 +246,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Health information technicians
 
-**10 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.29 and $23.71, with $22.98 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.29 and $23.46, with $22.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -257,6 +256,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Alliance Health at Marina Bay | [Medical Records Coordinator](https://carejobs.now/jobs/alliance-health-at-marina-bay/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, MA | $20-$25/hr | Dec 2 |
 | Beth Israel Lahey Health | [Medical Records Clerk 16hpw](https://carejobs.now/jobs/beth-israel-lahey-health/medical-records-clerk-16hpw?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA | $19.19 - $29.70/hour | Nov 21 |
 | Sturdy Health | [Release of Information Specialist-Medical](https://carejobs.now/jobs/sturdy-health/release-of-information-specialist-medical?utm_source=github&utm_medium=front-office-jobs-list) | Attleboro, MA | $19.85 - $30.05/hour | Nov 19 |
+| Twin Oaks Rehab and Nursing | [Medical Records Coordinator](https://carejobs.now/jobs/twin-oaks-rehab-and-nursing/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Danvers, MA | $17-$23/hr | Nov 19 |
 | Cape Cod Healthcare | [Release of Information Specialist](https://carejobs.now/jobs/cape-cod-healthcare/release-of-information-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Nov 13 |
 | Lowell Community Health Center | [Medical Records Clerk (Spanish Fluency)](https://carejobs.now/jobs/lowell-community-health-center/medical-records-clerk-spanish-fluency?utm_source=github&utm_medium=front-office-jobs-list) | Lowell, MA |  | Aug 7, 2016 |
 

@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CoxHealth: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at CoxHealth on this list. Updated Dec 30, 2026.** [CoxHealth on CareJobs.Now](https://carejobs.now/employers/coxhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at CoxHealth on this list. Updated Dec 31, 2026.** [CoxHealth on CareJobs.Now](https://carejobs.now/employers/coxhealth?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -22,4 +22,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Facility Coder - Health Information Management](https://carejobs.now/jobs/coxhealth/facility-coder-health-information-management?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 15 |
 | [Clinic Office Assistant Float - Rheumatology - PRN](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-float-rheumatology-prn?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 13 |
 | [Billing Specialist](https://carejobs.now/jobs/coxhealth/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 9 |
-| [Clinic Office Assistant - Branson Hills](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-branson-hills?utm_source=github&utm_medium=front-office-jobs-list) | Branson, MO |  | Dec 5 |
+| [Medical Secretary - OBGYN](https://carejobs.now/jobs/coxhealth/medical-secretary-obgyn?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 5 |

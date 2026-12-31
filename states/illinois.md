@@ -1,27 +1,34 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Illinois (2027)"
-description: "565 open healthcare front office, scheduling, billing and coding jobs in Illinois, at Endeavor Health, Northwestern Medicine, UChicago Medicine and others, with the pay each posting states. Updated every day."
+description: "563 open healthcare front office, scheduling, billing and coding jobs in Illinois, at Endeavor Health, Northwestern Medicine, UChicago Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Illinois (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (29), [Rockford](../cities/rockford-il.md) (8), [Bolingbrook](../cities/bolingbrook-il.md) (6), [Springfield](../cities/springfield-il.md) (6)
+By city: [Chicago](../cities/chicago-il.md) (31), [Rockford](../cities/rockford-il.md) (8), [Arlington Heights](../cities/arlington-heights-il.md) (6), [Springfield](../cities/springfield-il.md) (6), [Bolingbrook](../cities/bolingbrook-il.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (253), [Medical receptionists](#medical-receptionists) (120), [Medical administrative assistants](#medical-administrative-assistants) (70), [Medical schedulers](#medical-schedulers) (53), [Health unit coordinators](#health-unit-coordinators) (37), [Medical coders](#medical-coders) (20), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (248), [Medical receptionists](#medical-receptionists) (122), [Medical administrative assistants](#medical-administrative-assistants) (68), [Medical schedulers](#medical-schedulers) (53), [Health unit coordinators](#health-unit-coordinators) (40), [Medical coders](#medical-coders) (20), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (5)
 
 ## Patient access representatives
 
-**253 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.23 and $24.86, with $23.08 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**248 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.23 and $24.86, with $22.93 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chicago and Bolingbrook, IL |  | Dec 29 |
+| SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chicago and Bolingbrook, IL |  | Dec 30 |
+| Respire Homecare Services | [Documentation & Prior Authorization Specialist](https://carejobs.now/jobs/respire-homecare-services/documentation-prior-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Elmhurst, IL | $20-24/hour | Dec 30 |
+| CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 30 |
+| Endeavor Health | [Patient Access Representative II](https://carejobs.now/jobs/endeavor-health/patient-access-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Evanston, Arlington Heights and 3 more, IL | $20.29 - $29.42/hour | Dec 30 |
+| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, Oak Park and 3 more, IL |  | Dec 30 |
+| Memorial Health (Illinois) | [Patient Registration Specialist - Chatham, IL](https://carejobs.now/jobs/memorial-health-illinois/patient-registration-specialist-chatham-il?utm_source=github&utm_medium=front-office-jobs-list) | Chatham, IL | $16.5-$24.82/hr | Dec 30 |
+| Mercyhealth | [Patient Registrar - 1st Shift](https://carejobs.now/jobs/mercyhealth/patient-registrar-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.23 - $27.97/hour | Dec 30 |
+| Sarah Bush Lincoln | [Registration Clerk ED](https://carejobs.now/jobs/sarah-bush-lincoln/registration-clerk-ed?utm_source=github&utm_medium=front-office-jobs-list) | Mattoon, IL | $17.79 - $27.57/hour | Dec 30 |
 | AdventHealth | [Registration Specialist](https://carejobs.now/jobs/adventhealth/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook and Glendale Heights, IL | $18.17 - $29.06/hour | Dec 29 |
 | Duly Health and Care | [Patient Service Representative - Glen Ellyn - PTOT](https://carejobs.now/jobs/duly-health-and-care/patient-service-representative-glen-ellyn-ptot?utm_source=github&utm_medium=front-office-jobs-list) | Glen Ellyn, IL |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, IL |  | Dec 29 |
@@ -29,38 +36,35 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | SSM Health | [Patient Access Representative](https://carejobs.now/jobs/ssm-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Mount Vernon, IL |  | Dec 29 |
 | UChicago Medicine | [Patient Services Representative](https://carejobs.now/jobs/uchicago-medicine/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $22.31-$33.59/hr | Dec 28 |
 | UChicago Medicine | [Patient Service Representative, Pediatrics - Full Time, Days](https://carejobs.now/jobs/uchicago-medicine/patient-service-representative-pediatrics-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $22.31-$33.59/hr | Dec 28 |
-| Northwestern Medicine | [Patient Services Rep-Multi-specialty Clinic Full-time Days](https://carejobs.now/jobs/northwestern-medicine/patient-services-rep-multi-specialty-clinic-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Tinley Park, IL |  | Dec 28 |
 | Silver Cross Hospital | [Patient Service Representative Oncology](https://carejobs.now/jobs/silver-cross-hospital/patient-service-representative-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Pav C, IL | $17.99 - $22.48/hour | Dec 28 |
 | Endeavor Health | [Medical Assistant / Patient Service Rep - Endo](https://carejobs.now/jobs/endeavor-health/medical-assistant-patient-service-rep-endo?utm_source=github&utm_medium=front-office-jobs-list) | Illinois | $20.29 - $29.42/hour | Dec 27 |
 | Duly Health and Care | [Patient Service Representative](https://carejobs.now/jobs/duly-health-and-care/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Joliet, Lombard and 8 more, IL |  | Dec 24 |
 | Northwestern Medicine | [Patient Access Specialist-Full Time Days](https://carejobs.now/jobs/northwestern-medicine/patient-access-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 24 |
+| Northwestern Medicine | [Patient Service Representative - ENT Full time Days](https://carejobs.now/jobs/northwestern-medicine/patient-service-representative-ent-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 24 |
 | AdventHealth | [Patient Access Representative](https://carejobs.now/jobs/adventhealth/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | La Grange, IL | $18.17 - $29.06/hour | Dec 23 |
 | Blessing Hospital | [Patient Access Representative - Illini](https://carejobs.now/jobs/blessing-hospital/patient-access-representative-illini?utm_source=github&utm_medium=front-office-jobs-list) | Pittsfield, IL | $16.78 - $22.65/hour | Dec 23 |
 | Endeavor Health | [Patient Access Representative- Bolingbrook, IL](https://carejobs.now/jobs/endeavor-health/patient-access-representative-bolingbrook-il?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $20.29 - $29.42/hour | Dec 23 |
-| Endeavor Health | [Patient Access Representative- Bolingbrook, IL (Part- Time)](https://carejobs.now/jobs/endeavor-health/patient-access-representative-bolingbrook-il-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $20.29 - $29.42/hour | Dec 23 |
 | Ensemble Health Partners | [Patient Access Specialist - PRN](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, Highland and 1 more, IL |  | Dec 23 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Oak Park, Westchester and 2 more, IL |  | Dec 23 |
 | Trinity Health | [Representative I, Patient Access-full time-Evernings-Silvis](https://carejobs.now/jobs/trinity-health/representative-i-patient-access-full-time-evernings-silvis?utm_source=github&utm_medium=front-office-jobs-list) | Silvis, IL | $15.75 - $23.63/hour | Dec 23 |
 | Trinity Health | [Representative I, Patient Access-Full time-Silvis-Days](https://carejobs.now/jobs/trinity-health/representative-i-patient-access-full-time-silvis-days?utm_source=github&utm_medium=front-office-jobs-list) | Silvis, IL |  | Dec 23 |
 | Trinity Health | [Representative I, Patient Access-part time-Nights-Silvis](https://carejobs.now/jobs/trinity-health/representative-i-patient-access-part-time-nights-silvis?utm_source=github&utm_medium=front-office-jobs-list) | Silvis, IL |  | Dec 23 |
 | Springfield Clinic | [Patient Access Specialist - Referral Specialist- Nephrology](https://carejobs.now/jobs/springfield-clinic/patient-access-specialist-referral-specialist-nephrology?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, IL | $16.86-$23.6/hr | Dec 22 |
-| CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 22 |
 | Duly Health and Care | [Patient Service Representative - Glen Ellyn - Dermatology](https://carejobs.now/jobs/duly-health-and-care/patient-service-representative-glen-ellyn-dermatology?utm_source=github&utm_medium=front-office-jobs-list) | Glen Ellyn, IL |  | Dec 22 |
 | Hospital Sisters Health System | [Registrar - Primary Care and Walk- In Clinic](https://carejobs.now/jobs/hospital-sisters-health-system/registrar-primary-care-and-walk-in-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, IL | $17.00 - $23.80/hour | Dec 22 |
-| Southern Illinois Healthcare | [Patient Access Representative](https://carejobs.now/jobs/southern-illinois-healthcare/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Herrin, IL | $17.92 - $26.88/hour | Dec 22 |
-| UW Health | [Financial Counselor](https://carejobs.now/jobs/uw-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $21.7-$31.79/hr | Dec 22 |
-| UChicago Medicine | [Patient Service Coordinator - 4NW - PT Evenings](https://carejobs.now/jobs/uchicago-medicine/patient-service-coordinator-4nw-pt-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $22.31-$33.59/hr | Dec 21 |
-| Blessing Hospital | [Patient Registration Representative](https://carejobs.now/jobs/blessing-hospital/patient-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL | $16.78 - $22.65/hour | Dec 21 |
 
 ## Medical receptionists
 
-**120 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.80 and $20.00, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**122 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.80 and $20.00, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $18-$22/hr | Dec 28 |
 | Gateway Regional Medical Center | [Medical Receptionist – Internal Medicine & Pulmonology - Granite City, IL](https://carejobs.now/jobs/gateway-regional-medical-center/medical-receptionist-internal-medicine-pulmonology-granite-city-il?utm_source=github&utm_medium=front-office-jobs-list) | Granite City, IL | $16.2-$24.3/hr | Jul 9 |
 | American Family Care | [Medical Receptionist/Medical Assistant](https://carejobs.now/jobs/american-family-care/medical-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL |  | Jun 23 |
+| One Medical | [Float Medical Receptionist](https://carejobs.now/jobs/one-medical/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Skokie, IL | $18-$21.50/hr | Dec 30 |
+| ACCESS Community Health Network | [Receptionist - ACCESS Ashland](https://carejobs.now/jobs/access-community-health-network/receptionist-access-ashland?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $17-$20/hr | Dec 30 |
+| Northwestern Medicine | [Guest Receptionist - Casual Rotating](https://carejobs.now/jobs/northwestern-medicine/guest-receptionist-casual-rotating?utm_source=github&utm_medium=front-office-jobs-list) | McHenry, IL |  | Dec 30 |
+| Northwestern Medicine | [Guest Receptionist - Part Time Rotating](https://carejobs.now/jobs/northwestern-medicine/guest-receptionist-part-time-rotating?utm_source=github&utm_medium=front-office-jobs-list) | McHenry, IL |  | Dec 30 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Orland Park and Vernon Hills, IL |  | Dec 29 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL |  | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Glenview, IL |  | Dec 29 |
@@ -76,26 +80,21 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Evergreen Senior Living | [Receptionist](https://carejobs.now/jobs/evergreen-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, IL |  | Dec 23 |
 | UChicago Medicine | [Receptionist, Multi-Specialty - Full-Time, Days](https://carejobs.now/jobs/uchicago-medicine/receptionist-multi-specialty-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago and Northbrook, IL | $20.58-$24.53/hr | Dec 23 |
 | Beloit Health System | [Receptionist - Clinic](https://carejobs.now/jobs/beloit-health-system/receptionist-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Roscoe, IL | $17-$25.5/hr | Dec 23 |
-| Smile Doctors | [Front Desk Coordinator I](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Naperville and Aurora, IL |  | Dec 23 |
+| Smile Doctors | [Front Desk Coordinator I](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL |  | Dec 23 |
 | United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Oak Lawn, IL |  | Dec 22 |
-| Plymouth Place | [Concierge/Front Desk Receptionist](https://carejobs.now/jobs/plymouth-place/concierge-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | La Grange Park, IL | $17-$18/hr | Dec 22 |
+| Plymouth Place | [Concierge/Front Desk Receptionist (part-time)](https://carejobs.now/jobs/plymouth-place/concierge-front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | La Grange Park, IL | $17-$18/hr | Dec 22 |
 | ACCESS Community Health Network | [Bilingual Receptionist- ACCESS La Villita](https://carejobs.now/jobs/access-community-health-network/bilingual-receptionist-access-la-villita?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $17-$20/hr | Dec 22 |
 | Dentologie | [Dental Front Desk](https://carejobs.now/jobs/dentologie/dental-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $18-$22/hr | Dec 22 |
 | Premise Health | [Medical Office Receptionist](https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lisle, IL |  | Dec 22 |
 | ACCESS Community Health Network | [Receptionist - ACCESS Rogers Park](https://carejobs.now/jobs/access-community-health-network/receptionist-access-rogers-park?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $17-$20/hr | Dec 21 |
 | Avantara Chicago Ridge | [PT Receptionist](https://carejobs.now/jobs/avantara-chicago-ridge/pt-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chicago Ridge, IL | $16-$19/hr | Dec 21 |
-| Southern Illinois Healthcare | [Medical Office Receptionist - Referrals](https://carejobs.now/jobs/southern-illinois-healthcare/medical-office-receptionist-referrals?utm_source=github&utm_medium=front-office-jobs-list) | Illinois | $17.18 - $25.77/hour | Dec 21 |
-| Good Samaritan Hospital (Vincennes) | [Receptionist - GSPN TBIL (Lawrenceville, IL)](https://carejobs.now/jobs/good-samaritan-hospital-vincennes/receptionist-gspn-tbil-lawrenceville-il?utm_source=github&utm_medium=front-office-jobs-list) | Illinois |  | Dec 17 |
-| Endeavor Health | [Medical Office Receptionist - Primary Care](https://carejobs.now/jobs/endeavor-health/medical-office-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Rolling Meadows and Arlington Heights, IL | $18.76 - $27.20/hour | Dec 17 |
-| Silverado | [Part Time Receptionist](https://carejobs.now/jobs/silverado/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Charles, IL | $17 - $17/hour | Dec 16 |
 
 ## Medical administrative assistants
 
-**70 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.53 and $22.97, with $20.53 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**68 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.53 and $22.89, with $20.53 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ascension | [Administrative Assistant Neurology](https://carejobs.now/jobs/ascension/administrative-assistant-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $22.38-$30.28/hr | Dec 29 |
 | Endeavor Health | [Administrative Assistant III - Anesthesiology](https://carejobs.now/jobs/endeavor-health/administrative-assistant-iii-anesthesiology?utm_source=github&utm_medium=front-office-jobs-list) | Evanston, IL | $23.70 - $35.55/hour | Dec 29 |
 | Senior Lifestyle | [Administrative Assistant](https://carejobs.now/jobs/senior-lifestyle/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $17-$18.50/hr | Dec 28 |
 | Deaconess Health System | [Medical Office Assistant- PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-prn?utm_source=github&utm_medium=front-office-jobs-list) | West Frankfort, IL |  | Dec 23 |
@@ -106,7 +105,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Riverside Healthcare (Kankakee) | [Department Secretary - Outpatient Rehab (40 hrs/Wk Days)](https://carejobs.now/jobs/riverside-healthcare-kankakee/department-secretary-outpatient-rehab-40-hrs-wk-days?utm_source=github&utm_medium=front-office-jobs-list) | Bourbonnais, IL | $19.02 - $23.46 /Hr | Dec 16 |
 | Geode Health | [Practice Assistant (Rockford, TX)](https://carejobs.now/jobs/geode-health/practice-assistant-rockford-tx?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $20.00 - $23.00/hour | Dec 16 |
 | OSF HealthCare | [Administrative Secretary](https://carejobs.now/jobs/osf-healthcare/administrative-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $19.27 - $22.66/hour | Dec 15 |
-| Lurie Children's Hospital of Chicago | [Administrative Assistant - Clinical and Academic](https://carejobs.now/jobs/lurie-childrens/administrative-assistant-clinical-and-academic?utm_source=github&utm_medium=front-office-jobs-list) | Streeterville, IL | $19.00-$28.50 Hourly | Dec 15 |
 | OSF HealthCare | [Medical Office Assistant Family Practice](https://carejobs.now/jobs/osf-healthcare/medical-office-assistant-family-practice?utm_source=github&utm_medium=front-office-jobs-list) | Godfrey, Sterling and 5 more, IL | $19.32 - $21.74/hour | Dec 14 |
 | Advocate Health | [Clinical Office Assistant- Pediatrics](https://carejobs.now/jobs/advocate-health/clinical-office-assistant-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL | $20.8-$31.2/hr | Dec 11 |
 | Sarah Bush Lincoln | [Office Assistant - Pre Surgical Clearance Clinic](https://carejobs.now/jobs/sarah-bush-lincoln/office-assistant-pre-surgical-clearance-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Mattoon, IL | $17.79/hour | Dec 10 |
@@ -115,7 +113,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | SSM Health | [Medical Office Assistant - Urgent Care](https://carejobs.now/jobs/ssm-health/medical-office-assistant-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Freeport, IL | $18.00 - $24.62/hour | Dec 7 |
 | Lurie Children's Hospital of Chicago | [Administrative Assistant - Clinical - Dermatology](https://carejobs.now/jobs/lurie-childrens/administrative-assistant-clinical-dermatology?utm_source=github&utm_medium=front-office-jobs-list) | Streeterville, IL | $19.00-$28.50 Hourly | Dec 4 |
 | Suncrest Health Services | [Administrative Assistant](https://carejobs.now/jobs/suncrest-health-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Northbrook, IL | $21 hourly | Dec 4 |
-| Cantata Adult Life Services | [Administrative Assistant](https://carejobs.now/jobs/cantata-adult-life-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Brookfield, IL | $16-$17/hr | Dec 3 |
 | Sarah Bush Lincoln | [Office Assistant - Part-time](https://carejobs.now/jobs/sarah-bush-lincoln/office-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Illinois | $17.79 - $27.57/hour | Dec 3 |
 | Fresenius Medical Care | [Administrative Assistant - Clinic - Elmhurst, IL](https://carejobs.now/jobs/fresenius-medical-care/administrative-assistant-clinic-elmhurst-il?utm_source=github&utm_medium=front-office-jobs-list) | Elmhurst, IL | $16.00 - $27.00/hour | Dec 2 |
 | Prime Healthcare | [Administrative Assistant](https://carejobs.now/jobs/prime-healthcare/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, IL | $15.89 - $23.01/hour | Dec 1 |
@@ -125,10 +122,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Deaconess Health System | [Clinic Office Assistant; CMA or RMA (GI IL Region)](https://carejobs.now/jobs/deaconess-health-system/clinic-office-assistant-cma-or-rma-gi-il-region?utm_source=github&utm_medium=front-office-jobs-list) | Marion, IL | $19.14 - $26.79/hour | Nov 24 |
 | BJC HealthCare | [Administrative Assistant-Memorial Hospital (Part-Time)](https://carejobs.now/jobs/bjc-healthcare/administrative-assistant-memorial-hospital-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Belleville, IL | $17.5-$22.33/hr | Nov 20 |
 | UChicago Medicine | [Administrative Assistant I, Full time, Day](https://carejobs.now/jobs/uchicago-medicine/administrative-assistant-i-full-time-day?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $23.32-$27.21/hr | Nov 17 |
+| Advocate Health | [Clinical Office Assistant (PRN) - CV Coordinated Clinic](https://carejobs.now/jobs/advocate-health/clinical-office-assistant-prn-cv-coordinated-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Park Ridge, IL | $20.8-$31.2/hr | Nov 17 |
+| UChicago Medicine | [Administrative Assistant III, Transplant Department - Full-Time, Days](https://carejobs.now/jobs/uchicago-medicine/administrative-assistant-iii-transplant-department-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $57240-$76320/yr | Nov 11 |
+| Sunset Senior Living | [Part Time Office Assistant](https://carejobs.now/jobs/sunset-senior-living/part-time-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL |  | Nov 9 |
 
 ## Medical schedulers
 
-**53 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.90 and $24.93, with $23.43 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**53 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.93 and $24.89, with $23.38 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -139,10 +139,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Complete Care at Margate Park | [Scheduler](https://carejobs.now/jobs/complete-care-at-margate-park/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $28/hr | Dec 24 |
 | Northwestern Medicine | [Patient Procedure Scheduler - Dermatology Mohs Part time Days](https://carejobs.now/jobs/northwestern-medicine/patient-procedure-scheduler-dermatology-mohs-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 24 |
 | Touchette Regional Hospital | [Scheduler Ins. Verification Rep](https://carejobs.now/jobs/touchette-regional-hospital/scheduler-ins-verification-rep?utm_source=github&utm_medium=front-office-jobs-list) | Cahokia Heights and Sauget, IL | $16.84-$25.25/hr | Dec 23 |
-| AdaptHealth | [Scheduling Specialist](https://carejobs.now/jobs/adapthealth/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Elmhurst, IL |  | Dec 23 |
+| AdaptHealth | [Scheduling Specialist](https://carejobs.now/jobs/adapthealth/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Elmhurst, IL | $21-$23/hr | Dec 23 |
 | Endeavor Health | [Mental Health Intake Scheduling Coordinator](https://carejobs.now/jobs/endeavor-health/mental-health-intake-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Evanston, IL | $31.06 - $46.59/hour | Dec 23 |
 | Associated Urological Specialist | [Surgery Scheduler](https://carejobs.now/jobs/associated-urological-specialist/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Chicago Ridge, IL | $21.00-26.00 per hour | Dec 22 |
-| Ascension | [Surgical Scheduler](https://carejobs.now/jobs/ascension/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Elk Grove Village, IL | $17.69-$27.66/hr | Dec 22 |
 | Northwestern Medicine | [Patient Procedure Scheduler - Dermatology Mohs Full time Days](https://carejobs.now/jobs/northwestern-medicine/patient-procedure-scheduler-dermatology-mohs-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 21 |
 | UnitedHealth Group | [In-Office Scheduling Specialist](https://carejobs.now/jobs/unitedhealth-group/in-office-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Vernon, IL | $16.00 to $22.85 per hour | Dec 18 |
 | UChicago Medicine | [Patient Procedure Scheduler, Full-Time, Days](https://carejobs.now/jobs/uchicago-medicine/patient-procedure-scheduler-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Orland Park, IL | $24.58-$28.67/hr | Dec 17 |
@@ -155,23 +154,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Endeavor Health | [Surgical Scheduler - GI - Days](https://carejobs.now/jobs/endeavor-health/surgical-scheduler-gi-days?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $21.10 - $30.60/hour | Dec 11 |
 | UChicago Medicine | [Patient Procedure Scheduler, Heart & Vascular Clinic – Full Time, Days](https://carejobs.now/jobs/uchicago-medicine/patient-procedure-scheduler-heart-vascular-clinic-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $24.58-$32.77/hr | Dec 10 |
 | PurposeCare | [Home Health Scheduler](https://carejobs.now/jobs/purposecare/home-health-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Joliet, IL |  | Dec 10 |
-| Southern Orthodontic Partners | [Scheduling Coordinator](https://carejobs.now/jobs/southern-orthodontic-partners/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | O'Fallon, IL | $20-$27/hr | Dec 9 |
 | Uropartners | [Surgery Scheduler](https://carejobs.now/jobs/uropartners/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Highland Park, IL |  | Dec 9 |
 | Trinity Health | [Dynamic Scheduler Cardiology Maywood](https://carejobs.now/jobs/trinity-health/dynamic-scheduler-cardiology-maywood?utm_source=github&utm_medium=front-office-jobs-list) | Maywood, IL | $21.12 - $25.53 per hour | Dec 9 |
 | Walgreens | [Pharmacy Scheduler](https://carejobs.now/jobs/walgreens/pharmacy-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Schaumburg and Chicago, IL | $19 - $25 / Hourly | Dec 8 |
 | Duly Health and Care | [Surgery Scheduler - Orthopedics](https://carejobs.now/jobs/duly-health-and-care/surgery-scheduler-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Oak Lawn, IL | $16.30-$24.50/hour | Dec 7 |
+| Senior Helpers | [Scheduling Coordinator](https://carejobs.now/jobs/senior-helpers/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Des Plaines, IL |  | Dec 1 |
+| Southern Orthodontic Partners | [Scheduling Coordinator](https://carejobs.now/jobs/southern-orthodontic-partners/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | O'Fallon, IL | $20-$27/hr | Nov 30 |
 | Duly Health and Care | [Surgery Scheduler- Gastro](https://carejobs.now/jobs/duly-health-and-care/surgery-scheduler-gastro?utm_source=github&utm_medium=front-office-jobs-list) | Schaumburg, IL | $16.30-24.50/hour | Nov 30 |
 | Morris Hospital | [Registration Scheduling Rep 2](https://carejobs.now/jobs/morris-hospital/registration-scheduling-rep-2?utm_source=github&utm_medium=front-office-jobs-list) | Diamond, IL | $19.4-$29.1/hr | Nov 27 |
 
 ## Health unit coordinators
 
-**37 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.38 and $24.15, with $24.15 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**40 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.38 and $24.15, with $24.15 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UChicago Medicine | [Unit Secretary - Telemetry - Part-Time, Days](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-telemetry-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 30 |
+| Endeavor Health | [Emergency Services Care Assistant/Unit Secretary - ED - PRN](https://carejobs.now/jobs/endeavor-health/emergency-services-care-assistant-unit-secretary-ed-prn?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $19.71 - $28.58/hour | Dec 30 |
+| Endeavor Health | [Emergency Services Care Assistant - Unit Secretary - Night](https://carejobs.now/jobs/endeavor-health/emergency-services-care-assistant-unit-secretary-night?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $19.71 - $28.58/hour | Dec 30 |
 | UChicago Medicine | [Unit Secretary - Inpatient Psychiatry - Part-Time, Day Shift](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-psychiatry-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $39.33-$57.96/hr | Dec 29 |
 | UChicago Medicine | [Unit Secretary - Inpatient Rehab, Full-Time (36 Hours), Day Shift - 6:15am - 6:45pm](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-rehab-full-time-36-hours-day-shift-6-15am-6-45pm?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 29 |
-| UChicago Medicine | [Unit Secretary - Inpatient Psychiatry - Full-Time, Evening](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-inpatient-psychiatry-full-time-evening?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 29 |
 | Northwestern Medicine | [Unit Secretary-Inpatient Dialysis Part-time Days](https://carejobs.now/jobs/northwestern-medicine/unit-secretary-inpatient-dialysis-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 29 |
 | Blessing Hospital | [Unit Secretary](https://carejobs.now/jobs/blessing-hospital/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL | $17.11 - $23.10/hour | Dec 28 |
 | Northwestern Medicine | [Unit Secretary-Heart Failure Pulmonary 10G Part-time Weekend Days](https://carejobs.now/jobs/northwestern-medicine/unit-secretary-heart-failure-pulmonary-10g-part-time-weekend-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 28 |
@@ -179,8 +181,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Memorial Health (Illinois) | [UNIT SECRETARY - IP SUPPORT (40D) - Decatur, IL](https://carejobs.now/jobs/memorial-health-illinois/unit-secretary-ip-support-40d-decatur-il?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, IL | $16.77-$25.99/hr | Dec 22 |
 | AdventHealth | [Unit Coordinator](https://carejobs.now/jobs/adventhealth/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Glendale Heights, IL | $17.33 - $27.73/hour | Dec 18 |
 | Endeavor Health | [MOU 1.0 FTE Unit Secretary](https://carejobs.now/jobs/endeavor-health/mou-1-0-fte-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Arlington Heights, IL | $19.71 - $28.58/hour | Dec 15 |
-| Endeavor Health | [Unit Secretary - Medical Surgical Telemetry - Highland Park Hospital- Days](https://carejobs.now/jobs/endeavor-health/unit-secretary-medical-surgical-telemetry-highland-park-hospital-days?utm_source=github&utm_medium=front-office-jobs-list) | Highland Park, IL | $19.71 - $28.58/hour | Dec 10 |
-| Endeavor Health | [Unit Secretary - Medical Surgical Telemetry - Highland Park Hospital- Evening](https://carejobs.now/jobs/endeavor-health/unit-secretary-medical-surgical-telemetry-highland-park-hospital-evening?utm_source=github&utm_medium=front-office-jobs-list) | Highland Park, IL | $19.71 - $28.58/hour | Dec 10 |
 | Memorial Health (Illinois) | [Emergency Department Unit Secretary (40P) - Jacksonville, IL](https://carejobs.now/jobs/memorial-health-illinois/emergency-department-unit-secretary-40p-jacksonville-il?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, IL | $16.77-$25.99/hr | Dec 1 |
 | LifePoint Health | [Unit Secretary PRN, Lifepoint Rehabilitation at St Joseph Medical Center](https://carejobs.now/jobs/lifepoint-health/unit-secretary-prn-lifepoint-rehabilitation-at-st-joseph-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | Joliet, IL | $16 - $22 per hour | Nov 20 |
 | Advocate Health | [Health Unit Coordinator - Cardiac Tele Unit Day Shift](https://carejobs.now/jobs/advocate-health/health-unit-coordinator-cardiac-tele-unit-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Barrington, IL | $19.8-$29.7/hr | Oct 29 |
@@ -192,10 +192,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 
 ## Medical coders
 
-**20 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.88 and $33.49, with $31.48 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.94 and $33.27, with $31.48 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trinity Health | [Physician Based Coder](https://carejobs.now/jobs/trinity-health/physician-based-coder?utm_source=github&utm_medium=front-office-jobs-list) | Westchester, IL | $24.33 - $37.73 per hour | Dec 30 |
 | UW Health | [Medical Coding Specialist II](https://carejobs.now/jobs/uw-health/medical-coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $28.35-$41.12/hr | Dec 24 |
 | Northwestern Medicine | [Coding Specialist III (Remote - Must reside in IL, IN, IA, MO, or WI)](https://carejobs.now/jobs/northwestern-medicine/coding-specialist-iii-remote-must-reside-in-il-in-ia-mo-or-wi?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 17 |
 | OSF HealthCare | [Coder](https://carejobs.now/jobs/osf-healthcare/coder?utm_source=github&utm_medium=front-office-jobs-list) | Peoria, IL | $25.73 - $30.27/hour | Dec 10 |
@@ -204,12 +205,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 | Carle Health | [HIM Cert Coder Pro Fee - CFH](https://carejobs.now/jobs/carle-health/him-cert-coder-pro-fee-cfh?utm_source=github&utm_medium=front-office-jobs-list) | Champaign, IL | $23.58per hour - $39.38per hour | Dec 2 |
 | Carle Health | [HIM Cert Coder IP - CFH](https://carejobs.now/jobs/carle-health/him-cert-coder-ip-cfh?utm_source=github&utm_medium=front-office-jobs-list) | Champaign, IL | $23.58per hour - $39.38per hour | Nov 17 |
 | Carle Health | [HIM Cert Coder IP - CFH PRN](https://carejobs.now/jobs/carle-health/him-cert-coder-ip-cfh-prn?utm_source=github&utm_medium=front-office-jobs-list) | Champaign, IL | $23.58per hour - $39.38per hour | Nov 13 |
-| Allegheny Health Network | [Hierarchical Condition Category (HCC) Coding Specialist](https://carejobs.now/jobs/allegheny-health-network/hierarchical-condition-category-hcc-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Illinois, IL |  | Oct 30 |
 | Springfield Clinic | [Certified Coder](https://carejobs.now/jobs/springfield-clinic/certified-coder?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, IL | $23.26-$33.72/hr | Oct 29 |
 | McDonough District Hospital | [Clinic Coder](https://carejobs.now/jobs/mcdonough-district-hospital/clinic-coder?utm_source=github&utm_medium=front-office-jobs-list) | Macomb, IL | $21.71 - $31.48/hour | Oct 27 |
 | Northwestern Medicine | [Inpatient Coder II, HB coding](https://carejobs.now/jobs/northwestern-medicine/inpatient-coder-ii-hb-coding?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Oct 21 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Illinois, IL |  | Oct 18 |
-| Endeavor Health | [Medical Coder II](https://carejobs.now/jobs/endeavor-health/medical-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Warrenville, IL | $27.14 - $40.71/hour | Sep 28 |
+| Endeavor Health | [Medical Coder II](https://carejobs.now/jobs/endeavor-health/medical-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Warrenville, IL | $27.14 - $40.71/hour | Oct 7 |
 | Endeavor Health | [Medical Coder III](https://carejobs.now/jobs/endeavor-health/medical-coder-iii?utm_source=github&utm_medium=front-office-jobs-list) | Skokie, IL | $29.03 - $43.55/hour | Sep 28 |
 | Horizon Health | [Certified Coder - Hospital](https://carejobs.now/jobs/horizon-health/certified-coder-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Paris, IL | $21.351/hour to $34.161/hour | Sep 22 |
 | Quincy Medical Group | [Certified Coder](https://carejobs.now/jobs/quincy-medical-group/certified-coder?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL | $20.57 - $30.86 per hour | Sep 17 |
@@ -218,7 +218,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 
 ## Medical billers
 
-**7 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.92 and $23.38, with $23.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.92 and $23.38, with $23.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -232,7 +232,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (253)
 
 ## Health information technicians
 
-**5 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.74 and $24.21, with $20.48 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/illinois?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.74 and $24.21, with $20.48 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/illinois?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

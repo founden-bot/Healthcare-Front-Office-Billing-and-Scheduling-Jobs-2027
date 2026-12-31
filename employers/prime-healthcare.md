@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Prime Healthcare: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**33 open healthcare front office, scheduling, billing and coding jobs at Prime Healthcare on this list. Updated Dec 30, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**32 open healthcare front office, scheduling, billing and coding jobs at Prime Healthcare on this list. Updated Dec 31, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -29,7 +29,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Unit Secretary - Emergency Services](https://carejobs.now/jobs/prime-healthcare/unit-secretary-emergency-services?utm_source=github&utm_medium=front-office-jobs-list) | Pampa, TX |  | Dec 10 |
 | [Financial Counselor - Admitting](https://carejobs.now/jobs/prime-healthcare/financial-counselor-admitting?utm_source=github&utm_medium=front-office-jobs-list) | Reno, NV |  | Dec 9 |
 | [Unit Secretary - Telemetry](https://carejobs.now/jobs/prime-healthcare/unit-secretary-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Redding, CA | $24.31 - $33.65/hour | Dec 6 |
-| [Centralized Scheduler](https://carejobs.now/jobs/prime-healthcare/centralized-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX |  | Dec 5 |
 | [Health Information Tech I](https://carejobs.now/jobs/prime-healthcare/health-information-tech-i?utm_source=github&utm_medium=front-office-jobs-list) | Huntington Beach, CA |  | Dec 4 |
 | [Patient Account Specialist](https://carejobs.now/jobs/prime-healthcare/patient-account-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, CA | $23.7/hr | Dec 4 |
 | [Administrative Assistant](https://carejobs.now/jobs/prime-healthcare/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, IL | $15.89 - $23.01/hour | Dec 1 |

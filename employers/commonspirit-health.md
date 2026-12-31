@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CommonSpirit Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**38 open healthcare front office, scheduling, billing and coding jobs at CommonSpirit Health on this list. Updated Dec 30, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**35 open healthcare front office, scheduling, billing and coding jobs at CommonSpirit Health on this list. Updated Dec 31, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -16,8 +16,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18-$22.19/hr | Dec 15 |
 | [Medical Receptionist Cardiology](https://carejobs.now/jobs/commonspirit-health/medical-receptionist-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Prescott Valley and Prescott, AZ | $18-$22.19/hr | Oct 7 |
 | [Clinic Registrar Scheduler](https://carejobs.now/jobs/commonspirit-health/clinic-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25.25-$35.67/hr | Sep 23 |
-| [POS/Scheduler](https://carejobs.now/jobs/commonspirit-health/pos-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Woodland, CA | $27.5-$31.23/hr | Dec 16 |
-| [Patient Access Rep Clinic](https://carejobs.now/jobs/commonspirit-health/patient-access-rep-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $25.25-$35.67/hr | Dec 16 |
 | [Patient Access Representative](https://carejobs.now/jobs/commonspirit-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Morrilton, AR | $15.67-$35.58/hr | Dec 16 |
 | [Patient Access Representative Sr](https://carejobs.now/jobs/commonspirit-health/patient-access-representative-sr?utm_source=github&utm_medium=front-office-jobs-list) | Hot Springs, AR | $17.24-$29.54/hr | Dec 16 |
 | [Patient Access Team Lead](https://carejobs.now/jobs/commonspirit-health/patient-access-team-lead?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR | $18.96-$35.65/hr | Dec 16 |
@@ -25,9 +23,8 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Perioperative Scheduler](https://carejobs.now/jobs/commonspirit-health/perioperative-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs and Longmont, CO | $20.96-$32.49/hr | Dec 16 |
 | [Imaging ROI Specialist](https://carejobs.now/jobs/commonspirit-health/imaging-roi-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Rocklin, CA | $25-$30.56/hr | Dec 15 |
 | [Scheduler Pre Registrar](https://carejobs.now/jobs/commonspirit-health/scheduler-pre-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO | $19.05-$29.53/hr | Dec 15 |
-| [Patient Service Representative](https://carejobs.now/jobs/commonspirit-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | West Jordan, UT | $17-$28.83/hr | Dec 14 |
+| [Patient Service Representative](https://carejobs.now/jobs/commonspirit-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Longmont, Durango and 3 more, CO | $17-$28.83/hr | Dec 14 |
 | [Unit Coordinator ER](https://carejobs.now/jobs/commonspirit-health/unit-coordinator-er?utm_source=github&utm_medium=front-office-jobs-list) | Burien, WA | $24.77-$36.87/hr | Dec 14 |
-| [Office Assistant - Clinic](https://carejobs.now/jobs/commonspirit-health/office-assistant-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Tomball, Houston and 1 more, TX | $19.49-$27.52/hr | Dec 13 |
 | [Clinic Receptionist](https://carejobs.now/jobs/commonspirit-health/clinic-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Williston, Dickinson and 2 more, ND | $15-$22.24/hr | Dec 11 |
 | [Denials Coder](https://carejobs.now/jobs/commonspirit-health/denials-coder?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE | $19.87-$28.06/hr | Dec 11 |
 | [Ward Clerk](https://carejobs.now/jobs/commonspirit-health/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Merced, CA | $25-$27.89/hr | Dec 11 |

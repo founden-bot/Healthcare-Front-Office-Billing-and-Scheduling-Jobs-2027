@@ -5,17 +5,19 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # WVU Medicine: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**17 open healthcare front office, scheduling, billing and coding jobs at WVU Medicine on this list. Updated Dec 30, 2026.** [WVU Medicine on CareJobs.Now](https://carejobs.now/employers/wvu-medicine?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**19 open healthcare front office, scheduling, billing and coding jobs at WVU Medicine on this list. Updated Dec 31, 2026.** [WVU Medicine on CareJobs.Now](https://carejobs.now/employers/wvu-medicine?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Receptionist (Schiffler Cancer Center)](https://carejobs.now/jobs/wvu-medicine/medical-receptionist-schiffler-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Wheeling, WV |  | Dec 30 |
+| [Registration Specialist](https://carejobs.now/jobs/wvu-medicine/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Wintersville, OH |  | Dec 30 |
+| [Registration Specialist (PRN)](https://carejobs.now/jobs/wvu-medicine/registration-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport and Summersville, WV |  | Dec 30 |
 | [Administrative Specialist](https://carejobs.now/jobs/wvu-medicine/administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 29 |
 | [UHC Unit Secretary-CCU](https://carejobs.now/jobs/wvu-medicine/uhc-unit-secretary-ccu?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, WV |  | Dec 29 |
-| [Registration Specialist](https://carejobs.now/jobs/wvu-medicine/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Wintersville, OH |  | Dec 28 |
 | [Senior Administrative Assistant](https://carejobs.now/jobs/wvu-medicine/senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 28 |
 | [Centralized Scheduler](https://carejobs.now/jobs/wvu-medicine/centralized-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Petersburg, WV |  | Dec 23 |
 | [Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 23 |

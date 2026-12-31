@@ -1,18 +1,19 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Nashua, NH (2027)"
-description: "9 open healthcare front office, scheduling, billing and coding jobs in Nashua, New Hampshire, with the pay each posting states. Updated every day."
+description: "10 open healthcare front office, scheduling, billing and coding jobs in Nashua, New Hampshire, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Nashua, NH (2027)
 
-**9 open healthcare front office, scheduling, billing and coding jobs in Nashua, NH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open healthcare front office, scheduling, billing and coding jobs in Nashua, NH, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in New Hampshire](../states/new-hampshire.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| SolutionHealth | [Secretary / Rehab Aide - Rehab Services - Full Time](https://carejobs.now/jobs/solutionhealth/secretary-rehab-aide-rehab-services-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Covenant Health (New England) | [Patient Service Representative](https://carejobs.now/jobs/covenant-health-new-england/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Optima Dermatology | [Medical Receptionist](https://carejobs.now/jobs/optima-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | SolutionHealth | [Patient Service Representative - Southern NH Weight Management - Full Time](https://carejobs.now/jobs/solutionhealth/patient-service-representative-southern-nh-weight-management-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |

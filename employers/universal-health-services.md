@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Universal Health Services: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**45 open healthcare front office, scheduling, billing and coding jobs at Universal Health Services on this list. Updated Dec 30, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**44 open healthcare front office, scheduling, billing and coding jobs at Universal Health Services on this list. Updated Dec 31, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -39,7 +39,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Risk Adjustment Coder (STX)](https://carejobs.now/jobs/universal-health-services/risk-adjustment-coder-stx?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX | $22.84-$33/hr | Dec 4 |
 | [Unit Clerk/Cert. Nursing Asst - Desert View Hospital (Full-Time)](https://carejobs.now/jobs/universal-health-services/unit-clerk-cert-nursing-asst-desert-view-hospital-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Pahrump, NV | $18-$23.31/hr | Dec 4 |
 | [Coder (On-Site)](https://carejobs.now/jobs/universal-health-services/coder-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Shippensburg, PA |  | Dec 3 |
-| [Scheduling Clerk Coordinator - FT -ROC - South Texas Health System](https://carejobs.now/jobs/universal-health-services/scheduling-clerk-coordinator-ft-roc-south-texas-health-system?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 2 |
 | [UNIT CLERK - West](https://carejobs.now/jobs/universal-health-services/unit-clerk-west?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 1 |
 | [Patient Access Coordinator - Part Time - Arctic Recovery](https://carejobs.now/jobs/universal-health-services/patient-access-coordinator-part-time-arctic-recovery?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Nov 30 |
 | [UNIT CLERK - Child and Adolescents](https://carejobs.now/jobs/universal-health-services/unit-clerk-child-and-adolescents?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Nov 30 |

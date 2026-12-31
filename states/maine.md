@@ -1,29 +1,31 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Maine (2027)"
-description: "70 open healthcare front office, scheduling, billing and coding jobs in Maine, at Northern Light Health, UnitedHealth Group, Down East Community Hospital and others, with the pay each posting states. Updated every day."
+description: "73 open healthcare front office, scheduling, billing and coding jobs in Maine, at Northern Light Health, Down East Community Hospital, MaineGeneral Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Maine (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-me.md) (11), [Bangor](../cities/bangor-me.md) (8), [Lewiston](../cities/lewiston-me.md) (8)
+By city: [Portland](../cities/portland-me.md) (10), [Bangor](../cities/bangor-me.md) (9), [Lewiston](../cities/lewiston-me.md) (8), [Augusta](../cities/augusta-me.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (42), [Medical receptionists](#medical-receptionists) (11), [Medical schedulers](#medical-schedulers) (6), [Health unit coordinators](#health-unit-coordinators) (6), [Medical coders](#medical-coders) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (45), [Medical receptionists](#medical-receptionists) (10), [Medical administrative assistants](#medical-administrative-assistants) (6), [Medical schedulers](#medical-schedulers) (6), [Health unit coordinators](#health-unit-coordinators) (6)
 
 ## Patient access representatives
 
-**42 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.20 and $22.96, with $22.16 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**45 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.20 and $22.96, with $22.16 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME |  | Dec 30 |
+| MaineGeneral Health | [Patient Services Representative - Neurology, 40 hrs/wk](https://carejobs.now/jobs/mainegeneral-health/patient-services-representative-neurology-40-hrs-wk?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME |  | Dec 30 |
+| MaineGeneral Health | [Patient Services Representative - Surgery, 24 hrs/wk](https://carejobs.now/jobs/mainegeneral-health/patient-services-representative-surgery-24-hrs-wk?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME |  | Dec 30 |
 | Covenant Health (New England) | [Patient Service Representative](https://carejobs.now/jobs/covenant-health-new-england/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Bangor and Lewiston, ME |  | Dec 29 |
 | Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Bangor and Covenant, ME | $18.65-$25/hr | Dec 29 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME |  | Dec 23 |
 | Cary Medical Center | [Patient Access Representative](https://carejobs.now/jobs/cary-medical-center/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Caribou, ME | $17.25-$25.4/hr | Dec 22 |
 | MaineGeneral Health | [Patient Services Representative - Neurology, Per Diem](https://carejobs.now/jobs/mainegeneral-health/patient-services-representative-neurology-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME |  | Dec 22 |
 | Northern Light Health | [Patient Service Rep III](https://carejobs.now/jobs/northern-light-health/patient-service-rep-iii?utm_source=github&utm_medium=front-office-jobs-list) | Bangor and Brewer, ME | $18.25-$24.15/hr | Dec 21 |
@@ -34,25 +36,22 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | North Berwick and Bridgton, ME |  | Dec 17 |
 | Northern Light Health | [Patient Service Rep I](https://carejobs.now/jobs/northern-light-health/patient-service-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Ellsworth, Blue Hill and 2 more, ME |  | Dec 17 |
 | Prime Healthcare | [Patient Services Representative - CMME Oth Anc Svcs Rad Ther](https://carejobs.now/jobs/prime-healthcare/patient-services-representative-cmme-oth-anc-svcs-rad-ther?utm_source=github&utm_medium=front-office-jobs-list) | Lewiston, ME | $20.00 - $23.21/hour | Dec 15 |
-| MaineGeneral Health | [Patient Access Representative - Emergency Department, 16 hrs/wk](https://carejobs.now/jobs/mainegeneral-health/patient-access-representative-emergency-department-16-hrs-wk?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME |  | Dec 4 |
 | UnitedHealth Group | [Per Diem Registration Representative](https://carejobs.now/jobs/unitedhealth-group/per-diem-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $16.00 to $29.00 per hour | Dec 2 |
 | UnitedHealth Group | [Per Diem Financial Counselor (Patient Access)](https://carejobs.now/jobs/unitedhealth-group/per-diem-financial-counselor-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Bangor, ME | $18.00 to $32.00 per hour | Nov 30 |
 | Down East Community Hospital | [Patient Service Representative](https://carejobs.now/jobs/down-east-community-hospital/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | East Machias and Machias, ME |  | Nov 24 |
 | Down East Community Hospital | [Patient Service Representative - Rehab](https://carejobs.now/jobs/down-east-community-hospital/patient-service-representative-rehab?utm_source=github&utm_medium=front-office-jobs-list) | Machias, ME |  | Nov 9 |
 | Covenant Health (New England) | [Per diem PSR Rehab Services](https://carejobs.now/jobs/covenant-health-new-england/per-diem-psr-rehab-services?utm_source=github&utm_medium=front-office-jobs-list) | Lewiston, ME |  | Oct 30 |
 | Down East Community Hospital | [Patient Access Rep-PRN](https://carejobs.now/jobs/down-east-community-hospital/patient-access-rep-prn?utm_source=github&utm_medium=front-office-jobs-list) | Machias, ME |  | Oct 20 |
-| MaineGeneral Health | [Patient Access Representative - 24 hrs/wk, 4:30pm-10:30pm](https://carejobs.now/jobs/mainegeneral-health/patient-access-representative-24-hrs-wk-4-30pm-10-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Waterville, ME |  | Oct 19 |
 | Martin's Point Health Care | [Care Team Patient Services Representative - 34 hours](https://carejobs.now/jobs/martins-point-health-care/care-team-patient-services-representative-34-hours?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20.20 - $24.95/hour | Oct 16 |
 | Greater Portland Health | [Patient Service Representative](https://carejobs.now/jobs/greater-portland-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20-$21/hr | Sep 3 |
 
 ## Medical receptionists
 
-**11 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.55 and $20.05, with $18.10 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Maine. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Portland, Auburn and 6 more, ME |  | Dec 29 |
-| Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Yarmouth, ME | $16.94-$19.25/hr | Dec 28 |
 | Mount Joseph at Waterville | [Receptionist](https://carejobs.now/jobs/mount-joseph-at-waterville/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Waterville, ME | $20-$24/hr | Dec 21 |
 | Concentra | [Front Office Specialist](https://carejobs.now/jobs/concentra/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lewiston, ME |  | Dec 16 |
 | Northbridge Communities | [Receptionist, Full-time](https://carejobs.now/jobs/northbridge-communities/receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Cape Elizabeth, ME |  | Dec 11 |
@@ -63,9 +62,22 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 | RAYUS Radiology | [Float Front Office Associate - Auburn/Brunswick PRN](https://carejobs.now/jobs/rayus-radiology/float-front-office-associate-auburn-brunswick-prn?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, ME |  | Nov 5 |
 | National Health Care Associates | [Weekend Receptionist](https://carejobs.now/jobs/national-health-care-associates/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bangor, ME | $16.00 - $18.00 /Hr | Nov 5 |
 
+## Medical administrative assistants
+
+**6 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $23.25, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/maine?utm_source=github&utm_medium=front-office-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Amergis Healthcare Staffing | [Administrative Assistant - Tobacco and Substance Use Prevention and Control Program](https://carejobs.now/jobs/amergis/administrative-assistant-tobacco-and-substance-use-prevention-and-control-program?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME | $25/hr | Dec 30 |
+| Woodlands Senior Living | [Administrative Assistant](https://carejobs.now/jobs/woodlands-senior-living/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Waterville, ME | $18-$25/hr | Dec 30 |
+| Community Care ME | [Administrative Assistant - Bangor, ME](https://carejobs.now/jobs/community-care-me/administrative-assistant-bangor-me?utm_source=github&utm_medium=front-office-jobs-list) | Bangor, ME | $18.5/hr | Dec 17 |
+| Acadia Healthcare | [Administrative Assistant](https://carejobs.now/jobs/acadia-healthcare/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME |  | Dec 16 |
+| Penobscot Valley Hospital | [Clinic Secretary (FT 38 hrs) 2ds01](https://carejobs.now/jobs/penobscot-valley-hospital/clinic-secretary-ft-38-hrs-2ds01?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, ME |  | Dec 8 |
+| MaineGeneral Health | [Surgical Services Administrative Specialist](https://carejobs.now/jobs/mainegeneral-health/surgical-services-administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Waterville and Augusta, ME |  | Nov 19 |
+
 ## Medical schedulers
 
-**6 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.62 and $24.17, with $23.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.62 and $24.17, with $23.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -78,7 +90,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Health unit coordinators
 
-**6 open in Maine. Updated Dec 30, 2026.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Maine. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -87,16 +99,4 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 | Northern Light Health | [Unit Secretary](https://carejobs.now/jobs/northern-light-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Bangor, ME | $18.25 - $21.45/hour | Dec 10 |
 | Northern Light Health | [Unit Secretary- Monitor Tech](https://carejobs.now/jobs/northern-light-health/unit-secretary-monitor-tech?utm_source=github&utm_medium=front-office-jobs-list) | Bangor, ME | $18.25 - $21.45/hour | Nov 30 |
 | Northern Light Health | [Unit Coordinator - Emergency Department](https://carejobs.now/jobs/northern-light-health/unit-coordinator-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $19.80 - $23.87/hour | Nov 19 |
-
-## Medical coders
-
-**5 open in Maine. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/maine?utm_source=github&utm_medium=front-office-jobs-list).
-
-| Employer | Job | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|
-| UnitedHealth Group | [Same Day Surgical Coder](https://carejobs.now/jobs/unitedhealth-group/same-day-surgical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20.00 to $36.00 per hour | Dec 1 |
-| Cary Medical Center | [Coder](https://carejobs.now/jobs/cary-medical-center/coder?utm_source=github&utm_medium=front-office-jobs-list) | Caribou, ME | $19.75-$27/hr | Nov 30 |
-| Allegheny Health Network | [Hierarchical Condition Category (HCC) Coding Specialist](https://carejobs.now/jobs/allegheny-health-network/hierarchical-condition-category-hcc-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Maine, ME |  | Oct 30 |
-| Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Maine, ME |  | Oct 18 |
-| UnitedHealth Group | [Professional Hospitalist/Intensivist Medical Coder](https://carejobs.now/jobs/unitedhealth-group/professional-hospitalist-intensivist-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20.00 to $36.00 per hour | Oct 9 |
 

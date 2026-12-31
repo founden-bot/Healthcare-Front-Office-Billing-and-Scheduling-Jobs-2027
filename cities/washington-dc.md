@@ -5,15 +5,15 @@ description: "23 open healthcare front office, scheduling, billing and coding jo
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Washington, DC (2027)
 
-**23 open healthcare front office, scheduling, billing and coding jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open healthcare front office, scheduling, billing and coding jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
+| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | American Oncology Network | [Patient Services Specialist](https://carejobs.now/jobs/american-oncology-network/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $15.60-$29.02/hr | Dec 22 |
 | Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Unity Health Care | [Patient Registration Clerk-Brentwood Location-DC-Morning](https://carejobs.now/jobs/unity-health-care/patient-registration-clerk-brentwood-location-dc-morning?utm_source=github&utm_medium=front-office-jobs-list) | $19.51-$21.4/hr | Dec 22 |

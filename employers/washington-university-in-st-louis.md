@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Washington University in St. Louis: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**7 open healthcare front office, scheduling, billing and coding jobs at Washington University in St. Louis on this list. Updated Dec 30, 2026.** [Washington University in St. Louis on CareJobs.Now](https://carejobs.now/employers/washington-university-in-st-louis?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**7 open healthcare front office, scheduling, billing and coding jobs at Washington University in St. Louis on this list. Updated Dec 31, 2026.** [Washington University in St. Louis on CareJobs.Now](https://carejobs.now/employers/washington-university-in-st-louis?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

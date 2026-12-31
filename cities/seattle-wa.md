@@ -1,18 +1,19 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Seattle, WA (2027)"
-description: "31 open healthcare front office, scheduling, billing and coding jobs in Seattle, Washington, with the pay each posting states. Updated every day."
+description: "30 open healthcare front office, scheduling, billing and coding jobs in Seattle, Washington, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Seattle, WA (2027)
 
-**31 open healthcare front office, scheduling, billing and coding jobs in Seattle, WA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Washington: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**30 open healthcare front office, scheduling, billing and coding jobs in Seattle, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Washington: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Washington](../states/washington.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sea Mar Community Health Centers | [Receptionist](https://carejobs.now/jobs/sea-mar-community-health-centers/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | $45,144.00/year | Dec 29 |
 | UW Medicine | [Financial Access Specialist 2](https://carejobs.now/jobs/uw-medicine/financial-access-specialist-2?utm_source=github&utm_medium=front-office-jobs-list) | $35.91 hourly | Dec 29 |
 | UW Medicine | [Patient Services Specialist - EEG and Neurophysiology Lab - Harborview](https://carejobs.now/jobs/uw-medicine/patient-services-specialist-eeg-and-neurophysiology-lab-harborview?utm_source=github&utm_medium=front-office-jobs-list) | $29.41 hourly | Dec 29 |
@@ -24,7 +25,6 @@ description: "31 open healthcare front office, scheduling, billing and coding jo
 | Proliance Surgeons | [Patient Services Rep](https://carejobs.now/jobs/proliance-surgeons/patient-services-rep?utm_source=github&utm_medium=front-office-jobs-list) | $21-$31.95/hr | Dec 21 |
 | Seattle Children's | [Surgery Coordinator - Perioperative Central Scheduling](https://carejobs.now/jobs/seattle-childrens/surgery-coordinator-perioperative-central-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | $25.39 - $38.09 per hour | Dec 21 |
 | Seattle Children's | [Unit Coordinator ( 3:30 pm- 11pm) part time](https://carejobs.now/jobs/seattle-childrens/unit-coordinator-3-30-pm-11pm-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $22.18 - $33.27 per hour | Dec 21 |
-| CommonSpirit Health | [Patient Access Rep Clinic](https://carejobs.now/jobs/commonspirit-health/patient-access-rep-clinic?utm_source=github&utm_medium=front-office-jobs-list) | $25.25-$35.67/hr | Dec 16 |
 | Seattle Children's | [Unit Coordinator (day shift- part time)](https://carejobs.now/jobs/seattle-childrens/unit-coordinator-day-shift-part-time?utm_source=github&utm_medium=front-office-jobs-list) | $22.18 - $33.27 per hour | Dec 16 |
 | UW Medicine | [Coding Specialist 2 - Multiple Specialties](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-multiple-specialties?utm_source=github&utm_medium=front-office-jobs-list) | $46.03 hourly | Dec 16 |
 | UW Medicine | [Health Unit Coordinator - Cardiology/Surgical ICU Unit - UW Medical Center - Montlake](https://carejobs.now/jobs/uw-medicine/health-unit-coordinator-cardiology-surgical-icu-unit-uw-medical-center-montlake?utm_source=github&utm_medium=front-office-jobs-list) | $29.41 hourly | Dec 16 |
@@ -32,7 +32,6 @@ description: "31 open healthcare front office, scheduling, billing and coding jo
 | UW Medicine | [Coding Specialist 2 - Anesthesia Pain/Psych](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-anesthesia-pain-psych?utm_source=github&utm_medium=front-office-jobs-list) | $46.03 hourly | Dec 15 |
 | UW Medicine | [Coding Specialist 2 - GIM/Hospitalists](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-gim-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | $46.03 hourly | Dec 15 |
 | Proliance Surgeons | [Surgery Scheduler](https://carejobs.now/jobs/proliance-surgeons/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $21.13-$35.92/hr | Dec 14 |
-| Providence | [Health Unit Coordinator - Transitional Care](https://carejobs.now/jobs/providence/health-unit-coordinator-transitional-care?utm_source=github&utm_medium=front-office-jobs-list) | $21.3-$30.31/hr | Dec 11 |
 | CommonSpirit Health | [Hospital Coding Specialist](https://carejobs.now/jobs/commonspirit-health/hospital-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $32.32-$53.32/hr | Dec 10 |
 | CommonSpirit Health | [Surgery Scheduler](https://carejobs.now/jobs/commonspirit-health/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $29.99-$46.16/hr | Dec 10 |
 | Providence | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | $26.47-$40.49/hr | Dec 9 |

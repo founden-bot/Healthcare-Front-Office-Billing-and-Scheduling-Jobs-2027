@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # BJC HealthCare: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at BJC HealthCare on this list. Updated Dec 30, 2026.** [BJC HealthCare on CareJobs.Now](https://carejobs.now/employers/bjc-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**9 open healthcare front office, scheduling, billing and coding jobs at BJC HealthCare on this list. Updated Dec 31, 2026.** [BJC HealthCare on CareJobs.Now](https://carejobs.now/employers/bjc-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -21,3 +21,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Lead Outpatient/Professional Coder](https://carejobs.now/jobs/bjc-healthcare/lead-outpatient-professional-coder?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $23.1-$38.36/hr | Nov 20 |
 | [Unit Secretary - Full Time Nights Gen Med](https://carejobs.now/jobs/bjc-healthcare/unit-secretary-full-time-nights-gen-med?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$19.11/hr | Nov 19 |
 | [Inpatient Coder II - Part Time](https://carejobs.now/jobs/bjc-healthcare/inpatient-coder-ii-part-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $21.58-$35.84/hr | Nov 9 |
+| [Centralized Scheduling Rep](https://carejobs.now/jobs/bjc-healthcare/centralized-scheduling-rep?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$23.88/hr | Oct 19 |

@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Froedtert South: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at Froedtert South on this list. Updated Dec 30, 2026.** [Froedtert South on CareJobs.Now](https://carejobs.now/employers/froedtert-south?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**6 open healthcare front office, scheduling, billing and coding jobs at Froedtert South on this list. Updated Dec 31, 2026.** [Froedtert South on CareJobs.Now](https://carejobs.now/employers/froedtert-south?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

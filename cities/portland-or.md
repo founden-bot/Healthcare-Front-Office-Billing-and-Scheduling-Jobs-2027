@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Portland, OR (2027)"
-description: "24 open healthcare front office, scheduling, billing and coding jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "23 open healthcare front office, scheduling, billing and coding jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Portland, OR (2027)
 
-**24 open healthcare front office, scheduling, billing and coding jobs in Portland, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/oregon?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/oregon?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open healthcare front office, scheduling, billing and coding jobs in Portland, OR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oregon: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/oregon?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/oregon?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/oregon?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -24,11 +24,9 @@ description: "24 open healthcare front office, scheduling, billing and coding jo
 | Providence | [Patient Financial Counselor - Hematology Oncology](https://carejobs.now/jobs/providence/patient-financial-counselor-hematology-oncology?utm_source=github&utm_medium=front-office-jobs-list) | $22.44-$34.33/hr | Dec 12 |
 | Universal Health Services | [Financial Counselor](https://carejobs.now/jobs/universal-health-services/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Cascadia Healthcare | [Receptionist](https://carejobs.now/jobs/cascadia-healthcare/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 7 |
-| Vancouver Clinic | [Medical Front Desk - Float Position](https://carejobs.now/jobs/vancouver-clinic/medical-front-desk-float-position?utm_source=github&utm_medium=front-office-jobs-list) | $18.00/hour to $21.37/hour | Dec 4 |
 | OHSU | [Outpatient Facility Infusion/Chemotherapy Coder (Coding Specialist 3)](https://carejobs.now/jobs/ohsu/outpatient-facility-infusion-chemotherapy-coder-coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | $36.98-$50.77/hr | Dec 3 |
 | AFC Urgent Care PNW | [Front Desk Assistant](https://carejobs.now/jobs/afc-urgent-care-pnw/front-desk-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 1 |
 | Legacy Health | [Office Assistant](https://carejobs.now/jobs/legacy-health/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | $24.6-$35.17/hr | Nov 26 |
-| Cascadia Health | [Authorization Coordinator (Health Center)](https://carejobs.now/jobs/cascadia-health/authorization-coordinator-health-center?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 25 |
 | Touchmark | [Resident Care Coordinator / Scheduler](https://carejobs.now/jobs/touchmark/resident-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 20 |
 | Legacy Health | [Patient Access Representative EH](https://carejobs.now/jobs/legacy-health/patient-access-representative-eh?utm_source=github&utm_medium=front-office-jobs-list) | $22.57-$30.57/hr | Nov 19 |
 | OHSU | [HUC (Health Unit Coordinator)](https://carejobs.now/jobs/ohsu/huc-health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $23.43-$31.25/hr | Nov 14 |
@@ -37,3 +35,4 @@ description: "24 open healthcare front office, scheduling, billing and coding jo
 | OHSU | [Radiation Medicine Coder (Coding Specialist 3)](https://carejobs.now/jobs/ohsu/radiation-medicine-coder-coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 14 |
 | OHSU | [Surgery Coding Specialist 3](https://carejobs.now/jobs/ohsu/surgery-coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 14 |
 | Kaiser Permanente | [Medical Coder II, Hospital-Based Coding (Must reside in KPNW region)](https://carejobs.now/jobs/kaiser-permanente/medical-coder-ii-hospital-based-coding-must-reside-in-kpnw-region?utm_source=github&utm_medium=front-office-jobs-list) | $32.16-$41.62/hr | Oct 7 |
+| MedSource Consultants | [Dental Receptionist - Relief](https://carejobs.now/jobs/medsource-consultants/dental-receptionist-relief?utm_source=github&utm_medium=front-office-jobs-list) |  | Sep 15 |

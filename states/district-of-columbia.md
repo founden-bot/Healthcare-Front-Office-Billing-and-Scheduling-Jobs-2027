@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in District of Columbia (2027)"
-description: "30 open healthcare front office, scheduling, billing and coding jobs in District of Columbia, at MedStar Health, Universal Health Services, Unity Health Care and others, with the pay each posting states. Updated every day."
+description: "31 open healthcare front office, scheduling, billing and coding jobs in District of Columbia, at MedStar Health, Universal Health Services, Unity Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in District of Columbia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (23)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (17), [Medical receptionists](#medical-receptionists) (5), [Medical administrative assistants](#medical-administrative-assistants) (8)
+Jump to: [Patient access representatives](#patient-access-representatives) (18), [Medical receptionists](#medical-receptionists) (5), [Medical administrative assistants](#medical-administrative-assistants) (8)
 
 ## Patient access representatives
 
-**17 open in District of Columbia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.14 and $26.39, with $26.39 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.71 and $26.39, with $26.39 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,11 +34,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (17),
 
 ## Medical receptionists
 
-**5 open in District of Columbia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.75 and $21.92, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.75 and $21.92, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 23 |
+| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 30 |
 | Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 22 |
 | Peachy | [Front Desk Coordinator](https://carejobs.now/jobs/peachy/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $18-$19/hr | Dec 15 |
 | Community of Hope | [Dental Receptionist](https://carejobs.now/jobs/community-of-hope/dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $21.63-$24.03/hr | Nov 12 |
@@ -46,7 +46,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (17),
 
 ## Medical administrative assistants
 
-**8 open in District of Columbia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.85 and $27.87, with $25.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.85 and $27.87, with $25.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

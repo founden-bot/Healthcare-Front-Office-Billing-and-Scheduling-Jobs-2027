@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # University Hospitals: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**7 open healthcare front office, scheduling, billing and coding jobs at University Hospitals on this list. Updated Dec 30, 2026.** [University Hospitals on CareJobs.Now](https://carejobs.now/employers/university-hospitals?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**6 open healthcare front office, scheduling, billing and coding jobs at University Hospitals on this list. Updated Dec 31, 2026.** [University Hospitals on CareJobs.Now](https://carejobs.now/employers/university-hospitals?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -19,4 +19,3 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Provider Administrative Assistant, Pediatric Critical Care](https://carejobs.now/jobs/university-hospitals/provider-administrative-assistant-pediatric-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 24 |
 | [Senior Provider Administrative Assistant, Surgery](https://carejobs.now/jobs/university-hospitals/senior-provider-administrative-assistant-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 18 |
 | [Radiology Scheduling Coordinator](https://carejobs.now/jobs/university-hospitals/radiology-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chardon, OH |  | Dec 16 |
-| [Care Connections Scheduling Coordinator - Remote](https://carejobs.now/jobs/university-hospitals/care-connections-scheduling-coordinator-remote?utm_source=github&utm_medium=front-office-jobs-list) | Shaker Heights, OH |  | Dec 5 |
