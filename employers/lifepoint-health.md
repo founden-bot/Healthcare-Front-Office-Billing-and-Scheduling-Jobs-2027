@@ -13,6 +13,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | [Medical Office Assistant - Pulmonary](https://carejobs.now/jobs/lifepoint-health/medical-office-assistant-pulmonary?utm_source=github&utm_medium=front-office-jobs-list) | Wilson, NC |  | Dec 29 |
 | [Front Desk Representative](https://carejobs.now/jobs/lifepoint-health/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Benton and Hot Springs Village, AR |  | Dec 28 |
 | [Health Information Management Clerk](https://carejobs.now/jobs/lifepoint-health/health-information-management-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, CO |  | Dec 28 |
@@ -51,7 +52,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Administrative Assistant](https://carejobs.now/jobs/lifepoint-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hancock, MI |  | Oct 30 |
 | [Unit Secretary PRN - Infusion Center](https://carejobs.now/jobs/lifepoint-health/unit-secretary-prn-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Martinsville, VA |  | Oct 27 |
 | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Oct 23 |
-| [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | [Health Information Management Coordinator](https://carejobs.now/jobs/lifepoint-health/health-information-management-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Longview, TX |  | Oct 21 |
 | [Scheduler](https://carejobs.now/jobs/lifepoint-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces and Los Alamos, NM |  | Oct 21 |
 | [Unit Secretary (HUC)](https://carejobs.now/jobs/lifepoint-health/unit-secretary-huc?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Oct 21 |

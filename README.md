@@ -306,9 +306,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Henderson and Owensboro, KY |  | Dec 9 |
+| LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | Baptist Health (Kentucky) | [Patient Access Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, Nicholasville and 6 more, KY |  | Dec 29 |
-| UK King's Daughters | [Scheduler Associate](https://carejobs.now/jobs/uk-kings-daughters/scheduler-associate?utm_source=github&utm_medium=front-office-jobs-list) | Ukkd, KY |  | Dec 29 |
-| LifePoint Health | [Health Information Management Clerk](https://carejobs.now/jobs/lifepoint-health/health-information-management-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, KY |  | Dec 28 |
+| Everent Health | [PT Weekend Hospice Unit Secretary](https://carejobs.now/jobs/everent-health/pt-weekend-hospice-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 28 |
 
 ### Louisiana
 

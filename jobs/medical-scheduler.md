@@ -71,6 +71,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|---|---|
 | Valley View Manor | [Nursing Scheduler and Medical records](https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, NY | $22-$28/hr | Nov 11 |
 | Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
+| LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | Eaton County Health and Rehabilitation Services | [Nursing Scheduler](https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI | $19-$23/hr | Oct 1 |
 | IU Health | [Scheduler](https://carejobs.now/jobs/iu-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, IN |  | Dec 30 |
 | Temple Health | [RMC SCHEDULER, Nursing Resources 36HR Day Shift (10am-10:30pm)](https://carejobs.now/jobs/temple-health/rmc-scheduler-nursing-resources-36hr-day-shift-10am-10-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 30 |
@@ -268,4 +269,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | ThedaCare | [Scheduler](https://carejobs.now/jobs/thedacare/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Neenah, WI |  | Dec 21 |
 | Tidelands Health | [Patient Scheduler ll](https://carejobs.now/jobs/tidelands-health/patient-scheduler-ll?utm_source=github&utm_medium=front-office-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
 | Trinity Health | [Surgery Scheduler - Cardiovascular & Thoracic Surgery Ann Arbor Campus](https://carejobs.now/jobs/trinity-health/surgery-scheduler-cardiovascular-thoracic-surgery-ann-arbor-campus?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI |  | Dec 21 |
-| UT Health San Antonio | [Scheduler Senior -CBH Biggs Alzheimer’s Department](https://carejobs.now/jobs/ut-health-san-antonio/scheduler-senior-cbh-biggs-alzheimer-s-department?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 21 |

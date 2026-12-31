@@ -121,6 +121,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | UK King's Daughters | [Scheduler Associate](https://carejobs.now/jobs/uk-kings-daughters/scheduler-associate?utm_source=github&utm_medium=front-office-jobs-list) | Ukkd, KY |  | Dec 29 |
 | UofL Health | [Medical Scheduler, Ambulatory Care Building and The Springs, Orthopedics, 8a-5p - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-scheduler-ambulatory-care-building-and-the-springs-orthopedics-8a-5p-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 29 |
 | Baptist Health (Kentucky) | [Scheduling Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lexington, Louisville and 1 more, KY |  | Dec 28 |
@@ -143,7 +144,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (61),
 | Select Medical | [Centralized Scheduler (KORT) - Louisville, KY](https://carejobs.now/jobs/select-medical/centralized-scheduler-kort-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY | $17-$18/hr | Nov 10 |
 | CommonSpirit Health | [Surgery Scheduler Coordinator](https://carejobs.now/jobs/commonspirit-health/surgery-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lexington, KY | $17.24-$24.35/hr | Nov 6 |
 | Ellis and Badenhausen Ortho | [Surgery Scheduler](https://carejobs.now/jobs/ellis-and-badenhausen-ortho/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 5 |
-| LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
 | Universal Health Services | [Scheduling Coordinator Nursing Department](https://carejobs.now/jobs/universal-health-services/scheduling-coordinator-nursing-department?utm_source=github&utm_medium=front-office-jobs-list) | Bowling Green, KY |  | Sep 24 |
 
 ## Health unit coordinators
