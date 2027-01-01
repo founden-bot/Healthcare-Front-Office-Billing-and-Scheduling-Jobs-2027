@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Morgantown, WV (2027)"
-description: "7 open healthcare front office, scheduling, billing and coding jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
+description: "6 open healthcare front office, scheduling, billing and coding jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Morgantown, WV (2027)
 
-**7 open healthcare front office, scheduling, billing and coding jobs in Morgantown, WV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in West Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open healthcare front office, scheduling, billing and coding jobs in Morgantown, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in West Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in West Virginia](../states/west-virginia.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -18,5 +18,4 @@ description: "7 open healthcare front office, scheduling, billing and coding job
 | WVU Medicine | [Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Harmony Senior Services | [Administrative Assistant / Full Time](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | WVU Medicine | [Administrative Assistant](https://carejobs.now/jobs/wvu-medicine/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
-| WVU Medicine | [CH Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/ch-resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
 | Select Medical | [Unit Secretary - Per Diem](https://carejobs.now/jobs/select-medical/unit-secretary-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | $20-$21/hr | Dec 1 |

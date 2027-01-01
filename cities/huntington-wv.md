@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Huntington, WV (2027)"
-description: "18 open healthcare front office, scheduling, billing and coding jobs in Huntington, West Virginia, with the pay each posting states. Updated every day."
+description: "17 open healthcare front office, scheduling, billing and coding jobs in Huntington, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Huntington, WV (2027)
 
-**18 open healthcare front office, scheduling, billing and coding jobs in Huntington, WV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in West Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open healthcare front office, scheduling, billing and coding jobs in Huntington, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in West Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in West Virginia](../states/west-virginia.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "18 open healthcare front office, scheduling, billing and coding jo
 | Marshall Health | [Patient Service Representative - Marshall Internal Medicine](https://carejobs.now/jobs/marshall-health/patient-service-representative-marshall-internal-medicine?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
 | Marshall Health | [Patient Service Representative - Marshall Ob/Gyn](https://carejobs.now/jobs/marshall-health/patient-service-representative-marshall-ob-gyn?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
 | Marshall Health Network | [Clinic Coder - HIMG-CBO (Full Time) - 7302](https://carejobs.now/jobs/marshall-health-network/clinic-coder-himg-cbo-full-time-7302?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 20 |
-| Marshall Health Network | [Registrar](https://carejobs.now/jobs/marshall-health-network/registrar?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Marshall Health Network | [Radiology Receptionist](https://carejobs.now/jobs/marshall-health-network/radiology-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
 | Genesis HealthCare | [Receptionist](https://carejobs.now/jobs/genesis-healthcare/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $12-$17/hr | Nov 30 |
 | Marshall Health Network | [Urology Clinic Surgical Office Assistant](https://carejobs.now/jobs/marshall-health-network/urology-clinic-surgical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 10 |

@@ -1,15 +1,15 @@
 ---
 title: "Health Information Technician Jobs by State (2027)"
-description: "262 open jobs for health information technicians, by state, with the pay each posting states. Updated every day."
+description: "263 open jobs for health information technicians, by state, with the pay each posting states. Updated every day."
 ---
 
 # Health Information Technician Jobs by State (2027)
 
-**262 open in 21 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $19.50 and $24.00, with $21.50 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list).
+**263 open in 21 states. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $19.50 and $24.01, with $21.50 in the middle. [All of them, with filters](https://carejobs.now/occupations/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,7 +21,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 9 |  |
 | [Arizona](../states/arizona.md) | 8 |  |
-| [California](../states/california.md) | 23 | $22.50 to $26.27 |
+| [California](../states/california.md) | 25 | $22.50 to $26.27 |
 | [Colorado](../states/colorado.md) | 10 | $22.27 to $24.03 |
 | [Florida](../states/florida.md) | 15 |  |
 | [Georgia](../states/georgia.md) | 5 |  |
@@ -31,13 +31,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Massachusetts](../states/massachusetts.md) | 11 | $22.29 to $23.46 |
 | [Michigan](../states/michigan.md) | 10 |  |
 | [New Jersey](../states/new-jersey.md) | 7 | $19.50 to $22.67 |
-| [New York](../states/new-york.md) | 18 | $18.75 to $21.57 |
+| [New York](../states/new-york.md) | 17 | $19.42 to $21.57 |
 | [North Carolina](../states/north-carolina.md) | 9 |  |
 | [Ohio](../states/ohio.md) | 7 |  |
 | [Oklahoma](../states/oklahoma.md) | 5 |  |
 | [Oregon](../states/oregon.md) | 6 |  |
 | [Pennsylvania](../states/pennsylvania.md) | 10 | $19.00 to $19.25 |
-| [Texas](../states/texas.md) | 24 | $18.50 to $20.50 |
+| [Texas](../states/texas.md) | 23 | $18.50 to $20.50 |
 | [Washington](../states/washington.md) | 10 | $21.30 to $27.44 |
 | [Wisconsin](../states/wisconsin.md) | 5 |  |
 
@@ -48,12 +48,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Acclaim Rehabilitation & Nursing Center | [HHA / Medical Records Clerk](https://carejobs.now/jobs/acclaim-rehabilitation-and-nursing-center/hha-medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Jersey City, NJ | $18/hr | Dec 30 |
-| Creative Solutions in Healthcare | [Medical Records Clerk](https://carejobs.now/jobs/creative-solutions-in-healthcare/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Uvalde and San Antonio, TX |  | Dec 30 |
+| Creative Solutions in Healthcare | [Medical Records Clerk](https://carejobs.now/jobs/creative-solutions-in-healthcare/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Uvalde, TX |  | Dec 30 |
 | Crestwood Behavioral Health | [Health Information Coordinator (Medical Records)](https://carejobs.now/jobs/crestwood-behavioral-health/health-information-coordinator-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Vallejo, CA | $23 - $25.39/hour | Dec 30 |
 | NYU Langone Health | [Medical Records Clerk (FGP) - Manhattan, Center for Women's Heath](https://carejobs.now/jobs/nyu-langone-health/medical-records-clerk-fgp-manhattan-center-for-women-s-heath?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $55642.07-$56160.83/yr | Dec 30 |
 | Omega Hospital | [Medical Records Coordinator - Metairie, LA](https://carejobs.now/jobs/omega-hospital/medical-records-coordinator-metairie-la?utm_source=github&utm_medium=front-office-jobs-list) | Metairie, LA |  | Dec 30 |
 | University of Miami | [HIM Technician 1 (H)](https://carejobs.now/jobs/university-of-miami/him-technician-1-h?utm_source=github&utm_medium=front-office-jobs-list) | Medley, Deerfield Beach and 1 more, FL |  | Dec 30 |
 | Uvalde Nursing and Rehab | [Medical Records Clerk](https://carejobs.now/jobs/uvalde-nursing-and-rehab/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Uvalde, TX |  | Dec 30 |
+| VitalCore Health Strategies | [Medical Records Clerk](https://carejobs.now/jobs/vitalcore-health-strategies/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Clearwater, FL |  | Dec 30 |
 | Yakima Neighborhood Health Services | [Health Information Management Clerk - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/health-information-management-clerk-yakima-wa?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $18-$20.7/hr | Dec 30 |
 | Deer Meadows | [Medical Records Coordinator Clerk](https://carejobs.now/jobs/deer-meadows/medical-records-coordinator-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 29 |
 | Exalt Health Rehabilitation Hospital Sarasota | [Health Information Management Coordinator](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/health-information-management-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Venice, FL |  | Dec 29 |
@@ -61,7 +62,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Proliance Surgeons | [Health Information Management Clerk](https://carejobs.now/jobs/proliance-surgeons/health-information-management-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Burien, WA | $20-22 per hour | Dec 29 |
 | Grand River Health Main Campus | [Health Information Management Specialist](https://carejobs.now/jobs/grand-river-health-main-campus/health-information-management-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Rifle, CO | $18.9-$25.52/hr | Dec 28 |
 | HMG Healthcare | [Medical Records Coordinator](https://carejobs.now/jobs/hmg-healthcare/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Mission, TX |  | Dec 28 |
-| Huebner Creek Health & Rehabilitation | [Medical Records Clerk](https://carejobs.now/jobs/huebner-creek-health-and-rehabilitation/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 28 |
 | Kittitas Valley Healthcare | [Health Information Management Specialist I - Full Time (40 hours/week)](https://carejobs.now/jobs/kittitas-valley-healthcare/health-information-management-specialist-i-full-time-40-hours-week?utm_source=github&utm_medium=front-office-jobs-list) | Ellensburg, WA | $21.83 - $33.08/hour | Dec 28 |
 | Rialto Healthcare | [Health Information Specialist - Rialto, CA](https://carejobs.now/jobs/rialto-healthcare/health-information-specialist-rialto-ca?utm_source=github&utm_medium=front-office-jobs-list) | Rialto, CA | $23-$25/hr | Dec 28 |
 | Tohono O'odham Nation Healthcare | [Medical Records Technician - Tucson, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/medical-records-technician-tucson-az?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 28 |
@@ -84,7 +84,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Denver Health | [Release of Information Specialist - Correctional Care Part-Time](https://carejobs.now/jobs/denver-health/release-of-information-specialist-correctional-care-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $21.00 - $25.95 / hr | Dec 21 |
 | ScionHealth | [Health Information Management Technician FT Days](https://carejobs.now/jobs/scionhealth/health-information-management-technician-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, TX |  | Dec 21 |
 | Virtua Health | [HIM Specialist - Gastro](https://carejobs.now/jobs/virtua-health/him-specialist-gastro?utm_source=github&utm_medium=front-office-jobs-list) | Lumberton Township, NJ |  | Dec 21 |
-| Anthony L. Jordan Health | [HIM Specialist](https://carejobs.now/jobs/anthony-l-jordan-health/him-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $18-$19/hr | Dec 18 |
+| Anthony L. Jordan Health | [HIM Specialist](https://carejobs.now/jobs/anthony-l-jordan-health/him-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $18-$20.8/hr | Dec 18 |
 | Ochsner Health | [HIM Coordinator - Health Info Management](https://carejobs.now/jobs/ochsner-health/him-coordinator-health-info-management?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, LA |  | Dec 18 |
 | U. S. Digestive Health | [Medical Records Coordinator](https://carejobs.now/jobs/u-s-digestive-health/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Ephrata and Wyomissing, PA |  | Dec 18 |
 | Central Health | [HIM Document Imaging Specialist (REMOTE)](https://carejobs.now/jobs/central-health/him-document-imaging-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Austin, TX |  | Dec 17 |
@@ -134,7 +134,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | LifePoint Health | [Health Information Management Clerk](https://carejobs.now/jobs/lifepoint-health/health-information-management-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, CO |  | Dec 7 |
 | Mercy | [Health Information Technician - Full Time](https://carejobs.now/jobs/mercy/health-information-technician-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 7 |
 | Pioneers Memorial Healthcare District | [Medical Records Clerk - FT](https://carejobs.now/jobs/pioneers-memorial-healthcare-district/medical-records-clerk-ft?utm_source=github&utm_medium=front-office-jobs-list) | California | $19.28-$27.45/hr | Dec 7 |
-| UW Medicine | [Health Information Technician 2](https://carejobs.now/jobs/uw-medicine/health-information-technician-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $27.44 hourly | Dec 7 |
+| UW Medicine | [Health Information Technician 2 (On-Site)](https://carejobs.now/jobs/uw-medicine/health-information-technician-2-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $27.44 hourly | Dec 7 |
 | Universal Health Services | [Medical Records Technician (PRN)](https://carejobs.now/jobs/universal-health-services/medical-records-technician-prn?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 7 |
 | Eye Consultants of Atlanta | [Medical Records Clerk - Atlanta, GA](https://carejobs.now/jobs/eye-consultants-of-atlanta/medical-records-clerk-atlanta-ga?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 4 |
 | MorseLife Health Systems | [Medical Records Specialist](https://carejobs.now/jobs/morselife-health-systems/medical-records-specialist?utm_source=github&utm_medium=front-office-jobs-list) | West Palm Beach, FL |  | Dec 4 |
@@ -161,7 +161,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Overlake Medical Center | [Health Information Technician](https://carejobs.now/jobs/overlake-medical-center/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Bellevue, WA | $24.49 - $36.74/hour | Nov 25 |
 | Prime Healthcare | [Health Information Tech II](https://carejobs.now/jobs/prime-healthcare/health-information-tech-ii?utm_source=github&utm_medium=front-office-jobs-list) | National City, CA |  | Nov 25 |
 | The Cancer & Hematology Centers | [Health Information Specialist](https://carejobs.now/jobs/the-cancer-and-hematology-centers/health-information-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Norton Shores and Lansing, MI |  | Nov 25 |
-| Exalt Health Rehabilitation Hospital Sarasota | [Health Information Management Coordinator (RHIA / RHIT)](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/health-information-management-coordinator-rhia-rhit?utm_source=github&utm_medium=front-office-jobs-list) | Lakewood Ranch, FL |  | Nov 24 |
 | Integrated Services for Behavioral Health | [Medical Records Associate](https://carejobs.now/jobs/integrated-services-for-behavioral-health/medical-records-associate?utm_source=github&utm_medium=front-office-jobs-list) | Chillicothe, OH | $19.00 - $22.26 per hour | Nov 24 |
 | Sycamores | [Health Information Management Coordinator On-Call - Mobile Crisis Outreach Team Altadena](https://carejobs.now/jobs/sycamores/health-information-management-coordinator-on-call-mobile-crisis-outreach-team-altadena?utm_source=github&utm_medium=front-office-jobs-list) | Altadena, CA | $20 - $24 per hour | Nov 24 |
 | Sycamores | [Health Information Management Coordinator Overnight - Mobile Crisis Outreach Team Altadena](https://carejobs.now/jobs/sycamores/health-information-management-coordinator-overnight-mobile-crisis-outreach-team-altadena?utm_source=github&utm_medium=front-office-jobs-list) | Altadena, CA | $20 - $24 per hour | Nov 24 |
@@ -222,7 +221,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Universal Health Services | [Medical Records Clerk](https://carejobs.now/jobs/universal-health-services/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Clarion, PA |  | Oct 21 |
 | Vista Community Clinic | [Medical Records Tech - Per Diem](https://carejobs.now/jobs/vista-community-clinic/medical-records-tech-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Vista, CA | $22.00 - $23.00/hour | Oct 21 |
 | CommonSpirit Health | [HIM Specialist](https://carejobs.now/jobs/commonspirit-health/him-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Prescott, AZ | $18-$22.19/hr | Oct 20 |
+| El Camino Health | [HIM Specialist I - Per Diem - Days - Health Information Management - Operations](https://carejobs.now/jobs/el-camino-health/him-specialist-i-per-diem-days-health-information-management-operations?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $27.52 - $41.28 Hour | Oct 20 |
 | AltaMed Health Services | [Health Information Management Technician](https://carejobs.now/jobs/altamed-health-services/health-information-management-technician?utm_source=github&utm_medium=front-office-jobs-list) | Commerce, CA | $25.00 - $25.00 hourly | Oct 19 |
+| El Camino Health | [HIM Specialist II - FT - Days - HIMS - Medical Records @ MV](https://carejobs.now/jobs/el-camino-health/him-specialist-ii-ft-days-hims-medical-records-mv?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $30.34 - $45.50 Hour | Oct 19 |
 | Elderwood | [Medical Records Coordinator](https://carejobs.now/jobs/elderwood/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Liverpool, NY | $20.50/hr-$25.56/hr | Oct 19 |
 | Huntsville Hospital Health System | [HIM Specialist I, Decatur Morgan Hospital, Full-Time, Days](https://carejobs.now/jobs/hh-health-system/him-specialist-i-decatur-morgan-hospital-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, AL |  | Oct 19 |
 | Huntsville Hospital Health System | [HIM Specialist I-Crestwood Medical Center-FT-1st shift](https://carejobs.now/jobs/hh-health-system/him-specialist-i-crestwood-medical-center-ft-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Huntsville, AL |  | Oct 19 |
@@ -236,7 +237,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | NorthKey Community Care | [Health Information Management Technician](https://carejobs.now/jobs/northkey-community-care/health-information-management-technician?utm_source=github&utm_medium=front-office-jobs-list) | Covington, KY | $14.40 - $15.05/hour | Oct 13 |
 | CHS (Community Health Systems) | [HIM Specialist (Full-time, Days)](https://carejobs.now/jobs/chs-community-health-systems/him-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Key West, FL |  | Oct 9 |
 | Sea Mar Community Health Centers | [Health Information Management Clerk Temp](https://carejobs.now/jobs/sea-mar-community-health-centers/health-information-management-clerk-temp?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $21.30 Hourly | Oct 9 |
-| Roswell Park Comprehensive Cancer Center | [Health Information Management Coordinator (RP-N)](https://carejobs.now/jobs/roswell-park/health-information-management-coordinator-rp-n?utm_source=github&utm_medium=front-office-jobs-list) | Carlton House, NY |  | Oct 6 |
 | Northeast Georgia Health System | [HIM Health Information Management Tech Float - Saturday - Tuesday](https://carejobs.now/jobs/northeast-georgia-health-system/him-health-information-management-tech-float-saturday-tuesday?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Oct 5 |
 | Greenwood Center for Rehabilitation and Nursing | [Medical Records Coordinator](https://carejobs.now/jobs/greenwood-center-for-rehabilitation-and-nursing/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lewistown, PA |  | Oct 1 |
 | BayCare Health System | [Health Information Management Specialist Senior](https://carejobs.now/jobs/baycare-health-system/health-information-management-specialist-senior?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Sep 25 |

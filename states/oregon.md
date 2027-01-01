@@ -1,27 +1,27 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Oregon (2027)"
-description: "118 open healthcare front office, scheduling, billing and coding jobs in Oregon, at Legacy Health, St. Charles Health System, OHSU and others, with the pay each posting states. Updated every day."
+description: "125 open healthcare front office, scheduling, billing and coding jobs in Oregon, at Legacy Health, St. Charles Health System, OHSU and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Oregon (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (23), [Bend](../cities/bend-or.md) (9), [Salem](../cities/salem-or.md) (8), [Roseburg](../cities/roseburg-or.md) (6)
+By city: [Portland](../cities/portland-or.md) (23), [Bend](../cities/bend-or.md) (10), [Salem](../cities/salem-or.md) (7), [Roseburg](../cities/roseburg-or.md) (6)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (55), [Medical receptionists](#medical-receptionists) (20), [Medical administrative assistants](#medical-administrative-assistants) (9), [Medical schedulers](#medical-schedulers) (13), [Health unit coordinators](#health-unit-coordinators) (7), [Medical coders](#medical-coders) (8), [Health information technicians](#health-information-technicians) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (60), [Medical receptionists](#medical-receptionists) (22), [Medical administrative assistants](#medical-administrative-assistants) (9), [Medical schedulers](#medical-schedulers) (12), [Health unit coordinators](#health-unit-coordinators) (8), [Medical coders](#medical-coders) (8), [Health information technicians](#health-information-technicians) (6)
 
 ## Patient access representatives
 
-**55 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.87 and $27.42, with $25.63 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**60 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.30 and $27.19, with $24.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Samaritan Health Services | [Admitting Registrar](https://carejobs.now/jobs/samaritan-health-services/admitting-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Corvallis and Albany, OR | $19.52-$29.79/hr | Dec 30 |
+| Samaritan Health Services | [Admitting Registrar](https://carejobs.now/jobs/samaritan-health-services/admitting-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Corvallis, OR | $20.28-$29.79/hr | Dec 30 |
 | Virginia Garcia Memorial Health Center | [Patient Access Representative 1](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/patient-access-representative-1?utm_source=github&utm_medium=front-office-jobs-list) | Hillsboro, OR |  | Dec 29 |
 | Salem Health | [Registrar, Limited Duration](https://carejobs.now/jobs/salem-health/registrar-limited-duration?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR |  | Dec 29 |
 | Shriners Children's | [Patient Services Representative](https://carejobs.now/jobs/shriners-childrens/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Medford, OR |  | Dec 29 |
@@ -54,11 +54,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Medical receptionists
 
-**20 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.19 and $21.00, with $20.79 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.19 and $21.00, with $20.79 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tigard, OR |  | Dec 16 |
+| Virginia Garcia Memorial Health Center | [Receptionist Extra Functions On Call](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/receptionist-extra-functions-on-call?utm_source=github&utm_medium=front-office-jobs-list) | Beaverton, OR |  | Jan 1 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wilsonville, OR |  | Dec 31 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albany, OR |  | Dec 29 |
 | Touchmark | [Front Desk Overnight Shift](https://carejobs.now/jobs/touchmark/front-desk-overnight-shift?utm_source=github&utm_medium=front-office-jobs-list) | Bend, OR |  | Dec 29 |
 | Virginia Garcia Memorial Health Center | [Receptionist Extra Function](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/receptionist-extra-function?utm_source=github&utm_medium=front-office-jobs-list) | McMinnville, OR |  | Dec 29 |
@@ -81,7 +83,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Medical administrative assistants
 
-**9 open in Oregon. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Oregon. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -96,11 +98,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Medical schedulers
 
-**13 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.03 and $27.11, with $23.83 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.27 and $27.11, with $24.70 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Option Care Health | [Patient Scheduler - Remote PST](https://carejobs.now/jobs/option-care-health/patient-scheduler-remote-pst?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR | $17.87 - $29.78/hour | Dec 30 |
 | St. Charles Health System | [Scheduling Specialist - Radiation Oncology](https://carejobs.now/jobs/st-charles-health-system/scheduling-specialist-radiation-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Redmond, OR | $22.30 - $30.11/hour | Dec 21 |
 | Legacy Health | [Scheduler](https://carejobs.now/jobs/legacy-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Silverton, Portland and 1 more, OR | $22.32-$31.9/hr | Dec 17 |
 | Option Care Health | [Patient Scheduler](https://carejobs.now/jobs/option-care-health/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR | $16.61-$29.78/hr | Dec 17 |
@@ -116,10 +117,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Health unit coordinators
 
-**7 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.55 and $24.54, with $24.36 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.55 and $24.54, with $24.36 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| St. Charles Health System | [Unit Secretary Progressive Care Unit](https://carejobs.now/jobs/st-charles-health-system/unit-secretary-progressive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Bend, OR |  | Dec 31 |
 | Providence | [Health Unit Coordinator - Emergency Department](https://carejobs.now/jobs/providence/health-unit-coordinator-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR | $20-$29.08/hr | Dec 28 |
 | Providence | [Health Unit Coordinator - Emergency Services](https://carejobs.now/jobs/providence/health-unit-coordinator-emergency-services?utm_source=github&utm_medium=front-office-jobs-list) | Seaside, OR | $15.62-$27.10/hr | Dec 21 |
 | Legacy Health | [Unit Clerk](https://carejobs.now/jobs/legacy-health/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR | $19.83-$26.86/hr | Dec 17 |
@@ -130,7 +132,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Medical coders
 
-**8 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $36.89 and $43.88, with $40.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.89 and $43.88, with $40.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -145,7 +147,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (55),
 
 ## Health information technicians
 
-**6 open in Oregon. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/oregon?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Oregon. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/oregon?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

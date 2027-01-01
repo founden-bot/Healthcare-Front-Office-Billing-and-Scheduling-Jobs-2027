@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # IU Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at IU Health on this list. Updated Dec 31, 2026.** [IU Health on CareJobs.Now](https://carejobs.now/employers/iu-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**9 open healthcare front office, scheduling, billing and coding jobs at IU Health on this list. Updated Jan 1, 2027.** [IU Health on CareJobs.Now](https://carejobs.now/employers/iu-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 |---|---|---|---|
 | [Scheduler](https://carejobs.now/jobs/iu-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, IN |  | Dec 30 |
 | [Registration Specialist I - Ft Wayne - Full Time Days](https://carejobs.now/jobs/iu-health/registration-specialist-i-ft-wayne-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, IN |  | Dec 23 |
-| [Scheduler - Ft Wayne - Full Time Days](https://carejobs.now/jobs/iu-health/scheduler-ft-wayne-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, IN |  | Dec 23 |
 | [Registration Specialist](https://carejobs.now/jobs/iu-health/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Bedford and Bloomington, IN |  | Dec 22 |
 | [Secretary Departmental Part time](https://carejobs.now/jobs/iu-health/secretary-departmental-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 22 |
 | [Clinical Coding Specialist I - CICC Fishers](https://carejobs.now/jobs/iu-health/clinical-coding-specialist-i-cicc-fishers?utm_source=github&utm_medium=front-office-jobs-list) | Fishers, IN |  | Dec 21 |

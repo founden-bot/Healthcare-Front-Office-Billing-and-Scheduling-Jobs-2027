@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Maine (2027)"
-description: "73 open healthcare front office, scheduling, billing and coding jobs in Maine, at Northern Light Health, Down East Community Hospital, MaineGeneral Health and others, with the pay each posting states. Updated every day."
+description: "72 open healthcare front office, scheduling, billing and coding jobs in Maine, at Northern Light Health, Down East Community Hospital, MaineGeneral Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Maine (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-me.md) (10), [Bangor](../cities/bangor-me.md) (9), [Lewiston](../cities/lewiston-me.md) (8), [Augusta](../cities/augusta-me.md) (5)
+By city: [Bangor](../cities/bangor-me.md) (9), [Portland](../cities/portland-me.md) (9), [Lewiston](../cities/lewiston-me.md) (8), [Augusta](../cities/augusta-me.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (45), [Medical receptionists](#medical-receptionists) (10), [Medical administrative assistants](#medical-administrative-assistants) (6), [Medical schedulers](#medical-schedulers) (6), [Health unit coordinators](#health-unit-coordinators) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (44), [Medical receptionists](#medical-receptionists) (10), [Medical administrative assistants](#medical-administrative-assistants) (6), [Medical schedulers](#medical-schedulers) (6), [Health unit coordinators](#health-unit-coordinators) (6)
 
 ## Patient access representatives
 
-**45 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.20 and $22.96, with $22.16 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**44 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.26 and $22.96, with $22.50 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,11 +43,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 | Covenant Health (New England) | [Per diem PSR Rehab Services](https://carejobs.now/jobs/covenant-health-new-england/per-diem-psr-rehab-services?utm_source=github&utm_medium=front-office-jobs-list) | Lewiston, ME |  | Oct 30 |
 | Down East Community Hospital | [Patient Access Rep-PRN](https://carejobs.now/jobs/down-east-community-hospital/patient-access-rep-prn?utm_source=github&utm_medium=front-office-jobs-list) | Machias, ME |  | Oct 20 |
 | Martin's Point Health Care | [Care Team Patient Services Representative - 34 hours](https://carejobs.now/jobs/martins-point-health-care/care-team-patient-services-representative-34-hours?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20.20 - $24.95/hour | Oct 16 |
-| Greater Portland Health | [Patient Service Representative](https://carejobs.now/jobs/greater-portland-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $20-$21/hr | Sep 3 |
 
 ## Medical receptionists
 
-**10 open in Maine. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Maine. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,7 +63,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 
 ## Medical administrative assistants
 
-**6 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $23.25, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.25, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,7 +76,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 
 ## Medical schedulers
 
-**6 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.62 and $24.17, with $23.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.62 and $24.17, with $23.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -90,7 +89,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 
 ## Health unit coordinators
 
-**6 open in Maine. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maine?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Maine. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maine?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

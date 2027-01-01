@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Hawaii (2027)"
-description: "44 open healthcare front office, scheduling, billing and coding jobs in Hawaii, at Hawaii Health Systems, Adventist Health, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "45 open healthcare front office, scheduling, billing and coding jobs in Hawaii, at Hawaii Health Systems, Adventist Health, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Hawaii (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Big Island](../cities/big-island-hi.md) (8)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (20), [Medical administrative assistants](#medical-administrative-assistants) (13), [Health unit coordinators](#health-unit-coordinators) (11)
+Jump to: [Patient access representatives](#patient-access-representatives) (20), [Medical administrative assistants](#medical-administrative-assistants) (14), [Health unit coordinators](#health-unit-coordinators) (11)
 
 ## Patient access representatives
 
-**20 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.79 and $24.64, with $24.54 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.79 and $24.64, with $24.54 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,13 +34,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Medical administrative assistants
 
-**13 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.39 and $23.37, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.39 and $23.37, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hawaii Health Systems | [SECRETARY IV](https://carejobs.now/jobs/hawaii-health-systems/secretary-iv?utm_source=github&utm_medium=front-office-jobs-list) | Kauai, HI |  | Dec 31 |
 | Hawaii Health Systems | [Office Assistant V](https://carejobs.now/jobs/hawaii-health-systems/office-assistant-v?utm_source=github&utm_medium=front-office-jobs-list) | Big Island, HI |  | Dec 29 |
 | Hawaii Health Systems | [Office Assistant III](https://carejobs.now/jobs/hawaii-health-systems/office-assistant-iii?utm_source=github&utm_medium=front-office-jobs-list) | Big Island and Oahu, HI |  | Dec 14 |
-| Hawaii Health Systems | [Office Assistant V (ES1)](https://carejobs.now/jobs/hawaii-health-systems/office-assistant-v-es1?utm_source=github&utm_medium=front-office-jobs-list) | Kauai, HI |  | Dec 2 |
 | Sonic Healthcare USA | [Pathologist Secretary Float - Straub, Kapiolani and Pali Momi](https://carejobs.now/jobs/sonic-healthcare-usa/pathologist-secretary-float-straub-kapiolani-and-pali-momi?utm_source=github&utm_medium=front-office-jobs-list) | Aiea, HI | $20.89 - $22.68/hour | Nov 23 |
 | Fresenius Medical Care | [Clinic Administrative Assistant - Kapaa, HI](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-kapaa-hi?utm_source=github&utm_medium=front-office-jobs-list) | Kapaa, HI | $19 - $28/hour | Nov 17 |
 | Fresenius Medical Care | [Clinic Administrative Assistant - Waianae, HI](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-waianae-hi?utm_source=github&utm_medium=front-office-jobs-list) | Waianae, HI | $17.00 - $28.00/hour | Oct 14 |
@@ -51,7 +51,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Health unit coordinators
 
-**11 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.56 and $27.31, with $26.48 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.56 and $27.31, with $26.48 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

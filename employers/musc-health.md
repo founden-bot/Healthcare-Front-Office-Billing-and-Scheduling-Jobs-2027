@@ -5,19 +5,19 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # MUSC Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**15 open healthcare front office, scheduling, billing and coding jobs at MUSC Health on this list. Updated Dec 31, 2026.** [MUSC Health on CareJobs.Now](https://carejobs.now/employers/musc-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**15 open healthcare front office, scheduling, billing and coding jobs at MUSC Health on this list. Updated Jan 1, 2027.** [MUSC Health on CareJobs.Now](https://carejobs.now/employers/musc-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Financial Counselor I](https://carejobs.now/jobs/musc-health/financial-counselor-i?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, SC |  | Dec 31 |
+| [Patient Access Representative I](https://carejobs.now/jobs/musc-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Orangeburg, North Charleston and 2 more, SC |  | Dec 31 |
 | [Medical Office Assistant (MCP)](https://carejobs.now/jobs/musc-health/medical-office-assistant-mcp?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, Elgin and 3 more, SC |  | Dec 30 |
 | [Financial Counselor - MUSCP](https://carejobs.now/jobs/musc-health/financial-counselor-muscp?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Dec 29 |
 | [Medical Office Assistant - MUSCP](https://carejobs.now/jobs/musc-health/medical-office-assistant-muscp?utm_source=github&utm_medium=front-office-jobs-list) | West Ashley, Charleston and 1 more, SC |  | Dec 29 |
-| [Patient Access Coordinator](https://carejobs.now/jobs/musc-health/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 29 |
-| [Patient Access Representative I](https://carejobs.now/jobs/musc-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | North Charleston, Orangeburg and 2 more, SC |  | Dec 29 |
 | [Unit Secretary I](https://carejobs.now/jobs/musc-health/unit-secretary-i?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 29 |
 | [Clinic Scheduler](https://carejobs.now/jobs/musc-health/clinic-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | PPCP Appian and Charleston, SC |  | Dec 23 |
 | [Administrative Assistant II - Ambulatory Leadership](https://carejobs.now/jobs/musc-health/administrative-assistant-ii-ambulatory-leadership?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Dec 22 |

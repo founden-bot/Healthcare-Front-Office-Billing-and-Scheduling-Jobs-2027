@@ -1,32 +1,34 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in New Jersey (2027)"
-description: "531 open healthcare front office, scheduling, billing and coding jobs in New Jersey, at Capital Health, Virtua Health, RWJBarnabas Health and others, with the pay each posting states. Updated every day."
+description: "529 open healthcare front office, scheduling, billing and coding jobs in New Jersey, at Capital Health, RWJBarnabas Health, Virtua Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in New Jersey (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Camden](../cities/camden-nj.md) (8), [Paramus](../cities/paramus-nj.md) (7), [Morristown](../cities/morristown-nj.md) (6), [Newark](../cities/newark-nj.md) (6), [Marlton](../cities/marlton-nj.md) (5)
+By city: [Camden](../cities/camden-nj.md) (8), [Newark](../cities/newark-nj.md) (7), [Paramus](../cities/paramus-nj.md) (7), [Morristown](../cities/morristown-nj.md) (6), [Flemington](../cities/flemington-nj.md) (5), [Marlton](../cities/marlton-nj.md) (5), [Pennington](../cities/pennington-nj.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (161), [Medical receptionists](#medical-receptionists) (114), [Medical administrative assistants](#medical-administrative-assistants) (74), [Medical schedulers](#medical-schedulers) (54), [Health unit coordinators](#health-unit-coordinators) (82), [Medical coders](#medical-coders) (18), [Medical billers](#medical-billers) (21), [Health information technicians](#health-information-technicians) (7)
+Jump to: [Patient access representatives](#patient-access-representatives) (160), [Medical receptionists](#medical-receptionists) (114), [Medical administrative assistants](#medical-administrative-assistants) (75), [Medical schedulers](#medical-schedulers) (54), [Health unit coordinators](#health-unit-coordinators) (80), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (22), [Health information technicians](#health-information-technicians) (7)
 
 ## Patient access representatives
 
-**161 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.08 and $23.65, with $21.38 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**160 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.08 and $23.58, with $21.38 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Metro Vein Centers | [Patient Service Representative](https://carejobs.now/jobs/metro-vein-centers/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Jersey City, Brick Township and 1 more, NJ |  | Dec 31 |
+| Inspira Health | [Registrar- Patient Registration, Part-Time Varied Shifts, Woodbury](https://carejobs.now/jobs/inspira-health/registrar-patient-registration-part-time-varied-shifts-woodbury?utm_source=github&utm_medium=front-office-jobs-list) | Woodbury, NJ | $18.61-$26.58/hr | Dec 31 |
 | Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sewell and Cinnaminson Township, NJ |  | Dec 30 |
 | Capital Health | [Patient Access Rep I](https://carejobs.now/jobs/capital-health/patient-access-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Pennington, NJ | $18.21 - $22.74/hour | Dec 30 |
 | Capital Health | [Patient Access Rep I (Part-Time)](https://carejobs.now/jobs/capital-health/patient-access-rep-i-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Pennington and RMC, NJ | $18.21 - $22.74/hour | Dec 30 |
 | Summit Health and CityMD | [Patient Service Representative - Allergy](https://carejobs.now/jobs/summit-health-citymd/patient-service-representative-allergy?utm_source=github&utm_medium=front-office-jobs-list) | Fair Lawn, NJ | $18.13 - $22.02 Hourly | Dec 30 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Montclair Township, NJ |  | Dec 29 |
-| RWJBarnabas Health | [Patient Services Rep](https://carejobs.now/jobs/rwjbarnabas-health/patient-services-rep?utm_source=github&utm_medium=front-office-jobs-list) | Branchburg Township, Hamilton Township and 8 more, NJ | $20.63-$26.22/hr | Dec 29 |
+| RWJBarnabas Health | [Patient Services Rep](https://carejobs.now/jobs/rwjbarnabas-health/patient-services-rep?utm_source=github&utm_medium=front-office-jobs-list) | Branchburg Township, Toms River Township and 8 more, NJ | $20.63-$26.22/hr | Dec 29 |
 | Summit Health and CityMD | [Patient Service Representative](https://carejobs.now/jobs/summit-health-citymd/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Hackensack, NJ | $18.13-$22.02/hr | Dec 29 |
 | Summit Health and CityMD | [Patient Service Representative - Dermatology](https://carejobs.now/jobs/summit-health-citymd/patient-service-representative-dermatology?utm_source=github&utm_medium=front-office-jobs-list) | New Providence, NJ | $18.13 - $22.02 Hourly | Dec 29 |
 | Virtua Health | [Registrar - Lourdes - PT (1st Shift)](https://carejobs.now/jobs/virtua-health/registrar-lourdes-pt-1st-shift?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ |  | Dec 29 |
@@ -35,12 +37,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Atlantic Health | [Patient Access Representative, Full Time, Nights (11p-7a), Atlantic Health Morristown Medical Center](https://carejobs.now/jobs/atlantic-health/patient-access-representative-full-time-nights-11p-7a-atlantic-health-morristown-medical?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ | $18.5-$28.88/hr | Dec 28 |
 | Atlantic Health | [Patient Access Representative, Full Time, Days (7a-3p), Atlantic Health Newton Medical Center](https://carejobs.now/jobs/atlantic-health/patient-access-representative-full-time-days-7a-3p-atlantic-health-newton-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | Newton, NJ | $18.5-$28.88/hr | Dec 28 |
 | Capital Health | [Patient Access Rep II FT](https://carejobs.now/jobs/capital-health/patient-access-rep-ii-ft?utm_source=github&utm_medium=front-office-jobs-list) | New Jersey | $18.57 - $23.23/hour | Dec 28 |
-| Metro Vein Centers | [Patient Service Representative](https://carejobs.now/jobs/metro-vein-centers/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Brick Township and Warren & Florham Park, NJ |  | Dec 26 |
 | AtlantiCare | [Patient Access Asso Level I](https://carejobs.now/jobs/atlanticare/patient-access-asso-level-i?utm_source=github&utm_medium=front-office-jobs-list) | Atlantic City, Galloway Township and 1 more, NJ | $17.5-$25.17/hr | Dec 24 |
-| Hunterdon Health Care System | [Patient Service Representative](https://carejobs.now/jobs/hunterdon-health-care-system/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, Hampton and 5 more, NJ | $19-$23.75/hr | Dec 24 |
+| Hunterdon Health Care System | [Patient Service Representative](https://carejobs.now/jobs/hunterdon-health-care-system/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, Hampton and 4 more, NJ | $19-$23.75/hr | Dec 24 |
 | Hunterdon Health Care System | [Patient Service Representative III](https://carejobs.now/jobs/hunterdon-health-care-system/patient-service-representative-iii?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $19-$23.75/hr | Dec 24 |
 | RWJBarnabas Health | [Patient Access Representative](https://carejobs.now/jobs/rwjbarnabas-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Livingston Township, Rahway and 6 more, NJ | $20.63-$26.39/hr | Dec 24 |
-| Valley Health System (New Jersey) | [Registrar, Patient Access Mahwah Diagnostic Imaging, Full Time, Day](https://carejobs.now/jobs/valley-health-system-nj/registrar-patient-access-mahwah-diagnostic-imaging-full-time-day?utm_source=github&utm_medium=front-office-jobs-list) | Mahwah Township, NJ | $20.86 - $26.07/hour | Dec 24 |
 | St. Luke's University Health Network | [OP Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Clinton and Belvidere, NJ |  | Dec 23 |
 | Virtua Health | [Registrar - Camden - Per Diem](https://carejobs.now/jobs/virtua-health/registrar-camden-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ |  | Dec 23 |
 | Virtua Health | [Registrar - Marlton - Per Diem](https://carejobs.now/jobs/virtua-health/registrar-marlton-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Marlton, NJ |  | Dec 23 |
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Medical receptionists
 
-**114 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.00, with $19.30 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**114 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.63 and $20.93, with $19.05 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -63,19 +63,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson Township, NJ |  | Dec 22 |
 | American Family Care | [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Skillman, NJ | $14-$22/hr | Oct 12 |
 | Carbon Health | [Medical Receptionist - Part Time](https://carejobs.now/jobs/carbon-health/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Wall Township, NJ |  | Oct 1 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | West Orange Township, Hillsborough Township and 1 more, NJ |  | Dec 31 |
+| Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tinton Falls, NJ |  | Dec 31 |
+| Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Freehold Township, NJ | $12.41-$20/hr | Dec 31 |
 | Mid Atlantic Retina | [Front Desk](https://carejobs.now/jobs/mid-atlantic-retina/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Sewell and Vineland, NJ |  | Dec 30 |
-| CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Parsippany and Whippany, NJ | $15-$25/hr | Dec 29 |
+| CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Whippany and Parsippany, NJ | $15-$25/hr | Dec 29 |
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cape May Court House, NJ |  | Dec 29 |
-| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | West Orange Township, Hillsborough Township and 1 more, NJ |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Paramus, NJ |  | Dec 29 |
-| Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tinton Falls, NJ |  | Dec 29 |
 | AristaCare At Norwood Terrace | [Receptionist](https://carejobs.now/jobs/aristacare-at-norwood-terrace/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Plainfield, NJ |  | Dec 29 |
-| Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Freehold Township, NJ | $17-$20/hr | Dec 29 |
 | Everleap Fertility | [Front Desk/Patient Services Coordinator](https://carejobs.now/jobs/everleap-fertility/front-desk-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Basking Ridge, NJ | $20-$24/hr | Dec 28 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Matawan, Manchester Township and 1 more, NJ |  | Dec 28 |
 | National Vision | [Front Desk Receptionist - Part Time - Bilingual Spanish](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time-bilingual-spanish?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton Township, NJ |  | Dec 28 |
 | OCLI Vision | [Medical Receptionist](https://carejobs.now/jobs/ocli-vision/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ | $18-$24/hr | Dec 28 |
-| Dental365 | [Dental Front Desk Coordinator](https://carejobs.now/jobs/dental365/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Westfield, NJ | $20-$28/hr | Dec 24 |
 | Hunterdon Health Care System | [Front Desk Coordinator](https://carejobs.now/jobs/hunterdon-health-care-system/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | White House Station, NJ | $18-$22.50/hr | Dec 22 |
 | Premise Health | [Medical Office Receptionist](https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ |  | Dec 22 |
 | RWJBarnabas Health | [Radiology Sched/Receptionist, Radiology Support Services](https://carejobs.now/jobs/rwjbarnabas-health/radiology-sched-receptionist-radiology-support-services?utm_source=github&utm_medium=front-office-jobs-list) | Livingston Township, NJ | $19.75 - $23.75 per hour | Dec 22 |
@@ -88,14 +87,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Ridgewood, NJ |  | Dec 17 |
 | Atria Senior Living | [Receptionist](https://carejobs.now/jobs/atria-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cranford Township, NJ | $13-$24/hr | Dec 17 |
 | American Family Care | [AFC Urgent Care Medical Receptionist Somerset New Jersey](https://carejobs.now/jobs/american-family-care/afc-urgent-care-medical-receptionist-somerset-new-jersey?utm_source=github&utm_medium=front-office-jobs-list) | Somerset, NJ | $18-$22/hr | Dec 17 |
+| Erickson Senior Living | [Front Desk](https://carejobs.now/jobs/erickson-senior-living/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Pompton Plains, NJ | $18.00/hour | Dec 17 |
 
 ## Medical administrative assistants
 
-**74 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.64 and $25.01, with $21.73 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**75 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.64 and $25.32, with $21.73 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, NJ |  | Dec 30 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, NJ |  | Dec 31 |
+| RWJBarnabas Health | [Administrative Assistant, Dialysis Unit O/P Satellite](https://carejobs.now/jobs/rwjbarnabas-health/administrative-assistant-dialysis-unit-o-p-satellite?utm_source=github&utm_medium=front-office-jobs-list) | Linden, NJ | $20.00- $26.00 per hour | Dec 31 |
+| United Methodist Communities | [Senior Living Administrative Assistant](https://carejobs.now/jobs/united-methodist-communities/senior-living-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Plainfield, NJ | $17.49-$19.67/hr | Dec 31 |
 | Virtua Health | [Office Assistant - Centralized Registration (TRAVEL & FLEXIBILITY REQUIRED)](https://carejobs.now/jobs/virtua-health/office-assistant-centralized-registration-travel-flexibility-required?utm_source=github&utm_medium=front-office-jobs-list) | Sewell, NJ |  | Dec 30 |
 | Atlantic Health | [Administrative Assistant](https://carejobs.now/jobs/atlantic-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ | $20.97-$34.64/hr | Dec 29 |
 | Atlantic Health | [Secretary/Technician](https://carejobs.now/jobs/atlantic-health/secretary-technician?utm_source=github&utm_medium=front-office-jobs-list) | Summit, NJ | $20.97-$34.64/hr | Dec 29 |
@@ -116,22 +118,21 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Hackensack Meridian Health | [Medical Office Specialist - Physician Practice](https://carejobs.now/jobs/hackensack-meridian-health/medical-office-specialist-physician-practice?utm_source=github&utm_medium=front-office-jobs-list) | Neptune City, Metuchen and 3 more, NJ | $20.64 Hourly | Dec 16 |
 | Hackensack Meridian Health | [Secretary III (Full-Time) - Day](https://carejobs.now/jobs/hackensack-meridian-health/secretary-iii-full-time-day?utm_source=github&utm_medium=front-office-jobs-list) | Hazlet Township, NJ | $20.64 Hourly | Dec 16 |
 | Aculabs | [Administrative Assistant](https://carejobs.now/jobs/aculabs/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | East Brunswick Township, NJ | $17/hr | Dec 15 |
-| AtlantiCare | [Administrative Assistant - John Brooks Recovery Center - Mays Landing - Full-Time Days](https://carejobs.now/jobs/atlanticare/administrative-assistant-john-brooks-recovery-center-mays-landing-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Mays Landing and Pleasantville, NJ | $16.65-$23.31/hr | Dec 9 |
-| United Methodist Communities | [Administrative Assistant - Senior Housing](https://carejobs.now/jobs/united-methodist-communities/administrative-assistant-senior-housing?utm_source=github&utm_medium=front-office-jobs-list) | Plainfield, NJ | $17.49-$19.67/hr | Dec 7 |
+| Catholic Charities of the Archdiocese of Newark | [Administrative Assistant (PT)](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/administrative-assistant-pt?utm_source=github&utm_medium=front-office-jobs-list) | Jersey City, NJ | $20-$22/hr | Dec 5 |
 | University Hospital (Newark) | [Medical Office Assistant - ACS - Surgical](https://carejobs.now/jobs/university-hospital-newark/medical-office-assistant-acs-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Newark, NJ | $23.48-$24.7/hr | Dec 2 |
 | KabaFusion | [Nursing Administrative Assistant](https://carejobs.now/jobs/kabafusion/nursing-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hammonton, NJ | $20-$24/hr | Nov 27 |
 | Cooper University Health Care | [Administrative Assistant](https://carejobs.now/jobs/cooper-university-health-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ | $21.00 - $33.00/hour | Nov 25 |
 | New Brunswick Counseling Center | [Administrative Assistant Front Desk](https://carejobs.now/jobs/new-brunswick-counseling-center/administrative-assistant-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Mount Holly Township, NJ |  | Nov 25 |
 | Prime Healthcare | [Department Secretary - Clinic](https://carejobs.now/jobs/prime-healthcare/department-secretary-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Passaic, NJ |  | Nov 24 |
 | Hunterdon Health Care System | [Medical Secretary](https://carejobs.now/jobs/hunterdon-health-care-system/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $20.5-$25.63/hr | Nov 23 |
-| University Hospital (Newark) | [Medical Office Assistant - ACS - DENTAL](https://carejobs.now/jobs/university-hospital-newark/medical-office-assistant-acs-dental?utm_source=github&utm_medium=front-office-jobs-list) | Newark, NJ | $23.48/hr | Nov 21 |
 
 ## Medical schedulers
 
-**54 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $23.73, with $21.13 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**54 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.73, with $21.13 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hunterdon Health Care System | [Scheduler](https://carejobs.now/jobs/hunterdon-health-care-system/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $21.00 Hourly | Dec 31 |
 | Affirmed Home Care | [Scheduling Coordinator](https://carejobs.now/jobs/affirmed-home-care/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Rochelle Park Township and East Brunswick Township, NJ | $60000-$70000/yr | Dec 29 |
 | New York Community Care | [Home Care Scheduling Coordinator (Spanish), $50,000.00-$60,000.00 + Excellent Job Environment!](https://carejobs.now/jobs/new-york-community-care/home-care-scheduling-coordinator-spanish-50-000-00-60-000-00-excellent-job-environment?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth, NJ | $50000-$60000/yr | Dec 29 |
 | RWJBarnabas Health | [Scheduler](https://carejobs.now/jobs/rwjbarnabas-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Rahway and Somerville, NJ | $19-$24/hr | Dec 28 |
@@ -161,25 +162,23 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Jefferson Health | [Central Scheduling Representative](https://carejobs.now/jobs/jefferson-health/central-scheduling-representative?utm_source=github&utm_medium=front-office-jobs-list) | Camden County, NJ | $17.00 to $22.98 Hourly | Nov 18 |
 | Atlantic Health | [Procedure Scheduler/Echo Billing](https://carejobs.now/jobs/atlantic-health/procedure-scheduler-echo-billing?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, NJ | $20.97-$34.64/hr | Nov 17 |
 | Prime Healthcare | [Scheduler](https://carejobs.now/jobs/prime-healthcare/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Denville Township, NJ | $15.92-$22/hr | Nov 11 |
-| Capital Health | [Central Scheduler I](https://carejobs.now/jobs/capital-health/central-scheduler-i?utm_source=github&utm_medium=front-office-jobs-list) | New Jersey | $18.21 - $22.74/hour | Nov 11 |
 
 ## Health unit coordinators
 
-**82 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.65 and $21.14, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**80 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.65 and $21.14, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| RWJBarnabas Health | [Unit Secretary](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, Toms River Township and 3 more, NJ | $16.36-$20.14/hr | Dec 29 |
+| RWJBarnabas Health | [Unit Secretary](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton Township, Somerville and 3 more, NJ | $16.48-$20.14/hr | Dec 30 |
 | Virtua Health | [Unit Secretary, Cardiology, Full-Time Days, Camden](https://carejobs.now/jobs/virtua-health/unit-secretary-cardiology-full-time-days-camden?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ |  | Dec 29 |
 | CareOne | [Unit Secretary](https://carejobs.now/jobs/careone/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Holmdel Township, New Milford and 1 more, NJ |  | Dec 24 |
 | Hunterdon Health Care System | [Unit Coordinator](https://carejobs.now/jobs/hunterdon-health-care-system/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $20-$25/hr | Dec 24 |
-| RWJBarnabas Health | [Unit Secretary, Labor and Delivery](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-labor-and-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth, NJ | $19.56/hr | Dec 24 |
-| RWJBarnabas Health | [Unit Secretary, OB Support Center](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-ob-support-center?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth, NJ | $19.56/hr | Dec 23 |
 | Virtua Health | [Unit Secretary, NICU, Part Time Night, Voorhees](https://carejobs.now/jobs/virtua-health/unit-secretary-nicu-part-time-night-voorhees?utm_source=github&utm_medium=front-office-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | Capital Health | [Unit Secretary - Neuro Telemetry - Trenton - Full Time - Nights](https://carejobs.now/jobs/capital-health/unit-secretary-neuro-telemetry-trenton-full-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | RMC, NJ | $17.00 - $20.85/hour | Dec 22 |
 | Cedar Grove Respiratory and Nursing | [Unit Clerk](https://carejobs.now/jobs/cedar-grove-respiratory-and-nursing/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Monroe Township, NJ |  | Dec 22 |
+| RWJBarnabas Health | [Unit Secretary, Cardiac Post CTICU](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-cardiac-post-cticu?utm_source=github&utm_medium=front-office-jobs-list) | Newark, NJ | $21.14/hr | Dec 21 |
+| RWJBarnabas Health | [Unit Secretary, Nursing Step Down](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary-nursing-step-down?utm_source=github&utm_medium=front-office-jobs-list) | Newark, NJ | $21.14/hr | Dec 21 |
 | Avalon Rehabilitation & Care Center | [Unit Clerk](https://carejobs.now/jobs/avalon-rehabilitation-and-care-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wayne Township, NJ | $19-$21/hr | Dec 18 |
-| Shore Medical Center | [HUC/Aide](https://carejobs.now/jobs/shore-medical-center/huc-aide?utm_source=github&utm_medium=front-office-jobs-list) | Somers Point, NJ | $17.50 - $24.76 hourly | Dec 17 |
 | Prime Healthcare | [Unit Secretary](https://carejobs.now/jobs/prime-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Denville Township and Boonton Township, NJ |  | Dec 17 |
 | Autumn Lake Healthcare at Salem County | [Unit Clerk/Medical Records](https://carejobs.now/jobs/autumn-lake-healthcare-at-salem-county/unit-clerk-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Swedesboro, NJ | $17/hr | Dec 16 |
 | Hackensack Meridian Health | [Unit Secretary/Monitor Tech-Ocean-Intermediate Care-Full Time-Nights-Benefits](https://carejobs.now/jobs/hackensack-meridian-health/unit-secretary-monitor-tech-ocean-intermediate-care-full-time-nights-benefits?utm_source=github&utm_medium=front-office-jobs-list) | Brick Township, NJ | $21.15 Hourly | Dec 16 |
@@ -195,20 +194,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 | Inspira Health | [Unit Clerk - Emergency Room - Woodbury - PT - Nights](https://carejobs.now/jobs/inspira-health/unit-clerk-emergency-room-woodbury-pt-nights?utm_source=github&utm_medium=front-office-jobs-list) | Woodbury, NJ | $18.09-$25.85/hr | Dec 4 |
 | Inspira Health | [Unit Clerk - Emergency Room - Woodbury - PT - Days](https://carejobs.now/jobs/inspira-health/unit-clerk-emergency-room-woodbury-pt-days?utm_source=github&utm_medium=front-office-jobs-list) | Woodbury, NJ | $18.09-$25.85/hr | Dec 2 |
 | Select Medical | [Unit Secretary - Per Diem](https://carejobs.now/jobs/select-medical/unit-secretary-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Galloway Township, NJ | $20-$21/hr | Dec 1 |
-| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Madison, NJ |  | Nov 25 |
 | Ardent Health | [Unit Clerk Med Surg](https://carejobs.now/jobs/ardent-health/unit-clerk-med-surg?utm_source=github&utm_medium=front-office-jobs-list) | Montclair Township, NJ | $19.04-$24.75/hr | Nov 25 |
 | Complete Care at Bayshore | [Unit Clerk](https://carejobs.now/jobs/complete-care-at-bayshore/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Holmdel Township, NJ | $20-$22.5/hr | Nov 11 |
 | Axia Care Center | [Unit Clerk](https://carejobs.now/jobs/axia-care-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | City of Orange Township, NJ | $18.00 per hour | Nov 11 |
+| Hudson Regional Health | [Unit Secretary](https://carejobs.now/jobs/hudson-regional-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Bayonne, NJ | $18.29-$26.13/hr | Nov 3 |
+| Capital Health | [Unit Secretary - Central Resource Office - Hopewell - Full-time - 11am-11pm](https://carejobs.now/jobs/capital-health/unit-secretary-central-resource-office-hopewell-full-time-11am-11pm?utm_source=github&utm_medium=front-office-jobs-list) | Pennington, NJ | $17.00 - $20.85/hour | Nov 3 |
 
 ## Medical coders
 
-**18 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.44 and $40.05, with $35.84 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.44 and $40.28, with $36.41 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Virtua Health | [Coder - Physician Practice - CPC Required](https://carejobs.now/jobs/virtua-health/coder-physician-practice-cpc-required?utm_source=github&utm_medium=front-office-jobs-list) | Marlton, NJ |  | Dec 30 |
 | Virtua Health | [HIM Coder - Remote/Voorhees (FT) CCS Required](https://carejobs.now/jobs/virtua-health/him-coder-remote-voorhees-ft-ccs-required?utm_source=github&utm_medium=front-office-jobs-list) | Marlton, NJ | $26.22 - $40.65/hour | Dec 14 |
-| Capital Health | [Hospital Outpatient Coder I - FT - Day - HIM Facility Coding Remote (NJ, PA, AL)](https://carejobs.now/jobs/capital-health/hospital-outpatient-coder-i-ft-day-him-facility-coding-remote-nj-pa-al?utm_source=github&utm_medium=front-office-jobs-list) | Telecommuters, NJ | $21.76 - $28.28/hour | Dec 10 |
 | Ensemble Health Partners | [Specialized Cardiovascular Coder](https://carejobs.now/jobs/ensemble-health-partners/specialized-cardiovascular-coder?utm_source=github&utm_medium=front-office-jobs-list) | Westwood, NJ | $32.65-$49.52/hr | Dec 10 |
 | Hackensack Meridian Health | [Outpatient Coder IV](https://carejobs.now/jobs/hackensack-meridian-health/outpatient-coder-iv?utm_source=github&utm_medium=front-office-jobs-list) | Holmdel Township, NJ | $40.28 Hourly | Dec 9 |
 | Cooper University Health Care | [Coder III PRN - Remote](https://carejobs.now/jobs/cooper-university-health-care/coder-iii-prn-remote?utm_source=github&utm_medium=front-office-jobs-list) | Camden, NJ | $31.00 - $53.00/hour | Dec 8 |
@@ -226,10 +225,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Medical billers
 
-**21 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.86 and $26.26, with $23.47 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.93 and $27.13, with $23.47 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MAX Surgical Specialty Management | [Revenue Cycle Specialist-Full Cycle/Oral Surgery](https://carejobs.now/jobs/max-surgical-specialty-management/revenue-cycle-specialist-full-cycle-oral-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Parsippany, NJ | $27-33 per hour | Dec 31 |
 | Valley Health System (New Jersey) | [Billing Specialist](https://carejobs.now/jobs/valley-health-system-nj/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Paramus, NJ | $20.86 - $26.07/hour | Dec 30 |
 | Community Options | [Billing Specialist](https://carejobs.now/jobs/community-options/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Princeton, NJ | $55,000 per year | Dec 29 |
 | Prime Healthcare | [Billing Specialist](https://carejobs.now/jobs/prime-healthcare/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Denville Township, NJ |  | Dec 17 |
@@ -254,7 +254,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (161)
 
 ## Health information technicians
 
-**7 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.67, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $22.67, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/new-jersey?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

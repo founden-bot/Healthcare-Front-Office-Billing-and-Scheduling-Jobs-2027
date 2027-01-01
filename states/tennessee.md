@@ -1,27 +1,30 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)"
-description: "290 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at CHS (Community Health Systems), Covenant Health, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "297 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, Vanderbilt University Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Knoxville](../cities/knoxville-tn.md) (25), [Nashville](../cities/nashville-tn.md) (25), [Memphis](../cities/memphis-tn.md) (21), [Franklin](../cities/franklin-tn.md) (12), [Chattanooga](../cities/chattanooga-tn.md) (7), [Germantown](../cities/germantown-tn.md) (7), [Cookeville](../cities/cookeville-tn.md) (6)
+By city: [Nashville](../cities/nashville-tn.md) (25), [Knoxville](../cities/knoxville-tn.md) (23), [Memphis](../cities/memphis-tn.md) (21), [Franklin](../cities/franklin-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (9), [Cookeville](../cities/cookeville-tn.md) (6), [Germantown](../cities/germantown-tn.md) (6), [Murfreesboro](../cities/murfreesboro-tn.md) (6)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (121), [Medical receptionists](#medical-receptionists) (48), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (27), [Health unit coordinators](#health-unit-coordinators) (33), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (12)
+Jump to: [Patient access representatives](#patient-access-representatives) (127), [Medical receptionists](#medical-receptionists) (48), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (28), [Health unit coordinators](#health-unit-coordinators) (33), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (12)
 
 ## Patient access representatives
 
-**121 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.41 and $21.15, with $20.45 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**127 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.41 and $21.15, with $20.45 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Williamson Health | [Patient Services Specialist - Main Campus - Full Time Days](https://carejobs.now/jobs/williamson-health/patient-services-specialist-main-campus-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Jan 1 |
+| LifePoint Health | [Registrar](https://carejobs.now/jobs/lifepoint-health/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, TN |  | Dec 31 |
 | Erlanger Health | [Patient Service Rep Lead, Pediatric Referral Center](https://carejobs.now/jobs/erlanger-health/patient-service-rep-lead-pediatric-referral-center?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Dec 31 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City, Mountain City and 1 more, TN |  | Dec 31 |
 | Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 30 |
 | Vanderbilt University Medical Center | [Registration Specialist, ED (Shift: 10:00a - 10:00p) - ONSITE](https://carejobs.now/jobs/vanderbilt-university-medical-center/registration-specialist-ed-shift-10-00a-10-00p-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 30 |
 | CHS (Community Health Systems) | [ER Registrar](https://carejobs.now/jobs/chs-community-health-systems/er-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson City, TN |  | Dec 29 |
@@ -31,13 +34,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 | Option Care Health | [Patient Registration Specialist](https://carejobs.now/jobs/option-care-health/patient-registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $17.02 - $28.38/hour | Dec 28 |
 | Tennessee Oncology | [Patient Services Coordinator](https://carejobs.now/jobs/tennessee-oncology/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, Mount Juliet and 1 more, TN |  | Dec 28 |
 | Vanderbilt University Medical Center | [Patient Service Specialist - Urology Clinic](https://carejobs.now/jobs/vanderbilt-university-medical-center/patient-service-specialist-urology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 27 |
-| LifePoint Health | [Registrar](https://carejobs.now/jobs/lifepoint-health/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, TN |  | Dec 24 |
 | Vanderbilt University Medical Center | [Patient Service Specialist - Williamson County Primary Care Clinic](https://carejobs.now/jobs/vanderbilt-university-medical-center/patient-service-specialist-williamson-county-primary-care-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 24 |
 | Ascension | [Patient Service Representative Neurology](https://carejobs.now/jobs/ascension/patient-service-representative-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, TN | $17.39-$23.53/hr | Dec 23 |
 | Ascension | [Patient Service Representative Primary Care](https://carejobs.now/jobs/ascension/patient-service-representative-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Nashville and Brentwood, TN | $17.39-$23.53/hr | Dec 23 |
+| Murfreesboro Medical Clinic | [Gastroenterology - Patient Experience Associate - Full Time](https://carejobs.now/jobs/murfreesboro-medical-clinic/gastroenterology-patient-experience-associate-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, TN |  | Dec 23 |
 | Ballad Health | [Patient Service Representative](https://carejobs.now/jobs/ballad-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Kingsport, Johnson City and 1 more, TN |  | Dec 23 |
 | East Tennessee Children's Hospital | [ER Registration Rep PRN DAYS](https://carejobs.now/jobs/east-tennessee-childrens-hospital/er-registration-rep-prn-days?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 23 |
-| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mountain City, Kingsport and 1 more, TN |  | Dec 23 |
 | Ensemble Health Partners | [Patient Access Specialist-AFTERNOON SHIFT](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-afternoon-shift?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN | $16.83-$26.20/hr | Dec 23 |
 | University Physicians' Association | [Patient Service Rep - Cole Neuroscience Center Northshore](https://carejobs.now/jobs/university-physicians-association/patient-service-rep-cole-neuroscience-center-northshore?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 22 |
 | LifePoint Health | [Financial Counselor](https://carejobs.now/jobs/lifepoint-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Athens, TN |  | Dec 22 |
@@ -47,27 +49,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 | University Clinical Health | [Patient Services Coordinator](https://carejobs.now/jobs/university-clinical-health/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 17 |
 | CHS (Community Health Systems) | [Insurance Verification Representative](https://carejobs.now/jobs/chs-community-health-systems/insurance-verification-representative?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
 | University Physicians' Association | [Check-Out Patient Service Rep](https://carejobs.now/jobs/university-physicians-association/check-out-patient-service-rep?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
+| Murfreesboro Medical Clinic | [Rheumatology - Patient Experience Associate - Full-Time](https://carejobs.now/jobs/murfreesboro-medical-clinic/rheumatology-patient-experience-associate-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, TN |  | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Dickson and Hendersonville, TN |  | Dec 17 |
-| The US Oncology Network | [Patient Services Coordinator](https://carejobs.now/jobs/the-us-oncology-network/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City and Knoxville, TN |  | Dec 16 |
-| Covenant Health | [Patient Registration Specialist](https://carejobs.now/jobs/covenant-health/patient-registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lenoir City, Knoxville and 1 more, TN |  | Dec 16 |
-| Acadia Healthcare | [Financial Counselor](https://carejobs.now/jobs/acadia-healthcare/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 16 |
 
 ## Medical receptionists
 
-**48 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $18.91, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**48 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.91, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hixson, Ooltewah and 6 more, TN |  | Dec 30 |
 | Blood Assurance | [Medical Receptionist - Cookeville](https://carejobs.now/jobs/blood-assurance/medical-receptionist-cookeville?utm_source=github&utm_medium=front-office-jobs-list) | Cookeville, TN | $15/hour | Oct 23 |
 | Humana | [Medical Receptionist](https://carejobs.now/jobs/humana/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $38,000 - $45,800 per year | Oct 14 |
+| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, Ooltewah and 1 more, TN |  | Dec 31 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, TN |  | Dec 31 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN | $15-$19.50/hr | Dec 31 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Madison, TN | $38,000-$50,400/yr | Dec 31 |
+| PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Clarksville, TN |  | Dec 31 |
 | Brightli | [Medical Front Desk Receptionist](https://carejobs.now/jobs/brightli/medical-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hohenwald, TN |  | Dec 30 |
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Madison, TN | $38,000-$50,400/yr | Dec 30 |
-| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, TN |  | Dec 29 |
 | The Aspenwood Company | [Front Desk Concierge / $2,000 Sign on Bonus!](https://carejobs.now/jobs/the-aspenwood-company/front-desk-concierge-2-000-sign-on-bonus?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 29 |
 | Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $38,000-$50,400/yr | Dec 29 |
-| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Ooltewah, Cleveland and 1 more, TN |  | Dec 28 |
 | LifePoint Health | [Receptionist - Float](https://carejobs.now/jobs/lifepoint-health/receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, TN |  | Dec 24 |
 | LCS (Life Care Services) | [Overnight Front Desk Concierge](https://carejobs.now/jobs/lcs-life-care-services/overnight-front-desk-concierge?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $19/hr | Dec 22 |
 | The Joint Chiropractic | [Front Desk Coordinator - Knoxville, TN](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-knoxville-tn?utm_source=github&utm_medium=front-office-jobs-list) | Maryville and Knoxville, TN | $18-$22/hr | Dec 18 |
@@ -82,7 +83,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 | Shared Practices Group | [Patient Care Coordinator/Receptionist](https://carejobs.now/jobs/shared-practices-group/patient-care-coordinator-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN | $19-$22/hr | Dec 10 |
 | Vanderbilt University Medical Center | [Medical Receptionist (Cath Lab Holding Room) 6:00-18:30 (VUH)](https://carejobs.now/jobs/vanderbilt-university-medical-center/medical-receptionist-cath-lab-holding-room-6-00-18-30-vuh?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 9 |
 | RAYUS Radiology | [Front Office Associate](https://carejobs.now/jobs/rayus-radiology/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, TN |  | Dec 8 |
-| PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Goodlettsville and Clarksville, TN |  | Dec 4 |
 | Bradford Health Services | [Receptionist](https://carejobs.now/jobs/bradford-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, TN |  | Dec 3 |
 | CommonSpirit Health | [Float Clinic Receptionist](https://carejobs.now/jobs/commonspirit-health/float-clinic-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN | $15.67-$22.14/hr | Dec 3 |
 | Charter Senior Living | [Weekend Receptionist](https://carejobs.now/jobs/charter-senior-living/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | White House, TN | $15-$16/hr | Dec 2 |
@@ -91,11 +91,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 
 ## Medical administrative assistants
 
-**18 open in Tennessee. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Tennessee. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Harmony Senior Services | [Administrative Assistant](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, Brentwood and 1 more, TN |  | Dec 30 |
+| Harmony Senior Services | [Administrative Assistant](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro and Brentwood, TN |  | Dec 30 |
 | Vanderbilt University Medical Center | [Administrative Assistant - On Site](https://carejobs.now/jobs/vanderbilt-university-medical-center/administrative-assistant-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 29 |
 | Ballad Health | [Department Secretary](https://carejobs.now/jobs/ballad-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Greeneville, TN |  | Dec 23 |
 | Vanderbilt University Medical Center | [Sr Administrative Assistant](https://carejobs.now/jobs/vanderbilt-university-medical-center/sr-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 18 |
@@ -113,10 +113,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 
 ## Medical schedulers
 
-**27 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.50 and $20.07, with $18.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.07, with $18.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Erlanger Health | [Perioperative Scheduling Specialist - Craniofacial Program - Full-Time](https://carejobs.now/jobs/erlanger-health/perioperative-scheduling-specialist-craniofacial-program-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Jan 1 |
+| West Cancer Center | [Patient Scheduling Coordinator - Full Time - Wolf River](https://carejobs.now/jobs/west-cancer-center/patient-scheduling-coordinator-full-time-wolf-river?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 31 |
 | SYNERGY HomeCare | [Experienced Scheduler](https://carejobs.now/jobs/synergy-homecare/experienced-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, TN | $19-$22/hr | Dec 31 |
 | CHS (Community Health Systems) | [Scheduling Specialist - Tennova Heart - Turkey Creek](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-tennova-heart-turkey-creek?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 29 |
 | Campbell Clinic | [Patient Scheduling Specialist I](https://carejobs.now/jobs/campbell-clinic/patient-scheduling-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 29 |
@@ -125,7 +127,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 | Williamson Health | [Surgery Scheduler II - Main OR - Full Time](https://carejobs.now/jobs/williamson-health/surgery-scheduler-ii-main-or-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 19 |
 | Vanderbilt University Medical Center | [Surgery Scheduling Specialist PRN - Urology Clinic](https://carejobs.now/jobs/vanderbilt-university-medical-center/surgery-scheduling-specialist-prn-urology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 19 |
 | CHS (Community Health Systems) | [Scheduling Specialist](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Powell, TN |  | Dec 18 |
-| West Cancer Center | [Patient Scheduling Coordinator - Full Time - Wolf River](https://carejobs.now/jobs/west-cancer-center/patient-scheduling-coordinator-full-time-wolf-river?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 18 |
 | Covenant Health | [Scheduler-PT Svcs Coord](https://carejobs.now/jobs/covenant-health/scheduler-pt-svcs-coord?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
 | West Cancer Center | [Master Scheduling Coordinator - Breast Survivorship Care Clinic - Full Time - Lifesigns](https://carejobs.now/jobs/west-cancer-center/master-scheduling-coordinator-breast-survivorship-care-clinic-full-time-lifesigns?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 16 |
 | CHS (Community Health Systems) | [Scheduling Specialist - ONSITE](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Powell, TN |  | Dec 14 |
@@ -147,7 +148,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 
 ## Health unit coordinators
 
-**33 open in Tennessee. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in Tennessee. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -170,7 +171,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 
 ## Medical coders
 
-**31 open in Tennessee. Updated Dec 31, 2026.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**31 open in Tennessee. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -199,7 +200,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (121)
 
 ## Medical billers
 
-**12 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

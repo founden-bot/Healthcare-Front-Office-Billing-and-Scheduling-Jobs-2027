@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Norfolk, VA (2027)"
-description: "13 open healthcare front office, scheduling, billing and coding jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
+description: "12 open healthcare front office, scheduling, billing and coding jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Norfolk, VA (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs in Norfolk, VA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open healthcare front office, scheduling, billing and coding jobs in Norfolk, VA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Virginia: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Virginia](../states/virginia.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "13 open healthcare front office, scheduling, billing and coding jo
 | Children's Hospital of The King's Daughters | [Patient Registration Technician](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/patient-registration-technician?utm_source=github&utm_medium=front-office-jobs-list) | $17.01-$25.52/hr | Dec 24 |
 | Children's Hospital of The King's Daughters | [Scheduling Coordinator II (Surgery & Procedures)](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/scheduling-coordinator-ii-surgery-procedures?utm_source=github&utm_medium=front-office-jobs-list) | $19.7-$29.54/hr | Dec 23 |
 | Sentara Health | [Patient Access Representative](https://carejobs.now/jobs/sentara-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | $20.24-$30.25/hr | Dec 21 |
-| Sentara Health | [Patient Services Coordinator](https://carejobs.now/jobs/sentara-health/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $21.88-$31.68/hr | Dec 18 |
 | EVMS | [Administrative Assistant](https://carejobs.now/jobs/evms/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | EVMS | [Administrative Secretary](https://carejobs.now/jobs/evms/administrative-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | EVMS | [Medical Receptionist](https://carejobs.now/jobs/evms/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |

@@ -5,14 +5,15 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Reno, NV (2027)
 
-**20 open healthcare front office, scheduling, billing and coding jobs in Reno, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nevada: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nevada?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open healthcare front office, scheduling, billing and coding jobs in Reno, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nevada?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/nevada?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nevada](../states/nevada.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Renown Health | [Unit Clerk](https://carejobs.now/jobs/renown-health/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | $18.09-$23.61/hr | Dec 31 |
 | Renown Health | [Physician Scheduling Coordinator](https://carejobs.now/jobs/renown-health/physician-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $21.11-$28.7/hr | Dec 30 |
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Renown Health | [Patient Access Representative](https://carejobs.now/jobs/renown-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | $19.5-$24.79/hr | Dec 28 |
@@ -29,7 +30,6 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 | Renown Health | [Physician Scheduling Coordinator - Womens Health](https://carejobs.now/jobs/renown-health/physician-scheduling-coordinator-womens-health?utm_source=github&utm_medium=front-office-jobs-list) | $21.11-$28.7/hr | Dec 5 |
 | Renown Health | [Breast Health Scheduler](https://carejobs.now/jobs/renown-health/breast-health-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $18-$22.5/hr | Nov 30 |
 | Renown Health | [Coding Specialist-Inpt](https://carejobs.now/jobs/renown-health/coding-specialist-inpt?utm_source=github&utm_medium=front-office-jobs-list) | $29.71-$40.39/hr | Nov 19 |
-| Renown Health | [Unit Clerk](https://carejobs.now/jobs/renown-health/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | $18.09-$23.61/hr | Nov 18 |
 | Prime Healthcare | [Financial Counselor](https://carejobs.now/jobs/prime-healthcare/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 14 |
 | Absolute Dental | [Experience Coordinator / Front Desk Receptionist](https://carejobs.now/jobs/absolute-dental/experience-coordinator-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $14-$17.50/hr | Aug 2 |
 | Renown Health | [Professional Services Coder](https://carejobs.now/jobs/renown-health/professional-services-coder?utm_source=github&utm_medium=front-office-jobs-list) | $24.44-$33.21/hr | Jul 1 |

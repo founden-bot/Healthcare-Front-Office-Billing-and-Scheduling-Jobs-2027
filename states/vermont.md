@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Vermont (2027)"
-description: "51 open healthcare front office, scheduling, billing and coding jobs in Vermont, at Central Vermont Medical Center, Rutland Regional Medical Center, UVM Health and others, with the pay each posting states. Updated every day."
+description: "50 open healthcare front office, scheduling, billing and coding jobs in Vermont, at Central Vermont Medical Center, Rutland Regional Medical Center, UVM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Vermont (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Rutland](../cities/rutland-vt.md) (7), [Springfield](../cities/springfield-vt.md) (6), [Burlington](../cities/burlington-vt.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (29), [Medical receptionists](#medical-receptionists) (9), [Medical administrative assistants](#medical-administrative-assistants) (7), [Medical schedulers](#medical-schedulers) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (28), [Medical receptionists](#medical-receptionists) (9), [Medical administrative assistants](#medical-administrative-assistants) (7), [Medical schedulers](#medical-schedulers) (6)
 
 ## Patient access representatives
 
-**29 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.71 and $27.36, with $26.80 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.67 and $27.36, with $26.15 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -47,12 +47,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical receptionists
 
-**9 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.56 and $25.52, with $20.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.56 and $25.52, with $20.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rutland and Colchester, VT |  | Dec 30 |
-| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Rutland, VT |  | Dec 22 |
+| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Rutland, VT |  | Dec 9 |
 | Springfield Center for Living and Rehabilitation | [Receptionist](https://carejobs.now/jobs/springfield-center-for-living-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, VT | $15-$18/hr | Nov 13 |
 | Smile Doctors | [Front Desk Coordinator](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Williston, VT |  | Nov 5 |
 | Rutland Center for Living and Rehabilitation | [Weekend Receptionist](https://carejobs.now/jobs/rutland-center-for-living-and-rehabilitation/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rutland, VT |  | Nov 4 |
@@ -63,7 +63,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical administrative assistants
 
-**7 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.00 and $29.05, with $23.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $29.05, with $23.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical schedulers
 
-**6 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.18 and $26.67, with $23.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.18 and $26.67, with $23.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

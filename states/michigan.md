@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Michigan (2027)"
-description: "404 open healthcare front office, scheduling, billing and coding jobs in Michigan, at McLaren Health Care, Trinity Health, Henry Ford Health and others, with the pay each posting states. Updated every day."
+description: "409 open healthcare front office, scheduling, billing and coding jobs in Michigan, at McLaren Health Care, Trinity Health, Corewell Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Michigan (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Grand Rapids](../cities/grand-rapids-mi.md) (19), [Kalamazoo](../cities/kalamazoo-mi.md) (12), [Lansing](../cities/lansing-mi.md) (9), [Ann Arbor](../cities/ann-arbor-mi.md) (8), [Detroit](../cities/detroit-mi.md) (7), [Flint](../cities/flint-mi.md) (7), [Midland](../cities/midland-mi.md) (6), [Iron Mountain](../cities/iron-mountain-mi.md) (5), [Novi](../cities/novi-mi.md) (5), [Traverse City](../cities/traverse-city-mi.md) (5)
+By city: [Grand Rapids](../cities/grand-rapids-mi.md) (18), [Kalamazoo](../cities/kalamazoo-mi.md) (12), [Flint](../cities/flint-mi.md) (10), [Detroit](../cities/detroit-mi.md) (8), [Ann Arbor](../cities/ann-arbor-mi.md) (7), [Lansing](../cities/lansing-mi.md) (7), [Iron Mountain](../cities/iron-mountain-mi.md) (6), [Midland](../cities/midland-mi.md) (6), [Southfield](../cities/southfield-mi.md) (6), [Novi](../cities/novi-mi.md) (5), [Traverse City](../cities/traverse-city-mi.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (129), [Medical receptionists](#medical-receptionists) (129), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (36), [Health unit coordinators](#health-unit-coordinators) (47), [Medical coders](#medical-coders) (10), [Medical billers](#medical-billers) (11), [Health information technicians](#health-information-technicians) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (128), [Medical receptionists](#medical-receptionists) (131), [Medical administrative assistants](#medical-administrative-assistants) (34), [Medical schedulers](#medical-schedulers) (38), [Health unit coordinators](#health-unit-coordinators) (47), [Medical coders](#medical-coders) (10), [Medical billers](#medical-billers) (11), [Health information technicians](#health-information-technicians) (10)
 
 ## Patient access representatives
 
-**129 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.20 and $21.93, with $19.67 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**128 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.98 and $19.78, with $19.65 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,13 +26,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, MI |  | Dec 30 |
 | Holland Hospital | [Registration Specialist (Women's Specialty Care), full-time, days](https://carejobs.now/jobs/holland-hospital/registration-specialist-women-s-specialty-care-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Holland, MI |  | Dec 30 |
 | McLaren Health Care | [Patient Access Representative Senior](https://carejobs.now/jobs/mclaren-health-care/patient-access-representative-senior?utm_source=github&utm_medium=front-office-jobs-list) | Port Huron, Mount Clemens and 1 more, MI |  | Dec 30 |
-| Trinity Health | [Patient Access Representative](https://carejobs.now/jobs/trinity-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 30 |
 | Henry Ford Health | [Patient Registration Rep - Patient Access](https://carejobs.now/jobs/henry-ford-health/patient-registration-rep-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MI |  | Dec 29 |
 | Henry Ford Health | [Patient Registration Rep - Emergency Dept](https://carejobs.now/jobs/henry-ford-health/patient-registration-rep-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Novi, MI |  | Dec 29 |
 | Henry Ford Health | [Patient Registration Rep](https://carejobs.now/jobs/henry-ford-health/patient-registration-rep?utm_source=github&utm_medium=front-office-jobs-list) | Novi, Wyandotte and 1 more, MI |  | Dec 29 |
 | McLaren Health Care | [Coordinator Project Patient Access](https://carejobs.now/jobs/mclaren-health-care/coordinator-project-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Shelby Township, MI |  | Dec 29 |
 | Trinity Health | [Revenue Authorization Specialist](https://carejobs.now/jobs/trinity-health/revenue-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 29 |
-| Atlas Healthcare Partners | [Patient Registration Representative-Surgery Center](https://carejobs.now/jobs/atlas-healthcare-partners/patient-registration-representative-surgery-center?utm_source=github&utm_medium=front-office-jobs-list) | Rochester Hills, MI | $19.23-$28.85/hr | Dec 28 |
 | Corewell Health | [Patient Services Representative](https://carejobs.now/jobs/corewell-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, Grand Haven and 2 more, MI |  | Dec 28 |
 | Corewell Health | [Patient Services Representative Associate](https://carejobs.now/jobs/corewell-health/patient-services-representative-associate?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, Ada Township and 3 more, MI |  | Dec 28 |
 | Corewell Health | [Patient Services Representative Associate Primary Care](https://carejobs.now/jobs/corewell-health/patient-services-representative-associate-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Dowagiac, MI |  | Dec 28 |
@@ -44,17 +42,19 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Sanford Health | [Patient Access Representative](https://carejobs.now/jobs/sanford-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Iron Mountain, MI | $16.25-$23/hr | Dec 24 |
 | Mary Free Bed Rehabilitation Hospital | [Patient Service Representative / Career Opportunities](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/patient-service-representative-career-opportunities?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 23 |
 | Sanford Health | [Patient Access Representative & Switchboard Operator / PRN](https://carejobs.now/jobs/sanford-health/patient-access-representative-switchboard-operator-prn?utm_source=github&utm_medium=front-office-jobs-list) | Iron Mountain, MI | $17.11 - $22.52/hour | Dec 23 |
+| Trinity Health | [Patient Access Rep I](https://carejobs.now/jobs/trinity-health/patient-access-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Muskegon, MI |  | Dec 23 |
 | Mary Free Bed Rehabilitation Hospital | [Patient Service Representative - PRN](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/patient-service-representative-prn?utm_source=github&utm_medium=front-office-jobs-list) | Gaylord, MI |  | Dec 22 |
 | University of Michigan Health-Sparrow | [UMH Sparrow Health System - PATIENT FINANCIAL COUNSELOR](https://carejobs.now/jobs/university-of-michigan-health-sparrow/umh-sparrow-health-system-patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | East Lansing, MI |  | Dec 22 |
 | Beacon Health System | [Patient Access Rep KAL](https://carejobs.now/jobs/beacon-health-system/patient-access-rep-kal?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 21 |
 | Mary Free Bed Rehabilitation Hospital | [Patient Service Representative - Utilization Review](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/patient-service-representative-utilization-review?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 21 |
 | Great Expressions Dental Centers | [Patient Services Representative](https://carejobs.now/jobs/great-expressions-dental-centers/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Southfield, MI |  | Dec 18 |
+| Wayne State University Physician Group | [Patient Services Representative](https://carejobs.now/jobs/wayne-state-university-physician-group/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Detroit, Southfield and 1 more, MI |  | Dec 18 |
 | Bronson Healthcare | [Kalamazoo Off Site Patient Access Lead](https://carejobs.now/jobs/bronson-healthcare/kalamazoo-off-site-patient-access-lead?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 18 |
 | Prime Healthcare | [Patient Account Registrar](https://carejobs.now/jobs/prime-healthcare/patient-account-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, MI |  | Dec 17 |
 
 ## Medical receptionists
 
-**129 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.50 and $19.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**131 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.50 and $19.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,37 +64,40 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Beacon Health System | [Medical Receptionist WBIMC](https://carejobs.now/jobs/beacon-health-system/medical-receptionist-wbimc?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Oct 29 |
 | Memorial Healthcare | [Medical Receptionist](https://carejobs.now/jobs/memorial-healthcare/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Owosso and Bay City, MI |  | Oct 22 |
 | Executive Health Services | [Medical Receptionist](https://carejobs.now/jobs/executive-health-services/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dearborn, MI |  | Sep 4 |
-| Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor and Wyoming, MI |  | Dec 29 |
-| Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Lansing, MI](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-lansing-mi?utm_source=github&utm_medium=front-office-jobs-list) | Lansing, MI |  | Sep 21 |
+| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Plainwell, MI |  | Dec 31 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Shelby Township, MI | $15-$19.50/hr | Dec 31 |
 | Optalis Health & Rehabilitation | [Weekend Receptionist](https://carejobs.now/jobs/optalis-health-and-rehabilitation/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Whitehall and Saginaw, MI |  | Dec 31 |
+| Trinity Health | [Medical Receptionist - Urgent Care Saline](https://carejobs.now/jobs/trinity-health/medical-receptionist-urgent-care-saline?utm_source=github&utm_medium=front-office-jobs-list) | Saline, MI |  | Dec 31 |
 | Dental Dreams | [Front Desk Receptionist (Kalamazoo)](https://carejobs.now/jobs/dental-dreams/front-desk-receptionist-kalamazoo?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI | $15-$17/hr | Dec 30 |
 | Dental Dreams | [Front Desk Receptionist (Ypsilanti)](https://carejobs.now/jobs/dental-dreams/front-desk-receptionist-ypsilanti?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI | $14-$18/hr | Dec 30 |
 | Dental Dreams | [Front Desk Receptionist (Eastpointe, MI)](https://carejobs.now/jobs/dental-dreams/front-desk-receptionist-eastpointe-mi?utm_source=github&utm_medium=front-office-jobs-list) | Detroit, MI | $15-$18/hr | Dec 30 |
 | McLaren Health Care | [Medical Assistant Receptionist (Lapeer Oncology)](https://carejobs.now/jobs/mclaren-health-care/medical-assistant-receptionist-lapeer-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Lapeer, MI |  | Dec 30 |
-| McLaren Health Care | [Receptionist](https://carejobs.now/jobs/mclaren-health-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Clemens and Lansing, MI |  | Dec 30 |
 | Trinity Health | [Contingent Medical Receptionist - Contingent Pool Pediatrics](https://carejobs.now/jobs/trinity-health/contingent-medical-receptionist-contingent-pool-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 30 |
 | Trinity Health | [Medical Receptionist](https://carejobs.now/jobs/trinity-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chelsea, MI |  | Dec 30 |
+| Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor and Wyoming, MI |  | Dec 29 |
 | McLaren Health Care | [Medical Assistant / Receptionist - Infectious Disease Clinic](https://carejobs.now/jobs/mclaren-health-care/medical-assistant-receptionist-infectious-disease-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Petoskey, MI |  | Dec 29 |
+| McLaren Health Care | [Receptionist - Clarkston Medical Group](https://carejobs.now/jobs/mclaren-health-care/receptionist-clarkston-medical-group?utm_source=github&utm_medium=front-office-jobs-list) | Clarkston, MI |  | Dec 29 |
 | WellNow Urgent Care | [Receptionist](https://carejobs.now/jobs/wellnow-urgent-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Portage and Kalamazoo, MI | $17-$18/hr | Dec 29 |
-| Beyond Podiatry | [Front Desk Receptionist](https://carejobs.now/jobs/beyond-podiatry/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New Baltimore, MI | $17/hr | Dec 28 |
-| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Plainwell, MI |  | Dec 28 |
+| Beyond Podiatry | [Part-Time Front Desk Receptionist](https://carejobs.now/jobs/beyond-podiatry/part-time-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New Baltimore, MI | $17/hr | Dec 28 |
 | Aspirus Health | [Medical Receptionist - Laurium Clinic Reception](https://carejobs.now/jobs/aspirus/medical-receptionist-laurium-clinic-reception?utm_source=github&utm_medium=front-office-jobs-list) | Laurium, MI |  | Dec 28 |
 | Endogen Wellness | [Medical Front Desk Receptionist](https://carejobs.now/jobs/endogen-wellness/medical-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dearborn, MI | $17.00 to $18.00 /hour | Dec 28 |
-| Trinity Health | [Medical Receptionist Academic Family Medicine Livingston](https://carejobs.now/jobs/trinity-health/medical-receptionist-academic-family-medicine-livingston?utm_source=github&utm_medium=front-office-jobs-list) | Brighton, MI |  | Dec 28 |
 | MediLodge of Zeeland | [Receptionist](https://carejobs.now/jobs/medilodge-of-zeeland/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Zeeland, MI | $15/hr | Dec 23 |
 | LMMC | [Front Desk Coordinator](https://carejobs.now/jobs/lmmc/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Flint, MI |  | Dec 23 |
 | Bronson Healthcare | [Practice Support Assistant (Clinic Receptionist) - Full time, 40 hrs/wk - Bronson Family Medicine - Helmer Rd, Battle Creek](https://carejobs.now/jobs/bronson-healthcare/practice-support-assistant-clinic-receptionist-full-time-40-hrs-wk-bronson-family?utm_source=github&utm_medium=front-office-jobs-list) | Battle Creek, MI |  | Dec 23 |
 | Bronson Healthcare | [Practice Support Assistant (Clinic Receptionist) - Full Time, 40 hrs/wk - Bronson Pediatrics - Stadium Dr., Kalamazoo](https://carejobs.now/jobs/bronson-healthcare/practice-support-assistant-clinic-receptionist-full-time-40-hrs-wk-bronson-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Portage, MI |  | Dec 23 |
 | Dermatology Associates of West Michigan | [Front Desk](https://carejobs.now/jobs/dermatology-associates-of-west-michigan/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 22 |
-| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Southgate and Plymouth, MI |  | Dec 22 |
+| Sanford Health | [Clinic Receptionist - Primary Care](https://carejobs.now/jobs/sanford-health/clinic-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Iron Mountain, MI | $16.65 - $21.92/hour | Dec 21 |
+| CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-11590 Switchboard Receptionist/CSU](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-11590-switchboard-receptionist-csu?utm_source=github&utm_medium=front-office-jobs-list) | Lansing, MI | $17.62 - $19.73 per hour | Dec 18 |
 
 ## Medical administrative assistants
 
-**32 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.70 and $20.23, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**34 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.35 and $20.41, with $19.13 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Fresenius Medical Care | [Clinic Administrative Assistant - Flint, MI](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-flint-mi?utm_source=github&utm_medium=front-office-jobs-list) | Flint, MI |  | Dec 31 |
+| Sevita | [Administrative Assistant](https://carejobs.now/jobs/sevita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Novi, MI |  | Dec 31 |
+| Corewell Health | [Department Secretary](https://carejobs.now/jobs/corewell-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Southfield, MI |  | Dec 31 |
 | Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI | $19-$26/hr | Dec 30 |
 | Bronson Healthcare | [Administrative Assistant - Full-Time, 40 hours per week - Bronson Internal Medicine Hospital Specialists, Kalamazoo, MI](https://carejobs.now/jobs/bronson-healthcare/administrative-assistant-full-time-40-hours-per-week-bronson-internal-medicine-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 30 |
 | University of Michigan Health-Sparrow | [UMH Sparrow Eaton - ADMINISTRATIVE ASSISTANT](https://carejobs.now/jobs/university-of-michigan-health-sparrow/umh-sparrow-eaton-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI |  | Dec 29 |
@@ -103,7 +106,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Henry Ford Health | [Administrative Assistant - Van Elslander Cancer Center](https://carejobs.now/jobs/henry-ford-health/administrative-assistant-van-elslander-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Grosse Pointe Woods, MI |  | Dec 18 |
 | Memorial Healthcare | [Patient Care Secretary - PCS](https://carejobs.now/jobs/memorial-healthcare/patient-care-secretary-pcs?utm_source=github&utm_medium=front-office-jobs-list) | Owosso, MI |  | Dec 18 |
 | Trinity Health | [Medical Secretary](https://carejobs.now/jobs/trinity-health/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 17 |
-| Sevita | [Administrative Assistant](https://carejobs.now/jobs/sevita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Novi, MI | $18 to $20 per hour | Dec 16 |
 | LCS (Life Care Services) | [Full Time Administrative Assistant](https://carejobs.now/jobs/lcs-life-care-services/full-time-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI | $17.00 per hour | Dec 11 |
 | Trinity Health | [Administrative Assistant - Surgery](https://carejobs.now/jobs/trinity-health/administrative-assistant-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI |  | Dec 10 |
 | Atria Senior Living | [Administrative Assistant](https://carejobs.now/jobs/atria-senior-living/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Riverview, MI | $16-$25.20/hr | Dec 9 |
@@ -123,18 +125,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | MyMichigan Health | [Administrative Assistant](https://carejobs.now/jobs/mymichigan-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Alpena, MI |  | Oct 9 |
 | Ciena Healthcare | [Business Office Assistant](https://carejobs.now/jobs/ciena-healthcare/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lansing, Detroit and 1 more, MI |  | Aug 18 |
 | Family Health Care | [Medical Office Assistant I On-Call](https://carejobs.now/jobs/family-health-care/medical-office-assistant-i-on-call?utm_source=github&utm_medium=front-office-jobs-list) | McBain, MI | $18.40 per hr | Aug 4 |
-| Homewatch CareGivers | [Administrative Assistant / Scheduler](https://carejobs.now/jobs/homewatch-caregivers/administrative-assistant-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Jun 22 |
-| CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-10087 Relief Secretary - Families Forward](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-10087-relief-secretary-families-forward?utm_source=github&utm_medium=front-office-jobs-list) | Lansing, MI | $19.85 per hour | May 22 |
 
 ## Medical schedulers
 
-**36 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.38 and $19.81, with $19.21 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**38 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.38 and $19.81, with $19.21 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Eaton County Health and Rehabilitation Services | [Nursing Scheduler](https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI | $19-$23/hr | Oct 1 |
+| AdvisaCare | [On Call Scheduling Coordinator - 7 on 7 off](https://carejobs.now/jobs/advisacare/on-call-scheduling-coordinator-7-on-7-off?utm_source=github&utm_medium=front-office-jobs-list) | Flint and Bay City, MI |  | Dec 31 |
+| AdvisaCare | [On-Call Scheduling Coordinator - Private Duty](https://carejobs.now/jobs/advisacare/on-call-scheduling-coordinator-private-duty?utm_source=github&utm_medium=front-office-jobs-list) | Saginaw and Flint, MI |  | Dec 31 |
 | AdvisaCare | [Homecare Scheduling Coordinator](https://carejobs.now/jobs/advisacare/homecare-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Jackson and East Lansing, MI |  | Dec 30 |
-| AdvisaCare | [Part Time - On Call Scheduling Coordinator](https://carejobs.now/jobs/advisacare/part-time-on-call-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Muskegon, MI |  | Dec 30 |
 | Bronson Healthcare | [Oncology Infusion Scheduler - Full Time 80hrs/week: Bronson Cancer Center (Kalamazoo)](https://carejobs.now/jobs/bronson-healthcare/oncology-infusion-scheduler-full-time-80hrs-week-bronson-cancer-center-kalamazoo?utm_source=github&utm_medium=front-office-jobs-list) | Michigan |  | Dec 30 |
 | Trinity Health | [Infusion Scheduling Coordinator](https://carejobs.now/jobs/trinity-health/infusion-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Brighton and Ann Arbor, MI |  | Dec 30 |
 | Visiting Angels South Central Michigan | [Home Care Scheduler / Administrative Assistant](https://carejobs.now/jobs/visiting-angels-south-central-michigan/home-care-scheduler-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Adrian, MI | $19/hr | Dec 29 |
@@ -144,7 +145,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Trinity Health | [Surgery Scheduler - Cardiovascular & Thoracic Surgery Ann Arbor Campus](https://carejobs.now/jobs/trinity-health/surgery-scheduler-cardiovascular-thoracic-surgery-ann-arbor-campus?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI |  | Dec 21 |
 | Munson Healthcare | [Scheduling Clerk Radiology (Full-time)](https://carejobs.now/jobs/munson-healthcare/scheduling-clerk-radiology-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Manistee, MI |  | Dec 18 |
 | Covenant Living | [Healthcare Scheduler](https://carejobs.now/jobs/covenant-living/healthcare-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI | $16.49 - $22.34 per hour | Dec 17 |
-| AdvisaCare | [Home Care Scheduling Coordinator](https://carejobs.now/jobs/advisacare/home-care-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Troy, MI |  | Dec 16 |
 | Ciena Healthcare | [Scheduler](https://carejobs.now/jobs/ciena-healthcare/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Howell and Hudsonville, MI |  | Dec 14 |
 | Optalis Health & Rehabilitation | [Nursing Staff Scheduler](https://carejobs.now/jobs/optalis-health-and-rehabilitation/nursing-staff-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 11 |
 | Henry Ford Health | [Scheduling Coordinator - Neuromuscular Specialty Center](https://carejobs.now/jobs/henry-ford-health/scheduling-coordinator-neuromuscular-specialty-center?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MI |  | Dec 9 |
@@ -165,16 +165,15 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 
 ## Health unit coordinators
 
-**47 open in Michigan. Updated Dec 31, 2026.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**47 open in Michigan. Updated Jan 1, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 31 |
+| Corewell Health | [Unit Secretary Preop Post North Tower](https://carejobs.now/jobs/corewell-health/unit-secretary-preop-post-north-tower?utm_source=github&utm_medium=front-office-jobs-list) | Royal Oak, MI |  | Dec 31 |
 | Corewell Health | [Unit Secretary](https://carejobs.now/jobs/corewell-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
-| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
-| Corewell Health | [Unit Secretary PICU](https://carejobs.now/jobs/corewell-health/unit-secretary-picu?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
 | McLaren Health Care | [Health Unit Coordinator Critical Care](https://carejobs.now/jobs/mclaren-health-care/health-unit-coordinator-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Petoskey, MI |  | Dec 30 |
 | Munson Healthcare | [Night shift Unit Clerk-Maternity](https://carejobs.now/jobs/munson-healthcare/night-shift-unit-clerk-maternity?utm_source=github&utm_medium=front-office-jobs-list) | Traverse City, MI |  | Dec 29 |
-| ProMedica | [Ward Clerk - Monroe Regional Hospital - Cardiac Intermediate](https://carejobs.now/jobs/promedica/ward-clerk-monroe-regional-hospital-cardiac-intermediate?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, MI |  | Dec 28 |
 | Trinity Health | [Unit Clerk II Medical Intensive Care Unit](https://carejobs.now/jobs/trinity-health/unit-clerk-ii-medical-intensive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 28 |
 | Trinity Health | [Unit Clerk Stroke Progressive Care Unit](https://carejobs.now/jobs/trinity-health/unit-clerk-stroke-progressive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Livonia, MI |  | Dec 24 |
 | Sanford Health | [Health Unit Coordinator - Emergency Department](https://carejobs.now/jobs/sanford-health/health-unit-coordinator-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Iron Mountain, MI |  | Dec 23 |
@@ -199,10 +198,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 | Behavioral Center of Michigan | [Unit Clerk](https://carejobs.now/jobs/behavioral-center-of-michigan/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Detroit, MI |  | Nov 5 |
 | LifePoint Health | [Care Aide/ Unit Clerk - Med Surg / Tele](https://carejobs.now/jobs/lifepoint-health/care-aide-unit-clerk-med-surg-tele?utm_source=github&utm_medium=front-office-jobs-list) | Marquette, MI |  | Nov 2 |
 | Prime Healthcare | [Unit Secretary - DOU](https://carejobs.now/jobs/prime-healthcare/unit-secretary-dou?utm_source=github&utm_medium=front-office-jobs-list) | Port Huron, MI |  | Oct 30 |
+| Mary Free Bed Rehabilitation Hospital | [Unit Secretary Days](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/unit-secretary-days?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Oct 19 |
 
 ## Medical coders
 
-**10 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -219,7 +219,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 
 ## Medical billers
 
-**11 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -237,7 +237,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (129)
 
 ## Health information technicians
 
-**10 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

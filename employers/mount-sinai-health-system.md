@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Mount Sinai Health System: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at Mount Sinai Health System on this list. Updated Dec 31, 2026.** [Mount Sinai Health System on CareJobs.Now](https://carejobs.now/employers/mount-sinai-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**9 open healthcare front office, scheduling, billing and coding jobs at Mount Sinai Health System on this list. Updated Jan 1, 2027.** [Mount Sinai Health System on CareJobs.Now](https://carejobs.now/employers/mount-sinai-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -22,4 +22,3 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Scheduling Coordinator I-MSH-37002-291](https://carejobs.now/jobs/mount-sinai-health-system/scheduling-coordinator-i-msh-37002-291?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $17.29 - $25.94 Hourly | Dec 18 |
 | [Inpatient Coding Specialist I - Medical Records - Mount Sinai Hospital - FT Days 8AM-4PM (Remote)](https://carejobs.now/jobs/mount-sinai-health-system/inpatient-coding-specialist-i-medical-records-mount-sinai-hospital-ft-days-8am-4pm-remote?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $39.88 - $39.88 Hourly | Nov 9 |
 | [Senior Billing Specialist - Psychiatry - Harlem Center - Full Time/Days](https://carejobs.now/jobs/mount-sinai-health-system/senior-billing-specialist-psychiatry-harlem-center-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $38.52 - $38.52 Hourly | Sep 4 |
-| [Offsite Billing Coordinator- Multispecialty, Scarsdale, New York, Full Time, Days](https://carejobs.now/jobs/mount-sinai-health-system/offsite-billing-coordinator-multispecialty-scarsdale-new-york-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Yonkers, NY |  | Apr 7 |

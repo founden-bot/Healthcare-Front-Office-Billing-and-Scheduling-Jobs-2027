@@ -1,15 +1,15 @@
 ---
 title: "Medical Coder Jobs by State (2027)"
-description: "660 open jobs for medical coders, by state, with the pay each posting states. Updated every day."
+description: "668 open jobs for medical coders, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Coder Jobs by State (2027)
 
-**660 open in 40 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $28.00 and $38.18, with $31.69 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-coder?utm_source=github&utm_medium=front-office-jobs-list).
+**668 open in 40 states. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $28.00 and $38.28, with $31.83 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-coder?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/medical-coder?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -20,13 +20,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
 | [Alabama](../states/alabama.md) | 17 |  |
-| [Arizona](../states/arizona.md) | 14 | $28.24 to $33.38 |
+| [Arizona](../states/arizona.md) | 15 | $28.24 to $33.38 |
 | [Arkansas](../states/arkansas.md) | 10 |  |
 | [California](../states/california.md) | 44 | $35.27 to $56.02 |
 | [Colorado](../states/colorado.md) | 7 |  |
 | [Connecticut](../states/connecticut.md) | 8 |  |
-| [Florida](../states/florida.md) | 54 | $25.00 to $36.32 |
-| [Georgia](../states/georgia.md) | 23 | $27.73 to $35.66 |
+| [Florida](../states/florida.md) | 55 | $25.82 to $34.68 |
+| [Georgia](../states/georgia.md) | 24 | $27.73 to $35.66 |
 | [Illinois](../states/illinois.md) | 20 | $27.94 to $33.27 |
 | [Indiana](../states/indiana.md) | 17 | $25.50 to $28.77 |
 | [Kentucky](../states/kentucky.md) | 17 |  |
@@ -36,29 +36,29 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Michigan](../states/michigan.md) | 10 |  |
 | [Minnesota](../states/minnesota.md) | 31 | $28.00 to $33.53 |
 | [Mississippi](../states/mississippi.md) | 10 |  |
-| [Missouri](../states/missouri.md) | 19 |  |
+| [Missouri](../states/missouri.md) | 20 |  |
 | [Montana](../states/montana.md) | 5 |  |
 | [Nebraska](../states/nebraska.md) | 7 |  |
 | [Nevada](../states/nevada.md) | 9 |  |
 | [New Hampshire](../states/new-hampshire.md) | 7 |  |
-| [New Jersey](../states/new-jersey.md) | 18 | $33.44 to $40.05 |
+| [New Jersey](../states/new-jersey.md) | 17 | $33.44 to $40.28 |
 | [New Mexico](../states/new-mexico.md) | 7 |  |
-| [New York](../states/new-york.md) | 53 | $27.13 to $36.27 |
+| [New York](../states/new-york.md) | 54 | $27.47 to $36.14 |
 | [North Carolina](../states/north-carolina.md) | 21 | $23.65 to $28.90 |
 | [Ohio](../states/ohio.md) | 19 | $25.55 to $32.50 |
-| [Oklahoma](../states/oklahoma.md) | 10 |  |
+| [Oklahoma](../states/oklahoma.md) | 9 |  |
 | [Oregon](../states/oregon.md) | 8 | $36.89 to $43.88 |
-| [Pennsylvania](../states/pennsylvania.md) | 25 |  |
+| [Pennsylvania](../states/pennsylvania.md) | 26 | $28.98 to $40.15 |
 | [Rhode Island](../states/rhode-island.md) | 5 |  |
-| [South Carolina](../states/south-carolina.md) | 10 |  |
+| [South Carolina](../states/south-carolina.md) | 9 |  |
 | [South Dakota](../states/south-dakota.md) | 5 |  |
 | [Tennessee](../states/tennessee.md) | 31 |  |
-| [Texas](../states/texas.md) | 53 | $24.00 to $33.50 |
+| [Texas](../states/texas.md) | 55 | $24.00 to $33.50 |
 | [Utah](../states/utah.md) | 5 |  |
 | [Virginia](../states/virginia.md) | 6 |  |
 | [Washington](../states/washington.md) | 22 | $33.90 to $46.03 |
 | [West Virginia](../states/west-virginia.md) | 8 |  |
-| [Wisconsin](../states/wisconsin.md) | 12 | $24.77 to $28.38 |
+| [Wisconsin](../states/wisconsin.md) | 14 | $26.38 to $31.30 |
 
 ## Jobs
 
@@ -68,12 +68,22 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|---|---|
 | Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
 | BayCare Health System | [Medical Records Coder III Outpatient (PRN/REMOTE in FL)](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-prn-remote-in-fl?utm_source=github&utm_medium=front-office-jobs-list) | Florida, FL |  | Jul 21 |
+| Allegheny Health Network | [Coder - Outpatient - Home, PA](https://carejobs.now/jobs/allegheny-health-network/coder-outpatient-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 31 |
+| Aspirus Health | [Professional Fee Coder - Coding](https://carejobs.now/jobs/aspirus/professional-fee-coder-coding?utm_source=github&utm_medium=front-office-jobs-list) | Wausau, WI |  | Dec 31 |
+| Humana | [IPA Consultative Coder - Phoenix](https://carejobs.now/jobs/humana/ipa-consultative-coder-phoenix?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $59,300 - $80,900 per year | Dec 31 |
 | Loma Linda University Health | [Coder 3-HIM](https://carejobs.now/jobs/loma-linda-university-health/coder-3-him?utm_source=github&utm_medium=front-office-jobs-list) | San Bernardino, CA | $43.47-$58.48/hr | Dec 31 |
+| Mosaic Health | [Risk Adjustment Coding Specialist II](https://carejobs.now/jobs/mosaic-health/risk-adjustment-coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $22.99 - $34.49/hour | Dec 31 |
+| North Kansas City Hospital | [Coder - Certified (CPC)](https://carejobs.now/jobs/north-kansas-city-hospital/coder-certified-cpc?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 31 |
+| UW Health | [Medical Coding Specialist II - Inpatient](https://carejobs.now/jobs/uw-health/medical-coding-specialist-ii-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Middleton, WI | $31.14-$46.72/hr | Dec 31 |
+| UW Medicine | [Coding Specialist 3](https://carejobs.now/jobs/uw-medicine/coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $47.93 hourly | Dec 31 |
+| Acclivity Healthcare | [Contract Coder - Orthodontic/Dental](https://carejobs.now/jobs/acclivity-healthcare/contract-coder-orthodontic-dental?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $34/hr | Dec 30 |
 | Advantia Health | [Certified Professional Coder - Surgery](https://carejobs.now/jobs/advantia-health/certified-professional-coder-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, VA | $52000-$67000/yr | Dec 30 |
 | Amergis Healthcare Staffing | [Inpatient Medical Coder](https://carejobs.now/jobs/amergis/inpatient-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $40/hr | Dec 30 |
 | Amergis Healthcare Staffing | [Outpatient Medical Coder](https://carejobs.now/jobs/amergis/outpatient-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $30/hr | Dec 30 |
 | Amergis Healthcare Staffing | [Profee EM Medical Coder](https://carejobs.now/jobs/amergis/profee-em-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Schenectady, NY | $25/hr | Dec 30 |
 | Cone Health | [Professional Physician Coder](https://carejobs.now/jobs/cone-health/professional-physician-coder?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro and Triad Hospitalists, NC |  | Dec 30 |
+| Dean's Professional Services | [Certified Coder - Hybrid (The Woodlands, TX)](https://carejobs.now/jobs/deans-professional-services/certified-coder-hybrid-the-woodlands-tx?utm_source=github&utm_medium=front-office-jobs-list) | The Woodlands, TX | $18/hr | Dec 30 |
+| Dean's Professional Services | [Outpatient Certified Coder -Hybrid](https://carejobs.now/jobs/deans-professional-services/outpatient-certified-coder-hybrid?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $24/hr | Dec 30 |
 | GHR Healthcare | [Remote Coder Inpatient - Duluth, MN](https://carejobs.now/jobs/ghr-healthcare-llc/remote-coder-inpatient-duluth-mn?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN | $1,221 - $1,356/week | Dec 30 |
 | GastroMed | [Medical Coder - GI](https://carejobs.now/jobs/gastromed/medical-coder-gi?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL |  | Dec 30 |
 | Mosaic Life Care | [Remote - Clinic/Outpatient Coder I](https://carejobs.now/jobs/mosaic-life-care/remote-clinic-outpatient-coder-i?utm_source=github&utm_medium=front-office-jobs-list) | St. Joseph, MO |  | Dec 30 |
@@ -83,7 +93,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Vanderbilt University Medical Center | [Inpatient Coding Specialist II (Coding Certification Required) - REMOTE](https://carejobs.now/jobs/vanderbilt-university-medical-center/inpatient-coding-specialist-ii-coding-certification-required-remote?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 30 |
 | Virtua Health | [Coder - Physician Practice - CPC Required](https://carejobs.now/jobs/virtua-health/coder-physician-practice-cpc-required?utm_source=github&utm_medium=front-office-jobs-list) | Marlton, NJ |  | Dec 30 |
 | WellSpan Health | [Coder II- Neurology](https://carejobs.now/jobs/wellspan-health/coder-ii-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Chambersburg, PA |  | Dec 30 |
-| Acclivity Healthcare | [Contract Coder - Orthodontic/Dental](https://carejobs.now/jobs/acclivity-healthcare/contract-coder-orthodontic-dental?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $34/hr | Dec 29 |
 | Bitterroot Health | [Coding Specialist (122926.1) FULL TIME](https://carejobs.now/jobs/bitterroot-health/coding-specialist-122926-1-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton, MT |  | Dec 29 |
 | Children's Hospital of Philadelphia | [Certified Medical Coder](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/certified-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $28.05 - $35.05 Hourly | Dec 29 |
 | DHR Health | [Coder I - FT - Days - Coding](https://carejobs.now/jobs/dhr-health/coder-i-ft-days-coding?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX |  | Dec 29 |
@@ -112,6 +121,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Deaconess Health System | [Coding Specialist III](https://carejobs.now/jobs/deaconess-health-system/coding-specialist-iii?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 24 |
 | UPMC | [Certified Coding Specialist I-Profee](https://carejobs.now/jobs/upmc/certified-coding-specialist-i-profee?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $28.73-$49.66/hr | Dec 24 |
 | UW Health | [Medical Coding Specialist II](https://carejobs.now/jobs/uw-health/medical-coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $28.35-$41.12/hr | Dec 24 |
+| Auburn Community Hospital | [Outpatient Coder](https://carejobs.now/jobs/auburn-community-hospital/outpatient-coder?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, NY | $23.83 - $32.27 per hour | Dec 23 |
 | Avera Health | [Coder II - Outpatient](https://carejobs.now/jobs/avera-health/coder-ii-outpatient?utm_source=github&utm_medium=front-office-jobs-list) | Sioux Falls, SD | $24.25 - $35.25/hour | Dec 23 |
 | DHR Health | [Coder III - FT - Days - Coding](https://carejobs.now/jobs/dhr-health/coder-iii-ft-days-coding?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX |  | Dec 23 |
 | SolutionHealth | [Hospital Inpatient Coder - Revenue Integrity - Full Time](https://carejobs.now/jobs/solutionhealth/hospital-inpatient-coder-revenue-integrity-full-time?utm_source=github&utm_medium=front-office-jobs-list) | New Hampshire |  | Dec 23 |
@@ -128,10 +138,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SolutionHealth | [Certified Medical Coder / Coding Specialist Professional - PB - Southern NH Health - Full Time](https://carejobs.now/jobs/solutionhealth/certified-medical-coder-coding-specialist-professional-pb-southern-nh-health-full-time?utm_source=github&utm_medium=front-office-jobs-list) | New Hampshire |  | Dec 22 |
 | Texas Health Care | [Experienced Billing & Coding Specialist](https://carejobs.now/jobs/texas-health-care/experienced-billing-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Keller, TX |  | Dec 22 |
 | The Christ Hospital Health Network | [TCHP CODER - Norwood, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/tchp-coder-norwood-oh?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, OH |  | Dec 22 |
-| Allegheny Health Network | [Coder - Outpatient - Home, PA](https://carejobs.now/jobs/allegheny-health-network/coder-outpatient-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 21 |
 | Brown University Health | [Coding Specialist - Outpatient Telecommute - Providence, RI](https://carejobs.now/jobs/brown-university-health/coding-specialist-outpatient-telecommute-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 21 |
-| Dean's Professional Services | [Certified Coder - Hybrid (The Woodlands, TX)](https://carejobs.now/jobs/deans-professional-services/certified-coder-hybrid-the-woodlands-tx?utm_source=github&utm_medium=front-office-jobs-list) | The Woodlands, TX | $18/hr | Dec 21 |
-| Dean's Professional Services | [Outpatient Certified Coder -Hybrid](https://carejobs.now/jobs/deans-professional-services/outpatient-certified-coder-hybrid?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $24/hr | Dec 21 |
 | IU Health | [Clinical Coding Specialist I - CICC Fishers](https://carejobs.now/jobs/iu-health/clinical-coding-specialist-i-cicc-fishers?utm_source=github&utm_medium=front-office-jobs-list) | Fishers, IN |  | Dec 21 |
 | Marshall Health | [Certified Coder - Marshall Ob-Gyn](https://carejobs.now/jobs/marshall-health/certified-coder-marshall-ob-gyn?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 21 |
 | UTMB Health | [Coder - Sealy Heart & Vascular (Galveston)](https://carejobs.now/jobs/utmb-health/coder-sealy-heart-vascular-galveston?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Dec 21 |
@@ -167,7 +174,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Northern Arizona Healthcare | [Coder 1 or 2 - Remote (see full posting for eligible states)](https://carejobs.now/jobs/northern-arizona-healthcare/coder-1-or-2-remote-see-full-posting-for-eligible-states?utm_source=github&utm_medium=front-office-jobs-list) | Flagstaff, AZ |  | Dec 16 |
 | Parrish Medical Center | [Physican Coder](https://carejobs.now/jobs/parrish-medical-center/physican-coder?utm_source=github&utm_medium=front-office-jobs-list) | Titusville, FL |  | Dec 16 |
 | SolutionHealth | [Coding Specialist - HB - Emergency Dept - Full Time (local candidates NH/MA)](https://carejobs.now/jobs/solutionhealth/coding-specialist-hb-emergency-dept-full-time-local-candidates-nh-ma?utm_source=github&utm_medium=front-office-jobs-list) | New Hampshire |  | Dec 16 |
-| UW Medicine | [Coding Specialist 2 - Multiple Specialties](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-multiple-specialties?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $46.03 hourly | Dec 16 |
 | UnitedHealth Group | [Medical Coder - Emergency Department](https://carejobs.now/jobs/unitedhealth-group/medical-coder-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Eden Prairie, MN | $20.00 to $36.00 per hour | Dec 16 |
 | Universal Health Services | [Coder (Cert - Inpatient) FT - ROC- South Texas Health System](https://carejobs.now/jobs/universal-health-services/coder-cert-inpatient-ft-roc-south-texas-health-system?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 16 |
 | Albany Med Health System | [Inpatient Hospital Coder (Remote)](https://carejobs.now/jobs/albany-med-health-system/inpatient-hospital-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $59,066.00 - $88,599.00/year | Dec 15 |
@@ -181,7 +187,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Mass General Brigham | [Surgical Coding Specialist, Remote](https://carejobs.now/jobs/mass-general-brigham/surgical-coding-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, MA | $25.50 - $36.49/Hourly | Dec 15 |
 | Mount Sinai Medical Center (Miami Beach) | [Certified Medical Coder II CPC](https://carejobs.now/jobs/mount-sinai-medical-center-miami/certified-medical-coder-ii-cpc?utm_source=github&utm_medium=front-office-jobs-list) | Miami Beach, FL |  | Dec 15 |
 | Ochsner Health | [Coder Specialist](https://carejobs.now/jobs/ochsner-health/coder-specialist?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 15 |
-| Providence | [Coder - KC CODING](https://carejobs.now/jobs/providence/coder-kc-coding?utm_source=github&utm_medium=front-office-jobs-list) | Richland, WA | $26.49-$40.52/hr | Dec 15 |
 | Saint Luke's Health System | [Coding Specialist](https://carejobs.now/jobs/saint-lukes-health-system/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 15 |
 | Sutter Health | [Clinical Documentation Integrity Coding Quality Liasion](https://carejobs.now/jobs/sutter-health/clinical-documentation-integrity-coding-quality-liasion?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, CA | $63.74-$95.60/ hour | Dec 15 |
 | UPMC | [Coder II - Technical](https://carejobs.now/jobs/upmc/coder-ii-technical?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.2-$32.97/hr | Dec 15 |
@@ -211,7 +216,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | St. Elizabeth Healthcare | [Coding Specialist I (CPC Certification Required with 7 months)- Corporate Coding Department](https://carejobs.now/jobs/st-elizabeth-healthcare/coding-specialist-i-cpc-certification-required-with-7-months-corporate-coding-department?utm_source=github&utm_medium=front-office-jobs-list) | Erlanger, KY |  | Dec 11 |
 | Arkansas Children's | [Clinical Coder III](https://carejobs.now/jobs/arkansas-childrens/clinical-coder-iii?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock and Springdale, AR | $21.70-$27.10 per hour | Dec 10 |
 | Atlas Healthcare Partners | [Certified Surgery Medical Coder](https://carejobs.now/jobs/atlas-healthcare-partners/certified-surgery-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $23-$34.9/hr | Dec 10 |
-| Capital Health | [Hospital Outpatient Coder I - FT - Day - HIM Facility Coding Remote (NJ, PA, AL)](https://carejobs.now/jobs/capital-health/hospital-outpatient-coder-i-ft-day-him-facility-coding-remote-nj-pa-al?utm_source=github&utm_medium=front-office-jobs-list) | Telecommuters, NJ | $21.76 - $28.28/hour | Dec 10 |
 | Cedars-Sinai | [Hospital Inpatient Coder](https://carejobs.now/jobs/cedars-sinai/hospital-inpatient-coder?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $43.73-$67.78/hr | Dec 10 |
 | CommonSpirit Health | [Hospital Coding Specialist](https://carejobs.now/jobs/commonspirit-health/hospital-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $32.32-$53.32/hr | Dec 10 |
 | Ensemble Health Partners | [Specialized Cardiovascular Coder](https://carejobs.now/jobs/ensemble-health-partners/specialized-cardiovascular-coder?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, MO | $32.65-$49.52/hr | Dec 10 |
@@ -262,7 +266,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Claxton-Hepburn Medical Center | [CAH - Medical Records Coder](https://carejobs.now/jobs/claxton-hepburn-medical-center/cah-medical-records-coder?utm_source=github&utm_medium=front-office-jobs-list) | Carthage, NY | $26.37 - $35.63/hour | Dec 3 |
 | Duke Health | [MEDICAL RECORDS CODER II-Outpatient](https://carejobs.now/jobs/duke-health/medical-records-coder-ii-outpatient?utm_source=github&utm_medium=front-office-jobs-list) | Durham, NC |  | Dec 3 |
 | Intermountain Health | [PB Coder](https://carejobs.now/jobs/intermountain-health/pb-coder?utm_source=github&utm_medium=front-office-jobs-list) | West Valley City, UT | $28.06 - $44.20/hour | Dec 3 |
-| LifePoint Health | [IP Coding Specialist - Remote](https://carejobs.now/jobs/lifepoint-health/ip-coding-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 3 |
-| Mayo Clinic | [Surgical Coder II-Remote](https://carejobs.now/jobs/mayo-clinic/surgical-coder-ii-remote?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $29.38-$39.67/hr | Dec 3 |
-| Medlink Management Services | [Medical Records - HIM - Medical Coder PT](https://carejobs.now/jobs/medlink-management-services/medical-records-him-medical-coder-pt?utm_source=github&utm_medium=front-office-jobs-list) | Lake Butler, FL |  | Dec 3 |
-| Memorial Health System (Gulfport) | [Coder II - Physician Business Coding- Days -FT](https://carejobs.now/jobs/memorial-health-system-gulfport/coder-ii-physician-business-coding-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Dec 3 |

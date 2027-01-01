@@ -5,14 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Mayo Clinic: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at Mayo Clinic on this list. Updated Dec 31, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at Mayo Clinic on this list. Updated Jan 1, 2027.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Health Unit Coordinator - Float - HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-float-huc?utm_source=github&utm_medium=front-office-jobs-list) | Eau Claire, WI | $20.98-$29.19/hr | Nov 20 |
 | [Health Unit Coordinator - Inpatient Specialties Full time- HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-inpatient-specialties-full-time-huc?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $22.12-$31.21/hr | Dec 30 |
 | [Health Unit Coordinator - Inpatient Specialties Part time- HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-inpatient-specialties-part-time-huc?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $22.12-$31.21/hr | Dec 30 |
 | [Administrative Assistant - Pharmacy](https://carejobs.now/jobs/mayo-clinic/administrative-assistant-pharmacy?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $21.55-$30.22/hr | Dec 29 |
@@ -23,6 +24,5 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Senior PB Coder-NC-Remote](https://carejobs.now/jobs/mayo-clinic/senior-pb-coder-nc-remote?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $30.86-$41.66/hr | Dec 8 |
 | [Surgical Coder II-Remote](https://carejobs.now/jobs/mayo-clinic/surgical-coder-ii-remote?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $29.38-$39.67/hr | Dec 3 |
 | [Professional Coder-Remote](https://carejobs.now/jobs/mayo-clinic/professional-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $26.63-$35.98/hr | Dec 2 |
-| [Health Unit Coordinator - Float - HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-float-huc?utm_source=github&utm_medium=front-office-jobs-list) | Eau Claire, WI | $20.98-$29.19/hr | Nov 20 |
 | [Health Unit Coordinator - HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-huc?utm_source=github&utm_medium=front-office-jobs-list) | Mankato, MN | $22.12-$31.21/hr | Nov 4 |
 | [Medical Administrative Assistant - Multiple Openings](https://carejobs.now/jobs/mayo-clinic/medical-administrative-assistant-multiple-openings?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $22.12 per hour | Oct 7 |

@@ -2,11 +2,11 @@
 
 Open jobs for patient access representatives, medical receptionists, medical secretaries, medical schedulers, health unit coordinators, medical coders (CPC, CCS), medical billers and health information technicians (RHIT) at US hospitals and clinics, by state, with the pay each posting states.
 
-**12,735 open healthcare front office, scheduling, billing and coding jobs in 50 states and Washington, DC. Updated Dec 31, 2026.** This list holds 5,104 of them, 2,184 with the pay in the posting: open your state for its jobs.
+**12,960 open healthcare front office, scheduling, billing and coding jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 5,142 of them, 2,208 with the pay in the posting: open your state for its jobs.
 
 [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=front-office-jobs-list) reads the job sites of hospitals, clinics, care companies and staffing agencies every night, and this list follows twice a day. A job leaves it when its employer takes it down.
 
-> "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+> "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Patient access, scheduling and medical receptionist roles rarely require a license and often hire entry-level candidates with customer service or EHR experience. Medical coding roles usually ask for AAPC (CPC) or AHIMA (CCS, RHIT) credentials, and many billing, scheduling and HIM jobs are remote.
 
@@ -18,14 +18,14 @@ Pay is the middle half of the hourly pay in the postings: a quarter pay less, a 
 
 | Job | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Patient access representatives](jobs/patient-access-representative.md) | 4,834 | $20.69 to $26.39 |
-| [Medical receptionists](jobs/medical-receptionist.md) | 2,525 | $17.00 to $21.20 |
-| [Medical administrative assistants](jobs/medical-secretary.md) | 1,765 | $20.53 to $25.27 |
-| [Medical schedulers](jobs/medical-scheduler.md) | 1,311 | $21.20 to $25.98 |
-| [Health unit coordinators](jobs/health-unit-coordinator.md) | 969 | $20.00 to $24.15 |
-| [Medical coders](jobs/medical-coder.md) | 660 | $28.00 to $38.18 |
-| [Medical billers](jobs/medical-biller.md) | 409 | $20.93 to $25.30 |
-| [Health information technicians](jobs/health-information-technician.md) | 262 | $19.50 to $24.00 |
+| [Patient access representatives](jobs/patient-access-representative.md) | 5,013 | $20.50 to $26.20 |
+| [Medical receptionists](jobs/medical-receptionist.md) | 2,533 | $17.00 to $21.20 |
+| [Medical administrative assistants](jobs/medical-secretary.md) | 1,778 | $20.53 to $25.25 |
+| [Medical schedulers](jobs/medical-scheduler.md) | 1,327 | $21.19 to $25.98 |
+| [Health unit coordinators](jobs/health-unit-coordinator.md) | 964 | $20.00 to $24.15 |
+| [Medical coders](jobs/medical-coder.md) | 668 | $28.00 to $38.28 |
+| [Medical billers](jobs/medical-biller.md) | 414 | $20.86 to $25.20 |
+| [Health information technicians](jobs/health-information-technician.md) | 263 | $19.50 to $24.01 |
 
 ## By state
 
@@ -33,67 +33,67 @@ Open jobs in each state. Its page has the jobs, and the pay for each kind.
 
 | State | Patient access representatives | Medical receptionists | Medical administrative assistants | Medical schedulers | Health unit coordinators | Medical coders | Medical billers | Health information technicians |
 |---|---|---|---|---|---|---|---|---|
-| [Alabama](states/alabama.md) | 76 | 53 | 18 | 36 | 19 | 17 | 7 | 9 |
-| [Alaska](states/alaska.md) | 13 | 7 | 5 | 9 |  |  | 6 |  |
-| [Arizona](states/arizona.md) | 91 | 81 | 17 | 36 | 12 | 14 | 15 | 8 |
-| [Arkansas](states/arkansas.md) | 45 | 34 | 16 | 11 |  | 10 |  |  |
-| [California](states/california.md) | 364 | 184 | 119 | 108 | 60 | 44 | 36 | 23 |
-| [Colorado](states/colorado.md) | 76 | 44 | 15 | 24 | 6 | 7 | 6 | 10 |
-| [Connecticut](states/connecticut.md) | 94 | 55 | 25 | 23 | 28 | 8 | 6 |  |
-| [Delaware](states/delaware.md) | 13 |  | 11 |  | 5 |  |  |  |
-| [District of Columbia](states/district-of-columbia.md) | 18 | 5 | 8 |  |  |  |  |  |
-| [Florida](states/florida.md) | 315 | 242 | 101 | 116 | 54 | 54 | 28 | 15 |
-| [Georgia](states/georgia.md) | 68 | 129 | 27 | 31 | 18 | 23 | 14 | 5 |
-| [Hawaii](states/hawaii.md) | 20 |  | 13 |  | 11 |  |  |  |
-| [Idaho](states/idaho.md) | 22 | 11 |  | 5 |  |  |  |  |
-| [Illinois](states/illinois.md) | 248 | 122 | 68 | 53 | 40 | 20 | 7 | 5 |
-| [Indiana](states/indiana.md) | 87 | 63 | 29 | 35 | 14 | 17 | 9 |  |
-| [Iowa](states/iowa.md) | 58 | 50 | 13 | 8 | 6 |  | 11 |  |
-| [Kansas](states/kansas.md) | 57 | 17 | 11 | 9 | 14 |  | 5 |  |
-| [Kentucky](states/kentucky.md) | 60 | 36 | 33 | 28 | 8 | 17 | 6 | 8 |
-| [Louisiana](states/louisiana.md) | 126 | 20 | 9 | 12 | 10 | 15 | 6 | 7 |
-| [Maine](states/maine.md) | 45 | 10 | 6 | 6 | 6 |  |  |  |
-| [Maryland](states/maryland.md) | 97 | 62 | 50 | 19 | 14 | 15 | 7 |  |
-| [Massachusetts](states/massachusetts.md) | 162 | 90 | 260 | 73 | 87 | 16 | 17 | 11 |
-| [Michigan](states/michigan.md) | 129 | 129 | 32 | 36 | 47 | 10 | 11 | 10 |
-| [Minnesota](states/minnesota.md) | 88 | 35 | 20 | 36 | 22 | 31 | 6 |  |
-| [Mississippi](states/mississippi.md) | 29 | 20 | 9 | 8 |  | 10 |  |  |
-| [Missouri](states/missouri.md) | 187 | 72 | 51 | 39 | 21 | 19 | 12 |  |
-| [Montana](states/montana.md) | 28 | 6 | 5 |  | 6 | 5 |  |  |
-| [Nebraska](states/nebraska.md) | 23 | 13 |  | 15 |  | 7 |  |  |
-| [Nevada](states/nevada.md) | 43 | 16 |  | 14 | 8 | 9 |  |  |
-| [New Hampshire](states/new-hampshire.md) | 47 | 24 | 39 | 9 | 7 | 7 |  |  |
-| [New Jersey](states/new-jersey.md) | 161 | 114 | 74 | 54 | 82 | 18 | 21 | 7 |
-| [New Mexico](states/new-mexico.md) | 41 | 27 | 18 | 7 | 5 | 7 |  |  |
-| [New York](states/new-york.md) | 283 | 273 | 265 | 79 | 42 | 53 | 36 | 18 |
-| [North Carolina](states/north-carolina.md) | 144 | 82 | 35 | 37 | 13 | 21 | 16 | 9 |
-| [North Dakota](states/north-dakota.md) | 32 | 5 |  |  |  |  |  |  |
-| [Ohio](states/ohio.md) | 225 | 105 | 67 | 63 | 49 | 19 | 26 | 7 |
-| [Oklahoma](states/oklahoma.md) | 81 | 19 | 14 | 18 | 10 | 10 |  | 5 |
-| [Oregon](states/oregon.md) | 55 | 20 | 9 | 13 | 7 | 8 |  | 6 |
-| [Pennsylvania](states/pennsylvania.md) | 292 | 120 | 58 | 57 | 61 | 25 | 13 | 10 |
-| [Rhode Island](states/rhode-island.md) | 29 | 15 | 21 |  | 9 | 5 | 8 |  |
-| [South Carolina](states/south-carolina.md) | 116 | 29 | 33 | 21 | 12 | 10 |  |  |
-| [South Dakota](states/south-dakota.md) | 37 |  |  |  |  | 5 |  |  |
-| [Tennessee](states/tennessee.md) | 121 | 48 | 18 | 27 | 33 | 31 | 12 |  |
-| [Texas](states/texas.md) | 435 | 180 | 89 | 79 | 56 | 53 | 25 | 24 |
-| [Utah](states/utah.md) | 16 | 21 |  | 6 |  | 5 |  |  |
-| [Vermont](states/vermont.md) | 29 | 9 | 7 | 6 |  |  |  |  |
-| [Virginia](states/virginia.md) | 114 | 96 | 31 | 24 | 14 | 6 | 5 |  |
-| [Washington](states/washington.md) | 132 | 41 | 18 | 24 | 22 | 22 |  | 10 |
-| [West Virginia](states/west-virginia.md) | 49 | 15 | 12 | 13 | 15 | 8 |  |  |
-| [Wisconsin](states/wisconsin.md) | 136 | 50 | 32 | 24 | 28 | 12 | 8 | 5 |
+| [Alabama](states/alabama.md) | 77 | 50 | 18 | 36 | 18 | 17 | 7 | 9 |
+| [Alaska](states/alaska.md) | 20 | 7 | 5 | 9 |  |  | 6 |  |
+| [Arizona](states/arizona.md) | 92 | 80 | 18 | 35 | 12 | 15 | 14 | 8 |
+| [Arkansas](states/arkansas.md) | 48 | 30 | 16 | 11 |  | 10 |  |  |
+| [California](states/california.md) | 362 | 186 | 119 | 109 | 62 | 44 | 36 | 25 |
+| [Colorado](states/colorado.md) | 80 | 45 | 15 | 24 | 6 | 7 | 6 | 10 |
+| [Connecticut](states/connecticut.md) | 96 | 54 | 25 | 24 | 28 | 8 | 6 |  |
+| [Delaware](states/delaware.md) | 13 |  | 12 |  | 5 |  |  |  |
+| [District of Columbia](states/district-of-columbia.md) | 17 | 8 | 8 |  |  |  |  |  |
+| [Florida](states/florida.md) | 314 | 238 | 104 | 119 | 55 | 55 | 29 | 15 |
+| [Georgia](states/georgia.md) | 69 | 133 | 26 | 32 | 19 | 24 | 15 | 5 |
+| [Hawaii](states/hawaii.md) | 20 |  | 14 |  | 11 |  |  |  |
+| [Idaho](states/idaho.md) | 21 | 11 |  |  |  |  |  |  |
+| [Illinois](states/illinois.md) | 278 | 122 | 70 | 53 | 36 | 20 | 8 | 5 |
+| [Indiana](states/indiana.md) | 90 | 64 | 30 | 33 | 14 | 17 | 8 |  |
+| [Iowa](states/iowa.md) | 62 | 51 | 12 | 9 | 6 |  | 12 |  |
+| [Kansas](states/kansas.md) | 59 | 19 | 11 | 10 | 17 |  | 5 |  |
+| [Kentucky](states/kentucky.md) | 57 | 35 | 33 | 28 | 9 | 17 | 6 | 8 |
+| [Louisiana](states/louisiana.md) | 121 | 22 | 10 | 12 | 10 | 15 | 6 | 7 |
+| [Maine](states/maine.md) | 44 | 10 | 6 | 6 | 6 |  |  |  |
+| [Maryland](states/maryland.md) | 101 | 57 | 47 | 19 | 14 | 15 | 7 |  |
+| [Massachusetts](states/massachusetts.md) | 198 | 90 | 261 | 69 | 85 | 16 | 17 | 11 |
+| [Michigan](states/michigan.md) | 128 | 131 | 34 | 38 | 47 | 10 | 11 | 10 |
+| [Minnesota](states/minnesota.md) | 89 | 36 | 19 | 34 | 22 | 31 | 6 |  |
+| [Mississippi](states/mississippi.md) | 34 | 19 | 9 | 7 |  | 10 |  |  |
+| [Missouri](states/missouri.md) | 195 | 71 | 52 | 40 | 22 | 20 | 12 |  |
+| [Montana](states/montana.md) | 27 | 6 | 5 |  | 6 | 5 |  |  |
+| [Nebraska](states/nebraska.md) | 23 | 14 |  | 15 |  | 7 |  |  |
+| [Nevada](states/nevada.md) | 42 | 16 |  | 13 | 8 | 9 |  |  |
+| [New Hampshire](states/new-hampshire.md) | 47 | 23 | 39 | 9 | 7 | 7 |  |  |
+| [New Jersey](states/new-jersey.md) | 160 | 114 | 75 | 54 | 80 | 17 | 22 | 7 |
+| [New Mexico](states/new-mexico.md) | 42 | 27 | 18 | 7 | 6 | 7 |  |  |
+| [New York](states/new-york.md) | 288 | 270 | 263 | 80 | 41 | 54 | 37 | 17 |
+| [North Carolina](states/north-carolina.md) | 131 | 83 | 36 | 35 | 14 | 21 | 16 | 9 |
+| [North Dakota](states/north-dakota.md) | 33 | 5 |  |  |  |  |  |  |
+| [Ohio](states/ohio.md) | 230 | 107 | 67 | 65 | 49 | 19 | 26 | 7 |
+| [Oklahoma](states/oklahoma.md) | 81 | 20 | 15 | 18 | 9 | 9 |  | 5 |
+| [Oregon](states/oregon.md) | 60 | 22 | 9 | 12 | 8 | 8 |  | 6 |
+| [Pennsylvania](states/pennsylvania.md) | 295 | 121 | 56 | 64 | 62 | 26 | 12 | 10 |
+| [Rhode Island](states/rhode-island.md) | 28 | 17 | 22 | 5 | 9 | 5 | 8 |  |
+| [South Carolina](states/south-carolina.md) | 115 | 29 | 33 | 20 | 12 | 9 |  |  |
+| [South Dakota](states/south-dakota.md) | 38 |  |  |  |  | 5 |  |  |
+| [Tennessee](states/tennessee.md) | 127 | 48 | 18 | 28 | 33 | 31 | 12 |  |
+| [Texas](states/texas.md) | 470 | 180 | 93 | 80 | 56 | 55 | 27 | 23 |
+| [Utah](states/utah.md) | 18 | 21 |  | 6 |  | 5 |  |  |
+| [Vermont](states/vermont.md) | 28 | 9 | 7 | 6 |  |  |  |  |
+| [Virginia](states/virginia.md) | 122 | 94 | 32 | 25 | 14 | 6 | 5 |  |
+| [Washington](states/washington.md) | 150 | 40 | 18 | 24 | 21 | 22 |  | 10 |
+| [West Virginia](states/west-virginia.md) | 51 | 15 | 12 | 13 | 15 | 8 |  |  |
+| [Wisconsin](states/wisconsin.md) | 146 | 55 | 33 | 25 | 26 | 14 | 8 | 5 |
 | [Wyoming](states/wyoming.md) | 13 |  | 7 |  |  |  |  |  |
 
 ## By city
 
-[Louisville, KY](cities/louisville-ky.md) (44), [Phoenix, AZ](cities/phoenix-az.md) (40), [Baltimore, MD](cities/baltimore-md.md) (34), [Atlanta, GA](cities/atlanta-ga.md) (33), [Columbus, OH](cities/columbus-oh.md) (33), [Boston, MA](cities/boston-ma.md) (31), [Chicago, IL](cities/chicago-il.md) (31), [Denver, CO](cities/denver-co.md) (31), [Seattle, WA](cities/seattle-wa.md) (30), [Las Vegas, NV](cities/las-vegas-nv.md) (28), [Pittsburgh, PA](cities/pittsburgh-pa.md) (28), [Cincinnati, OH](cities/cincinnati-oh.md) (27), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (27), [Providence, RI](cities/providence-ri.md) (27), [San Antonio, TX](cities/san-antonio-tx.md) (27), [St. Louis, MO](cities/st-louis-mo.md) (27), [Birmingham, AL](cities/birmingham-al.md) (26), [Houston, TX](cities/houston-tx.md) (26), [New York, NY](cities/new-york-ny.md) (26), [Tulsa, OK](cities/tulsa-ok.md) (26), [Albuquerque, NM](cities/albuquerque-nm.md) (25), [Knoxville, TN](cities/knoxville-tn.md) (25), [Nashville, TN](cities/nashville-tn.md) (25), [Omaha, NE](cities/omaha-ne.md) (25), [Tucson, AZ](cities/tucson-az.md) (25), [Madison, WI](cities/madison-wi.md) (23), [Philadelphia, PA](cities/philadelphia-pa.md) (23), [Portland, OR](cities/portland-or.md) (23), [Washington, DC](cities/washington-dc.md) (23), [Hartford, CT](cities/hartford-ct.md) (22), [Mobile, AL](cities/mobile-al.md) (22), [Little Rock, AR](cities/little-rock-ar.md) (21), [Memphis, TN](cities/memphis-tn.md) (21), [Minneapolis, MN](cities/minneapolis-mn.md) (21), [Brooklyn, NY](cities/brooklyn-ny.md) (20), [Milwaukee, WI](cities/milwaukee-wi.md) (20), [Reno, NV](cities/reno-nv.md) (20), [Anchorage, AK](cities/anchorage-ak.md) (19), [Grand Rapids, MI](cities/grand-rapids-mi.md) (19), [Albany, NY](cities/albany-ny.md) (18), [Baton Rouge, LA](cities/baton-rouge-la.md) (18), [Dallas, TX](cities/dallas-tx.md) (18), [Huntington, WV](cities/huntington-wv.md) (18), [Springfield, MO](cities/springfield-mo.md) (18), [Huntsville, AL](cities/huntsville-al.md) (17), [Los Angeles, CA](cities/los-angeles-ca.md) (17), [Miami, FL](cities/miami-fl.md) (17), [Richmond, VA](cities/richmond-va.md) (17), [Savannah, GA](cities/savannah-ga.md) (17), [Charleston, SC](cities/charleston-sc.md) (16), [Indianapolis, IN](cities/indianapolis-in.md) (16), [Kansas City, MO](cities/kansas-city-mo.md) (16), [Las Cruces, NM](cities/las-cruces-nm.md) (16), [San Diego, CA](cities/san-diego-ca.md) (16), [Montgomery, AL](cities/montgomery-al.md) (15), [Stamford, CT](cities/stamford-ct.md) (15), [Tampa, FL](cities/tampa-fl.md) (15), [Greenville, SC](cities/greenville-sc.md) (14), [Owensboro, KY](cities/owensboro-ky.md) (14), [Cleveland, OH](cities/cleveland-oh.md) (13)
+[Louisville, KY](cities/louisville-ky.md) (44), [Phoenix, AZ](cities/phoenix-az.md) (40), [Columbus, OH](cities/columbus-oh.md) (36), [Baltimore, MD](cities/baltimore-md.md) (34), [Boston, MA](cities/boston-ma.md) (34), [Denver, CO](cities/denver-co.md) (33), [Atlanta, GA](cities/atlanta-ga.md) (32), [Chicago, IL](cities/chicago-il.md) (31), [Pittsburgh, PA](cities/pittsburgh-pa.md) (30), [Providence, RI](cities/providence-ri.md) (30), [Seattle, WA](cities/seattle-wa.md) (30), [Birmingham, AL](cities/birmingham-al.md) (27), [Las Vegas, NV](cities/las-vegas-nv.md) (27), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (27), [Tulsa, OK](cities/tulsa-ok.md) (27), [Albuquerque, NM](cities/albuquerque-nm.md) (26), [Cincinnati, OH](cities/cincinnati-oh.md) (26), [Omaha, NE](cities/omaha-ne.md) (26), [Nashville, TN](cities/nashville-tn.md) (25), [New York, NY](cities/new-york-ny.md) (25), [St. Louis, MO](cities/st-louis-mo.md) (25), [Philadelphia, PA](cities/philadelphia-pa.md) (24), [Tucson, AZ](cities/tucson-az.md) (24), [Washington, DC](cities/washington-dc.md) (24), [Houston, TX](cities/houston-tx.md) (23), [Knoxville, TN](cities/knoxville-tn.md) (23), [Madison, WI](cities/madison-wi.md) (23), [Portland, OR](cities/portland-or.md) (23), [San Antonio, TX](cities/san-antonio-tx.md) (23), [Anchorage, AK](cities/anchorage-ak.md) (22), [Hartford, CT](cities/hartford-ct.md) (22), [Mobile, AL](cities/mobile-al.md) (22), [Memphis, TN](cities/memphis-tn.md) (21), [Minneapolis, MN](cities/minneapolis-mn.md) (21), [Brooklyn, NY](cities/brooklyn-ny.md) (20), [Reno, NV](cities/reno-nv.md) (20), [Springfield, MO](cities/springfield-mo.md) (20), [Indianapolis, IN](cities/indianapolis-in.md) (19), [Kansas City, MO](cities/kansas-city-mo.md) (19), [Milwaukee, WI](cities/milwaukee-wi.md) (19), [Albany, NY](cities/albany-ny.md) (18), [Grand Rapids, MI](cities/grand-rapids-mi.md) (18), [Baton Rouge, LA](cities/baton-rouge-la.md) (17), [Huntington, WV](cities/huntington-wv.md) (17), [Huntsville, AL](cities/huntsville-al.md) (17), [Savannah, GA](cities/savannah-ga.md) (17), [Tampa, FL](cities/tampa-fl.md) (17), [Dallas, TX](cities/dallas-tx.md) (16), [Las Cruces, NM](cities/las-cruces-nm.md) (16), [Little Rock, AR](cities/little-rock-ar.md) (16), [Los Angeles, CA](cities/los-angeles-ca.md) (16), [Montgomery, AL](cities/montgomery-al.md) (16), [Richmond, VA](cities/richmond-va.md) (16), [Charleston, SC](cities/charleston-sc.md) (15), [San Diego, CA](cities/san-diego-ca.md) (15), [Stamford, CT](cities/stamford-ct.md) (15), [Cleveland, OH](cities/cleveland-oh.md) (14), [Mesa, AZ](cities/mesa-az.md) (14), [Miami, FL](cities/miami-fl.md) (14), [New Orleans, LA](cities/new-orleans-la.md) (14)
 
-230 more cities have a page: each state's page names its own.
+235 more cities have a page: each state's page names its own.
 
 ## By employer
 
-[Trinity Health](employers/trinity-health.md) (60), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (54), [Universal Health Services](employers/universal-health-services.md) (44), [LifePoint Health](employers/lifepoint-health.md) (42), [UnitedHealth Group](employers/unitedhealth-group.md) (40), [CommonSpirit Health](employers/commonspirit-health.md) (35), [Prime Healthcare](employers/prime-healthcare.md) (32), [Providence](employers/providence.md) (31), [The Joint Chiropractic](employers/the-joint-chiropractic.md) (30), [The US Oncology Network](employers/the-us-oncology-network.md) (28), [Beth Israel Lahey Health](employers/beth-israel-lahey-health.md) (24), [CHRISTUS Health](employers/christus-health.md) (24), [EyeCare Partners](employers/eyecare-partners.md) (23), [Fresenius Medical Care](employers/fresenius-medical-care.md) (22), [Mercy](employers/mercy.md) (22), [Allegheny Health Network](employers/allegheny-health-network.md) (21), [Advocate Health](employers/advocate-health.md) (19), [MedStar Health](employers/medstar-health.md) (19), [WVU Medicine](employers/wvu-medicine.md) (19), [Yale New Haven Health](employers/yale-new-haven-health.md) (19), [Brown University Health](employers/brown-university-health.md) (18), [Humana](employers/humana.md) (18), [Mass General Brigham](employers/mass-general-brigham.md) (18), [Sanford Health](employers/sanford-health.md) (18), [Select Medical](employers/select-medical.md) (18), [Ensemble Health Partners](employers/ensemble-health-partners.md) (17), [Hartford HealthCare](employers/hartford-healthcare.md) (17), [AdventHealth](employers/adventhealth.md) (16), [Aspirus Health](employers/aspirus.md) (16), [Capital Health](employers/capital-health.md) (16), [Deaconess Health System](employers/deaconess-health-system.md) (16), [Huntsville Hospital Health System](employers/hh-health-system.md) (16), [McLaren Health Care](employers/mclaren-health-care.md) (16), [UPMC](employers/upmc.md) (16), [MUSC Health](employers/musc-health.md) (15), [PACS Group](employers/pacs-group.md) (15), [The University of Kansas Health System](employers/the-university-of-kansas-health-system.md) (15), [University of Maryland Medical System](employers/university-of-maryland-medical-system.md) (15), [University of Miami](employers/university-of-miami.md) (15), [Virtua Health](employers/virtua-health.md) (15), [Albany Med Health System](employers/albany-med-health-system.md) (14), [HealthPartners](employers/healthpartners.md) (14), [Northwell Health](employers/northwell-health.md) (14), [NYU Langone Health](employers/nyu-langone-health.md) (14), [RWJBarnabas Health](employers/rwjbarnabas-health.md) (14), [St. Luke's University Health Network](employers/st-lukes-university-health-network.md) (14), [UMass Memorial Health](employers/umass-memorial-health.md) (14), [UnityPoint Health](employers/unitypoint-health.md) (14), [Beacon Health System](employers/beacon-health-system.md) (13), [Dental Dreams](employers/dental-dreams.md) (13), [Endeavor Health](employers/endeavor-health.md) (13), [Ernest Health](employers/ernest-health.md) (13), [Jefferson Health](employers/jefferson-health.md) (13), [Kaiser Permanente](employers/kaiser-permanente.md) (13), [Mayo Clinic](employers/mayo-clinic.md) (13), [Northwestern Medicine](employers/northwestern-medicine.md) (13), [One Medical](employers/one-medical.md) (13), [ScionHealth](employers/scionhealth.md) (13), [USA Health](employers/usa-health.md) (13), [American Family Care](employers/american-family-care.md) (12), [Baptist Health (Kentucky)](employers/baptist-health-kentucky.md) (12), [Care New England](employers/care-new-england.md) (12), [Cedars-Sinai](employers/cedars-sinai.md) (12), [Fairview Health Services](employers/fairview-health-services.md) (12), [Freeman Health System](employers/freeman-health-system.md) (12), [Hackensack Meridian Health](employers/hackensack-meridian-health.md) (12), [Northeast Georgia Health System](employers/northeast-georgia-health-system.md) (12), [Norton Healthcare](employers/norton-healthcare.md) (12), [PAM Health](employers/pam-health.md) (12), [University of Arkansas for Medical Sciences](employers/university-of-arkansas-for-medical-sciences.md) (12), [Advanced Dermatology and Cosmetic Surgery](employers/advanced-dermatology-and-cosmetic-surgery.md) (11), [Ascension](employers/ascension.md) (11), [Bon Secours](employers/bon-secours.md) (11), [Cleveland Clinic](employers/cleveland-clinic.md) (11), [Covenant Health](employers/covenant-health.md) (11), [Erickson Senior Living](employers/erickson-senior-living.md) (11), [Essentia Health](employers/essentia-health.md) (11), [GBMC HealthCare](employers/gbmc-healthcare.md) (11), [Intermountain Health](employers/intermountain-health.md) (11), [Ochsner Health](employers/ochsner-health.md) (11)
+[Trinity Health](employers/trinity-health.md) (69), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (55), [Universal Health Services](employers/universal-health-services.md) (44), [LifePoint Health](employers/lifepoint-health.md) (43), [UnitedHealth Group](employers/unitedhealth-group.md) (43), [CommonSpirit Health](employers/commonspirit-health.md) (35), [Prime Healthcare](employers/prime-healthcare.md) (32), [Providence](employers/providence.md) (31), [The Joint Chiropractic](employers/the-joint-chiropractic.md) (31), [The US Oncology Network](employers/the-us-oncology-network.md) (27), [Beth Israel Lahey Health](employers/beth-israel-lahey-health.md) (25), [CHRISTUS Health](employers/christus-health.md) (24), [EyeCare Partners](employers/eyecare-partners.md) (23), [Fresenius Medical Care](employers/fresenius-medical-care.md) (23), [Brown University Health](employers/brown-university-health.md) (21), [Mercy](employers/mercy.md) (21), [Allegheny Health Network](employers/allegheny-health-network.md) (20), [Humana](employers/humana.md) (20), [MedStar Health](employers/medstar-health.md) (19), [WVU Medicine](employers/wvu-medicine.md) (19), [Yale New Haven Health](employers/yale-new-haven-health.md) (19), [Mass General Brigham](employers/mass-general-brigham.md) (18), [Select Medical](employers/select-medical.md) (18), [AdventHealth](employers/adventhealth.md) (17), [Aspirus Health](employers/aspirus.md) (17), [Ensemble Health Partners](employers/ensemble-health-partners.md) (17), [Hartford HealthCare](employers/hartford-healthcare.md) (17), [Sanford Health](employers/sanford-health.md) (17), [Advocate Health](employers/advocate-health.md) (16), [Huntsville Hospital Health System](employers/hh-health-system.md) (16), [McLaren Health Care](employers/mclaren-health-care.md) (16), [UPMC](employers/upmc.md) (16), [Capital Health](employers/capital-health.md) (15), [Jefferson Health](employers/jefferson-health.md) (15), [MUSC Health](employers/musc-health.md) (15), [RWJBarnabas Health](employers/rwjbarnabas-health.md) (15), [University of Maryland Medical System](employers/university-of-maryland-medical-system.md) (15), [Virtua Health](employers/virtua-health.md) (15), [Albany Med Health System](employers/albany-med-health-system.md) (14), [Cedars-Sinai](employers/cedars-sinai.md) (14), [Deaconess Health System](employers/deaconess-health-system.md) (14), [HealthPartners](employers/healthpartners.md) (14), [Kaiser Permanente](employers/kaiser-permanente.md) (14), [Northwell Health](employers/northwell-health.md) (14), [Northwestern Medicine](employers/northwestern-medicine.md) (14), [NYU Langone Health](employers/nyu-langone-health.md) (14), [One Medical](employers/one-medical.md) (14), [PACS Group](employers/pacs-group.md) (14), [The University of Kansas Health System](employers/the-university-of-kansas-health-system.md) (14), [UMass Memorial Health](employers/umass-memorial-health.md) (14), [UnityPoint Health](employers/unitypoint-health.md) (14), [University of Miami](employers/university-of-miami.md) (14), [Beacon Health System](employers/beacon-health-system.md) (13), [Dental Dreams](employers/dental-dreams.md) (13), [Endeavor Health](employers/endeavor-health.md) (13), [Ernest Health](employers/ernest-health.md) (13), [Intermountain Health](employers/intermountain-health.md) (13), [Mayo Clinic](employers/mayo-clinic.md) (13), [St. Luke's University Health Network](employers/st-lukes-university-health-network.md) (13), [USA Health](employers/usa-health.md) (13), [American Family Care](employers/american-family-care.md) (12), [Ascension](employers/ascension.md) (12), [Baptist Health (Kentucky)](employers/baptist-health-kentucky.md) (12), [Care New England](employers/care-new-england.md) (12), [Cleveland Clinic](employers/cleveland-clinic.md) (12), [Erickson Senior Living](employers/erickson-senior-living.md) (12), [Fairview Health Services](employers/fairview-health-services.md) (12), [Freeman Health System](employers/freeman-health-system.md) (12), [Hackensack Meridian Health](employers/hackensack-meridian-health.md) (12), [Mercyhealth](employers/mercyhealth.md) (12), [Northeast Georgia Health System](employers/northeast-georgia-health-system.md) (12), [Norton Healthcare](employers/norton-healthcare.md) (12), [Ochsner Health](employers/ochsner-health.md) (12), [PAM Health](employers/pam-health.md) (12), [ScionHealth](employers/scionhealth.md) (12), [UW Health](employers/uw-health.md) (12), [Essentia Health](employers/essentia-health.md) (11), [GBMC HealthCare](employers/gbmc-healthcare.md) (11), [TriHealth](employers/trihealth.md) (11), [UChicago Medicine](employers/uchicago-medicine.md) (11)
 
 ## Before you apply
 
@@ -135,20 +135,20 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Athens and Huntsville, AL |  | Dec 30 |
-| Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Cullman, AL | $40,000-$57,500/yr | Dec 30 |
-| CHS (Community Health Systems) | [Scheduling Specialist - Alabama Cardiovascular Group](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-alabama-cardiovascular-group?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 23 |
-| UAB Medicine | [Unit Secretary - Medical Critical Care Unit - Part Time - AM (920)](https://carejobs.now/jobs/uab-medicine/unit-secretary-medical-critical-care-unit-part-time-am-920?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL | $15.00 - $19.50 / hour | Dec 30 |
+| CHS (Community Health Systems) | [Registrar](https://carejobs.now/jobs/chs-community-health-systems/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 31 |
 | Jackson Hospital and Clinic | [Patient Advocate/Quality Administrative Assistant](https://carejobs.now/jobs/jackson-hospital-and-clinic/patient-advocate-quality-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 31 |
+| UAB Medicine | [Unit Secretary - Medical Critical Care Unit - Part Time - AM (920)](https://carejobs.now/jobs/uab-medicine/unit-secretary-medical-critical-care-unit-part-time-am-920?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL | $15.00 - $19.50 / hour | Dec 30 |
+| Upstream Rehabilitation | [Medical Records Associate](https://carejobs.now/jobs/upstream-rehabilitation/medical-records-associate?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 16 |
 
 ### Alaska
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Bristol Bay Area Health Corporation | [Medical Receptionist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Chignik Lake, Perryville and 3 more, AK |  | Dec 14 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 30 |
-| Providence | [Procedural Scheduler - PeriOp - Providence Anchorage](https://carejobs.now/jobs/providence/procedural-scheduler-periop-providence-anchorage?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $22.44-$34.33/hr | Dec 19 |
+| Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $15.40-$34.69/hr | Dec 31 |
 | Alaska Native Tribal Health Consortium | [Medical Billing Specialist II - Patient Lodging, Hotel Billing](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/medical-billing-specialist-ii-patient-lodging-hotel-billing?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 28 |
 | Hearts and Hands of Care | [Administrative Assistant / Front Desk](https://carejobs.now/jobs/hearts-and-hands-of-care/administrative-assistant-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Oct 29 |
+| Surgery Partners | [Receptionist - Alaska Digestive Center](https://carejobs.now/jobs/surgery-partners/receptionist-alaska-digestive-center?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 18 |
 
 ### Arizona
 
@@ -156,17 +156,17 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
-| Onvida Health | [Patient Service Representative I / Kachina Medical Plaza - Yuma, AZ](https://carejobs.now/jobs/onvida-health/patient-service-representative-i-kachina-medical-plaza-yuma-az?utm_source=github&utm_medium=front-office-jobs-list) | Yuma, AZ |  | Dec 31 |
-| Fresenius Medical Care | [Clinic Administrative Assistant - Lake Havasu City, AZ](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-lake-havasu-city-az?utm_source=github&utm_medium=front-office-jobs-list) | Lake Havasu City, AZ |  | Dec 30 |
-| Women's Health Arizona | [Medical Billing Specialist](https://carejobs.now/jobs/womens-health-arizona/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert and Chandler, AZ |  | Dec 23 |
+| LifePoint Health | [Registrar](https://carejobs.now/jobs/lifepoint-health/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Lake Havasu City, AZ |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fountain Hills and Phoenix, AZ |  | Dec 31 |
+| Humana | [IPA Consultative Coder - Phoenix](https://carejobs.now/jobs/humana/ipa-consultative-coder-phoenix?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $59,300 - $80,900 per year | Dec 31 |
 
 ### Arkansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| University of Arkansas for Medical Sciences | [Patient Services Associate - Behavioral Health Service Line](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/patient-services-associate-behavioral-health-service-line?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 30 |
-| Boston Mountain Rural Health Center | [Medical Receptionist-Float](https://carejobs.now/jobs/boston-mountain-rural-health-center/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Yellville, AR |  | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Batesville, AR |  | Dec 30 |
+| White River Health | [Patient Access Representative I](https://carejobs.now/jobs/white-river-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 31 |
+| Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fort Smith, AR |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Batesville, AR |  | Dec 31 |
 | Saint Bernards Medical Center | [Scheduler/Registrar- Five Rivers Medical Center](https://carejobs.now/jobs/saint-bernards-medical-center/scheduler-registrar-five-rivers-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | Pocahontas, AR |  | Dec 22 |
 | Community Clinic (Northwest Arkansas) | [Coding Specialist](https://carejobs.now/jobs/community-clinic-northwest-arkansas/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Springdale and Fort Smith, AR |  | Dec 17 |
 
@@ -176,7 +176,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Providence | [Lead Patient Services Specialist - General Surgery](https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Eureka and Fortuna, CA | $25-$37.98/hr | Nov 20 |
 | Colusa Indian Community Council | [Medical Receptionist / Translator](https://carejobs.now/jobs/colusa-indian-community-council/medical-receptionist-translator?utm_source=github&utm_medium=front-office-jobs-list) | Colusa, CA |  | Sep 8 |
-| Our Best Life Management | [Administrative Assistant](https://carejobs.now/jobs/our-best-life-management/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Long Beach and San Gabriel, CA | $17.27-$18/hr | Dec 30 |
+| Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Modesto, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-modesto-ca?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $21-$22/hr | Dec 31 |
 | Loma Linda University Health | [Central Scheduler 1](https://carejobs.now/jobs/loma-linda-university-health/central-scheduler-1?utm_source=github&utm_medium=front-office-jobs-list) | San Bernardino, CA | $25-$26.91/hr | Dec 31 |
 | Glen Park Senior Living | [Medi-Cal Billing Specialist and Long Term Care Financial Counselor](https://carejobs.now/jobs/glen-park-senior-living/medi-cal-billing-specialist-and-long-term-care-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA |  | Dec 17 |
 
@@ -185,8 +185,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salida, Frisco and 1 more, CO |  | Dec 28 |
-| Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 30 |
-| Option Care Health | [Patient Scheduler - Remote PST](https://carejobs.now/jobs/option-care-health/patient-scheduler-remote-pst?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $17.87 - $29.78/hour | Dec 30 |
+| Intermountain Health | [Patient Service Representative](https://carejobs.now/jobs/intermountain-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Superior, Lafayette and 1 more, CO | $18.31-$25.61/hr | Dec 31 |
+| AdventHealth | [Surgical Scheduler](https://carejobs.now/jobs/adventhealth/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $20.18 - $32.29/hour | Dec 31 |
 | Northpoint Recovery | [Administrative Assistant](https://carejobs.now/jobs/northpoint-recovery/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Loveland, CO | $19-$21.50/hr | Dec 29 |
 | Grand River Health Main Campus | [Health Information Management Specialist](https://carejobs.now/jobs/grand-river-health-main-campus/health-information-management-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Rifle, CO | $18.9-$25.52/hr | Dec 28 |
 
@@ -194,31 +194,31 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| U.S. Physical Therapy | [Medical Receptionist](https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Vernon, CT |  | Dec 30 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomfield and Hamden, CT |  | Dec 30 |
+| Metro Vein Centers | [Patient Service Representative](https://carejobs.now/jobs/metro-vein-centers/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stamford and Waterbury, CT |  | Dec 31 |
 | Trinity Health | [Unit Secretary 32 hours day shift - ER](https://carejobs.now/jobs/trinity-health/unit-secretary-32-hours-day-shift-er?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80/hour | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Trumbull, New London and 1 more, CT |  | Dec 30 |
-| Yale New Haven Health | [Outpatient Coder I (per diem)](https://carejobs.now/jobs/yale-new-haven-health/outpatient-coder-i-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | New Haven, CT | $19.1-$38.67/hr | Dec 14 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Trumbull, New London and 1 more, CT |  | Dec 31 |
+| EPOCH Senior Living | [Wellness Coordinator (Scheduler)](https://carejobs.now/jobs/epoch-senior-living/wellness-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Norwalk, CT | $22-$25/hr | Dec 31 |
 
 ### Delaware
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Nemours Children's Health | [Patient Services Rep II](https://carejobs.now/jobs/nemours/patient-services-rep-ii?utm_source=github&utm_medium=front-office-jobs-list) | Middletown and Newark, DE |  | Dec 23 |
-| ChristianaCare | [Office Assistant, Center for Women's Emotional Wellness at Newark](https://carejobs.now/jobs/christianacare/office-assistant-center-for-women-s-emotional-wellness-at-newark?utm_source=github&utm_medium=front-office-jobs-list) | Newark, DE | $17.67 - $25.62/hour | Dec 30 |
+| ChristianaCare | [Office Assistant I, Women's Health at Smyrna](https://carejobs.now/jobs/christianacare/office-assistant-i-women-s-health-at-smyrna?utm_source=github&utm_medium=front-office-jobs-list) | Smyrna, DE | $17.67 - $25.62/hour | Dec 31 |
 | PAM Health | [Hospital Unit Secretary (HUC) - PRN Rotating / Dover Rehab](https://carejobs.now/jobs/pam-health/hospital-unit-secretary-huc-prn-rotating-dover-rehab?utm_source=github&utm_medium=front-office-jobs-list) | Dover, DE |  | Dec 17 |
 | Ensemble Health Partners | [Patient Access Specialist - PRN](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lewes, DE |  | Dec 23 |
-| Harmony Senior Services | [Administrative Assistant](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hockessin and Dover, DE |  | Dec 30 |
+| Bayhealth | [Patient Access Specialist I](https://carejobs.now/jobs/bayhealth/patient-access-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Milford and Dover, DE |  | Dec 22 |
 
 ### District of Columbia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Unity Health Care | [Patient Registration Clerk-Brentwood Location-DC-Rotation sched.](https://carejobs.now/jobs/unity-health-care/patient-registration-clerk-brentwood-location-dc-rotation-sched?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $19.51-$21.4/hr | Dec 22 |
+| PM Pediatric Care | [Front Desk Associate (Per-diem) Float Between Columbia Heights, DC & District Heights, MD](https://carejobs.now/jobs/pm-pediatric-care/front-desk-associate-per-diem-float-between-columbia-heights-dc-district-heights-md?utm_source=github&utm_medium=front-office-jobs-list) | Columbia Heights, DC |  | Jan 1 |
 | Universal Health Services | [Medical Office Specialist](https://carejobs.now/jobs/universal-health-services/medical-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 15 |
 | Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 30 |
 | MedStar Health | [Administrative Assistant (Orthopedics)](https://carejobs.now/jobs/medstar-health/administrative-assistant-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $20.57 - $36.27 /Hr | Dec 11 |
-| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 22 |
 
 ### Florida
 
@@ -226,18 +226,18 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | DNA Comprehensive Therapy Services | [Front Desk Receptionist / Medical Assistant](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vero Beach and Winter Haven, FL |  | Dec 15 |
 | BayCare Health System | [Medical Records Coder III Outpatient (PRN/REMOTE in FL)](https://carejobs.now/jobs/baycare-health-system/medical-records-coder-iii-outpatient-prn-remote-in-fl?utm_source=github&utm_medium=front-office-jobs-list) | Florida, FL |  | Jul 21 |
-| Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Weston, FL |  | Dec 30 |
-| Concierge Home Care | [Clinical Team Support (Scheduling Coordinator) – Home Health](https://carejobs.now/jobs/concierge-home-care/clinical-team-support-scheduling-coordinator-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Orange Park, FL | $18-$20/hr | Dec 30 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Winter Park, FL |  | Dec 30 |
+| Jackson County Hospital District | [ER Registrar (3P-11P)](https://carejobs.now/jobs/jackson-county-hospital-district/er-registrar-3p-11p?utm_source=github&utm_medium=front-office-jobs-list) | Marianna, FL |  | Dec 31 |
+| AdventHealth | [Administrative Assistant Sebring](https://carejobs.now/jobs/adventhealth/administrative-assistant-sebring?utm_source=github&utm_medium=front-office-jobs-list) | Sebring, FL | $18.87 - $30.19/hour | Dec 31 |
+| Parrish Medical Center | [Unit Secretary](https://carejobs.now/jobs/parrish-medical-center/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Titusville, FL |  | Dec 31 |
 
 ### Georgia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Anne Arundel Dermatology | [Medical Receptionist - Cumming, GA](https://carejobs.now/jobs/anne-arundel-dermatology/medical-receptionist-cumming-ga?utm_source=github&utm_medium=front-office-jobs-list) | Cumming, GA |  | Nov 17 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hinesville and Dublin, GA |  | Dec 30 |
+| Wellstar Health System | [Patient Access Specialist I](https://carejobs.now/jobs/wellstar-health-system/patient-access-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Grovetown, GA |  | Jan 1 |
 | Interim HealthCare - Knaus Organization | [Scheduling Coordinator](https://carejobs.now/jobs/interim-healthcare-knaus-organization/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Rome, GA | $18-$24/hr | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vidalia, GA |  | Dec 30 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vidalia, GA |  | Dec 31 |
 | Humana | [IPA Consultative Coder - Atlanta](https://carejobs.now/jobs/humana/ipa-consultative-coder-atlanta?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $59,300 - $80,900 per year | Dec 29 |
 
 ### Hawaii
@@ -255,20 +255,20 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Pullman Regional Hospital | [Patient Registrar- Palouse Pediatrics](https://carejobs.now/jobs/pullman-regional-hospital/patient-registrar-palouse-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Palouse Pediatrics, ID | $19.42-$30.71 Hourly | Dec 30 |
-| PACS Group | [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nampa, ID |  | Dec 29 |
-| Option Care Health | [Patient Scheduler - Remote PST](https://carejobs.now/jobs/option-care-health/patient-scheduler-remote-pst?utm_source=github&utm_medium=front-office-jobs-list) | Boise, ID | $17.87 - $29.78/hour | Dec 30 |
+| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Coeur d'Alene, Boise and 1 more, ID |  | Dec 31 |
 | Trinity Health | [Patient Access Specialist PT Evenings Nampa](https://carejobs.now/jobs/trinity-health/patient-access-specialist-pt-evenings-nampa?utm_source=github&utm_medium=front-office-jobs-list) | Nampa, ID |  | Dec 30 |
-| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Coeur d'Alene, Boise and 1 more, ID |  | Dec 28 |
+| PACS Group | [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nampa, ID |  | Dec 29 |
+| Kaniksu Community Health | [Front Office Receptionist - Priest River](https://carejobs.now/jobs/kaniksu-community-health/front-office-receptionist-priest-river?utm_source=github&utm_medium=front-office-jobs-list) | Priest River, ID |  | Dec 23 |
 
 ### Illinois
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | PainPoint Health | [Medical Receptionist](https://carejobs.now/jobs/painpoint-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bolingbrook, IL | $18-$22/hr | Dec 28 |
-| SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chicago and Bolingbrook, IL |  | Dec 30 |
-| Endeavor Health | [Administrative Assistant III - Anesthesiology](https://carejobs.now/jobs/endeavor-health/administrative-assistant-iii-anesthesiology?utm_source=github&utm_medium=front-office-jobs-list) | Evanston, IL | $23.70 - $35.55/hour | Dec 29 |
+| Illinois Bone and Joint Institute | [Patient Access Coordinator I](https://carejobs.now/jobs/illinois-bone-and-joint-institute/patient-access-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Chicago and Barrington, IL | $17-$23/hr | Dec 31 |
+| Deaconess Health System | [Medical Office Assistant](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Marion, IL |  | Dec 31 |
 | Springfield Clinic | [Radiology Scheduler](https://carejobs.now/jobs/springfield-clinic/radiology-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, IL | $19.13-$27.73/hr | Dec 29 |
-| UChicago Medicine | [Unit Secretary - Telemetry - Part-Time, Days](https://carejobs.now/jobs/uchicago-medicine/unit-secretary-telemetry-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Harvey, IL | $18.5-$23.1/hr | Dec 30 |
+| Endeavor Health | [Unit Secretary - ICU - Days](https://carejobs.now/jobs/endeavor-health/unit-secretary-icu-days?utm_source=github&utm_medium=front-office-jobs-list) | Evanston and Highland Park, IL | $19.71 - $28.58/hour | Dec 31 |
 
 ### Indiana
 
@@ -276,29 +276,29 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Beacon Health System | [Medical Receptionist/Scheduler](https://carejobs.now/jobs/beacon-health-system/medical-receptionist-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | South Bend, IN |  | Dec 18 |
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Newburgh, IN |  | Dec 9 |
-| Baptist Health (Kentucky) | [Patient Access Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Charlestown, Floyds Knobs and 2 more, IN |  | Dec 30 |
-| IU Health | [Scheduler](https://carejobs.now/jobs/iu-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, IN |  | Dec 30 |
+| CHS (Community Health Systems) | [Registrar](https://carejobs.now/jobs/chs-community-health-systems/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Valparaiso, IN |  | Dec 31 |
+| The Waters of Greencastle | [Scheduler/Medical Records](https://carejobs.now/jobs/the-waters-of-greencastle/scheduler-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Greencastle, IN |  | Dec 31 |
 | Harrison County Hospital | [Ward Clerk/Tech, ER PRN](https://carejobs.now/jobs/harrison-county-hospital/ward-clerk-tech-er-prn?utm_source=github&utm_medium=front-office-jobs-list) | Corydon, IN |  | Dec 30 |
 
 ### Iowa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hiawatha, IA | $40,000-$57,500/yr | Dec 30 |
-| StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bettendorf and Pleasant Hill, IA | $15-$19.50/hr | Dec 31 |
+| PainPoint Health | [Medical Receptionist - Front Desk](https://carejobs.now/jobs/painpoint-health/medical-receptionist-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA | $20/hr | Dec 30 |
+| LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Dec 31 |
 | The Iowa Clinic | [Medical Secretary - Vascular Surgery (Full-Time)](https://carejobs.now/jobs/the-iowa-clinic/medical-secretary-vascular-surgery-full-time?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA |  | Dec 28 |
-| University of Iowa Health Care | [Revenue Cycle Representative - Emergency Department (ED) - Medical Center on the University Campus (MCU) - Patient Access Management (PAM) - PFS](https://carejobs.now/jobs/university-of-iowa-health-care/revenue-cycle-representative-emergency-department-ed-medical-center-on-the-university?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Dec 23 |
-| ORA Orthopedics | [Pre-Admission Testing & Surgery Scheduler, ORA ASC](https://carejobs.now/jobs/ora-orthopedics/pre-admission-testing-surgery-scheduler-ora-asc?utm_source=github&utm_medium=front-office-jobs-list) | Bettendorf, IA |  | Dec 29 |
+| Bickford Senior Living | [Pharmacy Billing Associate - Sioux City, IA](https://carejobs.now/jobs/bickford-senior-living/pharmacy-billing-associate-sioux-city-ia?utm_source=github&utm_medium=front-office-jobs-list) | Sioux City, IA |  | Jan 1 |
+| Cassia | [Scheduler/ Staffing Coordinator](https://carejobs.now/jobs/cassia/scheduler-staffing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Johnston, IA |  | Dec 31 |
 
 ### Kansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [PRN Patient Access Representative - Louisburg, Ks](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-patient-access-representative-louisburg-ks?utm_source=github&utm_medium=front-office-jobs-list) | Louisburg, KS |  | Oct 23 |
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
-| The University of Kansas Health System | [Patient Access Representative, Pediatrics Olathe Campus](https://carejobs.now/jobs/the-university-of-kansas-health-system/patient-access-representative-pediatrics-olathe-campus?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS |  | Dec 30 |
-| VitalCore Health Strategies | [Ward Clerk](https://carejobs.now/jobs/vitalcore-health-strategies/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | El Dorado, KS | $20.2-$24.9/hr | Dec 30 |
 | Erickson Senior Living | [Administrative Assistant](https://carejobs.now/jobs/erickson-senior-living/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $21.00 per hour | Dec 30 |
-| Interim HealthCare - Topeka KS | [Personal Care Scheduler](https://carejobs.now/jobs/interim-healthcare-topeka-ks/personal-care-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Topeka, KS | $17-$18/hr | Dec 29 |
+| William Newton Hospital - Winfield, Kansas | [SCHEDULER](https://carejobs.now/jobs/william-newton-hospital-winfield-kansas/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, KS |  | Dec 31 |
+| Ascension | [Billing Representative](https://carejobs.now/jobs/ascension/billing-representative?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS | $18.74-$26.70/hr | Dec 19 |
 
 ### Kentucky
 
@@ -307,18 +307,18 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Henderson and Owensboro, KY |  | Dec 9 |
 | LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
-| Baptist Health (Kentucky) | [Patient Access Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, Lexington and 6 more, KY |  | Dec 30 |
-| Everent Health | [PT Weekend Hospice Unit Secretary](https://carejobs.now/jobs/everent-health/pt-weekend-hospice-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 28 |
+| Baptist Health (Kentucky) | [Specialty Coder I](https://carejobs.now/jobs/baptist-health-kentucky/specialty-coder-i?utm_source=github&utm_medium=front-office-jobs-list) | Kentucky |  | Dec 16 |
+| UofL Health | [HIM Coordinator, UofL Hospital, 8a-430p - Louisville, KY](https://carejobs.now/jobs/uofl-health/him-coordinator-uofl-hospital-8a-430p-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 27 |
 
 ### Louisiana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Patient Access Representative - Admitting - Mamou, LA](https://carejobs.now/jobs/christus-health/patient-access-representative-admitting-mamou-la?utm_source=github&utm_medium=front-office-jobs-list) | Mamou, LA |  | Dec 31 |
-| HealthCARE Express | [Front Desk - Shreveport, LA](https://carejobs.now/jobs/healthcare-express/front-desk-shreveport-la?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
+| FMOL Health | [Patient Access Representative - Cardiology Associates](https://carejobs.now/jobs/fmol-health/patient-access-representative-cardiology-associates?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, LA |  | Dec 31 |
+| Nexion Health | [Receptionist - Thibodaux Healthcare & Rehab](https://carejobs.now/jobs/nexion-health/receptionist-thibodaux-healthcare-rehab?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Dec 31 |
 | Neuromedical Center | [Physician Office Coder, Biller & Collector](https://carejobs.now/jobs/neuromedical-center/physician-office-coder-biller-collector?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 28 |
 | Ochsner LSU Health System of North Louisiana | [Medical Assistant Scheduler-Cancer Center](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/medical-assistant-scheduler-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
-| Terrebonne General Health System | [Unit Secretary/Monitor Tech](https://carejobs.now/jobs/terrebonne-general-health-system/unit-secretary-monitor-tech?utm_source=github&utm_medium=front-office-jobs-list) | Houma, LA |  | Dec 30 |
+| Fresenius Medical Care | [Clinic Administrative Assistant - Baton Rouge, LA](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-baton-rouge-la?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 30 |
 
 ### Maine
 
@@ -335,20 +335,20 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rockville, MD |  | Dec 30 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Waldorf, MD |  | Dec 30 |
-| ChristianaCare | [Office Assistant I, Oncology Hematology at Union](https://carejobs.now/jobs/christianacare/office-assistant-i-oncology-hematology-at-union?utm_source=github&utm_medium=front-office-jobs-list) | Elkton, MD | $17.67 - $25.62/hour | Dec 30 |
+| Luminis Health | [Behavioral Health Patient Access and Placement Specialist - Full-time - AAMC](https://carejobs.now/jobs/luminis-health/behavioral-health-patient-access-and-placement-specialist-full-time-aamc?utm_source=github&utm_medium=front-office-jobs-list) | Annapolis, MD | $20.50 - $26/hour | Dec 31 |
 | Ascension | [Surgical Scheduler Surgery General](https://carejobs.now/jobs/ascension/surgical-scheduler-surgery-general?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $21.62-$28.97/hr | Dec 18 |
 | University of Maryland Medical System | [Certified Medical Coding Specialist](https://carejobs.now/jobs/university-of-maryland-medical-system/certified-medical-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | La Plata, MD | $26.14 - $36.59/hour | Dec 18 |
+| Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Salisbury, MD |  | Dec 29 |
 
 ### Massachusetts
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Arlington, MA |  | Dec 30 |
-| Beth Israel Lahey Health | [Medical Assistant/Medical Secretary (MA/MS), Endocrinology](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
-| VITRA Health | [Authorization Specialist](https://carejobs.now/jobs/vitra-health/authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Braintree, MA | $32-$34/hr | Dec 30 |
-| Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Ludlow and Lowell, MA |  | Dec 29 |
-| Guardian Angel Senior Services | [BIL - Scheduling Coordinator - Billerica, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-scheduling-coordinator-billerica-ma?utm_source=github&utm_medium=front-office-jobs-list) | Billerica, MA | $22-$25/hr | Dec 30 |
+| Active Day | [Admin - Center Administrative Assistant](https://carejobs.now/jobs/active-day/admin-center-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $18-$22/hr | Dec 31 |
+| Boston Children's Hospital | [Patient Experience Representative II-ED/OR/Procedural](https://carejobs.now/jobs/boston-childrens-hospital/patient-experience-representative-ii-ed-or-procedural?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA | $19.83-$29.49/hr | Dec 31 |
+| Beth Israel Lahey Health | [Unit Coordinator - Per diem](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.50 - $27.59/hour | Dec 31 |
+| Element Care | [Transportation Scheduler](https://carejobs.now/jobs/element-care/transportation-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lowell, MA | $25.03-$28.37/hr | Dec 31 |
 
 ### Michigan
 
@@ -357,16 +357,16 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | EyeCare Partners | [Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list) | Walker, MI |  | Dec 13 |
 | Eaton County Health and Rehabilitation Services | [Nursing Scheduler](https://carejobs.now/jobs/eaton-county-health-and-rehabilitation-services/nursing-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI | $19-$23/hr | Oct 1 |
 | Munson Healthcare | [Patient Access Representative - (Onsite Charlevoix Wednesday - Friday and every other Saturday)](https://carejobs.now/jobs/munson-healthcare/patient-access-representative-onsite-charlevoix-wednesday-friday-and-every-other-saturday?utm_source=github&utm_medium=front-office-jobs-list) | Charlevoix, MI |  | Dec 30 |
-| Corewell Health | [Unit Secretary](https://carejobs.now/jobs/corewell-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 30 |
-| Bronson Healthcare | [Administrative Assistant - Full-Time, 40 hours per week - Bronson Internal Medicine Hospital Specialists, Kalamazoo, MI](https://carejobs.now/jobs/bronson-healthcare/administrative-assistant-full-time-40-hours-per-week-bronson-internal-medicine-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 30 |
+| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 31 |
+| Fresenius Medical Care | [Clinic Administrative Assistant - Flint, MI](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-flint-mi?utm_source=github&utm_medium=front-office-jobs-list) | Flint, MI |  | Dec 31 |
 
 ### Minnesota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Tareen Dermatology Pa | [Medical Receptionist Float](https://carejobs.now/jobs/tareen-dermatology-pa/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Lakeville, MN | $19-$22/hr | Nov 19 |
-| CentraCare | [Patient Access Assistant / Hospital](https://carejobs.now/jobs/centracare/patient-access-assistant-hospital?utm_source=github&utm_medium=front-office-jobs-list) | St. Cloud, MN | $20.31-$30.47/hr | Dec 30 |
-| Parmly on the Lake | [Scheduling Coordinator](https://carejobs.now/jobs/parmly-on-the-lake/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Chisago City, MN | $22-$28/hr | Dec 30 |
+| Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $24.00/hour | May 20 |
+| HealthPartners | [Lead, Patient Access Representative](https://carejobs.now/jobs/healthpartners/lead-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stillwater, MN | $20.13-$30.19/hr | Dec 31 |
+| CentraCare | [Surgery & Physician Scheduling Assistant](https://carejobs.now/jobs/centracare/surgery-physician-scheduling-assistant?utm_source=github&utm_medium=front-office-jobs-list) | St. Cloud, MN | $20.31-$30.47/hr | Dec 31 |
 | Northfield Hospital & Clinics | [Medical Coder](https://carejobs.now/jobs/northfield-hospital-and-clinics/medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Northfield, MN | $22.80 - $32.18/hour | Dec 22 |
 | Mayo Clinic | [Health Unit Coordinator - Inpatient Specialties Full time- HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-inpatient-specialties-full-time-huc?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $22.12-$31.21/hr | Dec 30 |
 
@@ -375,7 +375,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Meridian, MS |  | Dec 30 |
-| Hattiesburg Clinic | [Receptionist - Endocrinology](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Hattiesburg, MS |  | Dec 28 |
+| Hattiesburg Clinic | [Receptionist - Petal Family Practice Clinic](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-petal-family-practice-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Petal, MS |  | Dec 31 |
 | Memorial Health System (Gulfport) | [Coder II - Physician Business Coding- Days -FT](https://carejobs.now/jobs/memorial-health-system-gulfport/coder-ii-physician-business-coding-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Dec 3 |
 | VitalCore Health Strategies | [Administrative Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | North Woodville, MS |  | Dec 30 |
 | Singing River Health System | [Prior Authorization Specialist](https://carejobs.now/jobs/singing-river-health-system/prior-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pascagoula, MS |  | Dec 30 |
@@ -385,48 +385,48 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 18 |
-| Mosaic Life Care | [Registrar](https://carejobs.now/jobs/mosaic-life-care/registrar?utm_source=github&utm_medium=front-office-jobs-list) | St. Joseph, MO |  | Dec 30 |
-| VitalCore Health Strategies | [Administrative Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hillsboro and St. Charles, MO |  | Dec 30 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 31 |
+| CoxHealth | [Clinic Office Assistant - Family Medical Care Center](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-family-medical-care-center?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
 | Freeman Health System | [Referral Specialist/Scheduler - Institute for Pain Management](https://carejobs.now/jobs/freeman-health-system/referral-specialist-scheduler-institute-for-pain-management?utm_source=github&utm_medium=front-office-jobs-list) | Missouri |  | Dec 30 |
-| CHS (Community Health Systems) | [Unit Secretary- FT Day](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
+| North Kansas City Hospital | [Nursing Unit Secretary](https://carejobs.now/jobs/north-kansas-city-hospital/nursing-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | North Kansas City, MO |  | Dec 31 |
 
 ### Montana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Barrett Hospital & HealthCare | [Referral Authorization Specialist](https://carejobs.now/jobs/barrett-hospital-and-healthcare/referral-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Dillon, MT |  | Dec 23 |
+| Northern Montana Hospital | [Patient Access Rep - PT](https://carejobs.now/jobs/northern-montana-hospital/patient-access-rep-pt?utm_source=github&utm_medium=front-office-jobs-list) | Havre, MT |  | Dec 31 |
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Missoula, MT |  | Dec 30 |
 | St. Peter's Health | [Sleep Center Administrative Assistant - Sleep Lab](https://carejobs.now/jobs/st-peters-health/sleep-center-administrative-assistant-sleep-lab?utm_source=github&utm_medium=front-office-jobs-list) | Helena, MT |  | Dec 15 |
 | Bitterroot Health | [Coding Specialist (122926.1) FULL TIME](https://carejobs.now/jobs/bitterroot-health/coding-specialist-122926-1-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton, MT |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Great Falls, MT |  | Dec 23 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Great Falls, MT |  | Dec 31 |
 
 ### Nebraska
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 30 |
-| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 31 |
+| Bryan Health | [Patient Registrar I](https://carejobs.now/jobs/bryan-health/patient-registrar-i?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Dec 31 |
+| Nebraska Medicine | [Contact Center Scheduling Associate](https://carejobs.now/jobs/nebraska-medicine/contact-center-scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 29 |
 | CommonSpirit Health | [Denials Coder](https://carejobs.now/jobs/commonspirit-health/denials-coder?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE | $19.87-$28.06/hr | Dec 11 |
-| Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 29 |
-| Bluestem Health | [Call Center & Scheduling Coordinator M-F 8:00am-5:00pm](https://carejobs.now/jobs/bluestem-health/call-center-scheduling-coordinator-m-f-8-00am-5-00pm?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Dec 28 |
+| Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Jan 1 |
 
 ### Nevada
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Las Vegas and Reno, NV |  | Dec 30 |
-| Hera Women's Health | [OB/GYN Front Office Assistant](https://carejobs.now/jobs/hera-womens-health/ob-gyn-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Las Vegas, NV |  | Dec 30 |
-| Option Care Health | [Patient Scheduler - Remote PST](https://carejobs.now/jobs/option-care-health/patient-scheduler-remote-pst?utm_source=github&utm_medium=front-office-jobs-list) | Carson City, NV | $17.87 - $29.78/hour | Dec 30 |
-| Renown Health | [Senior Coding Specialist-Inpt](https://carejobs.now/jobs/renown-health/senior-coding-specialist-inpt?utm_source=github&utm_medium=front-office-jobs-list) | Reno, NV | $32.76-$44.53/hr | Dec 17 |
-| Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Las Vegas, NV |  | Dec 29 |
+| Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Las Vegas, NV |  | Dec 31 |
+| Renown Health | [Physician Scheduling Coordinator](https://carejobs.now/jobs/renown-health/physician-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Reno, NV | $21.11-$28.7/hr | Dec 30 |
+| Banner Health | [Acute Patient Access Services Representative Per Diem](https://carejobs.now/jobs/banner-health/acute-patient-access-services-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Fallon, NV |  | Dec 29 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sparks, NV |  | Dec 31 |
 
 ### New Hampshire
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Manchester, Exeter and 5 more, NH |  | Dec 29 |
-| Beth Israel Lahey Health | [Patient Access Representative - Scheduling. 8:30am to 5pm M-F. Exeter, NH](https://carejobs.now/jobs/beth-israel-lahey-health/patient-access-representative-scheduling-8-30am-to-5pm-m-f-exeter-nh?utm_source=github&utm_medium=front-office-jobs-list) | Exeter, NH | $18.50 - $26.42/hour | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Manchester, NH |  | Dec 30 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Nashua and Covenant, NH |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Manchester, NH |  | Dec 31 |
 | Dartmouth Health | [Master Scheduler - Cardiology-Cath Lab, Hybrid](https://carejobs.now/jobs/dartmouth-health/master-scheduler-cardiology-cath-lab-hybrid?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, NH |  | Dec 10 |
 | Concord Hospital | [Health Unit Coordinator / Part-time / Day/Night Rotation](https://carejobs.now/jobs/concord-hospital/health-unit-coordinator-part-time-day-night-rotation?utm_source=github&utm_medium=front-office-jobs-list) | Concord, NH |  | Dec 16 |
 
@@ -435,10 +435,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Elmwood Park and Marlton, NJ |  | Dec 30 |
-| Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sewell and Cinnaminson Township, NJ |  | Dec 30 |
-| RWJBarnabas Health | [Unit Secretary](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Somerville, Toms River Township and 3 more, NJ | $16.36-$20.14/hr | Dec 29 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, NJ |  | Dec 30 |
-| Affirmed Home Care | [Scheduling Coordinator](https://carejobs.now/jobs/affirmed-home-care/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Rochelle Park Township and East Brunswick Township, NJ | $60000-$70000/yr | Dec 29 |
+| Metro Vein Centers | [Patient Service Representative](https://carejobs.now/jobs/metro-vein-centers/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Jersey City, Brick Township and 1 more, NJ |  | Dec 31 |
+| RWJBarnabas Health | [Unit Secretary](https://carejobs.now/jobs/rwjbarnabas-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Hamilton Township, Somerville and 3 more, NJ | $16.48-$20.14/hr | Dec 30 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, NJ |  | Dec 31 |
+| Hunterdon Health Care System | [Scheduler](https://carejobs.now/jobs/hunterdon-health-care-system/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Flemington, NJ | $21.00 Hourly | Dec 31 |
 
 ### New Mexico
 
@@ -446,7 +446,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Providence | [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque and Las Cruces, NM |  | Dec 28 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 30 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 31 |
 | Ardent Health | [Ambulatory Surgery Scheduler Plastic Surgery](https://carejobs.now/jobs/ardent-health/ambulatory-surgery-scheduler-plastic-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 11 |
 | Ensemble Health Partners | [Specialized Cardiovascular Coder](https://carejobs.now/jobs/ensemble-health-partners/specialized-cardiovascular-coder?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM | $32.65-$49.52/hr | Dec 10 |
 
@@ -457,27 +457,27 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 30 |
 | Valley View Manor | [Nursing Scheduler and Medical records](https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, NY | $22-$28/hr | Nov 11 |
 | Northwell Health | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
-| LUX Infusion | [Infusion Billing Specialist](https://carejobs.now/jobs/lux-infusion/infusion-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Syracuse, NY | $25-$28/hr | Dec 30 |
-| NYU Langone Health | [Medical Records Clerk (FGP) - Manhattan, Center for Women's Heath](https://carejobs.now/jobs/nyu-langone-health/medical-records-clerk-fgp-manhattan-center-for-women-s-heath?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $55642.07-$56160.83/yr | Dec 30 |
+| Crouse Hospital | [Patient Service Representative (Camillus Cardiology)](https://carejobs.now/jobs/crouse-hospital/patient-service-representative-camillus-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Syracuse, NY | $20.00 - $25.00/hour | Dec 31 |
+| NYU Langone Health | [Medical Secretary, FGP - Ortho - Lake Success](https://carejobs.now/jobs/nyu-langone-health/medical-secretary-fgp-ortho-lake-success?utm_source=github&utm_medium=front-office-jobs-list) | Lake Success, NY | $56873.25/yr | Dec 31 |
 
 ### North Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Piedmont HealthCare PA | [Medical Receptionist](https://carejobs.now/jobs/piedmont-healthcare-pa/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Statesville and Mooresville, NC |  | Dec 30 |
-| Duke Health | [Patient Service Associate- 1J](https://carejobs.now/jobs/duke-health/patient-service-associate-1j?utm_source=github&utm_medium=front-office-jobs-list) | Durham, NC |  | Dec 30 |
+| LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sanford and Roxboro, NC |  | Dec 31 |
+| Duke Health | [Administrative Assistant I](https://carejobs.now/jobs/duke-health/administrative-assistant-i?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 31 |
 | CaroMont Health | [Procedure Scheduler CMG](https://carejobs.now/jobs/caromont-health/procedure-scheduler-cmg?utm_source=github&utm_medium=front-office-jobs-list) | Gastonia, NC |  | Dec 30 |
-| AdventHealth | [Medical Office Assistant](https://carejobs.now/jobs/adventhealth/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Brevard, NC | $15.20 - $24.32/hour | Dec 30 |
 | Cone Health | [Professional Physician Coder](https://carejobs.now/jobs/cone-health/professional-physician-coder?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro and Triad Hospitalists, NC |  | Dec 30 |
 
 ### North Dakota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [Patient Access Representative / Foreman Clinic / 24hrs/week](https://carejobs.now/jobs/sanford-health/patient-access-representative-foreman-clinic-24hrs-week?utm_source=github&utm_medium=front-office-jobs-list) | Forman, ND | $16.25 - $23.00/hour | Dec 30 |
+| Sanford Health | [Patient Access Representative, Float / Amber Valley/Varies / 40 hrs/wk](https://carejobs.now/jobs/sanford-health/patient-access-representative-float-amber-valley-varies-40-hrs-wk?utm_source=github&utm_medium=front-office-jobs-list) | Fargo, ND | $16.25 - $23.00/hour | Dec 31 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fargo, ND |  | Dec 29 |
-| Altru Health System | [Pre-Authorization Specialist](https://carejobs.now/jobs/altru-health-system/pre-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Grand Forks, ND | $18.82 - $28.23/hour | Dec 24 |
 | Touchmark | [Front Desk Representative](https://carejobs.now/jobs/touchmark/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Fargo, ND |  | Dec 22 |
+| Altru Health System | [Pre-Authorization Specialist](https://carejobs.now/jobs/altru-health-system/pre-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Grand Forks, ND | $18.82 - $28.23/hour | Dec 24 |
 | Community Medical Services | [Medical Office Front Desk](https://carejobs.now/jobs/community-medical-services/medical-office-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Grand Forks, ND | $21-$22/hr | Dec 15 |
 
 ### Ohio
@@ -486,8 +486,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Float Pool](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 28 |
-| Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 30 |
-| The Christ Hospital Health Network | [SCHEDULER I - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/scheduler-i-cincinnati-oh?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 30 |
+| UC Health (Cincinnati) | [Patient Services Representative, Internal Medicine, Various FTE Available](https://carejobs.now/jobs/uc-health-cincinnati/patient-services-representative-internal-medicine-various-fte-available?utm_source=github&utm_medium=front-office-jobs-list) | West Chester Township, OH |  | Dec 31 |
+| Hudson Springs | [Staffing Scheduler](https://carejobs.now/jobs/hudson-springs/staffing-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Stow, OH |  | Dec 31 |
 | TriHealth | [Unit Coordinator/Infant Feeding Tech - NICU](https://carejobs.now/jobs/trihealth/unit-coordinator-infant-feeding-tech-nicu?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 30 |
 
 ### Oklahoma
@@ -495,9 +495,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Oklahoma City, OK](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-oklahoma-city-ok?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 28 |
-| OSU Medical Center | [Patient Access Representative - Authorizations](https://carejobs.now/jobs/osu-medical-center/patient-access-representative-authorizations?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK |  | Dec 30 |
+| Mercy | [Patient Access Representative (Non-Exempt)](https://carejobs.now/jobs/mercy/patient-access-representative-non-exempt?utm_source=github&utm_medium=front-office-jobs-list) | Ardmore and Oklahoma City, OK |  | Dec 31 |
 | Ascension | [Surgical Scheduler](https://carejobs.now/jobs/ascension/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK | $17.69-$25.02/hr | Dec 30 |
-| Saint Francis Health System | [Clinical Secretary - Cardiac Specialty Stepdown](https://carejobs.now/jobs/saint-francis-health-system/clinical-secretary-cardiac-specialty-stepdown?utm_source=github&utm_medium=front-office-jobs-list) | Tulsa, OK |  | Dec 29 |
+| INTEGRIS Health | [Administrative Assistant](https://carejobs.now/jobs/integris-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Edmond, OK |  | Dec 31 |
 | OU Health | [Experienced Professional Coder - Maternal-Fetal Medicine](https://carejobs.now/jobs/ou-health/experienced-professional-coder-maternal-fetal-medicine?utm_source=github&utm_medium=front-office-jobs-list) | WFH State of Oklahoma, Kansas and 4 more, OK |  | Dec 28 |
 
 ### Oregon
@@ -505,8 +505,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tigard, OR |  | Dec 16 |
-| Samaritan Health Services | [Admitting Registrar](https://carejobs.now/jobs/samaritan-health-services/admitting-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Corvallis and Albany, OR | $19.52-$29.79/hr | Dec 30 |
-| Option Care Health | [Patient Scheduler - Remote PST](https://carejobs.now/jobs/option-care-health/patient-scheduler-remote-pst?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR | $17.87 - $29.78/hour | Dec 30 |
+| Samaritan Health Services | [Admitting Registrar](https://carejobs.now/jobs/samaritan-health-services/admitting-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Corvallis, OR | $20.28-$29.79/hr | Dec 30 |
+| St. Charles Health System | [Scheduling Specialist - Radiation Oncology](https://carejobs.now/jobs/st-charles-health-system/scheduling-specialist-radiation-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Redmond, OR | $22.30 - $30.11/hour | Dec 21 |
 | PACS Group | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR |  | Dec 28 |
 | OHSU | [Outpatient Facility Infusion/Chemotherapy Coder (Coding Specialist 3)](https://carejobs.now/jobs/ohsu/outpatient-facility-infusion-chemotherapy-coder-coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR | $36.98-$50.77/hr | Dec 3 |
 
@@ -515,39 +515,39 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Trappe and Philadelphia, PA |  | Dec 30 |
-| Allegheny Health Network | [Patient Access Coordinator I - Union City Family Practice - FT - Union City, PA](https://carejobs.now/jobs/allegheny-health-network/patient-access-coordinator-i-union-city-family-practice-ft-union-city-pa?utm_source=github&utm_medium=front-office-jobs-list) | Union City, PA |  | Dec 30 |
-| Brookside Healthcare and Rehabilitation Center | [Unit Clerk](https://carejobs.now/jobs/brookside-healthcare-and-rehabilitation-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Roslyn, PA |  | Dec 30 |
-| UPMC | [Administrative Assistant - Senior (Procirca)](https://carejobs.now/jobs/upmc/administrative-assistant-senior-procirca?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.2-$32.97/hr | Dec 30 |
-| WellSpan Health | [Coder II- Neurology](https://carejobs.now/jobs/wellspan-health/coder-ii-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Chambersburg, PA |  | Dec 30 |
+| St. Luke's University Health Network | [ED/OP Patient Access Representative (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-op-patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Jan 1 |
+| Jefferson Health | [Unit Secretary FT Day Telemetry Abington](https://carejobs.now/jobs/jefferson-health/unit-secretary-ft-day-telemetry-abington?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery County, PA |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Dec 31 |
+| Allegheny Health Network | [Coder - Outpatient - Home, PA](https://carejobs.now/jobs/allegheny-health-network/coder-outpatient-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 31 |
 
 ### Rhode Island
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Brown University Health | [Patient Access Rep PD - Providence, RI](https://carejobs.now/jobs/brown-university-health/patient-access-rep-pd-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 29 |
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 30 |
+| Dental365 | [Front Desk Coordinator](https://carejobs.now/jobs/dental365/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Woonsocket, RI | $20-$28/hr | Dec 31 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Johnston, RI |  | Dec 29 |
 | University Orthopedics | [Billing Specialist](https://carejobs.now/jobs/university-orthopedics/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 28 |
-| Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | North Kingstown, RI | $17-$20/hr | Dec 29 |
+| AdviniaCare Newport | [Scheduler](https://carejobs.now/jobs/adviniacare-newport/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Newport, RI |  | Dec 31 |
 
 ### South Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Spartanburg Regional Healthcare System | [PT Rep-Patient Access - EMS](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/pt-rep-patient-access-ems?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC |  | Dec 30 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant, Greenville and 4 more, SC |  | Dec 31 |
 | MUSC Health | [Medical Office Assistant (MCP)](https://carejobs.now/jobs/musc-health/medical-office-assistant-mcp?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, Elgin and 3 more, SC |  | Dec 30 |
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Columbia and Spartanburg, SC | $38,000-$50,400/yr | Dec 30 |
-| Bon Secours | [Scheduling Specialist - St. Francis Breast Health Specialists, PT](https://carejobs.now/jobs/bon-secours/scheduling-specialist-st-francis-breast-health-specialists-pt?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 28 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC | $38,000-$50,400/yr | Dec 31 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Little River, SC |  | Dec 29 |
+| Spartanburg Regional Healthcare System | [Certified Procedures Coder Ortho & Spine Surgery Pelham](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/certified-procedures-coder-ortho-spine-surgery-pelham?utm_source=github&utm_medium=front-office-jobs-list) | Greer, SC |  | Dec 14 |
 
 ### South Dakota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Avera Health | [Patient Services Representative](https://carejobs.now/jobs/avera-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sioux Falls, Yankton and 2 more, SD | $18.50 - $24.25/hour | Dec 31 |
+| Sanford Health | [Patient Access Representative / Float Pool / PRN](https://carejobs.now/jobs/sanford-health/patient-access-representative-float-pool-prn?utm_source=github&utm_medium=front-office-jobs-list) | Sioux Falls, SD | $16.25 - $23.00/hour | Dec 31 |
 | Monument Health | [Patient Services Specialist / 5th St Clinic - Rapid City, SD](https://carejobs.now/jobs/monument-health/patient-services-specialist-5th-st-clinic-rapid-city-sd?utm_source=github&utm_medium=front-office-jobs-list) | Rapid City, SD | $18.27 - $21.00/hour | Dec 30 |
-| Avera Health | [Coder II - Outpatient](https://carejobs.now/jobs/avera-health/coder-ii-outpatient?utm_source=github&utm_medium=front-office-jobs-list) | Sioux Falls, SD | $24.25 - $35.25/hour | Dec 23 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | South Dakota |  | Oct 18 |
-| Sanford Health | [Patient Access Representative / Center for Digestive Health / 40 hrs/week](https://carejobs.now/jobs/sanford-health/patient-access-representative-center-for-digestive-health-40-hrs-week?utm_source=github&utm_medium=front-office-jobs-list) | Sioux Falls, SD | $16.25 - $23.00/hour | Dec 28 |
 | Exceptional Healthcare | [Patient Access Rep (PRN)](https://carejobs.now/jobs/exceptional-healthcare/patient-access-rep-prn?utm_source=github&utm_medium=front-office-jobs-list) | Rapid City, SD |  | Dec 10 |
 
 ### Tennessee
@@ -555,69 +555,69 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hixson, Ooltewah and 6 more, TN |  | Dec 30 |
-| Erlanger Health | [Patient Service Rep Lead, Pediatric Referral Center](https://carejobs.now/jobs/erlanger-health/patient-service-rep-lead-pediatric-referral-center?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Dec 31 |
+| Williamson Health | [Patient Services Specialist - Main Campus - Full Time Days](https://carejobs.now/jobs/williamson-health/patient-services-specialist-main-campus-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Jan 1 |
 | CHS (Community Health Systems) | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Powell, TN |  | Dec 30 |
 | Vanderbilt University Medical Center | [Inpatient Coding Specialist II (Coding Certification Required) - REMOTE](https://carejobs.now/jobs/vanderbilt-university-medical-center/inpatient-coding-specialist-ii-coding-certification-required-remote?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 30 |
-| SYNERGY HomeCare | [Experienced Scheduler](https://carejobs.now/jobs/synergy-homecare/experienced-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Morristown, TN | $19-$22/hr | Dec 31 |
+| Erlanger Health | [Perioperative Scheduling Specialist - Craniofacial Program - Full-Time](https://carejobs.now/jobs/erlanger-health/perioperative-scheduling-specialist-craniofacial-program-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Jan 1 |
 
 ### Texas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Texas Children's | [Patient Access Specialist - Admissions Department](https://carejobs.now/jobs/texas-childrens/patient-access-specialist-admissions-department?utm_source=github&utm_medium=front-office-jobs-list) | Conroe, TX |  | Dec 14 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Katy, Rowlett and 5 more, TX |  | Dec 30 |
-| UT Southwestern Medical Center | [Senior Patient Services Representative](https://carejobs.now/jobs/ut-southwestern-medical-center/senior-patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX |  | Dec 31 |
-| Houston Methodist | [Senior Administrative Assistant - Surgery - Medical Center - Houston, TX](https://carejobs.now/jobs/houston-methodist/senior-administrative-assistant-surgery-medical-center-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
-| CHRISTUS Health | [Scheduler Senior - Perioperative Admin - San Antonio, TX](https://carejobs.now/jobs/christus-health/scheduler-senior-perioperative-admin-san-antonio-tx?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Dec 30 |
-| CHS (Community Health Systems) | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 30 |
+| Texas Health Care | [Administrative Assistant](https://carejobs.now/jobs/texas-health-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fort Worth, TX | $18.00 - $22.00 per hour | Jan 1 |
+| CHS (Community Health Systems) | [Central Scheduler](https://carejobs.now/jobs/chs-community-health-systems/central-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 31 |
+| DHR Health | [Coder I - FT - Days - Coding](https://carejobs.now/jobs/dhr-health/coder-i-ft-days-coding?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX |  | Dec 29 |
 
 ### Utah
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Vernal and Price, UT |  | Dec 30 |
-| Shriners Children's | [Patient Services Representative](https://carejobs.now/jobs/shriners-childrens/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 29 |
+| Shriners Children's | [Scheduling Coordinator](https://carejobs.now/jobs/shriners-childrens/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Salt Lake City, UT |  | Dec 30 |
 | Humana | [IPA Consultative Coder - Utah](https://carejobs.now/jobs/humana/ipa-consultative-coder-utah?utm_source=github&utm_medium=front-office-jobs-list) | Provo, UT | $59,300 - $80,900 per year | Dec 28 |
 | Wee Care Pediatrics | [Medical Receptionist - Full Time](https://carejobs.now/jobs/wee-care-pediatrics/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | South Jordan, UT | $16-$20/hr | Dec 30 |
-| Surgery Partners | [Patient Service Rep - Utah](https://carejobs.now/jobs/surgery-partners/patient-service-rep-utah?utm_source=github&utm_medium=front-office-jobs-list) | Provo, UT |  | Dec 18 |
+| Intermountain Health | [Patient Experience Representative-Scheduling Specialist](https://carejobs.now/jobs/intermountain-health/patient-experience-representative-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Cedar City, UT | $20.35 - $30.97/hour | Dec 31 |
 
 ### Vermont
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rutland and Colchester, VT |  | Dec 30 |
 | North Country Hospital | [Patient Services Coordinator](https://carejobs.now/jobs/north-country-hospital/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Newport, VT | $18.55-$24.86/hr | Dec 30 |
+| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rutland and Colchester, VT |  | Dec 30 |
 | Northeastern Vermont Regional Hospital | [Medical Office Secretary - ENT & Audiology](https://carejobs.now/jobs/northeastern-vermont-regional-hospital/medical-office-secretary-ent-audiology?utm_source=github&utm_medium=front-office-jobs-list) | St. Johnsbury, VT | $18.43-$27.64/hr | Dec 29 |
 | Grace Cottage Family Health & Hospital | [Scheduler- Full-time](https://carejobs.now/jobs/grace-cottage-family-health-and-hospital/scheduler-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Townshend, VT | $20-$22/hr | Dec 22 |
-| Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Rutland, VT |  | Dec 22 |
+| UVM Health | [Patient Service Specialist - Infusion Center](https://carejobs.now/jobs/uvm-health/patient-service-specialist-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, VT | $22.28 - $32.43/hour | Dec 22 |
 
 ### Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax and Radford, VA |  | Dec 30 |
-| CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA |  | Dec 30 |
-| Butterfly Home Care | [Administrative Assistant](https://carejobs.now/jobs/butterfly-home-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Sterling, VA | $50000-$53000/yr | Dec 30 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, Norfolk and 1 more, VA |  | Dec 30 |
+| LifePoint Health | [Patient Access Coordinator - PRN - Emergency Dept](https://carejobs.now/jobs/lifepoint-health/patient-access-coordinator-prn-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Danville, VA |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Henrico, VA |  | Dec 31 |
 | Mary Washington Healthcare | [Order Organizer/Scheduler - PRN](https://carejobs.now/jobs/mary-washington-healthcare/order-organizer-scheduler-prn?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, VA | $25.42 - $35.59/hour | Dec 29 |
-| VCU Health | [Unit Secretary - Medicine Specialty Unit - Nights](https://carejobs.now/jobs/vcu-health/unit-secretary-medicine-specialty-unit-nights?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 30 |
+| VCU Health | [Unit Secretary - Short Stay - Nights](https://carejobs.now/jobs/vcu-health/unit-secretary-short-stay-nights?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $15.69 - $23.53/hour | Dec 31 |
 
 ### Washington
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Three Rivers Therapy | [Medical Receptionist](https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Kennewick, WA | $18-$25/hr | Oct 19 |
-| Providence | [Senior Patient Services Specialist](https://carejobs.now/jobs/providence/senior-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Aberdeen, WA | $17.12-$34.33/hr | Dec 30 |
-| Compassus | [Patient Scheduler](https://carejobs.now/jobs/compassus/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Everett, WA | $22.86-$33.14 per hour | Dec 30 |
-| Humana | [IPA Consultative Coder - Tacoma, WA](https://carejobs.now/jobs/humana/ipa-consultative-coder-tacoma-wa?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $59,300 - $80,900 per year | Dec 28 |
-| UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $45,144.00/year | Dec 29 |
+| South Sound Radiology | [Patient Services Representative I (Per-diem/On-Call)](https://carejobs.now/jobs/south-sound-radiology/patient-services-representative-i-per-diem-on-call?utm_source=github&utm_medium=front-office-jobs-list) | Olympia, WA | $21.41-$30.34/hr | Dec 31 |
+| Proliance Surgeons | [Surgery Scheduler](https://carejobs.now/jobs/proliance-surgeons/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Bellingham and Seattle, WA | $21.13-$35.92/hr | Dec 31 |
+| UW Medicine | [Coding Specialist 3](https://carejobs.now/jobs/uw-medicine/coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $47.93 hourly | Dec 31 |
+| Providence | [Health Unit Coordinator - Renal Medical](https://carejobs.now/jobs/providence/health-unit-coordinator-renal-medical?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $21.57-$30.69/hr | Dec 30 |
 
 ### West Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Marshall Health Network | [Patient Service Representative - Urgent Care (Full Time) - 7149](https://carejobs.now/jobs/marshall-health-network/patient-service-representative-urgent-care-full-time-7149?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 30 |
-| WVU Medicine | [UHC Unit Secretary-CCU](https://carejobs.now/jobs/wvu-medicine/uhc-unit-secretary-ccu?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, WV |  | Dec 29 |
+| Marshall Health Network | [Patient Access Clerk-PT](https://carejobs.now/jobs/marshall-health-network/patient-access-clerk-pt?utm_source=github&utm_medium=front-office-jobs-list) | Point Pleasant, WV |  | Jan 1 |
+| WVU Medicine | [Unit Clerk - Preadmission Testing](https://carejobs.now/jobs/wvu-medicine/unit-clerk-preadmission-testing?utm_source=github&utm_medium=front-office-jobs-list) | South Charleston, WV |  | Dec 31 |
 | Marshall Health | [Certified Coder - Professional Fee Clinical Documentation Specialist - Marshall Health Network](https://carejobs.now/jobs/marshall-health/certified-coder-professional-fee-clinical-documentation-specialist-marshall-health-network?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 28 |
-| Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Wheeling, WV |  | Dec 30 |
+| Valley Health (Virginia) | [Registration Specialist, Urgent Care, Part-time](https://carejobs.now/jobs/valley-health-virginia/registration-specialist-urgent-care-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Spring Mills, WV | $18.22 - $22.78/hour | Dec 31 |
 | CommuniCare Health Services | [Receptionist](https://carejobs.now/jobs/communicare-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Summersville and Martinsburg, WV |  | Dec 24 |
 
 ### Wisconsin
@@ -625,10 +625,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | GastroIntestinal Associates, S.C. | [Medical Receptionist - New Wisconsin Rapids Location](https://carejobs.now/jobs/gastrointestinal-associates-sc/medical-receptionist-new-wisconsin-rapids-location?utm_source=github&utm_medium=front-office-jobs-list) | Wisconsin Rapids, WI |  | May 19 |
-| Primary Care Associates of Appleton | [Patient Services Representative](https://carejobs.now/jobs/primary-care-associates-of-appleton/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Appleton, WI |  | Dec 30 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee and Mukwonago, WI |  | Dec 30 |
-| Children's Wisconsin | [Health Unit Coordinator -.6, Day](https://carejobs.now/jobs/childrens-wisconsin/health-unit-coordinator-6-day?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI |  | Dec 28 |
-| Rogers Behavioral Health | [Scheduling Specialist](https://carejobs.now/jobs/rogers-behavioral-health/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Brown Deer, WI |  | Dec 30 |
+| Mayo Clinic | [Health Unit Coordinator - Float - HUC](https://carejobs.now/jobs/mayo-clinic/health-unit-coordinator-float-huc?utm_source=github&utm_medium=front-office-jobs-list) | Eau Claire, WI | $20.98-$29.19/hr | Nov 20 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Sheboygan, WI |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Greenfield, Milwaukee and 1 more, WI |  | Dec 31 |
+| UW Health | [Patient Scheduling Representative - Family Medicine](https://carejobs.now/jobs/uw-health/patient-scheduling-representative-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Sun Prairie, Janesville and 1 more, WI | $20.02-$24.54/hr | Dec 31 |
 
 ### Wyoming
 

@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Children's Wisconsin: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at Children's Wisconsin on this list. Updated Dec 31, 2026.** [Children's Wisconsin on CareJobs.Now](https://carejobs.now/employers/childrens-wisconsin?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at Children's Wisconsin on this list. Updated Jan 1, 2027.** [Children's Wisconsin on CareJobs.Now](https://carejobs.now/employers/childrens-wisconsin?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

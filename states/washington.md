@@ -1,35 +1,37 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Washington (2027)"
-description: "269 open healthcare front office, scheduling, billing and coding jobs in Washington, at Providence, UW Medicine, MultiCare Health System and others, with the pay each posting states. Updated every day."
+description: "285 open healthcare front office, scheduling, billing and coding jobs in Washington, at Providence, UW Medicine, MultiCare Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (30), [Tacoma](../cities/tacoma-wa.md) (10), [Everett](../cities/everett-wa.md) (8), [Vancouver](../cities/vancouver-wa.md) (8), [Spokane](../cities/spokane-wa.md) (7), [Bellevue](../cities/bellevue-wa.md) (6), [Kirkland](../cities/kirkland-wa.md) (6), [Olympia](../cities/olympia-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (30), [Tacoma](../cities/tacoma-wa.md) (11), [Everett](../cities/everett-wa.md) (7), [Olympia](../cities/olympia-wa.md) (7), [Bellevue](../cities/bellevue-wa.md) (6), [Kirkland](../cities/kirkland-wa.md) (6), [Vancouver](../cities/vancouver-wa.md) (6), [Renton](../cities/renton-wa.md) (5), [Spokane](../cities/spokane-wa.md) (5), [Yakima](../cities/yakima-wa.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (132), [Medical receptionists](#medical-receptionists) (41), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (22), [Medical coders](#medical-coders) (22), [Health information technicians](#health-information-technicians) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (150), [Medical receptionists](#medical-receptionists) (40), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (21), [Medical coders](#medical-coders) (22), [Health information technicians](#health-information-technicians) (10)
 
 ## Patient access representatives
 
-**132 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.41 and $30.77, with $28.92 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**150 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.80 and $30.62, with $27.38 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| South Sound Radiology | [Patient Services Representative I (Per-diem/On-Call)](https://carejobs.now/jobs/south-sound-radiology/patient-services-representative-i-per-diem-on-call?utm_source=github&utm_medium=front-office-jobs-list) | Olympia, WA | $21.41-$30.34/hr | Dec 31 |
+| Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Olympia, Tacoma and 3 more, WA | $15.40-$34.69/hr | Dec 31 |
+| MultiCare Health System | [Patient Services Coordinator - Lakeview Spine](https://carejobs.now/jobs/multicare-health-system/patient-services-coordinator-lakeview-spine?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $19.51 - $28.08/hour | Dec 31 |
+| MultiCare Health System | [Patient Services Coordinator - 'Ohana Breast Center](https://carejobs.now/jobs/multicare-health-system/patient-services-coordinator-ohana-breast-center?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $19.51 - $28.08/hour | Dec 31 |
+| MultiCare Health System | [Patient Services Coordinator - Pediatric Cardiology](https://carejobs.now/jobs/multicare-health-system/patient-services-coordinator-pediatric-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $19.51 - $28.08/hour | Dec 31 |
 | Providence | [Senior Patient Services Specialist](https://carejobs.now/jobs/providence/senior-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Aberdeen, WA | $17.12-$34.33/hr | Dec 30 |
+| Proliance Surgeons | [Patient Services Rep - Front Desk](https://carejobs.now/jobs/proliance-surgeons/patient-services-rep-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Renton, Issaquah and 1 more, WA | $19.97-$31.95/hr | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Renton, WA |  | Dec 30 |
 | Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Silverdale, WA | $40,000-$57,500/yr | Dec 30 |
-| MultiCare Health System | [Patient Services Coordinator - Generations OB/GYN](https://carejobs.now/jobs/multicare-health-system/patient-services-coordinator-generations-ob-gyn?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $19.51 - $28.08/hour | Dec 30 |
 | Pullman Regional Hospital | [Patient Registrar- Palouse Pediatrics](https://carejobs.now/jobs/pullman-regional-hospital/patient-registrar-palouse-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Palouse, WA | $19.42-$30.71 Hourly | Dec 30 |
 | Providence | [Patient Services Specialist - 0.6, Day](https://carejobs.now/jobs/providence/patient-services-specialist-0-6-day?utm_source=github&utm_medium=front-office-jobs-list) | Everett, WA | $23.97-$41.39/hr | Dec 29 |
-| Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, Everett and 2 more, WA | $15.40-$41.39/hr | Dec 29 |
-| MultiCare Health System | [Centralized Patient Access Rep I](https://carejobs.now/jobs/multicare-health-system/centralized-patient-access-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $18.24 - $26.24/hour | Dec 29 |
-| MultiCare Health System | [Phlebotomist-Patient Service Representative- On Call](https://carejobs.now/jobs/multicare-health-system/phlebotomist-patient-service-representative-on-call?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, WA | $24.40 - $37.14/hour | Dec 29 |
 | Quest Diagnostics | [PSC Registration Representative](https://carejobs.now/jobs/quest-diagnostics/psc-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Bellingham, WA | $17.20-$23.70/hr | Dec 29 |
 | UW Medicine | [Financial Access Specialist 2](https://carejobs.now/jobs/uw-medicine/financial-access-specialist-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $35.91 hourly | Dec 29 |
 | UW Medicine | [Patient Services Specialist - EEG and Neurophysiology Lab - Harborview](https://carejobs.now/jobs/uw-medicine/patient-services-specialist-eeg-and-neurophysiology-lab-harborview?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $29.41 hourly | Dec 29 |
@@ -49,27 +51,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 | Olympic Sports and Spine | [Patient Service Representative - Pierce County](https://carejobs.now/jobs/olympic-sports-and-spine/patient-service-representative-pierce-county?utm_source=github&utm_medium=front-office-jobs-list) | Puyallup and University Place, WA | $19.5-$31.96/hr | Dec 22 |
 | Proliance Surgeons | [Patient Services Rep](https://carejobs.now/jobs/proliance-surgeons/patient-services-rep?utm_source=github&utm_medium=front-office-jobs-list) | Renton, Seattle and 1 more, WA | $21-$31.95/hr | Dec 21 |
 | Snoqualmie Valley Health | [Patient Access Representative- North Bend Clinic!](https://carejobs.now/jobs/snoqualmie-valley-health/patient-access-representative-north-bend-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Snoqualmie, WA | $22.48-$34.72/hr | Dec 21 |
-| Legacy Health | [Patient Access Representative](https://carejobs.now/jobs/legacy-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Vancouver, WA | $22.32-$31.9/hr | Dec 17 |
-| Humana | [Patient Service Coordinator](https://carejobs.now/jobs/humana/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Puyallup and Vancouver, WA | $40,000-$57,500/yr | Dec 17 |
 
 ## Medical receptionists
 
-**41 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.63 and $25.85, with $21.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**40 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.91 and $25.85, with $21.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Three Rivers Therapy | [Medical Receptionist](https://carejobs.now/jobs/three-rivers-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Kennewick, WA | $18-$25/hr | Oct 19 |
+| Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Longview, WA |  | Jan 1 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | College Place, WA |  | Dec 31 |
+| Providence | [Receptionist](https://carejobs.now/jobs/providence/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Walla Walla, WA | $17.25-$25.03/hr | Dec 31 |
 | RAYUS Radiology | [Float Front Office Associate](https://carejobs.now/jobs/rayus-radiology/float-front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Kirkland, WA | $17.14-$25/hr | Dec 31 |
+| PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Renton, WA |  | Dec 31 |
 | Yakima Neighborhood Health Services | [Receptionist - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/receptionist-yakima-wa?utm_source=github&utm_medium=front-office-jobs-list) | Yakima, WA | $20-$23/hr | Dec 30 |
 | Sea Mar Community Health Centers | [Receptionist](https://carejobs.now/jobs/sea-mar-community-health-centers/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Vancouver, Seattle and 18 more, WA |  | Dec 30 |
-| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | College Place and Poulsbo, WA |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lacey, WA |  | Dec 29 |
 | Careage | [Receptionist](https://carejobs.now/jobs/careage/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | DuPont, WA | $18-$21/hr | Dec 29 |
 | MultiCare Health System | [Medical Receptionist - BH](https://carejobs.now/jobs/multicare-health-system/medical-receptionist-bh?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $19.51 - $28.08/hour | Dec 29 |
-| Brookdale Senior Living | [Receptionist \* On Call \* Night Shift 11pm - 7am](https://carejobs.now/jobs/brookdale-senior-living/receptionist-on-call-night-shift-11pm-7am?utm_source=github&utm_medium=front-office-jobs-list) | Federal Way, WA |  | Dec 28 |
 | Sea Mar Community Health Centers | [On Call Receptionist](https://carejobs.now/jobs/sea-mar-community-health-centers/on-call-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lacey and Everett, WA | $21.30 per hour | Dec 28 |
 | Willamette Dental Group | [On-Call Dental Receptionist](https://carejobs.now/jobs/willamette-dental-group/on-call-dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Everett and Olympia, WA | $30.13 per Hour | Dec 23 |
-| Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Longview, WA |  | Dec 23 |
 | The Joint Chiropractic | [Front Desk Coordinator](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | University Place, WA |  | Dec 23 |
 | Pacifica Senior Living | [Concierge - Receptionist (Part-time) - Milton, WA](https://carejobs.now/jobs/pacifica-senior-living/concierge-receptionist-part-time-milton-wa?utm_source=github&utm_medium=front-office-jobs-list) | Milton, WA | $20.25-$21.25/hr | Dec 22 |
 | Vancouver Clinic | [Medical Front Desk – Float](https://carejobs.now/jobs/vancouver-clinic/medical-front-desk-float?utm_source=github&utm_medium=front-office-jobs-list) | Vancouver, WA | $18.00/hour to $21.37/hour | Dec 22 |
@@ -81,21 +82,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 | MultiCare Health System | [Medical Receptionist - Children's Health Center](https://carejobs.now/jobs/multicare-health-system/medical-receptionist-children-s-health-center?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $21.68 - $31.20/hour | Dec 15 |
 | Shared Practices Group | [Patient Care Coordinator/Receptionist](https://carejobs.now/jobs/shared-practices-group/patient-care-coordinator-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Spokane Valley, WA | $19-$22/hr | Dec 10 |
 | Alumus | [Receptionist - Aleca Home Health FT - Kitsap](https://carejobs.now/jobs/alumus/receptionist-aleca-home-health-ft-kitsap?utm_source=github&utm_medium=front-office-jobs-list) | Silverdale, WA | $17.73-$18.5/hr | Dec 8 |
-| Cascadia Senior Living | [Administration - Receptionist - Part Time](https://carejobs.now/jobs/cascadia-senior-living/administration-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Silverdale, WA | $19-$20.6/hr | Dec 7 |
-| PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Renton, WA |  | Dec 4 |
 | CCSWW | [On Call Receptionist](https://carejobs.now/jobs/ccsww/on-call-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $22.95+/hour | Dec 4 |
 | MultiCare Health System | [Medical Receptionist - Pediatric Urgent Care Clinic](https://carejobs.now/jobs/multicare-health-system/medical-receptionist-pediatric-urgent-care-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Olympia and Gig Harbor, WA | $21.68 - $31.20/hour | Nov 20 |
 | The Joint Chiropractic | [Front Desk Coordinator - WA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-wa?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $18/hr | Oct 29 |
+| The Joint Chiropractic | [Front Desk Coordinator - Woodinville, WA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-woodinville-wa?utm_source=github&utm_medium=front-office-jobs-list) | Woodinville, WA | $18-$20/hr | Oct 29 |
 | Mosaic Dental Collective | [Front Office Coordinator - Ottosen & Nygard Endodontics (Temporary)](https://carejobs.now/jobs/mosaic-dental-collective/front-office-coordinator-ottosen-nygard-endodontics-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Wenatchee, WA | $23-$28.16 per hour | Oct 29 |
 | Universal Health Services | [Front Desk Receptionist - Per Diem](https://carejobs.now/jobs/universal-health-services/front-desk-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Kirkland, WA | $20-$30.1/hr | Oct 26 |
 
 ## Medical administrative assistants
 
-**18 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.70 and $26.33, with $25.48 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.70 and $26.33, with $25.48 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $45,144.00/year | Dec 29 |
+| UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $45,144.00/year | Dec 30 |
 | PACS Group | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Spokane Valley, Edmonds and 1 more, WA |  | Dec 28 |
 | Providence | [Administrative Assistant - Admin](https://carejobs.now/jobs/providence/administrative-assistant-admin?utm_source=github&utm_medium=front-office-jobs-list) | Colville and Chewelah, WA | $21.19-$32.42/hr | Dec 23 |
 | Cowlitz Family Health Center | [Office Assistant - Part Time](https://carejobs.now/jobs/cowlitz-family-health-center/office-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Kelso, WA | $19.83-$21.36/hr | Dec 23 |
@@ -115,16 +115,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 
 ## Medical schedulers
 
-**24 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.73 and $33.38, with $28.86 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**24 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.73 and $33.38, with $28.86 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Proliance Surgeons | [Surgery Scheduler](https://carejobs.now/jobs/proliance-surgeons/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Bellingham and Seattle, WA | $21.13-$35.92/hr | Dec 31 |
 | Compassus | [Patient Scheduler](https://carejobs.now/jobs/compassus/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Everett, WA | $22.86-$33.14 per hour | Dec 30 |
 | Signature Healthcare at Home Everett | [Scheduling Coordinator Home Health](https://carejobs.now/jobs/signature-healthcare-at-home-everett/scheduling-coordinator-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Burlington and Bellingham, WA | $23 - $28/hour | Dec 29 |
 | Providence | [Procedural Scheduler](https://carejobs.now/jobs/providence/procedural-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Everett and Seattle, WA | $22.62-$35.78/hr | Dec 23 |
 | Seattle Children's | [Surgery Coordinator - Perioperative Central Scheduling](https://carejobs.now/jobs/seattle-childrens/surgery-coordinator-perioperative-central-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $25.39 - $38.09 per hour | Dec 21 |
 | Olympia Orthopaedic Associates | [Referral Scheduler](https://carejobs.now/jobs/olympia-orthopaedic-associates/referral-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Olympia, WA | $21.5-$33.72/hr | Dec 16 |
-| Proliance Surgeons | [Surgery Scheduler](https://carejobs.now/jobs/proliance-surgeons/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Seattle and Bellingham, WA | $21.13-$35.92/hr | Dec 14 |
 | CommonSpirit Health | [Surgery Scheduler](https://carejobs.now/jobs/commonspirit-health/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $29.99-$46.16/hr | Dec 10 |
 | Providence | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 9 |
 | Providence | [Patient Scheduler - PACE](https://carejobs.now/jobs/providence/patient-scheduler-pace?utm_source=github&utm_medium=front-office-jobs-list) | Kent, WA | $21.3-$31.54/hr | Dec 4 |
@@ -144,7 +144,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 
 ## Health unit coordinators
 
-**22 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.25 and $30.45, with $27.73 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**21 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.70 and $30.45, with $27.73 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -171,20 +171,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 
 ## Medical coders
 
-**22 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.90 and $46.03, with $41.89 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.90 and $46.03, with $41.89 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UW Medicine | [Coding Specialist 3](https://carejobs.now/jobs/uw-medicine/coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $47.93 hourly | Dec 31 |
 | Humana | [IPA Consultative Coder - Tacoma, WA](https://carejobs.now/jobs/humana/ipa-consultative-coder-tacoma-wa?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $59,300 - $80,900 per year | Dec 28 |
-| UW Medicine | [Coding Specialist 2 - Multiple Specialties](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-multiple-specialties?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $46.03 hourly | Dec 16 |
 | Kittitas Valley Healthcare | [Coder - Health Information Management - Full Time (40 hours/week)](https://carejobs.now/jobs/kittitas-valley-healthcare/coder-health-information-management-full-time-40-hours-week?utm_source=github&utm_medium=front-office-jobs-list) | Ellensburg, WA | $26.27 - $41.8/hour | Dec 15 |
-| Providence | [Coder - KC CODING](https://carejobs.now/jobs/providence/coder-kc-coding?utm_source=github&utm_medium=front-office-jobs-list) | Richland, WA | $26.49-$40.52/hr | Dec 15 |
 | UW Medicine | [Coding Specialist 2 - Anesthesia Pain/Psych](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-anesthesia-pain-psych?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $46.03 hourly | Dec 15 |
 | UW Medicine | [Coding Specialist 2 - GIM/Hospitalists](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-gim-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $46.03 hourly | Dec 15 |
 | CommonSpirit Health | [Hospital Coding Specialist](https://carejobs.now/jobs/commonspirit-health/hospital-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $32.32-$53.32/hr | Dec 10 |
 | CommonSpirit Health | [Coder II](https://carejobs.now/jobs/commonspirit-health/coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $30.91-$51/hr | Nov 30 |
 | Mason Health | [Certified Coder, HIM](https://carejobs.now/jobs/mason-health/certified-coder-him?utm_source=github&utm_medium=front-office-jobs-list) | Shelton, WA | $28.17/HR - $45.22/HR | Nov 25 |
 | UnitedHealth Group | [Medical Coder](https://carejobs.now/jobs/unitedhealth-group/medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Everett, WA | $20.00 to $36.00 per hour | Nov 20 |
+| Providence | [Coder- KC CODING](https://carejobs.now/jobs/providence/coder-kc-coding?utm_source=github&utm_medium=front-office-jobs-list) | Richland, WA | $26.49-$40.52/hr | Nov 13 |
 | Puyallup Tribal Health Authority | [Medical Coder and Biller](https://carejobs.now/jobs/puyallup-tribal-health-authority/medical-coder-and-biller?utm_source=github&utm_medium=front-office-jobs-list) | Fife, WA | $28-$34.66/hr | Oct 20 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Washington, WA |  | Oct 18 |
 | Puyallup Tribal Health Authority | [Medical Coder](https://carejobs.now/jobs/puyallup-tribal-health-authority/medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Tacoma, WA | $27.45-$31.57/hr | Oct 8 |
@@ -194,7 +194,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 
 ## Health information technicians
 
-**10 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.30 and $27.44, with $24.59 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.30 and $27.44, with $24.59 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -203,7 +203,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (132)
 | Kittitas Valley Healthcare | [Health Information Management Specialist I - Full Time (40 hours/week)](https://carejobs.now/jobs/kittitas-valley-healthcare/health-information-management-specialist-i-full-time-40-hours-week?utm_source=github&utm_medium=front-office-jobs-list) | Ellensburg, WA | $21.83 - $33.08/hour | Dec 28 |
 | Providence | [Medical Records Clerk](https://carejobs.now/jobs/providence/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $17.26-$29.08/hr | Dec 15 |
 | WhidbeyHealth | [HIM Technician I - II](https://carejobs.now/jobs/whidbeyhealth/him-technician-i-ii?utm_source=github&utm_medium=front-office-jobs-list) | Coupeville, WA | $19.89-$34.62/hr | Dec 15 |
-| UW Medicine | [Health Information Technician 2](https://carejobs.now/jobs/uw-medicine/health-information-technician-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $27.44 hourly | Dec 7 |
+| UW Medicine | [Health Information Technician 2 (On-Site)](https://carejobs.now/jobs/uw-medicine/health-information-technician-2-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $27.44 hourly | Dec 7 |
 | ScionHealth | [HIM Technician Full Time Days](https://carejobs.now/jobs/scionhealth/him-technician-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $21.68 - $27.50/Hr | Dec 3 |
 | Overlake Medical Center | [Health Information Technician](https://carejobs.now/jobs/overlake-medical-center/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Bellevue, WA | $24.49 - $36.74/hour | Nov 25 |
 | Sea Mar Community Health Centers | [Health Information Management Clerk Temp](https://carejobs.now/jobs/sea-mar-community-health-centers/health-information-management-clerk-temp?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $21.30 Hourly | Oct 9 |

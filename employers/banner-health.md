@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Banner Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at Banner Health on this list. Updated Dec 31, 2026.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at Banner Health on this list. Updated Jan 1, 2027.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -15,8 +15,8 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 |---|---|---|---|
 | [Acute Patient Access Services Representative Per Diem](https://carejobs.now/jobs/banner-health/acute-patient-access-services-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 29 |
 | [Surgery Scheduler Operating Room](https://carejobs.now/jobs/banner-health/surgery-scheduler-operating-room?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 23 |
-| [Oncology Scheduling Specialist](https://carejobs.now/jobs/banner-health/oncology-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert, Phoenix and 2 more, AZ |  | Dec 19 |
 | [Urgent Care Front Office Rep](https://carejobs.now/jobs/banner-health/urgent-care-front-office-rep?utm_source=github&utm_medium=front-office-jobs-list) | Fort Collins, CO |  | Dec 16 |
+| [Oncology Scheduling Specialist](https://carejobs.now/jobs/banner-health/oncology-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 15 |
 | [Health Unit Coordinator](https://carejobs.now/jobs/banner-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 10 |
 | [Health Unit Coordinator PCU Cardiac](https://carejobs.now/jobs/banner-health/health-unit-coordinator-pcu-cardiac?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, AZ |  | Dec 10 |
 | [Senior Acute Patient Access Services Representative](https://carejobs.now/jobs/banner-health/senior-acute-patient-access-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Wheatland, WY |  | Dec 4 |

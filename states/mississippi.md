@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Mississippi (2027)"
-description: "76 open healthcare front office, scheduling, billing and coding jobs in Mississippi, at University of Mississippi Medical Center, Memorial Health System (Gulfport), Singing River Health System and others, with the pay each posting states. Updated every day."
+description: "79 open healthcare front office, scheduling, billing and coding jobs in Mississippi, at University of Mississippi Medical Center, Memorial Health System (Gulfport), Singing River Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (12), [Gulfport](../cities/gulfport-ms.md) (9), [Hattiesburg](../cities/hattiesburg-ms.md) (6)
+By city: [Jackson](../cities/jackson-ms.md) (12), [Gulfport](../cities/gulfport-ms.md) (9), [Hattiesburg](../cities/hattiesburg-ms.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (29), [Medical receptionists](#medical-receptionists) (20), [Medical administrative assistants](#medical-administrative-assistants) (9), [Medical schedulers](#medical-schedulers) (8), [Medical coders](#medical-coders) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (34), [Medical receptionists](#medical-receptionists) (19), [Medical administrative assistants](#medical-administrative-assistants) (9), [Medical schedulers](#medical-schedulers) (7), [Medical coders](#medical-coders) (10)
 
 ## Patient access representatives
 
-**29 open in Mississippi. Updated Dec 31, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**34 open in Mississippi. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,10 +26,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 | Forrest General Hospital | [Registration Coordinator I](https://carejobs.now/jobs/forrest-general-hospital/registration-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Tylertown, MS |  | Dec 29 |
 | Healthier Mississippi People | [Patient Access Representative - Admissions](https://carejobs.now/jobs/healthier-mississippi-people/patient-access-representative-admissions?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS |  | Dec 28 |
 | Memorial Health System (Gulfport) | [Access Representative - Patient Registration - Variable - PRN](https://carejobs.now/jobs/memorial-health-system-gulfport/access-representative-patient-registration-variable-prn?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Dec 24 |
+| South Central Regional Medical Center | [Patient Experience Specialist-SCC GASROENTEROLOGY](https://carejobs.now/jobs/south-central-regional-medical-center/patient-experience-specialist-scc-gasroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Laurel, MS |  | Dec 24 |
 | North Mississippi Commission on Mental Illness & M | [PSR Coordinator](https://carejobs.now/jobs/north-mississippi-commission-on-mental-illness-and-m/psr-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Oxford, MS |  | Dec 17 |
 | University of Mississippi Medical Center | [Patient Access Representative - ER Registration](https://carejobs.now/jobs/university-of-mississippi-medical-center/patient-access-representative-er-registration?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS |  | Dec 17 |
 | Singing River Health System | [Registration Specialist](https://carejobs.now/jobs/singing-river-health-system/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport and Pascagoula, MS |  | Dec 17 |
 | FMOL Health | [Part-time Patient Access Representative - Ambulatory](https://carejobs.now/jobs/fmol-health/part-time-patient-access-representative-ambulatory?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS |  | Dec 14 |
+| South Central Regional Medical Center | [Patient Experience Specialist-SCC PEDIATRICS](https://carejobs.now/jobs/south-central-regional-medical-center/patient-experience-specialist-scc-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Ellisville, MS |  | Dec 14 |
 | University of Mississippi Medical Center | [Patient Access Representative- ED\_ Rotating Weekends (7:00PM-7:00AM) \_ Part Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/patient-access-representative-ed-rotating-weekends-7-00pm-7-00am-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS |  | Dec 14 |
 | PT Solutions | [Patient Services Coordinator](https://carejobs.now/jobs/pt-solutions/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Biloxi, MS | $16-$24/hr | Dec 12 |
 | Singing River Health System | [Financial Counselor](https://carejobs.now/jobs/singing-river-health-system/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Ocean Springs, MS |  | Dec 10 |
@@ -50,14 +52,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical receptionists
 
-**20 open in Mississippi. Updated Dec 31, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**19 open in Mississippi. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hattiesburg Clinic | [Receptionist - Petal Family Practice Clinic](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-petal-family-practice-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Petal, MS |  | Dec 31 |
 | Hattiesburg Clinic | [Receptionist - Endocrinology](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Hattiesburg, MS |  | Dec 28 |
 | Smile Doctors | [Front Desk Coordinator I](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, MS |  | Dec 23 |
 | Hattiesburg Clinic | [Receptionist - The Pediatric Clinic](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-the-pediatric-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Hattiesburg, MS |  | Dec 22 |
-| Hattiesburg Clinic | [Receptionist - Hematology/Oncology](https://carejobs.now/jobs/hattiesburg-clinic/receptionist-hematology-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Hattiesburg, MS |  | Dec 21 |
 | ScionHealth | [Receptionist](https://carejobs.now/jobs/scionhealth/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, MS |  | Dec 17 |
 | Fast Pace Health | [Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Forest, MS |  | Dec 16 |
 | Singing River Health System | [Receptionist / Clinics Biloxi](https://carejobs.now/jobs/singing-river-health-system/receptionist-clinics-biloxi?utm_source=github&utm_medium=front-office-jobs-list) | Ocean Springs and Biloxi, MS |  | Dec 16 |
@@ -69,7 +71,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical administrative assistants
 
-**9 open in Mississippi. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Mississippi. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -84,20 +86,19 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical schedulers
 
-**8 open in Mississippi. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Mississippi. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Memorial Health System (Gulfport) | [Precertification Specialist - Biloxi Central Scheduling - Days - FT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/precertification-specialist-biloxi-central-scheduling-days-ft-biloxi-location?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Dec 30 |
 | Memorial Health System (Gulfport) | [Centralized Scheduler II - Pre-Access - Days -FT](https://carejobs.now/jobs/memorial-health-system-gulfport/centralized-scheduler-ii-pre-access-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Biloxi, MS |  | Dec 30 |
 | Memorial Health System (Gulfport) | [Centralized Scheduler I - Pre-Access - Days - FT](https://carejobs.now/jobs/memorial-health-system-gulfport/centralized-scheduler-i-pre-access-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Biloxi, MS |  | Dec 30 |
-| West Cancer Center | [Patient Scheduling Coordinator - Part Time - Corinth](https://carejobs.now/jobs/west-cancer-center/patient-scheduling-coordinator-part-time-corinth?utm_source=github&utm_medium=front-office-jobs-list) | Corinth, MS |  | Dec 10 |
 | Senior Helpers | [Scheduler](https://carejobs.now/jobs/senior-helpers/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Sep 9 |
 | Executive Home Care | [Scheduler](https://carejobs.now/jobs/executive-home-care/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS | $16/hr | Aug 20 |
 
 ## Medical coders
 
-**10 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Mississippi. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

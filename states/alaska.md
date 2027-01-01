@@ -1,43 +1,48 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Alaska (2027)"
-description: "40 open healthcare front office, scheduling, billing and coding jobs in Alaska, at Foundation Health Partners, Alaska Native Tribal Health Consortium, Providence and others, with the pay each posting states. Updated every day."
+description: "47 open healthcare front office, scheduling, billing and coding jobs in Alaska, at Alaska Native Tribal Health Consortium, Foundation Health Partners, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (19), [Fairbanks](../cities/fairbanks-ak.md) (9)
+By city: [Anchorage](../cities/anchorage-ak.md) (22), [Fairbanks](../cities/fairbanks-ak.md) (9)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (13), [Medical receptionists](#medical-receptionists) (7), [Medical administrative assistants](#medical-administrative-assistants) (5), [Medical schedulers](#medical-schedulers) (9), [Medical billers](#medical-billers) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (20), [Medical receptionists](#medical-receptionists) (7), [Medical administrative assistants](#medical-administrative-assistants) (5), [Medical schedulers](#medical-schedulers) (9), [Medical billers](#medical-billers) (6)
 
 ## Patient access representatives
 
-**13 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.75 and $27.60, with $24.61 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/patient-access-representative/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $24.52, with $21.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $15.40-$34.69/hr | Dec 31 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 30 |
-| Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $15.40-$41.39/hr | Dec 29 |
 | CHS (Community Health Systems) | [Registrar - FT Days](https://carejobs.now/jobs/chs-community-health-systems/registrar-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Palmer, AK |  | Dec 28 |
 | Providence | [Patient Services Specialist - Primary Care](https://carejobs.now/jobs/providence/patient-services-specialist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $20.19-$30.26/hr | Dec 21 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Eagle River, Fairbanks and 1 more, AK |  | Dec 17 |
 | Interior Community Health Center | [Patient Services Representative I/II](https://carejobs.now/jobs/interior-community-health-center/patient-services-representative-i-ii?utm_source=github&utm_medium=front-office-jobs-list) | Fairbanks, AK | $24/hr | Dec 16 |
 | Foundation Health Partners | [Registration Representative I - Hospital admitting Emergency Department](https://carejobs.now/jobs/foundation-health/registration-representative-i-hospital-admitting-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Fairbanks, AK |  | Dec 9 |
+| Alaska Native Tribal Health Consortium | [Patient Experience Specialist IV](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/patient-experience-specialist-iv?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Dec 3 |
 | Universal Health Services | [Patient Access Coordinator - Part Time - Arctic Recovery](https://carejobs.now/jobs/universal-health-services/patient-access-coordinator-part-time-arctic-recovery?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Nov 30 |
 | Alaska Native Tribal Health Consortium | [Registration Coordinator - Admitting Department - $1,000 Sign On Bonus](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/registration-coordinator-admitting-department-1-000-sign-on-bonus?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Nov 13 |
 | Providence | [Lead Patient Services Specialist](https://carejobs.now/jobs/providence/lead-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $23.81-$36.44/hr | Nov 10 |
 | CHS (Community Health Systems) | [Registrar ER - Full-Time - Days](https://carejobs.now/jobs/chs-community-health-systems/registrar-er-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Palmer, AK |  | Nov 6 |
 | Peninsula Community Health Services of Alaska | [Patient Access Coordinator - Dental office](https://carejobs.now/jobs/peninsula-community-health-services-of-alaska/patient-access-coordinator-dental-office?utm_source=github&utm_medium=front-office-jobs-list) | Soldotna, AK | $21.00 per hour | Oct 29 |
+| SEARHC | [Patient Experience Specialist - Craig, AK](https://carejobs.now/jobs/searhc/patient-experience-specialist-craig-ak?utm_source=github&utm_medium=front-office-jobs-list) | Craig, AK |  | Oct 19 |
 | Peninsula Community Health Services of Alaska | [Patient Access Coordinator](https://carejobs.now/jobs/peninsula-community-health-services-of-alaska/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Soldotna, AK | $21.00 per hour | Oct 15 |
+| TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Eagle River)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-eagle-river?utm_source=github&utm_medium=front-office-jobs-list) | Eagle River, AK | $23 - $24/hour | Feb 23, 2026 |
+| TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Anchorage Huffman)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-anchorage-huffman?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $20 - $21/hour | Sep 3, 2025 |
+| TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Anchorage Diamond)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-anchorage-diamond?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $20 - $21/hour | Sep 3, 2025 |
 
 ## Medical receptionists
 
-**7 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.25 and $22.13, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.25 and $22.13, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -51,7 +56,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Medical administrative assistants
 
-**5 open in Alaska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -63,7 +68,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Medical schedulers
 
-**9 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.38 and $23.38, with $23.38 in the middle. The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.38 and $23.38, with $23.38 in the middle. The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -76,7 +81,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Medical billers
 
-**6 open in Alaska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

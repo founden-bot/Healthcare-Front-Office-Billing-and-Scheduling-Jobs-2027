@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # FirstHealth of the Carolinas: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at FirstHealth of the Carolinas on this list. Updated Dec 31, 2026.** [FirstHealth of the Carolinas on CareJobs.Now](https://carejobs.now/employers/firsthealth-of-the-carolinas?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**9 open healthcare front office, scheduling, billing and coding jobs at FirstHealth of the Carolinas on this list. Updated Jan 1, 2027.** [FirstHealth of the Carolinas on CareJobs.Now](https://carejobs.now/employers/firsthealth-of-the-carolinas?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -20,4 +20,5 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Clinic Office Assistant-Float](https://carejobs.now/jobs/firsthealth-of-the-carolinas/clinic-office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | Pinehurst, NC |  | Nov 12 |
 | [Professional Billing Coordinator](https://carejobs.now/jobs/firsthealth-of-the-carolinas/professional-billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Pinehurst, NC |  | Nov 12 |
 | [Scheduling Coordinator- Neurosurgery](https://carejobs.now/jobs/firsthealth-of-the-carolinas/scheduling-coordinator-neurosurgery?utm_source=github&utm_medium=front-office-jobs-list) | Pinehurst, NC |  | Oct 9 |
+| [Hospitalist Scheduler](https://carejobs.now/jobs/firsthealth-of-the-carolinas/hospitalist-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Pinehurst, NC |  | Aug 12 |
 | [Systoc Billing Specialist](https://carejobs.now/jobs/firsthealth-of-the-carolinas/systoc-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Troy, NC |  | Dec 17, 2024 |

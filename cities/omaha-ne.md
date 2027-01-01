@@ -1,21 +1,22 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Omaha, NE (2027)"
-description: "25 open healthcare front office, scheduling, billing and coding jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
+description: "26 open healthcare front office, scheduling, billing and coding jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Omaha, NE (2027)
 
-**25 open healthcare front office, scheduling, billing and coding jobs in Omaha, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**26 open healthcare front office, scheduling, billing and coding jobs in Omaha, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
-| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
-| Nebraska Medicine | [Sr Patient Access Specialist - Part Time Evenings - Emergency Dept](https://carejobs.now/jobs/nebraska-medicine/sr-patient-access-specialist-part-time-evenings-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
+| Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Jan 1 |
+| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
+| Nebraska Medicine | [Sr Patient Access Specialist - Part Time Evenings - Emergency Dept](https://carejobs.now/jobs/nebraska-medicine/sr-patient-access-specialist-part-time-evenings-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Boys Town | [Patient Access - Full Time](https://carejobs.now/jobs/boys-town/patient-access-full-time?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Nebraska Medicine | [Contact Center Scheduling Associate](https://carejobs.now/jobs/nebraska-medicine/contact-center-scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |

@@ -1,26 +1,29 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in West Virginia (2027)"
-description: "112 open healthcare front office, scheduling, billing and coding jobs in West Virginia, at WVU Medicine, Marshall Health Network, Marshall Health and others, with the pay each posting states. Updated every day."
+description: "114 open healthcare front office, scheduling, billing and coding jobs in West Virginia, at WVU Medicine, Marshall Health Network, Marshall Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in West Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntington](../cities/huntington-wv.md) (18), [Morgantown](../cities/morgantown-wv.md) (7), [Berkeley Springs](../cities/berkeley-springs-wv.md) (5), [Wheeling](../cities/wheeling-wv.md) (5)
+By city: [Huntington](../cities/huntington-wv.md) (17), [Morgantown](../cities/morgantown-wv.md) (6), [Wheeling](../cities/wheeling-wv.md) (6), [Berkeley Springs](../cities/berkeley-springs-wv.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (49), [Medical receptionists](#medical-receptionists) (15), [Medical administrative assistants](#medical-administrative-assistants) (12), [Medical schedulers](#medical-schedulers) (13), [Health unit coordinators](#health-unit-coordinators) (15), [Medical coders](#medical-coders) (8)
+Jump to: [Patient access representatives](#patient-access-representatives) (51), [Medical receptionists](#medical-receptionists) (15), [Medical administrative assistants](#medical-administrative-assistants) (12), [Medical schedulers](#medical-schedulers) (13), [Health unit coordinators](#health-unit-coordinators) (15), [Medical coders](#medical-coders) (8)
 
 ## Patient access representatives
 
-**49 open in West Virginia. Updated Dec 31, 2026.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**51 open in West Virginia. Updated Jan 1, 2027.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Marshall Health Network | [Patient Access Clerk-PT](https://carejobs.now/jobs/marshall-health-network/patient-access-clerk-pt?utm_source=github&utm_medium=front-office-jobs-list) | Point Pleasant, WV |  | Jan 1 |
+| Valley Health (Virginia) | [Registration Specialist, Urgent Care, Part-time](https://carejobs.now/jobs/valley-health-virginia/registration-specialist-urgent-care-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Spring Mills, WV | $18.22 - $22.78/hour | Dec 31 |
+| WVU Medicine | [Registration Specialist - Patient Access (full time)](https://carejobs.now/jobs/wvu-medicine/registration-specialist-patient-access-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Wheeling, WV |  | Dec 31 |
 | Marshall Health Network | [Patient Service Representative - Urgent Care (Full Time) - 7149](https://carejobs.now/jobs/marshall-health-network/patient-service-representative-urgent-care-full-time-7149?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Wheeling, WV |  | Dec 30 |
 | WVU Medicine | [Registration Specialist](https://carejobs.now/jobs/wvu-medicine/registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fairmont, Martinsburg and 3 more, WV |  | Dec 30 |
@@ -28,11 +31,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (49),
 | Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Berkeley Springs, WV | $18.65-$25/hr | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist - PRN](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Berkeley Springs, WV |  | Dec 23 |
 | Marshall Health Network | [Patient Service Representative - Primary Care (Full Time) - HIMG 7322](https://carejobs.now/jobs/marshall-health-network/patient-service-representative-primary-care-full-time-himg-7322?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 22 |
-| WVU Medicine | [Float Registration Specialist - Ambulatory Clinics](https://carejobs.now/jobs/wvu-medicine/float-registration-specialist-ambulatory-clinics?utm_source=github&utm_medium=front-office-jobs-list) | South Charleston, WV |  | Dec 22 |
 | Marshall Health | [Patient Service Representative - Marshall Family Medicine](https://carejobs.now/jobs/marshall-health/patient-service-representative-marshall-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 21 |
 | Marshall Health | [Patient Service Representative - Marshall Internal Medicine](https://carejobs.now/jobs/marshall-health/patient-service-representative-marshall-internal-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Huntington and Teays Valley, WV |  | Dec 21 |
 | Marshall Health | [Patient Service Representative - Marshall Ob/Gyn](https://carejobs.now/jobs/marshall-health/patient-service-representative-marshall-ob-gyn?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 21 |
-| Marshall Health Network | [Registrar](https://carejobs.now/jobs/marshall-health-network/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Blacksville, WV |  | Dec 17 |
 | ScionHealth | [Coordinator Patient Access II, Full Time, Evening/Nights](https://carejobs.now/jobs/scionhealth/coordinator-patient-access-ii-full-time-evening-nights?utm_source=github&utm_medium=front-office-jobs-list) | Logan, WV |  | Dec 15 |
 | Valley Health (Virginia) | [Patient Service Representative, Primary Care Berkley Springs](https://carejobs.now/jobs/valley-health-virginia/patient-service-representative-primary-care-berkley-springs?utm_source=github&utm_medium=front-office-jobs-list) | Berkeley Springs, WV | $18.22 - $22.78/hour | Dec 9 |
@@ -43,7 +44,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (49),
 
 ## Medical receptionists
 
-**15 open in West Virginia. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in West Virginia. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,7 +65,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (49),
 
 ## Medical administrative assistants
 
-**12 open in West Virginia. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in West Virginia. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -79,7 +80,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (49),
 
 ## Medical schedulers
 
-**13 open in West Virginia. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open in West Virginia. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,19 +92,19 @@ Jump to: [Patient access representatives](#patient-access-representatives) (49),
 
 ## Health unit coordinators
 
-**15 open in West Virginia. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in West Virginia. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| WVU Medicine | [Unit Clerk - Preadmission Testing](https://carejobs.now/jobs/wvu-medicine/unit-clerk-preadmission-testing?utm_source=github&utm_medium=front-office-jobs-list) | South Charleston, WV |  | Dec 31 |
 | WVU Medicine | [UHC Unit Secretary-CCU](https://carejobs.now/jobs/wvu-medicine/uhc-unit-secretary-ccu?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, WV |  | Dec 29 |
 | WVU Medicine | [Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 23 |
-| WVU Medicine | [CH Resource Pool Unit Clerk](https://carejobs.now/jobs/wvu-medicine/ch-resource-pool-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV |  | Dec 10 |
 | Select Medical | [Unit Secretary - Per Diem Days](https://carejobs.now/jobs/select-medical/unit-secretary-per-diem-days?utm_source=github&utm_medium=front-office-jobs-list) | Weirton and Wheeling, WV | $20-$22/hr | Dec 4 |
 | Select Medical | [Unit Secretary - Per Diem](https://carejobs.now/jobs/select-medical/unit-secretary-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Morgantown, WV | $20-$21/hr | Dec 1 |
 
 ## Medical coders
 
-**8 open in West Virginia. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in West Virginia. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/west-virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

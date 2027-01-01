@@ -1,19 +1,18 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Lubbock, TX (2027)"
-description: "6 open healthcare front office, scheduling, billing and coding jobs in Lubbock, Texas, with the pay each posting states. Updated every day."
+description: "5 open healthcare front office, scheduling, billing and coding jobs in Lubbock, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Lubbock, TX (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs in Lubbock, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open healthcare front office, scheduling, billing and coding jobs in Lubbock, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Providence | [Senior Patient Services Specialist](https://carejobs.now/jobs/providence/senior-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $17.12-$34.33/hr | Dec 30 |
 | Providence | [Health Unit Coordinator](https://carejobs.now/jobs/providence/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $14.80-$25.87/hr | Dec 28 |
 | LCS (Life Care Services) | [Medical Records Coordinator](https://carejobs.now/jobs/lcs-life-care-services/medical-records-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $15-$17 Hourly | Dec 17 |
 | Providence | [Health Unit Coordinator - Surgery](https://carejobs.now/jobs/providence/health-unit-coordinator-surgery?utm_source=github&utm_medium=front-office-jobs-list) | $14.8-$22.18/hr | Dec 16 |

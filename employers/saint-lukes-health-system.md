@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Saint Luke's Health System: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at Saint Luke's Health System on this list. Updated Dec 31, 2026.** [Saint Luke's Health System on CareJobs.Now](https://carejobs.now/employers/saint-lukes-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at Saint Luke's Health System on this list. Updated Jan 1, 2027.** [Saint Luke's Health System on CareJobs.Now](https://carejobs.now/employers/saint-lukes-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Patient Access Representative](https://carejobs.now/jobs/saint-lukes-health-system/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Dec 30 |
+| [Patient Access Representative](https://carejobs.now/jobs/saint-lukes-health-system/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 30 |
 | [Medical Office Specialist, Employee Health](https://carejobs.now/jobs/saint-lukes-health-system/medical-office-specialist-employee-health?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 24 |
 | [Medical Assistant Medical Office Specialist - Convenient Care](https://carejobs.now/jobs/saint-lukes-health-system/medical-assistant-medical-office-specialist-convenient-care?utm_source=github&utm_medium=front-office-jobs-list) | Raytown and Kansas City, MO |  | Dec 23 |
 | [Patient Access Representative - Primary Care](https://carejobs.now/jobs/saint-lukes-health-system/patient-access-representative-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City and Smithville, MO |  | Dec 18 |

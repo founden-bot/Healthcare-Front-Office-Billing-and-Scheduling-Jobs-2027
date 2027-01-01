@@ -1,30 +1,31 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Nebraska (2027)"
-description: "58 open healthcare front office, scheduling, billing and coding jobs in Nebraska, at Bryan Health, CommonSpirit Health, Nebraska Medicine and others, with the pay each posting states. Updated every day."
+description: "59 open healthcare front office, scheduling, billing and coding jobs in Nebraska, at Bryan Health, CommonSpirit Health, Nebraska Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (25), [Lincoln](../cities/lincoln-ne.md) (10)
+By city: [Omaha](../cities/omaha-ne.md) (26), [Lincoln](../cities/lincoln-ne.md) (10)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (23), [Medical receptionists](#medical-receptionists) (13), [Medical schedulers](#medical-schedulers) (15), [Medical coders](#medical-coders) (7)
+Jump to: [Patient access representatives](#patient-access-representatives) (23), [Medical receptionists](#medical-receptionists) (14), [Medical schedulers](#medical-schedulers) (15), [Medical coders](#medical-coders) (7)
 
 ## Patient access representatives
 
-**23 open in Nebraska. Updated Dec 31, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in Nebraska. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 31 |
-| Nebraska Medicine | [Sr Patient Access Specialist - Part Time Evenings - Emergency Dept](https://carejobs.now/jobs/nebraska-medicine/sr-patient-access-specialist-part-time-evenings-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 31 |
+| Bryan Health | [Patient Registrar I](https://carejobs.now/jobs/bryan-health/patient-registrar-i?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Dec 31 |
 | Regional West Health Services | [Patient Access Specialist](https://carejobs.now/jobs/regional-west-health-services/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Scottsbluff, NE |  | Dec 30 |
 | Bryan Health | [Patient Registration Specialist I](https://carejobs.now/jobs/bryan-health/patient-registration-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Kearney, NE |  | Dec 30 |
+| Nebraska Medicine | [Patient Access Specialist - Part Time Afternoons - Village Pointe](https://carejobs.now/jobs/nebraska-medicine/patient-access-specialist-part-time-afternoons-village-pointe?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 30 |
+| Nebraska Medicine | [Sr Patient Access Specialist - Part Time Evenings - Emergency Dept](https://carejobs.now/jobs/nebraska-medicine/sr-patient-access-specialist-part-time-evenings-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 30 |
 | Boys Town | [Patient Access - Full Time](https://carejobs.now/jobs/boys-town/patient-access-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 29 |
 | Nebraska Methodist Health System | [Patient Access Professional - 25 hours/week](https://carejobs.now/jobs/nebraska-methodist-health-system/patient-access-professional-25-hours-week?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 28 |
 | Think Whole Person Healthcare | [Patient Access Representative / Part-Time](https://carejobs.now/jobs/think-whole-person-healthcare/patient-access-representative-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 22 |
@@ -36,17 +37,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 | Great Plains Health | [Financial Counselor](https://carejobs.now/jobs/great-plains-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | North Platte, NE |  | Dec 1 |
 | Avera Health | [Patient Services Representative / PRN](https://carejobs.now/jobs/avera-health/patient-services-representative-prn?utm_source=github&utm_medium=front-office-jobs-list) | Hartington, NE | $18-$24.25/hr | Nov 12 |
 | Bryan Health | [Patient Registration Specialist I- Emergency Department](https://carejobs.now/jobs/bryan-health/patient-registration-specialist-i-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Nov 11 |
-| Bryan Health | [Patient Registrar I](https://carejobs.now/jobs/bryan-health/patient-registrar-i?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Nov 10 |
 | Great Plains Health | [Patient Access Tech II - Patient Registration](https://carejobs.now/jobs/great-plains-health/patient-access-tech-ii-patient-registration?utm_source=github&utm_medium=front-office-jobs-list) | North Platte, NE |  | Nov 3 |
 | Boone County Health Center | [Patient Access Coordinator II](https://carejobs.now/jobs/boone-county-health-center/patient-access-coordinator-ii?utm_source=github&utm_medium=front-office-jobs-list) | Albion, NE |  | Sep 22 |
 
 ## Medical receptionists
 
-**13 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.50 and $21.75, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $21.75, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 30 |
+| Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Jan 1 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 29 |
 | Integrity Care Group | [Medical Receptionist - Full Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Papillion, NE |  | Dec 28 |
 | Avera Health | [Receptionist](https://carejobs.now/jobs/avera-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | O'Neill, NE | $17.75 - $24.25/hour | Dec 17 |
@@ -62,7 +63,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Medical schedulers
 
-**15 open in Nebraska. Updated Dec 31, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Nebraska. Updated Jan 1, 2027.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -82,7 +83,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Medical coders
 
-**7 open in Nebraska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Nebraska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

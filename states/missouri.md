@@ -1,32 +1,34 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Missouri (2027)"
-description: "401 open healthcare front office, scheduling, billing and coding jobs in Missouri, at Freeman Health System, Mercy, CoxHealth and others, with the pay each posting states. Updated every day."
+description: "412 open healthcare front office, scheduling, billing and coding jobs in Missouri, at Freeman Health System, Mercy, CoxHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Missouri (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (27), [Springfield](../cities/springfield-mo.md) (18), [Kansas City](../cities/kansas-city-mo.md) (16), [Columbia](../cities/columbia-mo.md) (8), [Cape Girardeau](../cities/cape-girardeau-mo.md) (6), [St. Joseph](../cities/st-joseph-mo.md) (6)
+By city: [St. Louis](../cities/st-louis-mo.md) (25), [Springfield](../cities/springfield-mo.md) (20), [Kansas City](../cities/kansas-city-mo.md) (19), [Columbia](../cities/columbia-mo.md) (8), [Cape Girardeau](../cities/cape-girardeau-mo.md) (7), [St. Joseph](../cities/st-joseph-mo.md) (6)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (187), [Medical receptionists](#medical-receptionists) (72), [Medical administrative assistants](#medical-administrative-assistants) (51), [Medical schedulers](#medical-schedulers) (39), [Health unit coordinators](#health-unit-coordinators) (21), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (12)
+Jump to: [Patient access representatives](#patient-access-representatives) (195), [Medical receptionists](#medical-receptionists) (71), [Medical administrative assistants](#medical-administrative-assistants) (52), [Medical schedulers](#medical-schedulers) (40), [Health unit coordinators](#health-unit-coordinators) (22), [Medical coders](#medical-coders) (20), [Medical billers](#medical-billers) (12)
 
 ## Patient access representatives
 
-**187 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.79 and $21.49, with $20.69 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**195 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $21.09, with $20.37 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 31 |
+| Mercy | [Patient Access Representative I - Branson Multi Specialty](https://carejobs.now/jobs/mercy/patient-access-representative-i-branson-multi-specialty?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
+| Mercy | [Patient Access Representative (Non-Exempt)](https://carejobs.now/jobs/mercy/patient-access-representative-non-exempt?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
+| Mercy | [Patient Services Rep- FT, Days, Evenings, Jackson Convenient Care](https://carejobs.now/jobs/mercy/patient-services-rep-ft-days-evenings-jackson-convenient-care?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO |  | Dec 31 |
+| North Kansas City Hospital | [Patient Service Representative](https://carejobs.now/jobs/north-kansas-city-hospital/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City and North Kansas City, MO |  | Dec 31 |
 | Mosaic Life Care | [Registrar](https://carejobs.now/jobs/mosaic-life-care/registrar?utm_source=github&utm_medium=front-office-jobs-list) | St. Joseph, MO |  | Dec 30 |
 | MU Health Care | [Patient Service Representative, Part-Time, Jefferson City](https://carejobs.now/jobs/mu-health-care/patient-service-representative-part-time-jefferson-city?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson City, MO | $16.68-$26.31 per hour | Dec 30 |
 | Mosaic Life Care | [Maryville Access Representative - Admitting & Registration](https://carejobs.now/jobs/mosaic-life-care/maryville-access-representative-admitting-registration?utm_source=github&utm_medium=front-office-jobs-list) | Maryville, MO |  | Dec 30 |
-| Mercy | [Financial Counselor - Heartcare](https://carejobs.now/jobs/mercy/financial-counselor-heartcare?utm_source=github&utm_medium=front-office-jobs-list) | Joplin, MO |  | Dec 30 |
-| Mercy | [Patient Service Rep-Mercy Lincoln Orthopedics Clinic](https://carejobs.now/jobs/mercy/patient-service-rep-mercy-lincoln-orthopedics-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Troy, MO |  | Dec 30 |
-| Mercy | [Patient Service Representative - Pediatrics](https://carejobs.now/jobs/mercy/patient-service-representative-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Saint Luke's Health System | [Patient Access Representative](https://carejobs.now/jobs/saint-lukes-health-system/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 30 |
 | Saving-Sight | [Patient Services Coordinator, Vital Tears](https://carejobs.now/jobs/saving-sight/patient-services-coordinator-vital-tears?utm_source=github&utm_medium=front-office-jobs-list) | Kcmo, MO | $19.43/hr | Dec 30 |
 | SSM Health | [Patient Access Representative I](https://carejobs.now/jobs/ssm-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeton, Lake St. Louis and 5 more, MO |  | Dec 30 |
@@ -37,10 +39,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 | CHS (Community Health Systems) | [Admitting Clerk](https://carejobs.now/jobs/chs-community-health-systems/admitting-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Moberly, MO |  | Dec 28 |
 | Freeman Health System | [Registrar / Medical Plaza / Bentonville / Full-Time](https://carejobs.now/jobs/freeman-health-system/registrar-medical-plaza-bentonville-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Bentonville, MO |  | Dec 28 |
 | Washington University in St. Louis | [Systems Support Coordinator - Office of University Registrar](https://carejobs.now/jobs/washington-university-in-st-louis/systems-support-coordinator-office-of-university-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Missouri | $23.37 - $36.19 / Hourly | Dec 28 |
-| The University of Kansas Health System | [Patient Service Representative - Cancer Center - Liberty](https://carejobs.now/jobs/the-university-of-kansas-health-system/patient-service-representative-cancer-center-liberty?utm_source=github&utm_medium=front-office-jobs-list) | Liberty, MO |  | Dec 24 |
 | CoxHealth | [Registration Specialist Float](https://carejobs.now/jobs/coxhealth/registration-specialist-float?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 23 |
 | CoxHealth | [Registration Specialist II](https://carejobs.now/jobs/coxhealth/registration-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Branson and Springfield, MO |  | Dec 23 |
-| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 23 |
 | Freeman Health System | [Nutrition Patient Services Representative - Part Time - Freeman West](https://carejobs.now/jobs/freeman-health-system/nutrition-patient-services-representative-part-time-freeman-west?utm_source=github&utm_medium=front-office-jobs-list) | Joplin, MO |  | Dec 23 |
 | Saving-Sight | [Patient Services Coordinator](https://carejobs.now/jobs/saving-sight/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Kcmo, MO | $19.43/hr | Dec 23 |
 | Four Rivers Community Health Center | [Patient Service Representative (PSR)/Optician - Rolla, MO](https://carejobs.now/jobs/four-rivers-community-health-center/patient-service-representative-psr-optician-rolla-mo?utm_source=github&utm_medium=front-office-jobs-list) | Rolla, MO |  | Dec 22 |
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 
 ## Medical receptionists
 
-**72 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $18.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**71 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,7 +64,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 | Freeman Health System | [Receptionist - Heart & Vascular Institute - Cardiology - Joplin](https://carejobs.now/jobs/freeman-health-system/receptionist-heart-vascular-institute-cardiology-joplin?utm_source=github&utm_medium=front-office-jobs-list) | Missouri |  | Dec 30 |
 | Freeman Health System | [Receptionist - Heart & Vascular Institute - Parsons, KS](https://carejobs.now/jobs/freeman-health-system/receptionist-heart-vascular-institute-parsons-ks?utm_source=github&utm_medium=front-office-jobs-list) | Parsons, MO |  | Dec 30 |
 | PACS Group | [Receptionist-H](https://carejobs.now/jobs/pacs-group/receptionist-h?utm_source=github&utm_medium=front-office-jobs-list) | Florissant, MO |  | Dec 29 |
-| KVC Health Systems | [Receptionist- Part Time](https://carejobs.now/jobs/kvc-health-systems/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 28 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Maplewood, Kirkwood and 2 more, MO |  | Dec 28 |
 | Integrity Care Group | [Medical Receptionist - Full Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 28 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Riverside, MO |  | Dec 28 |
@@ -88,13 +87,15 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 | Community Counseling Center (CCC) | [Behavioral Health Receptionist (Floater) - Cape Girardeau, MO](https://carejobs.now/jobs/community-counseling-center-ccc/behavioral-health-receptionist-floater-cape-girardeau-mo?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO | $16.42-$18.82/hr | Dec 3 |
 | PT Partners | [Front Office Assistant](https://carejobs.now/jobs/pt-partners/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chesterfield, MO | $16-$20/hr | Nov 27 |
 | PACS Group | [Receptionist - PRN](https://carejobs.now/jobs/pacs-group/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Saint Peters, MO | $16-17/hr | Nov 13 |
+| Silverado | [Part Time Receptionist (AM)](https://carejobs.now/jobs/silverado/part-time-receptionist-am?utm_source=github&utm_medium=front-office-jobs-list) | Lee's Summit, MO | $18 - $20/hour | Nov 12 |
 
 ## Medical administrative assistants
 
-**51 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.53 and $24.60, with $24.60 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**52 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.53 and $24.60, with $24.60 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CoxHealth | [Clinic Office Assistant - Family Medical Care Center](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-family-medical-care-center?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
 | VitalCore Health Strategies | [Administrative Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hillsboro and St. Charles, MO |  | Dec 30 |
 | Mercy | [Administrative Assistant II, Full Time](https://carejobs.now/jobs/mercy/administrative-assistant-ii-full-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Phoenix Home Care and Hospice | [Administrative Assistant](https://carejobs.now/jobs/phoenix-home-care-and-hospice/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Independence, MO | $17-$21/hr | Dec 30 |
@@ -112,7 +113,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 | St. Luke's Hospital (St. Louis) | [Medical Secretary - Heart Care Specialists](https://carejobs.now/jobs/st-lukes-hospital-st-louis/medical-secretary-heart-care-specialists?utm_source=github&utm_medium=front-office-jobs-list) | Creve Couer, MO |  | Dec 16 |
 | CoxHealth | [Clinic Office Assistant Float - Rheumatology - PRN](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-float-rheumatology-prn?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 13 |
 | BJC HealthCare | [Medical Office Secretary - Pain Management](https://carejobs.now/jobs/bjc-healthcare/medical-office-secretary-pain-management?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$23.88/hr | Dec 7 |
-| CoxHealth | [Medical Secretary - OBGYN](https://carejobs.now/jobs/coxhealth/medical-secretary-obgyn?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 5 |
 | Mosaic Life Care | [Pathology Secretary](https://carejobs.now/jobs/mosaic-life-care/pathology-secretary?utm_source=github&utm_medium=front-office-jobs-list) | St. Joseph, MO |  | Nov 9 |
 | New Horizons Community Support Services | [Administrative Specialist](https://carejobs.now/jobs/new-horizons-community-support-services/administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, MO |  | Oct 30 |
 | Hannibal Regional Hospital | [Medical Secretary](https://carejobs.now/jobs/hannibal-regional-hospital/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Hannibal, MO |  | Oct 22 |
@@ -126,7 +126,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 
 ## Medical schedulers
 
-**39 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $22.47, with $20.69 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**40 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $22.47, with $20.69 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -163,10 +163,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 
 ## Health unit coordinators
 
-**21 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.31 and $18.32, with $18.31 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.31 and $18.32, with $18.31 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| North Kansas City Hospital | [Nursing Unit Secretary](https://carejobs.now/jobs/north-kansas-city-hospital/nursing-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | North Kansas City, MO |  | Dec 31 |
+| University Health (Kansas City) | [Unit Coordinator - Emergency Department - Truman Medical Center (PT 6:45pm-7:15am)](https://carejobs.now/jobs/university-health-kansas-city/unit-coordinator-emergency-department-truman-medical-center-pt-6-45pm-7-15am?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 31 |
 | CHS (Community Health Systems) | [Unit Secretary- FT Day](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
 | Mercy | [Unit Secretary - Radiology - PRN](https://carejobs.now/jobs/mercy/unit-secretary-radiology-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, MO |  | Dec 29 |
 | Mercy | [Unit Secretary 7 Cardiac](https://carejobs.now/jobs/mercy/unit-secretary-7-cardiac?utm_source=github&utm_medium=front-office-jobs-list) | Joplin, MO |  | Dec 23 |
@@ -179,7 +181,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 | Tutera Senior Living & Health Care | [Memory Care Unit Coordinator](https://carejobs.now/jobs/tutera-senior-living-and-health-care/memory-care-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Belton, MO |  | Dec 15 |
 | BJC HealthCare | [Unit Secretary - Full Time Days](https://carejobs.now/jobs/bjc-healthcare/unit-secretary-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$19.11/hr | Dec 12 |
 | BJC HealthCare | [Unit Secretary - Acute Medicine 7900 - Full Time Days](https://carejobs.now/jobs/bjc-healthcare/unit-secretary-acute-medicine-7900-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$19.11/hr | Dec 10 |
-| The University of Kansas Health System | [Oncology Unit Coordinator - Cancer Center](https://carejobs.now/jobs/the-university-of-kansas-health-system/oncology-unit-coordinator-cancer-center?utm_source=github&utm_medium=front-office-jobs-list) | Liberty, MO |  | Dec 9 |
 | Lake Regional Health System | [Health Unit Coordinator (HUC)](https://carejobs.now/jobs/lake-regional-health-system/health-unit-coordinator-huc?utm_source=github&utm_medium=front-office-jobs-list) | Osage Beach, MO |  | Dec 1 |
 | BJC HealthCare | [Unit Secretary - Full Time Nights Gen Med](https://carejobs.now/jobs/bjc-healthcare/unit-secretary-full-time-nights-gen-med?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO | $17.5-$19.11/hr | Nov 19 |
 | Freeman Health System | [Unit Secretary / Willow Creek Mother/Baby Unit / Full-Time](https://carejobs.now/jobs/freeman-health-system/unit-secretary-willow-creek-mother-baby-unit-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Missouri |  | Nov 17 |
@@ -189,10 +190,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 
 ## Medical coders
 
-**19 open in Missouri. Updated Dec 31, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Missouri. Updated Jan 1, 2027.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| North Kansas City Hospital | [Coder - Certified (CPC)](https://carejobs.now/jobs/north-kansas-city-hospital/coder-certified-cpc?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 31 |
 | Mosaic Life Care | [Remote - Clinic/Outpatient Coder I](https://carejobs.now/jobs/mosaic-life-care/remote-clinic-outpatient-coder-i?utm_source=github&utm_medium=front-office-jobs-list) | St. Joseph, MO |  | Dec 30 |
 | Ste Genevieve County Memorial Hospital | [Lead Coding Specialist](https://carejobs.now/jobs/ste-genevieve-county-memorial-hospital/lead-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ste. Genevieve, MO |  | Dec 29 |
 | Allegheny Health Network | [Coder - Outpatient - Kansas City, MO](https://carejobs.now/jobs/allegheny-health-network/coder-outpatient-kansas-city-mo?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 28 |
@@ -214,7 +216,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (187)
 
 ## Medical billers
 
-**12 open in Missouri. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Missouri. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

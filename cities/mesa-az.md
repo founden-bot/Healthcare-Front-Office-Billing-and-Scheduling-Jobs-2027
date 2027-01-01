@@ -1,19 +1,19 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Mesa, AZ (2027)"
-description: "13 open healthcare front office, scheduling, billing and coding jobs in Mesa, Arizona, with the pay each posting states. Updated every day."
+description: "14 open healthcare front office, scheduling, billing and coding jobs in Mesa, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Mesa, AZ (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs in Mesa, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/arizona?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/arizona?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open healthcare front office, scheduling, billing and coding jobs in Mesa, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/arizona?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/arizona?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/arizona?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $38,000-$50,400/yr | Dec 30 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $38,000-$50,400/yr | Dec 31 |
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | EyeCare Partners | [Front Office Specialist - Mesa, AZ](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-mesa-az?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
@@ -25,4 +25,5 @@ description: "13 open healthcare front office, scheduling, billing and coding jo
 | Banner Health | [Health Unit Coordinator PCU Cardiac](https://carejobs.now/jobs/banner-health/health-unit-coordinator-pcu-cardiac?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 10 |
 | Copa Health | [Behavioral Health Housing Scheduling Specialist](https://carejobs.now/jobs/copa-health/behavioral-health-housing-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 8 |
 | HonorHealth | [Registration & Scheduler](https://carejobs.now/jobs/honorhealth/registration-scheduler?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 8 |
+| Bookmark Medical | [Scheduling Coordinator](https://carejobs.now/jobs/bookmark-medical/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 5 |
 | Community Bridges | [Health Unit Coordinator](https://carejobs.now/jobs/community-bridges/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Mar 31 |

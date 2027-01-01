@@ -5,24 +5,25 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Beth Israel Lahey Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**24 open healthcare front office, scheduling, billing and coding jobs at Beth Israel Lahey Health on this list. Updated Dec 31, 2026.** [Beth Israel Lahey Health on CareJobs.Now](https://carejobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**25 open healthcare front office, scheduling, billing and coding jobs at Beth Israel Lahey Health on this list. Updated Jan 1, 2027.** [Beth Israel Lahey Health on CareJobs.Now](https://carejobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Clinical Practice Assistant Urgent Care- Chelsea - Wednesday, Thursday 10hrs and Sunday 8 hrs](https://carejobs.now/jobs/beth-israel-lahey-health/clinical-practice-assistant-urgent-care-chelsea-wednesday-thursday-10hrs-and-sunday-8-hrs?utm_source=github&utm_medium=front-office-jobs-list) | Chelsea, MA | $21.00 - $28.26/hour | Dec 31 |
+| [Endoscopy Front Desk Administrative Secretary, 32 hours/week](https://carejobs.now/jobs/beth-israel-lahey-health/endoscopy-front-desk-administrative-secretary-32-hours-week?utm_source=github&utm_medium=front-office-jobs-list) | Woburn, MA | $20.00 - $26.92/hour | Dec 31 |
+| [Unit Coordinator - Per diem](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.50 - $27.59/hour | Dec 31 |
 | [Medical Assistant/Medical Secretary (MA/MS), Endocrinology](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
 | [Medical Assistant/Medical Secretary (MA/MS), Orthopedic & Spine](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-orthopedic-spine?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
-| [Medical Secretary](https://carejobs.now/jobs/beth-israel-lahey-health/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, Belmont and 1 more, MA | $20.00 - $26.92/hour | Dec 30 |
 | [Patient Financial Counselor](https://carejobs.now/jobs/beth-israel-lahey-health/patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $21.53 - $28.98/hour | Dec 30 |
 | [Patient Access Representative - Scheduling. 8:30am to 5pm M-F. Exeter, NH](https://carejobs.now/jobs/beth-israel-lahey-health/patient-access-representative-scheduling-8-30am-to-5pm-m-f-exeter-nh?utm_source=github&utm_medium=front-office-jobs-list) | Exeter, NH | $18.50 - $26.42/hour | Dec 29 |
 | [Patient Service Coordinator](https://carejobs.now/jobs/beth-israel-lahey-health/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Milton, MA | $20.50 - $27.59/hour | Dec 29 |
 | [Receptionist](https://carejobs.now/jobs/beth-israel-lahey-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danvers, MA | $18.50 - $22.55/hour | Dec 28 |
 | [Patient Service Representative - Pain Management Center 8am - 4:30pm](https://carejobs.now/jobs/beth-israel-lahey-health/patient-service-representative-pain-management-center-8am-4-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Brookline, MA | $20.50 - $27.59/hour | Dec 23 |
 | [Unit Coordinator - Labor and Delivery](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-labor-and-delivery?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $20.00 - $26.92/hour | Dec 23 |
-| [Unit Coordinator - Medical Surgical, Part Time, Day Shift](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-medical-surgical-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, MA | $20.00 - $26.92/hour | Dec 23 |
 | [Unit Coordinator/ Cardiac ICU/ part time](https://carejobs.now/jobs/beth-israel-lahey-health/unit-coordinator-cardiac-icu-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.50 - $27.59/hour | Dec 23 |
 | [Health Information Management Coordinator 2](https://carejobs.now/jobs/beth-israel-lahey-health/health-information-management-coordinator-2?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.00 - $26.92/hour | Dec 22 |
 | [Registration and Scheduling Specialist-Family Practice-Lynnfield](https://carejobs.now/jobs/beth-israel-lahey-health/registration-and-scheduling-specialist-family-practice-lynnfield?utm_source=github&utm_medium=front-office-jobs-list) | Lynnfield, MA | $20.00 - $26.92/hour | Dec 22 |

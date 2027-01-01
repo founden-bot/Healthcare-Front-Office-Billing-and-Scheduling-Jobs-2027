@@ -5,15 +5,14 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Aveanna Healthcare: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at Aveanna Healthcare on this list. Updated Dec 31, 2026.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**5 open healthcare front office, scheduling, billing and coding jobs at Aveanna Healthcare on this list. Updated Jan 1, 2027.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Medical Receptionist - Virginia Beach, VA](https://carejobs.now/jobs/aveanna-healthcare/medical-receptionist-virginia-beach-va?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA | $17-$19/hr | Nov 24 |
 | [Healthcare Administrative Specialist - Beaumont, TX](https://carejobs.now/jobs/aveanna-healthcare/healthcare-administrative-specialist-beaumont-tx?utm_source=github&utm_medium=front-office-jobs-list) | Beaumont, TX | $16-$18/hr | Dec 16 |
 | [Billing Specialist - Atlanta, GA](https://carejobs.now/jobs/aveanna-healthcare/billing-specialist-atlanta-ga?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $20-$22/hr | Dec 7 |
 | [Home Health Office Coordinator Scheduler Full Time - Minneapolis, MN](https://carejobs.now/jobs/aveanna-healthcare/home-health-office-coordinator-scheduler-full-time-minneapolis-mn?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $23-$25/hr | Dec 4 |

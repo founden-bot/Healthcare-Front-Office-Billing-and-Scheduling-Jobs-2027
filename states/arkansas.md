@@ -1,26 +1,27 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Arkansas (2027)"
-description: "116 open healthcare front office, scheduling, billing and coding jobs in Arkansas, at University of Arkansas for Medical Sciences, Baxter Health, Unity Health and others, with the pay each posting states. Updated every day."
+description: "115 open healthcare front office, scheduling, billing and coding jobs in Arkansas, at Baxter Health, University of Arkansas for Medical Sciences, Unity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Arkansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (21), [Conway](../cities/conway-ar.md) (8), [Mountain Home](../cities/mountain-home-ar.md) (8)
+By city: [Little Rock](../cities/little-rock-ar.md) (16), [Mountain Home](../cities/mountain-home-ar.md) (8), [Conway](../cities/conway-ar.md) (7)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (45), [Medical receptionists](#medical-receptionists) (34), [Medical administrative assistants](#medical-administrative-assistants) (16), [Medical schedulers](#medical-schedulers) (11), [Medical coders](#medical-coders) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (48), [Medical receptionists](#medical-receptionists) (30), [Medical administrative assistants](#medical-administrative-assistants) (16), [Medical schedulers](#medical-schedulers) (11), [Medical coders](#medical-coders) (10)
 
 ## Patient access representatives
 
-**45 open in Arkansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.35 and $23.39, with $20.20 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**48 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.35 and $23.95, with $20.95 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| White River Health | [Patient Access Representative I](https://carejobs.now/jobs/white-river-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 31 |
 | University of Arkansas for Medical Sciences | [Patient Services Associate - Behavioral Health Service Line](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/patient-services-associate-behavioral-health-service-line?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 30 |
 | Mercy | [Patient Service Representative (OBGYN) - Mercy Clinic Siloam Springs](https://carejobs.now/jobs/mercy/patient-service-representative-obgyn-mercy-clinic-siloam-springs?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 29 |
 | Unity Health | [Patient Access Rep, FT](https://carejobs.now/jobs/unity-health/patient-access-rep-ft?utm_source=github&utm_medium=front-office-jobs-list) | Newport and Jacksonville, AR |  | Dec 28 |
@@ -35,7 +36,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 | Saint Bernards Medical Center | [Registrar - Admitting - Weekends](https://carejobs.now/jobs/saint-bernards-medical-center/registrar-admitting-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Jonesboro, AR |  | Dec 18 |
 | Jefferson Regional | [Prior Authorization Specialist - FT - Days](https://carejobs.now/jobs/jefferson-regional/prior-authorization-specialist-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR |  | Dec 17 |
-| University of Arkansas for Medical Sciences | [Insurance Verification Specialist I](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/insurance-verification-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Uams and Little Rock, AR | $17.50/hr | Dec 17 |
 | Unity Health | [Patient Access Rep, PRN](https://carejobs.now/jobs/unity-health/patient-access-rep-prn?utm_source=github&utm_medium=front-office-jobs-list) | Newport, AR |  | Dec 16 |
 | Acadia Healthcare | [Financial Counselor](https://carejobs.now/jobs/acadia-healthcare/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR |  | Dec 16 |
 | CommonSpirit Health | [Patient Access Representative](https://carejobs.now/jobs/commonspirit-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Morrilton, AR | $15.67-$35.58/hr | Dec 16 |
@@ -46,31 +46,28 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 | Baxter Health | [Patient Services Specialist - Baxter Health Pain Clinic](https://carejobs.now/jobs/baxter-health/patient-services-specialist-baxter-health-pain-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Mountain Home, AR |  | Dec 14 |
 | Baxter Health | [Registrar - Laboratory Services](https://carejobs.now/jobs/baxter-health/registrar-laboratory-services?utm_source=github&utm_medium=front-office-jobs-list) | Mountain Home, AR |  | Dec 14 |
 | White River Health | [Patient Registrar](https://carejobs.now/jobs/white-river-health/patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 11 |
+| Sage Health | [Patient Experience Associate - Bryant](https://carejobs.now/jobs/sage-health/patient-experience-associate-bryant?utm_source=github&utm_medium=front-office-jobs-list) | Bryant, AR |  | Dec 10 |
+| Sage Health | [Patient Experience Associate (Front Desk) - North Little Rock, AR](https://carejobs.now/jobs/sage-health/patient-experience-associate-front-desk-north-little-rock-ar?utm_source=github&utm_medium=front-office-jobs-list) | North Little Rock, AR |  | Dec 3 |
 | Conway Regional Health System | [Patient Access Rep I ED](https://carejobs.now/jobs/conway-regional-health-system/patient-access-rep-i-ed?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR |  | Dec 2 |
 | Conway Regional Health System | [Medication Authorization Specialist](https://carejobs.now/jobs/conway-regional-health-system/medication-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR |  | Nov 18 |
 | Jefferson Regional | [Registrar - Patient Access - FT -Days](https://carejobs.now/jobs/jefferson-regional/registrar-patient-access-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Nov 13 |
-| Conway Regional Health System | [Lab Assistant / Phlebotomist / Registrar](https://carejobs.now/jobs/conway-regional-health-system/lab-assistant-phlebotomist-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Greenbrier and Conway, AR |  | Nov 11 |
-| White River Health | [Patient Access Representative](https://carejobs.now/jobs/white-river-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Oct 27 |
 
 ## Medical receptionists
 
-**34 open in Arkansas. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**30 open in Arkansas. Updated Jan 1, 2027.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Boston Mountain Rural Health Center | [Medical Receptionist-Float](https://carejobs.now/jobs/boston-mountain-rural-health-center/medical-receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Yellville, AR |  | Dec 29 |
 | HealthCARE Express | [Front Desk - Sherwood, AR](https://carejobs.now/jobs/healthcare-express/front-desk-sherwood-ar?utm_source=github&utm_medium=front-office-jobs-list) | Sherwood, AR |  | Dec 29 |
 | LifePoint Health | [Front Desk Representative](https://carejobs.now/jobs/lifepoint-health/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Hot Springs Village, AR |  | Dec 28 |
 | Circle of Life | [Receptionist - Part Time Bentonville - Bentonville, AR](https://carejobs.now/jobs/circle-of-life/receptionist-part-time-bentonville-bentonville-ar?utm_source=github&utm_medium=front-office-jobs-list) | Bentonville, AR |  | Dec 21 |
-| University of Arkansas for Medical Sciences | [Access Coordinator II - Radiology/Surgery Front Desk](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/access-coordinator-ii-radiology-surgery-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR | $16.88/hr | Dec 17 |
-| University of Arkansas for Medical Sciences | [Access Coordinator III -Jones Eye/Cardiology Front Desk](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/access-coordinator-iii-jones-eye-cardiology-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR | $17.72/hr | Dec 17 |
-| University of Arkansas for Medical Sciences | [Access Coordinator III - Radiology/Surgery Front Desk](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/access-coordinator-iii-radiology-surgery-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR | $17.72/hr | Dec 17 |
 | Fast Pace Health | [Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hot Springs, AR |  | Dec 16 |
 | Medical Associates of NWA | [Receptionist (FA)](https://carejobs.now/jobs/medical-associates-of-nwa/receptionist-fa?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, AR |  | Dec 15 |
 | The Blossoms at West Dixon | [Receptionist](https://carejobs.now/jobs/the-blossoms-at-west-dixon/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 14 |
 | Medical Associates of NWA | [Receptionist (FM)](https://carejobs.now/jobs/medical-associates-of-nwa/receptionist-fm?utm_source=github&utm_medium=front-office-jobs-list) | Lowell and Rogers, AR |  | Dec 4 |
 | The Blossoms at Star City Rehab & Nursing Center | [Receptionist](https://carejobs.now/jobs/the-blossoms-at-star-city-rehab-and-nursing-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Star City, AR |  | Dec 4 |
-| Sage Health | [Patient Experience Associate (Front Desk) - North Little Rock, AR](https://carejobs.now/jobs/sage-health/patient-experience-associate-front-desk-north-little-rock-ar?utm_source=github&utm_medium=front-office-jobs-list) | North Little Rock, AR |  | Dec 3 |
 | Medical Associates of NWA | [Receptionist (UC)](https://carejobs.now/jobs/medical-associates-of-nwa/receptionist-uc?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, AR |  | Dec 2 |
 | Jefferson Regional | [Medical Receptionist - GI Associates-FT](https://carejobs.now/jobs/jefferson-regional/medical-receptionist-gi-associates-ft?utm_source=github&utm_medium=front-office-jobs-list) | Pine Bluff, AR |  | Nov 25 |
 | Universal Health Services | [Outpatient Receptionist - White Hall/24 HR](https://carejobs.now/jobs/universal-health-services/outpatient-receptionist-white-hall-24-hr?utm_source=github&utm_medium=front-office-jobs-list) | White Hall, AR |  | Nov 17 |
@@ -84,19 +81,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 | The Joint Chiropractic | [Front Desk Coordinator - Fort Smith, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-fort-smith-ar?utm_source=github&utm_medium=front-office-jobs-list) | Fort Smith, AR | $18 - $20/hr | Oct 29 |
 | Universal Health Services | [Outpatient Receptionist - Batesville/FT](https://carejobs.now/jobs/universal-health-services/outpatient-receptionist-batesville-ft?utm_source=github&utm_medium=front-office-jobs-list) | Batesville, AR |  | Oct 27 |
 | Jefferson Regional | [Medical Receptionist - Nephrology Clinic - FT](https://carejobs.now/jobs/jefferson-regional/medical-receptionist-nephrology-clinic-ft?utm_source=github&utm_medium=front-office-jobs-list) | Pine Bluff, AR |  | Oct 16 |
-| Sage Health | [Patient Experience Associate (Front Desk) - Little Rock Market](https://carejobs.now/jobs/sage-health/patient-experience-associate-front-desk-little-rock-market?utm_source=github&utm_medium=front-office-jobs-list) | North Little Rock, AR |  | Oct 15 |
 | Rock Dental Brands | [Receptionist - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/receptionist-leap-kids-dental?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock and Searcy, AR |  | Sep 25 |
 | Rock Dental Brands | [Front Desk Receptionist - Impact Oral Surgery](https://carejobs.now/jobs/rock-dental-brands/front-desk-receptionist-impact-oral-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Bryant, AR |  | Feb 3, 2026 |
 
 ## Medical administrative assistants
 
-**16 open in Arkansas. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Arkansas. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Batesville, AR |  | Dec 30 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Batesville, AR |  | Dec 31 |
 | University of Arkansas for Medical Sciences | [Administrative Specialist III (Kids First, Pocahontas, AR)](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/administrative-specialist-iii-kids-first-pocahontas-ar?utm_source=github&utm_medium=front-office-jobs-list) | Uams and Pocahontas, AR |  | Dec 29 |
-| University of Arkansas for Medical Sciences | [Administrative Specialist III](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/administrative-specialist-iii?utm_source=github&utm_medium=front-office-jobs-list) | Clarendon, Little Rock and 2 more, AR |  | Dec 21 |
+| University of Arkansas for Medical Sciences | [Administrative Specialist III](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/administrative-specialist-iii?utm_source=github&utm_medium=front-office-jobs-list) | Clarendon, Monticello and 1 more, AR |  | Dec 21 |
 | Baxter Health | [Secretary - 3 West Medical](https://carejobs.now/jobs/baxter-health/secretary-3-west-medical?utm_source=github&utm_medium=front-office-jobs-list) | Mountain Home, AR |  | Dec 16 |
 | Unity Health | [Administrative Assistant, FT](https://carejobs.now/jobs/unity-health/administrative-assistant-ft?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 14 |
 | University of Arkansas for Medical Sciences | [Administrative Specialist-Registrar](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/administrative-specialist-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Hope, AR |  | Dec 14 |
@@ -104,7 +100,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 
 ## Medical schedulers
 
-**11 open in Arkansas. Updated Dec 31, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Arkansas. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -121,7 +117,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (45),
 
 ## Medical coders
 
-**10 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Arkansas. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

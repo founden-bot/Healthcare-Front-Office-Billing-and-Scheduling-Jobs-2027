@@ -5,14 +5,18 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CHS (Community Health Systems): healthcare front office, scheduling, billing and coding jobs (2027)
 
-**54 open healthcare front office, scheduling, billing and coding jobs at CHS (Community Health Systems) on this list. Updated Dec 31, 2026.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**55 open healthcare front office, scheduling, billing and coding jobs at CHS (Community Health Systems) on this list. Updated Jan 1, 2027.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Central Scheduler](https://carejobs.now/jobs/chs-community-health-systems/central-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 31 |
+| [Registrar](https://carejobs.now/jobs/chs-community-health-systems/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 31 |
+| [Registrar Evenings](https://carejobs.now/jobs/chs-community-health-systems/registrar-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Corsicana, TX |  | Dec 31 |
+| [Unit Secretary - PRN](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-prn?utm_source=github&utm_medium=front-office-jobs-list) | Carlsbad, NM |  | Dec 31 |
 | [ER Registrar (Full-time, 7:30AM-4PM)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-full-time-7-30am-4pm?utm_source=github&utm_medium=front-office-jobs-list) | Key West, FL |  | Dec 30 |
 | [ER Registrar (Full-time, Days)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Naples, FL |  | Dec 30 |
 | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Powell, TN |  | Dec 30 |
@@ -31,10 +35,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Registrar - PRN Varied (as needed) NMC - NEW](https://carejobs.now/jobs/chs-community-health-systems/registrar-prn-varied-as-needed-nmc-new?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 28 |
 | [Registrar ER](https://carejobs.now/jobs/chs-community-health-systems/registrar-er?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 28 |
 | [Scheduling Specialist - Alabama Cardiovascular Group](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-alabama-cardiovascular-group?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 23 |
-| [Registrar](https://carejobs.now/jobs/chs-community-health-systems/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Valparaiso, IN |  | Dec 22 |
 | [Clinic Office Assistant - Primary Care - Madison](https://carejobs.now/jobs/chs-community-health-systems/clinic-office-assistant-primary-care-madison?utm_source=github&utm_medium=front-office-jobs-list) | Flowood, MS |  | Dec 21 |
 | [Receptionist - Cardiology - Western AZ Clinics](https://carejobs.now/jobs/chs-community-health-systems/receptionist-cardiology-western-az-clinics?utm_source=github&utm_medium=front-office-jobs-list) | Bullhead City, AZ |  | Dec 21 |
-| [Registrar - PRN](https://carejobs.now/jobs/chs-community-health-systems/registrar-prn?utm_source=github&utm_medium=front-office-jobs-list) | Gadsden, AL |  | Dec 21 |
+| [Registrar - PRN](https://carejobs.now/jobs/chs-community-health-systems/registrar-prn?utm_source=github&utm_medium=front-office-jobs-list) | Valparaiso, IN |  | Dec 21 |
 | [Scheduling Specialist](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 18 |
 | [Unit Secretary Full Time Days](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 18 |
 | [Insurance Verification Representative](https://carejobs.now/jobs/chs-community-health-systems/insurance-verification-representative?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
@@ -49,14 +52,12 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Clinic Office Assistant - Colon and Rectal Specialists](https://carejobs.now/jobs/chs-community-health-systems/clinic-office-assistant-colon-and-rectal-specialists?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 11 |
 | [Receptionist - MountainView Orthopedics](https://carejobs.now/jobs/chs-community-health-systems/receptionist-mountainview-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 11 |
 | [Scheduling Specialist - Colon and Rectal Specialists](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-colon-and-rectal-specialists?utm_source=github&utm_medium=front-office-jobs-list) | Birmingham, AL |  | Dec 11 |
-| [Receptionist - Dothan Surgical Services](https://carejobs.now/jobs/chs-community-health-systems/receptionist-dothan-surgical-services?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Dec 10 |
 | [Administrative Assistant I](https://carejobs.now/jobs/chs-community-health-systems/administrative-assistant-i?utm_source=github&utm_medium=front-office-jobs-list) | Foley, AL |  | Dec 4 |
 | [Remote Pro Fee Coding Specialist - Anethesia](https://carejobs.now/jobs/chs-community-health-systems/remote-pro-fee-coding-specialist-anethesia?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 4 |
 | [Clinic Office Assistant - Ortho - Jackson](https://carejobs.now/jobs/chs-community-health-systems/clinic-office-assistant-ortho-jackson?utm_source=github&utm_medium=front-office-jobs-list) | Raymond, MS |  | Dec 3 |
 | [Scheduling Clerk - Primary & Specialty Care - Houghton](https://carejobs.now/jobs/chs-community-health-systems/scheduling-clerk-primary-specialty-care-houghton?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 3 |
 | [ER Registrar (PRN, Evenings)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-prn-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Vicksburg, MS |  | Dec 1 |
 | [Receptionist - FMG Cardiology](https://carejobs.now/jobs/chs-community-health-systems/receptionist-fmg-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Nov 25 |
-| [Receptionist - FMG PrimeCare Dothan](https://carejobs.now/jobs/chs-community-health-systems/receptionist-fmg-primecare-dothan?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Nov 25 |
 | [Remote Physician Pro Fee Coding Specialist - Cardio, Pulmonary and Urology](https://carejobs.now/jobs/chs-community-health-systems/remote-physician-pro-fee-coding-specialist-cardio-pulmonary-and-urology?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Nov 20 |
 | [Scheduling Specialist - MountainView Heart & Vascular](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-mountainview-heart-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Nov 16 |
 | [ER Registrar - PRN (as needed)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-prn-as-needed?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Nov 12 |

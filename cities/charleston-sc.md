@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Charleston, SC (2027)"
-description: "16 open healthcare front office, scheduling, billing and coding jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
+description: "15 open healthcare front office, scheduling, billing and coding jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Charleston, SC (2027)
 
-**16 open healthcare front office, scheduling, billing and coding jobs in Charleston, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Carolina: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open healthcare front office, scheduling, billing and coding jobs in Charleston, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Carolina: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "16 open healthcare front office, scheduling, billing and coding jo
 |---|---|---|---|
 | Shriners Children's | [Patient Registrar](https://carejobs.now/jobs/shriners-childrens/patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | MUSC Health | [Medical Office Assistant - MUSCP](https://carejobs.now/jobs/musc-health/medical-office-assistant-muscp?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
-| MUSC Health | [Patient Access Coordinator](https://carejobs.now/jobs/musc-health/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | MUSC Health | [Unit Secretary I](https://carejobs.now/jobs/musc-health/unit-secretary-i?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Roper St. Francis Healthcare | [Patient Services Representative - Coastal Cardiology - West Ashley](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-coastal-cardiology-west-ashley?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Roper St. Francis Healthcare | [Patient Services Representative - Oncology - Multiple Locations](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-oncology-multiple-locations?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |

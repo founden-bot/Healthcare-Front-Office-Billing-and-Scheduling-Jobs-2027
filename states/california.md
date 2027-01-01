@@ -1,33 +1,42 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in California (2027)"
-description: "938 open healthcare front office, scheduling, billing and coding jobs in California, at Cedars-Sinai, Sutter Health, Prime Healthcare and others, with the pay each posting states. Updated every day."
+description: "943 open healthcare front office, scheduling, billing and coding jobs in California, at Cedars-Sinai, Sutter Health, Prime Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in California (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (17), [San Diego](../cities/san-diego-ca.md) (16), [Sacramento](../cities/sacramento-ca.md) (7), [Long Beach](../cities/long-beach-ca.md) (6), [San Francisco](../cities/san-francisco-ca.md) (6), [Modesto](../cities/modesto-ca.md) (5), [Orange](../cities/orange-ca.md) (5), [Sunnyvale](../cities/sunnyvale-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (16), [San Diego](../cities/san-diego-ca.md) (15), [Sacramento](../cities/sacramento-ca.md) (9), [Glendale](../cities/glendale-ca.md) (6), [Long Beach](../cities/long-beach-ca.md) (6), [San Francisco](../cities/san-francisco-ca.md) (6), [Modesto](../cities/modesto-ca.md) (5), [Mountain View](../cities/mountain-view-ca.md) (5), [Orange](../cities/orange-ca.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (364), [Medical receptionists](#medical-receptionists) (184), [Medical administrative assistants](#medical-administrative-assistants) (119), [Medical schedulers](#medical-schedulers) (108), [Health unit coordinators](#health-unit-coordinators) (60), [Medical coders](#medical-coders) (44), [Medical billers](#medical-billers) (36), [Health information technicians](#health-information-technicians) (23)
+Jump to: [Patient access representatives](#patient-access-representatives) (362), [Medical receptionists](#medical-receptionists) (186), [Medical administrative assistants](#medical-administrative-assistants) (119), [Medical schedulers](#medical-schedulers) (109), [Health unit coordinators](#health-unit-coordinators) (62), [Medical coders](#medical-coders) (44), [Medical billers](#medical-billers) (36), [Health information technicians](#health-information-technicians) (25)
 
 ## Patient access representatives
 
-**364 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $26.70 and $32.28, with $29.71 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/california?utm_source=github&utm_medium=front-office-jobs-list).
+**362 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $26.58 and $32.28, with $29.71 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Lead Patient Services Specialist - General Surgery](https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Eureka and Fortuna, CA | $25-$37.98/hr | Nov 20 |
 | CommonSpirit Health | [Clinic Registrar Scheduler](https://carejobs.now/jobs/commonspirit-health/clinic-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25.25-$35.67/hr | Sep 23 |
+| Pure Infusion | [Patient Access Coordinator - Stockton](https://carejobs.now/jobs/pure-infusion/patient-access-coordinator-stockton?utm_source=github&utm_medium=front-office-jobs-list) | Stockton, CA |  | Dec 31 |
 | NorthBay Health | [Medical Assistant I/Patient Services Representative - VV Urgent Care (Per Diem, Day)](https://carejobs.now/jobs/northbay-health/medical-assistant-i-patient-services-representative-vv-urgent-care-per-diem-day?utm_source=github&utm_medium=front-office-jobs-list) | Vacaville, CA | $26.88-$32.7/hr | Dec 31 |
 | Cedars-Sinai | [Patient Service Representative II - Spine Center](https://carejobs.now/jobs/cedars-sinai/patient-service-representative-ii-spine-center?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $25.57-$39.63/hr | Dec 31 |
 | Cedars-Sinai | [Patient Service Representative II - Reproductive Medicine Center](https://carejobs.now/jobs/cedars-sinai/patient-service-representative-ii-reproductive-medicine-center?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $25.57-$39.63/hr | Dec 31 |
+| Cedars-Sinai | [Patient Service Rep PACT - Ops Float Pool](https://carejobs.now/jobs/cedars-sinai/patient-service-rep-pact-ops-float-pool?utm_source=github&utm_medium=front-office-jobs-list) | Beverly Hills, CA |  | Dec 31 |
+| MarinHealth | [Admitting Rep (ED), Patient Registration, Full-Time, Variable Shift](https://carejobs.now/jobs/marinhealth/admitting-rep-ed-patient-registration-full-time-variable-shift?utm_source=github&utm_medium=front-office-jobs-list) | Greenbrae, CA | $32.05 - $44.73/hour | Dec 31 |
+| MarinHealth | [Admitting Rep, Patient Registration, Full-Time, Days](https://carejobs.now/jobs/marinhealth/admitting-rep-patient-registration-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Greenbrae, CA | $32.05 - $44.73/hour | Dec 31 |
+| Sutter Health | [Patient Access Representative II](https://carejobs.now/jobs/sutter-health/patient-access-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, Modesto and 5 more, CA | $27.63-$49.10/hr | Dec 31 |
+| Sutter Health | [Patient Services Representative II, Limited Term](https://carejobs.now/jobs/sutter-health/patient-services-representative-ii-limited-term?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $32.16 to $45.02 / hour | Dec 31 |
 | Providence | [Patient Services Specialist - Family Medicine](https://carejobs.now/jobs/providence/patient-services-specialist-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Mission Viejo, CA | $25-$34.41/hr | Dec 30 |
 | Loma Linda University Health | [Scheduling & Auth Specialist 2-HOPD](https://carejobs.now/jobs/loma-linda-university-health/scheduling-auth-specialist-2-hopd?utm_source=github&utm_medium=front-office-jobs-list) | Loma Linda, CA | $26.14-$28.85/hr | Dec 30 |
+| Scripps Health | [Patient Service Representative - Diabetes & Endocrinology - La Jolla](https://carejobs.now/jobs/scripps-health/patient-service-representative-diabetes-endocrinology-la-jolla?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $26.47-$33.21/hr | Dec 30 |
+| Scripps Health | [Patient Service Representative - Neurology - La Jolla](https://carejobs.now/jobs/scripps-health/patient-service-representative-neurology-la-jolla?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $26.47-$33.21/hr | Dec 30 |
+| Valley Children's Healthcare | [Ambulatory Service Rep - Neurosurgery Clinic - Madera, CA](https://carejobs.now/jobs/valley-childrens-healthcare/ambulatory-service-rep-neurosurgery-clinic-madera-ca?utm_source=github&utm_medium=front-office-jobs-list) | Madera, CA | $24.15 - $35.00/hour | Dec 30 |
 | Scripps Health | [Patient Service Representative - Radiology - Encinitas](https://carejobs.now/jobs/scripps-health/patient-service-representative-radiology-encinitas?utm_source=github&utm_medium=front-office-jobs-list) | Encinitas, CA | $26.47-$33.21/hr | Dec 30 |
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Encinitas, Los Gatos and 8 more, CA |  | Dec 30 |
 | City of Hope California | [Patient Access Representative III - MC Campus Scheduling](https://carejobs.now/jobs/city-of-hope-california/patient-access-representative-iii-mc-campus-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Duarte, CA |  | Dec 30 |
@@ -37,40 +46,36 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | Marshall Medical Center | [Patient Service Representative 1 - MMF Gastroenterology](https://carejobs.now/jobs/marshall-medical-center/patient-service-representative-1-mmf-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Cameron Park, CA | $21.00 - $24.15/hour | Dec 30 |
 | Marshall Medical Center | [Patient Service Representative 1- MMF Pediatrics](https://carejobs.now/jobs/marshall-medical-center/patient-service-representative-1-mmf-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Placerville, CA | $21.00 - $24.15/hour | Dec 30 |
 | Rady Children's Health | [Patient Access Representative II - Orthopedics (Casual)](https://carejobs.now/jobs/rady-childrens-health/patient-access-representative-ii-orthopedics-casual?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $23.00 - $38.43/hour | Dec 30 |
-| Sutter Health | [Patient Access Representative II](https://carejobs.now/jobs/sutter-health/patient-access-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, San Mateo and 4 more, CA | $27.63-$49.10/hr | Dec 30 |
 | Adventist Health | [Authorization Coordinator, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/authorization-coordinator-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25-$29.56/hr | Dec 29 |
-| Cedars-Sinai | [Patient Access Rep III - Central Authorization - Cancer - Part-Time, Days](https://carejobs.now/jobs/cedars-sinai/patient-access-rep-iii-central-authorization-cancer-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $25.57-$39.63/hr | Dec 29 |
-| Scripps Health | [Patient Service Specialist - Admitting/Access - Torrey Pines](https://carejobs.now/jobs/scripps-health/patient-service-specialist-admitting-access-torrey-pines?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $26.98-$35.01/hr | Dec 29 |
 | El Camino Health | [Patient Service Representative - FT - Days - Patient Access @LG](https://carejobs.now/jobs/el-camino-health/patient-service-representative-ft-days-patient-access-lg?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $40.42 - $51.10 Hour | Dec 29 |
 | Stanford Health Care | [Financial Counselor I (VC)](https://carejobs.now/jobs/stanford-health-care/financial-counselor-i-vc?utm_source=github&utm_medium=front-office-jobs-list) | Livermore, CA | $32.42 - $36.48 per hour | Dec 29 |
 | Sutter Health | [Patient Access Rep II](https://carejobs.now/jobs/sutter-health/patient-access-rep-ii?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $27.63 to $38.68 / hour | Dec 29 |
-| Sutter Health | [Patient Service Representative II, Orthopedics](https://carejobs.now/jobs/sutter-health/patient-service-representative-ii-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $26.06 to $36.48 / hour | Dec 29 |
-| Scripps Health | [CareHub Specialist / Patient Service Specialist - Case Management](https://carejobs.now/jobs/scripps-health/carehub-specialist-patient-service-specialist-case-management?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $26.98-$35.01/hr | Dec 28 |
 | Tower Imaging Valencia | [Weekend Part-Time Diagnostic Imaging Registrar/Scheduler](https://carejobs.now/jobs/tower-imaging-valencia/weekend-part-time-diagnostic-imaging-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Valencia, CA | $22-$24/hr | Dec 28 |
-| UCLA Health | [Patient Service Representative - San Luis Obispo, Primary & Specialty Care](https://carejobs.now/jobs/ucla-health/patient-service-representative-san-luis-obispo-primary-specialty-care?utm_source=github&utm_medium=front-office-jobs-list) | San Luis Obispo, CA | $31.88-$45.66/hr | Dec 28 |
-| OLE Health | [Access Representative, Dental (Temporary)](https://carejobs.now/jobs/ole-health/access-representative-dental-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Davis, CA | $24.21-$29.59/hr | Dec 28 |
-| Rady Children's Health | [Clinical Medical Assistant (CMA) I/Patient Access Representative II - Medical Practice Foundation - Otolaryngology](https://carejobs.now/jobs/rady-childrens-health/clinical-medical-assistant-cma-i-patient-access-representative-ii-medical-practice?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $23.00 - $36.50/hour | Dec 28 |
-| Keck Medicine of USC | [Patient Access Rep-ED - Registration - Full Time Nights (7:00PM to 3:30AM) (Union, Non-Exempt)](https://carejobs.now/jobs/keck-medicine-of-usc/patient-access-rep-ed-registration-full-time-nights-7-00pm-to-3-30am-union-non-exempt?utm_source=github&utm_medium=front-office-jobs-list) | Arcadia, CA | $29.18 - $35.39/hour | Dec 28 |
 
 ## Medical receptionists
 
-**184 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $24.75, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/california?utm_source=github&utm_medium=front-office-jobs-list).
+**186 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $24.75, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Colusa Indian Community Council | [Medical Receptionist / Translator](https://carejobs.now/jobs/colusa-indian-community-council/medical-receptionist-translator?utm_source=github&utm_medium=front-office-jobs-list) | Colusa, CA |  | Sep 8 |
 | Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Roseville and Thousand Oaks, CA |  | Dec 30 |
 | Acuity Eye Group | [Medical Receptionist](https://carejobs.now/jobs/acuity-eye-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | La Palma and Palm Springs, CA | $23-$25/hr | Dec 15 |
+| John Muir Health | [Medical Receptionist - Cardiology-San Ramon - Full Time - 8 Hour - Days](https://carejobs.now/jobs/john-muir-health/medical-receptionist-cardiology-san-ramon-full-time-8-hour-days?utm_source=github&utm_medium=front-office-jobs-list) | San Ramon, CA | $25.74 - $34.74 Hourly | Nov 22 |
+| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Santa Rosa, CA |  | Dec 31 |
+| West Coast Dental | [Dental Receptionist](https://carejobs.now/jobs/west-coast-dental/dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Buena Park, Hawthorne and 1 more, CA | $18-$24/hr | Dec 31 |
+| Silverado | [Full Time Receptionist (AM)](https://carejobs.now/jobs/silverado/full-time-receptionist-am?utm_source=github&utm_medium=front-office-jobs-list) | Costa Mesa, CA | $17-$21/hr | Dec 31 |
+| Bluetree Practice Services | [Orthodontic Front Desk](https://carejobs.now/jobs/bluetree-practice-services/orthodontic-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, CA | $18.00 - $21.00 per hour | Dec 31 |
+| PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, Santa Rosa and 2 more, CA |  | Dec 31 |
+| PACS Group | [Receptionist- Part Time](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, San Diego and 1 more, CA |  | Dec 31 |
 | Brookdale Senior Living | [Part time Receptionist](https://carejobs.now/jobs/brookdale-senior-living/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Irvine, CA |  | Dec 30 |
 | West Coast Dental | [Traveling Ortho Receptionist](https://carejobs.now/jobs/west-coast-dental/traveling-ortho-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Corona, CA | $20-$23/hr | Dec 30 |
 | LCS (Life Care Services) | [Receptionist(PT)](https://carejobs.now/jobs/lcs-life-care-services/receptionist-pt?utm_source=github&utm_medium=front-office-jobs-list) | Cupertino, CA | $15.25-$27.88/hr | Dec 30 |
 | Spring Fertility | [Front Desk Coordinator](https://carejobs.now/jobs/spring-fertility/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Danville and Sunnyvale, CA | $24-$28/hr | Dec 29 |
-| Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Santa Rosa, CA |  | Dec 29 |
 | Acuity Eye Group | [Medical Receptionist (Temporary to Permanent)](https://carejobs.now/jobs/acuity-eye-group/medical-receptionist-temporary-to-permanent?utm_source=github&utm_medium=front-office-jobs-list) | Escondido, CA | $23-$24/hr | Dec 29 |
 | Dental Dreams | [Bilingual (Spanish Speaking) Front Desk Receptionist](https://carejobs.now/jobs/dental-dreams/bilingual-spanish-speaking-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fontana, CA | $16-$20/hr | Dec 29 |
 | Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bakersfield, CA |  | Dec 29 |
 | PACS Group | [Receptionist-H](https://carejobs.now/jobs/pacs-group/receptionist-h?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, CA |  | Dec 29 |
-| PACS Group | [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Castro Valley and Sonoma, CA |  | Dec 29 |
 | Riverside PostAcute Care | [Receptionist](https://carejobs.now/jobs/riverside-postacute-care/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Riverside, CA | $20.17/hr | Dec 29 |
 | The Californian | [Monday through Friday receptionist](https://carejobs.now/jobs/the-californian/monday-through-friday-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, CA |  | Dec 29 |
 | The Joint Chiropractic | [Front Desk Coordinator - Auburn, CA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-auburn-ca?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, CA | $17-$18/hr | Dec 29 |
@@ -78,30 +83,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | The Joint Chiropractic | [Front Desk Coordinator - Sacramento/Elk Grove, CA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-sacramento-elk-grove-ca?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, CA | $17-$18/hr | Dec 29 |
 | Everleap Fertility | [Front Desk/Patient Services Coordinator](https://carejobs.now/jobs/everleap-fertility/front-desk-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, Laguna Hills and 1 more, CA | $20-$24/hr | Dec 28 |
 | St Jude Neighborhood Health | [Medical Receptionist - Bilingual (English/Spanish)](https://carejobs.now/jobs/st-jude-neighborhood-health/medical-receptionist-bilingual-english-spanish?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $23-$24.51/hr | Dec 28 |
-| West Coast Dental | [Dental Receptionist](https://carejobs.now/jobs/west-coast-dental/dental-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hawthorne and Los Angeles, CA | $18-$22/hr | Dec 28 |
 | UCLA Health | [Front Desk Admin Support - Primary & Specialty Care San Luis Obispo](https://carejobs.now/jobs/ucla-health/front-desk-admin-support-primary-specialty-care-san-luis-obispo?utm_source=github&utm_medium=front-office-jobs-list) | San Luis Obispo, CA | $27.74-$39.36/hr | Dec 28 |
 | Corona Post Acute | [Receptionist - Corona, CA](https://carejobs.now/jobs/corona-post-acute/receptionist-corona-ca?utm_source=github&utm_medium=front-office-jobs-list) | Corona, CA | $16.5-$18/hr | Dec 24 |
 | MarinHealth | [Front Office Coordinator, Orthopedics, (San Rafael), Full-Time, Days](https://carejobs.now/jobs/marinhealth/front-office-coordinator-orthopedics-san-rafael-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | San Rafael, CA | $22.50 - $27.00/hour | Dec 24 |
 | Silverado | [Part Time Receptionist (PM)](https://carejobs.now/jobs/silverado/part-time-receptionist-pm?utm_source=github&utm_medium=front-office-jobs-list) | Brea and Costa Mesa, CA | $17-$18.50/hr | Dec 23 |
 | BoldAge PACE | [Clinic Receptionist - Bilingual (Hmong)](https://carejobs.now/jobs/boldage-pace/clinic-receptionist-bilingual-hmong?utm_source=github&utm_medium=front-office-jobs-list) | Fresno, CA | $22-$24.5/hr | Dec 23 |
-| St. Paul's Senior Services | [On Call Receptionist](https://carejobs.now/jobs/st-pauls-senior-services/on-call-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $21-$24.04/hr | Dec 23 |
-| Surgery Partners | [Front Desk - SSC of Encino](https://carejobs.now/jobs/surgery-partners/front-desk-ssc-of-encino?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA |  | Dec 22 |
-| Carefield Senior Living | [Receptionist/Concierge - Ojai, CA](https://carejobs.now/jobs/carefield-senior-living/receptionist-concierge-ojai-ca?utm_source=github&utm_medium=front-office-jobs-list) | Ojai, CA | $18-$19/hr | Dec 22 |
-| Medical Oncology Associates of San Diego | [Front Desk Receptionist- La Jolla](https://carejobs.now/jobs/medical-oncology-associates-of-san-diego/front-desk-receptionist-la-jolla?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $22.00 - $25.00 per hour | Dec 22 |
 
 ## Medical administrative assistants
 
-**119 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.00 and $33.55, with $28.75 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/california?utm_source=github&utm_medium=front-office-jobs-list).
+**119 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.93 and $33.55, with $28.53 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Modesto, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-modesto-ca?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $21-$22/hr | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA |  | Dec 31 |
 | Our Best Life Management | [Administrative Assistant](https://carejobs.now/jobs/our-best-life-management/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Long Beach and San Gabriel, CA | $17.27-$18/hr | Dec 30 |
 | Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Redondo Beach, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-redondo-beach-ca?utm_source=github&utm_medium=front-office-jobs-list) | Redondo Beach, CA | $22-$25/hr | Dec 30 |
 | Crestwood Behavioral Health | [Administrative Assistant](https://carejobs.now/jobs/crestwood-behavioral-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Angwin, CA | $23 - $24.17/hour | Dec 30 |
-| Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto and Oakland, CA | $19-$26/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Medical Office Assistant](https://carejobs.now/jobs/amergis/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Simi Valley and Oxnard, CA | $24/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto, CA | $19-$26/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Office Assistant](https://carejobs.now/jobs/amergis/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Oxnard, CA | $24/hr | Dec 30 |
 | Cottage Health | [Administrative Assistant](https://carejobs.now/jobs/cottage-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Santa Barbara, CA | $24.57-$36.58/hr | Dec 30 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA |  | Dec 30 |
 | Easterseals Southern California | [Administrative Assistant](https://carejobs.now/jobs/easterseals-southern-california/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Whittier, CA | $23 per hour | Dec 30 |
 | Rady Children's Health | [Administrative Assistant](https://carejobs.now/jobs/rady-childrens-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA |  | Dec 30 |
 | La Clinica de La Raza | [Clinical Office Assistant](https://carejobs.now/jobs/la-clinica-de-la-raza/clinical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Oakland, Vallejo and 1 more, CA | $23.04-$30.23/hr | Dec 29 |
@@ -112,7 +113,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | One Medical | [Administrative Assistant (Sunnyvale)](https://carejobs.now/jobs/one-medical/administrative-assistant-sunnyvale?utm_source=github&utm_medium=front-office-jobs-list) | Sunnyvale, CA | $24.00 per hour | Dec 28 |
 | PACS Group | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Live Oak and San Diego, CA |  | Dec 28 |
 | Stanford Health Care | [Patient Administrative Specialist IV, Patient Access - Infusion Treatment Area (ITA)](https://carejobs.now/jobs/stanford-health-care/patient-administrative-specialist-iv-patient-access-infusion-treatment-area-ita?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto, CA | $37.21 - $41.92 per hour | Dec 28 |
-| Sutter Health | [Administrative Assistant II](https://carejobs.now/jobs/sutter-health/administrative-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Oakland, CA | $33.58 to $47.01 / hour | Dec 28 |
 | Stanford Medicine Children's Health | [Office Assistant IV - Sacramento Clinic](https://carejobs.now/jobs/stanford-medicine-childrens-health/office-assistant-iv-sacramento-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, CA | $38.46 - $43.63/hour | Dec 24 |
 | Crestwood Behavioral Health | [Office Assistant / Receptionist](https://carejobs.now/jobs/crestwood-behavioral-health/office-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fallbrook and Lompoc, CA | $23-$25.89/hr | Dec 23 |
 | UCLA Health | [Administrative Assistant - Pfleger Liver and General Surgery](https://carejobs.now/jobs/ucla-health/administrative-assistant-pfleger-liver-and-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $31.88-$45.66/hr | Dec 23 |
@@ -121,24 +121,25 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Grass Valley, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-grass-valley-ca?utm_source=github&utm_medium=front-office-jobs-list) | Grass Valley, CA | $23-$27/hr | Dec 22 |
 | Adventist Health | [Behavioral Health Administrative Specialist](https://carejobs.now/jobs/adventist-health/behavioral-health-administrative-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25.13-$32.49/hr | Dec 22 |
 | UCLA Health | [Administrative Assistant II, Outpatient Burbank Rehab Services](https://carejobs.now/jobs/ucla-health/administrative-assistant-ii-outpatient-burbank-rehab-services?utm_source=github&utm_medium=front-office-jobs-list) | Burbank, CA | $27.74-$39.36/hr | Dec 21 |
-| Soleo Health | [Administrative Assistant - Specialty Infusion Pharmacy](https://carejobs.now/jobs/soleo-health/administrative-assistant-specialty-infusion-pharmacy?utm_source=github&utm_medium=front-office-jobs-list) | Inglewood, CA |  | Dec 18 |
-| Eisenhower Health | [Administrative Assistant](https://carejobs.now/jobs/eisenhower-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Rancho Mirage, CA | $22.83 - $34.69/hour | Dec 18 |
 | Cedars-Sinai | [Neuro Stroke Unit Senior Administrative Assistant](https://carejobs.now/jobs/cedars-sinai/neuro-stroke-unit-senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $26.85-$41.62/hr | Dec 17 |
 | UCLA Health | [Administrative Assistant III - Neurology](https://carejobs.now/jobs/ucla-health/administrative-assistant-iii-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $31.88-$45.66/hr | Dec 17 |
+| HealthRIGHT 360 | [AARS SCC - Administrative Assistant - On-Call (Bilingual - Spanish Preferred)](https://carejobs.now/jobs/healthright-360/aars-scc-administrative-assistant-on-call-bilingual-spanish-preferred?utm_source=github&utm_medium=front-office-jobs-list) | San Jose, CA | $26.12-$30.38/hr | Dec 17 |
+| Cedars-Sinai | [Gastroenterology Senior Administrative Assistant](https://carejobs.now/jobs/cedars-sinai/gastroenterology-senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $26.85-$41.62/hr | Dec 16 |
 
 ## Medical schedulers
 
-**108 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $26.22 and $31.14, with $28.88 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/california?utm_source=github&utm_medium=front-office-jobs-list).
+**109 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.96 and $31.14, with $29.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Loma Linda University Health | [Central Scheduler 1](https://carejobs.now/jobs/loma-linda-university-health/central-scheduler-1?utm_source=github&utm_medium=front-office-jobs-list) | San Bernardino, CA | $25-$26.91/hr | Dec 31 |
-| Providence | [Patient Scheduler - Radiology Scheduling](https://carejobs.now/jobs/providence/patient-scheduler-radiology-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Eureka, CA | $25.15-$29.55/hr | Dec 30 |
+| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / CSOHH](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-csohh?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
+| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / Pod 7](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-pod-7?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
+| Cedars-Sinai | [Surgery Scheduler - Fair Oaks Women's Health (Pasadena)](https://carejobs.now/jobs/cedars-sinai/surgery-scheduler-fair-oaks-women-s-health-pasadena?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
 | Providence | [Patient Scheduler - Rehabilitation Admin](https://carejobs.now/jobs/providence/patient-scheduler-rehabilitation-admin?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $25-$34.41/hr | Dec 30 |
 | Providence | [Procedural Scheduler - Imaging Admin](https://carejobs.now/jobs/providence/procedural-scheduler-imaging-admin?utm_source=github&utm_medium=front-office-jobs-list) | Fullerton, CA | $25-$35.77/hr | Dec 30 |
 | Marshall Medical Center | [Scheduler- Diagnostic Radiology- Business Operations](https://carejobs.now/jobs/marshall-medical-center/scheduler-diagnostic-radiology-business-operations?utm_source=github&utm_medium=front-office-jobs-list) | Placerville, CA | $22.69 - $27.23/hour | Dec 30 |
 | VITAS Healthcare | [Program Scheduler](https://carejobs.now/jobs/vitas-healthcare/program-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Encino, CA |  | Dec 29 |
-| Cedars-Sinai | [Surgery Scheduler - Pod 7/Santa Monica and Orthopedics](https://carejobs.now/jobs/cedars-sinai/surgery-scheduler-pod-7-santa-monica-and-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, CA | $25-$37.15/hr | Dec 29 |
 | Family Health Centers of San Diego | [PACE - Scheduler (Temporary Coverage)](https://carejobs.now/jobs/family-health-centers-of-san-diego/pace-scheduler-temporary-coverage?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $25.00 - $30.93/hour | Dec 29 |
 | Kaiser Permanente | [Scheduling Coordinator (Temporary)](https://carejobs.now/jobs/kaiser-permanente/scheduling-coordinator-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Fontana, CA | $28.83-$31.8/hr | Dec 29 |
 | Kaiser Permanente | [Diagnostic Imaging Scheduling Coordinator I](https://carejobs.now/jobs/kaiser-permanente/diagnostic-imaging-scheduling-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Riverside, CA | $28.44-$31.38/hr | Dec 28 |
@@ -147,7 +148,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | Sutter Health | [Surgery Scheduler III, OB/GYN](https://carejobs.now/jobs/sutter-health/surgery-scheduler-iii-ob-gyn?utm_source=github&utm_medium=front-office-jobs-list) | Santa Barbara, CA | $25.95 to $36.33 / hour | Dec 28 |
 | Adventist Health | [Surgery Scheduling Associate (Outpatient), Full-time, Day shift](https://carejobs.now/jobs/adventist-health/surgery-scheduling-associate-outpatient-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Templeton, CA | $25-$36.39/hr | Dec 25 |
 | Sutter Health | [Surgery Scheduler III](https://carejobs.now/jobs/sutter-health/surgery-scheduler-iii?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $33.52 to $46.92 / hour | Dec 24 |
-| Cedars-Sinai | [Surgery Scheduler - Ops Surgery Scheduling/Pod 7](https://carejobs.now/jobs/cedars-sinai/surgery-scheduler-ops-surgery-scheduling-pod-7?utm_source=github&utm_medium=front-office-jobs-list) | Santa Monica, CA | $25-$37.15/hr | Dec 23 |
 | El Camino Health Medical Network | [Scheduler](https://carejobs.now/jobs/el-camino-health-medical-network/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | San Jose and Mountain View, CA | $28.68 - $30.13/hr | Dec 23 |
 | Hoag | [Scheduling Specialist II: Cancer Outpatient Treatment Center](https://carejobs.now/jobs/hoag/scheduling-specialist-ii-cancer-outpatient-treatment-center?utm_source=github&utm_medium=front-office-jobs-list) | Newport Beach, CA |  | Dec 22 |
 | UCLA Health | [Scheduling Coordinator (Neuromodulation Division)](https://carejobs.now/jobs/ucla-health/scheduling-coordinator-neuromodulation-division?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $27.74-$39.36/hr | Dec 22 |
@@ -165,11 +165,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 
 ## Health unit coordinators
 
-**60 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.43 and $30.69, with $27.39 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/california?utm_source=github&utm_medium=front-office-jobs-list).
+**62 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.43 and $32.58, with $27.81 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Health Unit Coordinator - Medical Surgical FT Day Shift](https://carejobs.now/jobs/providence/health-unit-coordinator-medical-surgical-ft-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA | $25-$28.95/hr | Dec 30 |
+| Keck Medicine of USC | [Unit Secretary/Monitor Tech - Emergency Room - Per Diem 12 Hour Day Shift (Union)](https://carejobs.now/jobs/keck-medicine-of-usc/unit-secretary-monitor-tech-emergency-room-per-diem-12-hour-day-shift-union?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA |  | Dec 30 |
+| Keck Medicine of USC | [Unit Secretary/Monitor Tech - Emergency Room - Per Diem 12 Hour Night Shift (Union)](https://carejobs.now/jobs/keck-medicine-of-usc/unit-secretary-monitor-tech-emergency-room-per-diem-12-hour-night-shift-union?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA |  | Dec 30 |
 | Coalinga Regional Medical Center | [Unit Clerk](https://carejobs.now/jobs/coalinga-regional-medical-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Coalinga, CA | $23/hr | Dec 29 |
 | Kaiser Permanente | [Unit Secretary](https://carejobs.now/jobs/kaiser-permanente/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, CA | $28.22-$31.13/hr | Dec 29 |
 | Sutter Health | [Unit Secretary, Nursing](https://carejobs.now/jobs/sutter-health/unit-secretary-nursing?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $34.78 to $48.69 / hour | Dec 29 |
@@ -181,6 +183,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | PIH Health | [Unit Clerk/Monitor Technician - Med/Surg - Full-Time - 6:00 PM - 6:30 AM](https://carejobs.now/jobs/pih-health/unit-clerk-monitor-technician-med-surg-full-time-6-00-pm-6-30-am?utm_source=github&utm_medium=front-office-jobs-list) | Downey, CA |  | Dec 18 |
 | Sutter Health | [Ward Clerk](https://carejobs.now/jobs/sutter-health/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $31.82 to $42.55 / hour | Dec 18 |
 | US Renal Care | [Dialysis Unit Clerk](https://carejobs.now/jobs/us-renal-care/dialysis-unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $17.59-$27.71/hr | Dec 16 |
+| Kaiser Permanente | [Hospital Unit Coordinator](https://carejobs.now/jobs/kaiser-permanente/hospital-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $33.1-$38.69/hr | Dec 16 |
 | Prime Healthcare | [\*Unit Secretary - Med Surg Tele](https://carejobs.now/jobs/prime-healthcare/unit-secretary-med-surg-tele?utm_source=github&utm_medium=front-office-jobs-list) | Victorville, CA |  | Dec 16 |
 | MemorialCare | [Unit Secretary](https://carejobs.now/jobs/memorialcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Long Beach, CA | $23.00 - $25.68 /hr | Dec 16 |
 | PACS Group | [Ward Clerk](https://carejobs.now/jobs/pacs-group/ward-clerk?utm_source=github&utm_medium=front-office-jobs-list) | San Jose, San Diego and 1 more, CA |  | Dec 16 |
@@ -196,13 +199,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | Casa Colina Hospital and Centers for Healthcare | [Unit Secretary](https://carejobs.now/jobs/casa-colina-hospital-and-centers-for-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Pomona, CA | $23-$24/hr | Dec 3 |
 | Universal Health Services | [Unit Secretary - Emergency Department](https://carejobs.now/jobs/universal-health-services/unit-secretary-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Wildomar, CA | $23-$33.18/hr | Nov 30 |
 | Select Medical | [Unit Secretary - Full-time](https://carejobs.now/jobs/select-medical/unit-secretary-full-time?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $23.00 to $28.05 per hour | Nov 26 |
-| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Sunnyvale, CA |  | Nov 25 |
-| Eisenhower Health | [Unit Secretary](https://carejobs.now/jobs/eisenhower-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Rancho Mirage, CA | $19.72 - $29.95/hour | Nov 25 |
-| PACS Group | [Ward Clerk (non-licensed) - Antelope Valley Care Center](https://carejobs.now/jobs/pacs-group/ward-clerk-non-licensed-antelope-valley-care-center?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, CA | $20-23/hr | Nov 23 |
 
 ## Medical coders
 
-**44 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.27 and $56.02, with $43.18 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/california?utm_source=github&utm_medium=front-office-jobs-list).
+**44 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.27 and $56.02, with $43.18 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -239,7 +239,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 
 ## Medical billers
 
-**36 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.53 and $27.85, with $25.20 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/california?utm_source=github&utm_medium=front-office-jobs-list).
+**36 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.53 and $27.85, with $25.20 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -276,7 +276,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 
 ## Health information technicians
 
-**23 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.50 and $26.27, with $24.20 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/california?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $26.27, with $24.20 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/california?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -299,6 +299,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (364)
 | UnitedHealth Group | [Release of Information Technician](https://carejobs.now/jobs/unitedhealth-group/release-of-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Novato, CA | $18.00 to $32.00 per hour | Nov 13 |
 | Madera Community Hospital | [Health Information Technician](https://carejobs.now/jobs/madera-community-hospital/health-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Madera, CA | $23/hr | Nov 11 |
 | Vista Community Clinic | [Medical Records Tech - Per Diem](https://carejobs.now/jobs/vista-community-clinic/medical-records-tech-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Vista, CA | $22.00 - $23.00/hour | Oct 21 |
+| El Camino Health | [HIM Specialist I - Per Diem - Days - Health Information Management - Operations](https://carejobs.now/jobs/el-camino-health/him-specialist-i-per-diem-days-health-information-management-operations?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $27.52 - $41.28 Hour | Oct 20 |
+| El Camino Health | [HIM Specialist II - FT - Days - HIMS - Medical Records @ MV](https://carejobs.now/jobs/el-camino-health/him-specialist-ii-ft-days-hims-medical-records-mv?utm_source=github&utm_medium=front-office-jobs-list) | Mountain View, CA | $30.34 - $45.50 Hour | Oct 19 |
 | AltaMed Health Services | [Health Information Management Technician](https://carejobs.now/jobs/altamed-health-services/health-information-management-technician?utm_source=github&utm_medium=front-office-jobs-list) | Commerce, CA | $25.00 - $25.00 hourly | Oct 19 |
 | Central Valley Specialty Hospital | [HIM COORDINATOR](https://carejobs.now/jobs/central-valley-specialty-hospital/him-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $23-$26/hr | Jul 22 |
 | Pacifica Hospital of the Valley | [Medical Records Tech II](https://carejobs.now/jobs/pacifica-hospital-of-the-valley/medical-records-tech-ii?utm_source=github&utm_medium=front-office-jobs-list) | Sun Valley, CA |  | Jun 29, 2022 |

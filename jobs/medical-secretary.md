@@ -1,15 +1,15 @@
 ---
 title: "Medical Administrative Assistant Jobs by State (2027)"
-description: "1,765 open jobs for medical administrative assistants, by state, with the pay each posting states. Updated every day."
+description: "1,778 open jobs for medical administrative assistants, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Administrative Assistant Jobs by State (2027)
 
-**1,765 open in 44 states and Washington, DC. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $20.53 and $25.27, with $23.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list).
+**1,778 open in 44 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $20.53 and $25.25, with $23.18 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,48 +21,48 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 18 | $20.44 to $24.54 |
 | [Alaska](../states/alaska.md) | 5 |  |
-| [Arizona](../states/arizona.md) | 17 | $20.63 to $22.78 |
+| [Arizona](../states/arizona.md) | 18 | $20.63 to $22.78 |
 | [Arkansas](../states/arkansas.md) | 16 |  |
-| [California](../states/california.md) | 119 | $24.00 to $33.55 |
+| [California](../states/california.md) | 119 | $23.93 to $33.55 |
 | [Colorado](../states/colorado.md) | 15 | $19.34 to $22.25 |
 | [Connecticut](../states/connecticut.md) | 25 | $20.13 to $26.41 |
-| [Delaware](../states/delaware.md) | 11 | $22.00 to $23.00 |
+| [Delaware](../states/delaware.md) | 12 | $21.73 to $23.00 |
 | [District of Columbia](../states/district-of-columbia.md) | 8 | $22.85 to $27.87 |
-| [Florida](../states/florida.md) | 101 | $18.38 to $23.18 |
-| [Georgia](../states/georgia.md) | 27 | $16.43 to $23.41 |
-| [Hawaii](../states/hawaii.md) | 13 | $21.39 to $23.37 |
-| [Illinois](../states/illinois.md) | 68 | $20.53 to $22.89 |
-| [Indiana](../states/indiana.md) | 29 | $17.32 to $17.66 |
-| [Iowa](../states/iowa.md) | 13 | $18.00 to $18.25 |
+| [Florida](../states/florida.md) | 104 | $18.50 to $23.18 |
+| [Georgia](../states/georgia.md) | 26 | $20.99 to $24.66 |
+| [Hawaii](../states/hawaii.md) | 14 | $21.39 to $23.37 |
+| [Illinois](../states/illinois.md) | 70 | $20.53 to $22.89 |
+| [Indiana](../states/indiana.md) | 30 | $17.32 to $17.66 |
+| [Iowa](../states/iowa.md) | 12 | $18.00 to $18.50 |
 | [Kansas](../states/kansas.md) | 11 |  |
 | [Kentucky](../states/kentucky.md) | 33 |  |
-| [Louisiana](../states/louisiana.md) | 9 |  |
+| [Louisiana](../states/louisiana.md) | 10 |  |
 | [Maine](../states/maine.md) | 6 | $20.00 to $23.25 |
-| [Maryland](../states/maryland.md) | 50 | $20.50 to $24.81 |
-| [Massachusetts](../states/massachusetts.md) | 260 | $22.46 to $24.63 |
-| [Michigan](../states/michigan.md) | 32 | $17.70 to $20.23 |
-| [Minnesota](../states/minnesota.md) | 20 | $19.75 to $26.40 |
+| [Maryland](../states/maryland.md) | 47 | $20.50 to $24.81 |
+| [Massachusetts](../states/massachusetts.md) | 261 | $22.42 to $24.63 |
+| [Michigan](../states/michigan.md) | 34 | $17.35 to $20.41 |
+| [Minnesota](../states/minnesota.md) | 19 | $20.00 to $26.40 |
 | [Mississippi](../states/mississippi.md) | 9 |  |
-| [Missouri](../states/missouri.md) | 51 | $23.53 to $24.60 |
+| [Missouri](../states/missouri.md) | 52 | $23.53 to $24.60 |
 | [Montana](../states/montana.md) | 5 | $18.76 to $22.32 |
 | [New Hampshire](../states/new-hampshire.md) | 39 | $21.33 to $23.31 |
-| [New Jersey](../states/new-jersey.md) | 74 | $20.64 to $25.01 |
+| [New Jersey](../states/new-jersey.md) | 75 | $20.64 to $25.32 |
 | [New Mexico](../states/new-mexico.md) | 18 |  |
-| [New York](../states/new-york.md) | 265 | $19.08 to $25.89 |
-| [North Carolina](../states/north-carolina.md) | 35 | $19.38 to $22.13 |
-| [Ohio](../states/ohio.md) | 67 | $22.10 to $23.81 |
-| [Oklahoma](../states/oklahoma.md) | 14 |  |
+| [New York](../states/new-york.md) | 263 | $19.08 to $25.89 |
+| [North Carolina](../states/north-carolina.md) | 36 | $19.38 to $22.13 |
+| [Ohio](../states/ohio.md) | 67 | $17.25 to $23.81 |
+| [Oklahoma](../states/oklahoma.md) | 15 |  |
 | [Oregon](../states/oregon.md) | 9 |  |
-| [Pennsylvania](../states/pennsylvania.md) | 58 | $19.25 to $24.62 |
-| [Rhode Island](../states/rhode-island.md) | 21 |  |
+| [Pennsylvania](../states/pennsylvania.md) | 56 | $19.00 to $24.53 |
+| [Rhode Island](../states/rhode-island.md) | 22 |  |
 | [South Carolina](../states/south-carolina.md) | 33 |  |
 | [Tennessee](../states/tennessee.md) | 18 |  |
-| [Texas](../states/texas.md) | 89 | $17.00 to $22.28 |
+| [Texas](../states/texas.md) | 93 | $17.00 to $22.08 |
 | [Vermont](../states/vermont.md) | 7 | $23.00 to $29.05 |
-| [Virginia](../states/virginia.md) | 31 | $19.42 to $23.92 |
+| [Virginia](../states/virginia.md) | 32 | $19.76 to $23.76 |
 | [Washington](../states/washington.md) | 18 | $22.70 to $26.33 |
 | [West Virginia](../states/west-virginia.md) | 12 |  |
-| [Wisconsin](../states/wisconsin.md) | 32 | $22.50 to $26.00 |
+| [Wisconsin](../states/wisconsin.md) | 33 | $22.50 to $26.00 |
 | [Wyoming](../states/wyoming.md) | 7 |  |
 
 ## Jobs
@@ -75,17 +75,55 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 20 |
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Newburgh, IN |  | Dec 9 |
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Med/Surg & Telemetry](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-med-surg-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Oct 8 |
+| Bickford Senior Living | [Administrative Assistant - Columbus, OH](https://carejobs.now/jobs/bickford-senior-living/administrative-assistant-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $16-$18.5/hr | Jan 1 |
+| Texas Health Care | [Administrative Assistant](https://carejobs.now/jobs/texas-health-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fort Worth, TX | $18.00 - $22.00 per hour | Jan 1 |
+| Active Day | [Admin - Center Administrative Assistant](https://carejobs.now/jobs/active-day/admin-center-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $18-$22/hr | Dec 31 |
+| AdventHealth | [Administrative Assistant Sebring](https://carejobs.now/jobs/adventhealth/administrative-assistant-sebring?utm_source=github&utm_medium=front-office-jobs-list) | Sebring, FL | $18.87 - $30.19/hour | Dec 31 |
+| Beth Israel Lahey Health | [Clinical Practice Assistant Urgent Care- Chelsea - Wednesday, Thursday 10hrs and Sunday 8 hrs](https://carejobs.now/jobs/beth-israel-lahey-health/clinical-practice-assistant-urgent-care-chelsea-wednesday-thursday-10hrs-and-sunday-8-hrs?utm_source=github&utm_medium=front-office-jobs-list) | Chelsea, MA | $21.00 - $28.26/hour | Dec 31 |
+| Brown University Health | [Scheduling Secretary Outpatient Diagnostic Imaging Services - Providence, RI](https://carejobs.now/jobs/brown-university-health/scheduling-secretary-outpatient-diagnostic-imaging-services-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 31 |
+| ChristianaCare | [Office Assistant I, Women's Health at Smyrna](https://carejobs.now/jobs/christianacare/office-assistant-i-women-s-health-at-smyrna?utm_source=github&utm_medium=front-office-jobs-list) | Smyrna, DE | $17.67 - $25.62/hour | Dec 31 |
+| Corewell Health | [Department Secretary](https://carejobs.now/jobs/corewell-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Southfield, MI |  | Dec 31 |
+| CoxHealth | [Clinic Office Assistant - Family Medical Care Center](https://carejobs.now/jobs/coxhealth/clinic-office-assistant-family-medical-care-center?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
+| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fountain Hills and Phoenix, AZ |  | Dec 31 |
+| Deaconess Health System | [Medical Office Assistant](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Marion, IL |  | Dec 31 |
+| Duke Health | [Administrative Assistant I](https://carejobs.now/jobs/duke-health/administrative-assistant-i?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 31 |
+| Erickson Senior Living | [Part- Time Medical Office Assistant](https://carejobs.now/jobs/erickson-senior-living/part-time-medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Ashburn, VA | $20.00 - $23.00 per hour | Dec 31 |
+| Fresenius Medical Care | [Clinic Administrative Assistant - Flint, MI](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-flint-mi?utm_source=github&utm_medium=front-office-jobs-list) | Flint, MI |  | Dec 31 |
+| Fresenius Medical Care | [Clinic Administrative Assistant - Mission, TX](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-mission-tx?utm_source=github&utm_medium=front-office-jobs-list) | Mission, TX |  | Dec 31 |
+| GBMC HealthCare | [Senior Medical Secretary](https://carejobs.now/jobs/gbmc-healthcare/senior-medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $19.92 - $29.87/hour | Dec 31 |
+| Geode Health | [Practice Assistant (Allen, TX)](https://carejobs.now/jobs/geode-health/practice-assistant-allen-tx?utm_source=github&utm_medium=front-office-jobs-list) | Allen, TX |  | Dec 31 |
+| Geode Health | [Practice Assistant (Richardson, TX)](https://carejobs.now/jobs/geode-health/practice-assistant-richardson-tx?utm_source=github&utm_medium=front-office-jobs-list) | Richardson, TX |  | Dec 31 |
+| Hawaii Health Systems | [SECRETARY IV](https://carejobs.now/jobs/hawaii-health-systems/secretary-iv?utm_source=github&utm_medium=front-office-jobs-list) | Kauai, HI |  | Dec 31 |
+| Home Helpers Home Care | [Office Assistant / Care Coordinator](https://carejobs.now/jobs/home-helpers-home-care/office-assistant-care-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Manassas, VA | $20-$22/hr | Dec 31 |
+| Houston Methodist | [Unit Administrative Assistant - Houston, TX](https://carejobs.now/jobs/houston-methodist/unit-administrative-assistant-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 31 |
+| INTEGRIS Health | [Administrative Assistant](https://carejobs.now/jobs/integris-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Edmond, OK |  | Dec 31 |
 | Jackson Hospital and Clinic | [Patient Advocate/Quality Administrative Assistant](https://carejobs.now/jobs/jackson-hospital-and-clinic/patient-advocate-quality-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 31 |
+| Luminis Health | [Office Assistant](https://carejobs.now/jobs/luminis-health/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, Bowie and 3 more, MD | $18 - $26/hour | Dec 31 |
 | Marshall Health Network | [Nursing Service Secretary](https://carejobs.now/jobs/marshall-health-network/nursing-service-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, WV |  | Dec 31 |
+| Mass General Brigham | [Practice Assistant II - OMFS](https://carejobs.now/jobs/mass-general-brigham/practice-assistant-ii-omfs?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20/hour | Dec 31 |
+| Mass General Brigham | [Practice Assistant II, Heart Failure & Transplant Service](https://carejobs.now/jobs/mass-general-brigham/practice-assistant-ii-heart-failure-transplant-service?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $17.71-$24.94/hr | Dec 31 |
+| Mass General Brigham | [Senior Administrative Assistant Sleep Medicine Robbins Lab](https://carejobs.now/jobs/mass-general-brigham/senior-administrative-assistant-sleep-medicine-robbins-lab?utm_source=github&utm_medium=front-office-jobs-list) | Boston, MA | $20.84 - $29.79/Hourly | Dec 31 |
+| NYU Langone Health | [Medical Secretary, FGP - Ortho - Lake Success](https://carejobs.now/jobs/nyu-langone-health/medical-secretary-fgp-ortho-lake-success?utm_source=github&utm_medium=front-office-jobs-list) | Lake Success, NY | $56873.25/yr | Dec 31 |
+| NYU Langone Health | [Secretary I - Intake/Scheduler, FGP - Peds/Urology - Lake Success](https://carejobs.now/jobs/nyu-langone-health/secretary-i-intake-scheduler-fgp-peds-urology-lake-success?utm_source=github&utm_medium=front-office-jobs-list) | Lake Success, NY | $59,720.22 - $33,212.56/year | Dec 31 |
+| Northeast Georgia Health System | [Medical Office Assistant MOA - Northeast Georgia Physicians Group NGPG - Vascular Surgery - FT Days](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-moa-northeast-georgia-physicians-group-ngpg-vascular-surgery-ft?utm_source=github&utm_medium=front-office-jobs-list) | Braselton, GA |  | Dec 31 |
+| Northwestern Medicine | [Administrative Secretary-Labor and Delivery Full-Time Days](https://carejobs.now/jobs/northwestern-medicine/administrative-secretary-labor-and-delivery-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Geneva, IL |  | Dec 31 |
+| RWJBarnabas Health | [Administrative Assistant, Dialysis Unit O/P Satellite](https://carejobs.now/jobs/rwjbarnabas-health/administrative-assistant-dialysis-unit-o-p-satellite?utm_source=github&utm_medium=front-office-jobs-list) | Linden, NJ | $20.00- $26.00 per hour | Dec 31 |
+| Saint Francis Health System | [Clinical Secretary - ER](https://carejobs.now/jobs/saint-francis-health-system/clinical-secretary-er?utm_source=github&utm_medium=front-office-jobs-list) | Muskogee and Tulsa, OK |  | Dec 31 |
+| Sentara Health | [Administrative Assistant II](https://carejobs.now/jobs/sentara-health/administrative-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA | $26.4-$39.19/hr | Dec 31 |
+| Sevita | [Administrative Assistant](https://carejobs.now/jobs/sevita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Novi, MI |  | Dec 31 |
+| Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Modesto, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-modesto-ca?utm_source=github&utm_medium=front-office-jobs-list) | Modesto, CA | $21-$22/hr | Dec 31 |
+| Tampa General Hospital | [Administrative Assistant Senior - TGH Rehabilitation Westshore](https://carejobs.now/jobs/tampa-general-hospital/administrative-assistant-senior-tgh-rehabilitation-westshore?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 31 |
+| UMass Memorial Health | [Secretary Medical Admin, Sr. (Surgical ASG) - 20 hours, days](https://carejobs.now/jobs/umass-memorial-health/secretary-medical-admin-sr-surgical-asg-20-hours-days?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $19.74 - $29.27/hour | Dec 31 |
+| United Methodist Communities | [Senior Living Administrative Assistant](https://carejobs.now/jobs/united-methodist-communities/senior-living-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Plainfield, NJ | $17.49-$19.67/hr | Dec 31 |
+| University Hospitals | [Sr. Provider Administrative Asst., Pediatrics - Main Campus](https://carejobs.now/jobs/university-hospitals/sr-provider-administrative-asst-pediatrics-main-campus?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 31 |
 | AHRC New York City | [Operations Administrative Assistant (Non-Profit) - Manhattan](https://carejobs.now/jobs/ahrc-new-york-city/operations-administrative-assistant-non-profit-manhattan?utm_source=github&utm_medium=front-office-jobs-list) | Manhattan, NY | $39,000 per year | Dec 30 |
 | AdventHealth | [Medical Office Assistant](https://carejobs.now/jobs/adventhealth/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Brevard, NC | $15.20 - $24.32/hour | Dec 30 |
-| Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto and Oakland, CA | $19-$26/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto, CA | $19-$26/hr | Dec 30 |
 | Amergis Healthcare Staffing | [Administrative Assistant - Tobacco and Substance Use Prevention and Control Program](https://carejobs.now/jobs/amergis/administrative-assistant-tobacco-and-substance-use-prevention-and-control-program?utm_source=github&utm_medium=front-office-jobs-list) | Augusta, ME | $25/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Medical Office Assistant](https://carejobs.now/jobs/amergis/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Simi Valley and Oxnard, CA | $24/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Office Assistant](https://carejobs.now/jobs/amergis/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Oxnard, CA | $24/hr | Dec 30 |
 | Avenues Recovery | [Administrative Assistant](https://carejobs.now/jobs/avenues-recovery/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | Beth Israel Lahey Health | [Medical Assistant/Medical Secretary (MA/MS), Endocrinology](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-endocrinology?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
 | Beth Israel Lahey Health | [Medical Assistant/Medical Secretary (MA/MS), Orthopedic & Spine](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-medical-secretary-ma-ms-orthopedic-spine?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA | $21.00 - $28.26/hour | Dec 30 |
-| Beth Israel Lahey Health | [Medical Secretary](https://carejobs.now/jobs/beth-israel-lahey-health/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, Belmont and 1 more, MA | $20.00 - $26.92/hour | Dec 30 |
 | Bronson Healthcare | [Administrative Assistant - Full-Time, 40 hours per week - Bronson Internal Medicine Hospital Specialists, Kalamazoo, MI](https://carejobs.now/jobs/bronson-healthcare/administrative-assistant-full-time-40-hours-per-week-bronson-internal-medicine-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 30 |
 | Butterfly Home Care | [Administrative Assistant](https://carejobs.now/jobs/butterfly-home-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Sterling, VA | $50000-$53000/yr | Dec 30 |
 | Carilion Clinic | [HEALTHCARE ADMINISTRATIVE ASSOCIATE - Dermatology](https://carejobs.now/jobs/carilion-clinic/healthcare-administrative-associate-dermatology?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, VA | $16.18 - $22.65/hour | Dec 30 |
@@ -94,7 +132,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cone Health | [GYN ONC Nursing Secretary/NT II](https://carejobs.now/jobs/cone-health/gyn-onc-nursing-secretary-nt-ii?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro, NC |  | Dec 30 |
 | Cottage Health | [Administrative Assistant](https://carejobs.now/jobs/cottage-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Santa Barbara, CA | $24.57-$36.58/hr | Dec 30 |
 | Crestwood Behavioral Health | [Administrative Assistant](https://carejobs.now/jobs/crestwood-behavioral-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Angwin, CA | $23 - $24.17/hour | Dec 30 |
-| DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Fountain Hills and Phoenix, AZ |  | Dec 30 |
 | Easterseals Southern California | [Administrative Assistant](https://carejobs.now/jobs/easterseals-southern-california/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Whittier, CA | $23 per hour | Dec 30 |
 | Erickson Senior Living | [Administrative Assistant](https://carejobs.now/jobs/erickson-senior-living/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $21.00 per hour | Dec 30 |
 | Favorite Staffing | [Administrative Assistant - Waltham, MA](https://carejobs.now/jobs/favorite-staffing/administrative-assistant-waltham-ma?utm_source=github&utm_medium=front-office-jobs-list) | Waltham, MA | $25/hr | Dec 30 |
@@ -105,19 +142,15 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Harmony Senior Services | [Administrative Assistant](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hockessin and Dover, DE |  | Dec 30 |
 | HaysMed | [Administrative Assistant](https://carejobs.now/jobs/haysmed/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Larned, KS | $17-$25/hr | Dec 30 |
 | Houston Methodist | [Senior Administrative Assistant - Surgery - Medical Center - Houston, TX](https://carejobs.now/jobs/houston-methodist/senior-administrative-assistant-surgery-medical-center-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
-| Houston Methodist | [Unit Administrative Assistant - Houston, TX](https://carejobs.now/jobs/houston-methodist/unit-administrative-assistant-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
 | Jackson Health System | [Medical Secretary 3](https://carejobs.now/jobs/jackson-health-system/medical-secretary-3?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 30 |
 | James River Home Health & Hospice | [Hospice Office Assistant](https://carejobs.now/jobs/james-river-home-health-and-hospice/hospice-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Farmville, VA | $30-$33/hr | Dec 30 |
 | MUSC Health | [Medical Office Assistant (MCP)](https://carejobs.now/jobs/musc-health/medical-office-assistant-mcp?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, Elgin and 3 more, SC |  | Dec 30 |
 | Malone Healthcare | [Administrative Assistant - Non-Clinical - Doylestown, PA](https://carejobs.now/jobs/malone-healthcare/administrative-assistant-non-clinical-doylestown-pa?utm_source=github&utm_medium=front-office-jobs-list) | Doylestown, PA | $856.86/week | Dec 30 |
 | Malone Healthcare | [Administrative Assistant - Non-Clinical - Exeter, NH](https://carejobs.now/jobs/malone-healthcare/administrative-assistant-non-clinical-exeter-nh?utm_source=github&utm_medium=front-office-jobs-list) | Exeter, NH | $2,539.49/week | Dec 30 |
-| Mass General Brigham | [Administrative Assistant - Neurotherapeutics, per diem](https://carejobs.now/jobs/mass-general-brigham/administrative-assistant-neurotherapeutics-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Belmont, MA | $17.71 - $24.28/Hourly | Dec 30 |
-| Mass General Brigham | [Clinic/Practice Assistant II](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Everett, Boston and 3 more, MA |  | Dec 30 |
 | Medical College of Wisconsin | [Administrative Associate - Surgery](https://carejobs.now/jobs/medical-college-of-wisconsin/administrative-associate-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI |  | Dec 30 |
 | Memorial Hermann Health System | [Office Assistant - Memorial City](https://carejobs.now/jobs/memorial-hermann/office-assistant-memorial-city?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
 | Mercy | [Administrative Assistant II, Full Time](https://carejobs.now/jobs/mercy/administrative-assistant-ii-full-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 30 |
 | NYU Langone Health | [Secretary I (FGP) - Brooklyn, West Brighton](https://carejobs.now/jobs/nyu-langone-health/secretary-i-fgp-brooklyn-west-brighton?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $59716.91/yr | Dec 30 |
-| NYU Langone Health | [Secretary II - Intake/Scheduler (FGP) - Manhattan, Center for Women's Health](https://carejobs.now/jobs/nyu-langone-health/secretary-ii-intake-scheduler-fgp-manhattan-center-for-women-s-health?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $64777.38-$64777.39/yr | Dec 30 |
 | Northwell Health | [Medical Office Assistant (TEMP) FlexStaff](https://carejobs.now/jobs/northwell-health/medical-office-assistant-temp-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New Hyde Park, Staten Island and 18 more, NY | $22-$25/hr | Dec 30 |
 | Oswego Health | [Administrative Assistant-Center for Orthopedics](https://carejobs.now/jobs/oswego-health/administrative-assistant-center-for-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Fulton, NY | $17.34 - $20.81/hour | Dec 30 |
 | Oswego Health | [Mental Health & Wellness Administrative Assistant-- Fulton North](https://carejobs.now/jobs/oswego-health/mental-health-wellness-administrative-assistant-fulton-north?utm_source=github&utm_medium=front-office-jobs-list) | Oswego, NY | $17.34 - $20.81/hour | Dec 30 |
@@ -128,13 +161,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Rady Children's Health | [Administrative Assistant](https://carejobs.now/jobs/rady-childrens-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Orange, CA |  | Dec 30 |
 | Riverside Health | [Office Assistant - Ortho](https://carejobs.now/jobs/riverside-health/office-assistant-ortho?utm_source=github&utm_medium=front-office-jobs-list) | Newport News, VA | $17.50 - $22.75/Hourly | Dec 30 |
 | Riverside Health | [Office Assistant RMG](https://carejobs.now/jobs/riverside-health/office-assistant-rmg?utm_source=github&utm_medium=front-office-jobs-list) | Grafton, VA | $17.50 - $22.75/Hourly | Dec 30 |
-| Sentara Health | [Administrative Assistant II](https://carejobs.now/jobs/sentara-health/administrative-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA | $26.4-$39.19/hr | Dec 30 |
 | Skin and Cancer Institute | [Medical Back Office Assistant - Dermatology - Redondo Beach, CA](https://carejobs.now/jobs/skin-and-cancer-institute/medical-back-office-assistant-dermatology-redondo-beach-ca?utm_source=github&utm_medium=front-office-jobs-list) | Redondo Beach, CA | $22-$25/hr | Dec 30 |
 | SolutionHealth | [Secretary / Rehab Aide - Rehab Services - Full Time](https://carejobs.now/jobs/solutionhealth/secretary-rehab-aide-rehab-services-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Dec 30 |
 | Talent4Health | [Travel Non-Clinical - Secretary](https://carejobs.now/jobs/talent4health/travel-non-clinical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Utica, NY | $1,057 - $1,113/week | Dec 30 |
 | UPMC | [Administrative Assistant - Senior (Procirca)](https://carejobs.now/jobs/upmc/administrative-assistant-senior-procirca?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.2-$32.97/hr | Dec 30 |
 | UPMC | [Office Assistant / Oncology](https://carejobs.now/jobs/upmc/office-assistant-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, Altoona and 1 more, PA | $19.59-$29.46/hr | Dec 30 |
 | UPMC | [Surgical Services Secretary - SHY Short Stay](https://carejobs.now/jobs/upmc/surgical-services-secretary-shy-short-stay?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $20.6-$31.79/hr | Dec 30 |
+| UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $45,144.00/year | Dec 30 |
 | United Health Services (New York) | [Medical Secretary](https://carejobs.now/jobs/united-health-services-new-york/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City and Walton, NY | $17.05-$25.17/hr | Dec 30 |
 | University of Miami | [Administrative Assistant (H)](https://carejobs.now/jobs/university-of-miami/administrative-assistant-h?utm_source=github&utm_medium=front-office-jobs-list) | Coral Springs and Miami, FL |  | Dec 30 |
 | University of Mississippi Medical Center | [Senior Administrative Assistant](https://carejobs.now/jobs/university-of-mississippi-medical-center/senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MS |  | Dec 30 |
@@ -150,7 +183,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cape Cod Healthcare | [Oncology Secretary/Scheduler](https://carejobs.now/jobs/cape-cod-healthcare/oncology-secretary-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Barnstable, MA |  | Dec 29 |
 | Center For Alcohol & Drug Treatment | [Administrative Assistant](https://carejobs.now/jobs/center-for-alcohol-and-drug-treatment/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN | $17-$19/hr | Dec 29 |
 | Cincinnati Children's Hospital Medical Center | [Administrative Assistant - Patient Services Gastroenterology & Orthopedics](https://carejobs.now/jobs/cincinnati-childrens/administrative-assistant-patient-services-gastroenterology-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH | $21.14 - $26.47/hour | Dec 29 |
-| Cone Health | [Nursing Secretary](https://carejobs.now/jobs/cone-health/nursing-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro, NC |  | Dec 29 |
 | Conway Medical Center | [Department Secretary](https://carejobs.now/jobs/conway-medical-center/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Conway, SC |  | Dec 29 |
 | Deaconess Health System | [Medical Office Assistant Float](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, Washington and 1 more, IN |  | Dec 29 |
 | Endeavor Health | [Administrative Assistant III - Anesthesiology](https://carejobs.now/jobs/endeavor-health/administrative-assistant-iii-anesthesiology?utm_source=github&utm_medium=front-office-jobs-list) | Evanston, IL | $23.70 - $35.55/hour | Dec 29 |
@@ -161,12 +193,10 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | La Clinica de La Raza | [Clinical Office Assistant](https://carejobs.now/jobs/la-clinica-de-la-raza/clinical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Oakland, Vallejo and 1 more, CA | $23.04-$30.23/hr | Dec 29 |
 | LifePoint Health | [Medical Office Assistant - Pulmonary](https://carejobs.now/jobs/lifepoint-health/medical-office-assistant-pulmonary?utm_source=github&utm_medium=front-office-jobs-list) | Wilson, NC |  | Dec 29 |
 | MUSC Health | [Medical Office Assistant - MUSCP](https://carejobs.now/jobs/musc-health/medical-office-assistant-muscp?utm_source=github&utm_medium=front-office-jobs-list) | West Ashley, Charleston and 1 more, SC |  | Dec 29 |
-| Mass General Brigham | [Clinic/Practice Assistant, Orthopedics](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Wellesley, Boston and 2 more, MA | $17.71-$27.71/hr | Dec 29 |
 | Mass General Brigham | [Clinic/Practice Assistant, Specialty Care- Seacoast](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-specialty-care-seacoast?utm_source=github&utm_medium=front-office-jobs-list) | Portsmouth, Somersworth and 1 more, NH | $17.71 - $23.20/Hourly | Dec 29 |
 | Mayo Clinic | [Administrative Assistant - Pharmacy](https://carejobs.now/jobs/mayo-clinic/administrative-assistant-pharmacy?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $21.55-$30.22/hr | Dec 29 |
 | Mount Sinai Health System | [Per Diem Administrative Secretary, Weekends, Flushing, NY (Mandarin/Cantonese Bilingual) - Surgery](https://carejobs.now/jobs/mount-sinai-health-system/per-diem-administrative-secretary-weekends-flushing-ny-mandarin-cantonese-bilingual?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 29 |
 | NYU Langone Health | [Secretary I - Intake/Scheduler (FGP) - West Palm Beach, FL - Radiology](https://carejobs.now/jobs/nyu-langone-health/secretary-i-intake-scheduler-fgp-west-palm-beach-fl-radiology?utm_source=github&utm_medium=front-office-jobs-list) | West Palm Beach, FL |  | Dec 29 |
-| NYU Langone Health | [Secretary I - Intake/Scheduler, FGP - Pulmonary - Garden City](https://carejobs.now/jobs/nyu-langone-health/secretary-i-intake-scheduler-fgp-pulmonary-garden-city?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $59716.91/yr | Dec 29 |
 | Northeast Georgia Health System | [Medical Office Assistant MOA - Northeast Georgia Physicians Group NGPG - Surgical Associates - Fulltime Days](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-moa-northeast-georgia-physicians-group-ngpg-surgical-associates?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, GA |  | Dec 29 |
 | Northeastern Vermont Regional Hospital | [Medical Office Secretary - ENT & Audiology](https://carejobs.now/jobs/northeastern-vermont-regional-hospital/medical-office-secretary-ent-audiology?utm_source=github&utm_medium=front-office-jobs-list) | St. Johnsbury, VT | $18.43-$27.64/hr | Dec 29 |
 | Northpoint Recovery | [Administrative Assistant](https://carejobs.now/jobs/northpoint-recovery/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Loveland, CO | $19-$21.50/hr | Dec 29 |
@@ -174,7 +204,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Ochsner LSU Health System of North Louisiana | [Administrative Assistant - Respiratory Therapy](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/administrative-assistant-respiratory-therapy?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, LA |  | Dec 29 |
 | One Medical | [Float Phlebotomist / Administrative Assistant (Murray Hill)](https://carejobs.now/jobs/one-medical/float-phlebotomist-administrative-assistant-murray-hill?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $25.75 to $27.75 per hour | Dec 29 |
 | One Medical | [Float Phlebotomist / Administrative Assistant (Upper West Side)](https://carejobs.now/jobs/one-medical/float-phlebotomist-administrative-assistant-upper-west-side?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $25.75 to $27.75 per hour | Dec 29 |
-| Parkview Health | [Department Secretary](https://carejobs.now/jobs/parkview-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Warsaw and Fort Wayne, IN |  | Dec 29 |
+| Parkview Health | [Department Secretary](https://carejobs.now/jobs/parkview-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Warsaw, IN |  | Dec 29 |
 | Providence | [Senior Secretary - Radiation](https://carejobs.now/jobs/providence/senior-secretary-radiation?utm_source=github&utm_medium=front-office-jobs-list) | Eureka, CA | $25.83-$30.37/hr | Dec 29 |
 | RWJBarnabas Health | [Administrative Assistant](https://carejobs.now/jobs/rwjbarnabas-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | New Brunswick and Long Branch, NJ | $20-$28.42/hr | Dec 29 |
 | SSM Health | [Medical Office Assistant - Summer Opportunity (Float)](https://carejobs.now/jobs/ssm-health/medical-office-assistant-summer-opportunity-float?utm_source=github&utm_medium=front-office-jobs-list) | Madison, WI |  | Dec 29 |
@@ -187,7 +217,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Temple Health | [Admin Secretary Nursing Admin., 40HR Day Shift](https://carejobs.now/jobs/temple-health/admin-secretary-nursing-admin-40hr-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 29 |
 | Trinity Health | [Administrative Assistant](https://carejobs.now/jobs/trinity-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Feasterville, PA |  | Dec 29 |
 | UMass Memorial Health | [Secretary, Medical Admin Sr-SHARE (Surgical Oncology) - 40 hours, days](https://carejobs.now/jobs/umass-memorial-health/secretary-medical-admin-sr-share-surgical-oncology-40-hours-days?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $20.32 - $32.87/hour | Dec 29 |
-| UW Medicine | [Administrative Assistant 2](https://carejobs.now/jobs/uw-medicine/administrative-assistant-2?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $45,144.00/year | Dec 29 |
 | UnitedHealth Group | [Part Time Administrative Assistant - Ambulatory Infusion Center](https://carejobs.now/jobs/unitedhealth-group/part-time-administrative-assistant-ambulatory-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Northport, AL | $18 - $32 hourly | Dec 29 |
 | University of Arkansas for Medical Sciences | [Administrative Specialist III (Kids First, Pocahontas, AR)](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/administrative-specialist-iii-kids-first-pocahontas-ar?utm_source=github&utm_medium=front-office-jobs-list) | Uams and Pocahontas, AR |  | Dec 29 |
 | University of Michigan Health-Sparrow | [UMH Sparrow Eaton - ADMINISTRATIVE ASSISTANT](https://carejobs.now/jobs/university-of-michigan-health-sparrow/umh-sparrow-eaton-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, MI |  | Dec 29 |
@@ -218,15 +247,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Humana | [Administrative Assistant](https://carejobs.now/jobs/humana/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Independence, MO | $53,100 - $72,500 per year | Dec 28 |
 | Johns Hopkins Medicine | [Medical Office Assistant I - Rockville, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-office-assistant-i-rockville-md?utm_source=github&utm_medium=front-office-jobs-list) | Rockville, MD |  | Dec 28 |
 | Living Branches | [Administrative Assistant](https://carejobs.now/jobs/living-branches/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lansdale, PA |  | Dec 28 |
-| Malone Healthcare | [Administrative Assistant - Non-Clinical - Columbus, OH](https://carejobs.now/jobs/malone-healthcare/administrative-assistant-non-clinical-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $825.59/week | Dec 28 |
 | Mass General Brigham | [Clinic/Practice Assistant, Internal Medicine](https://carejobs.now/jobs/mass-general-brigham/clinic-practice-assistant-internal-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Dover, NH | $17.71-$24.94/hr | Dec 28 |
 | Methodist Health System (Dallas) | [Clinical Secretary - FT - Days - L&D](https://carejobs.now/jobs/methodist-health-system-dallas/clinical-secretary-ft-days-l-d?utm_source=github&utm_medium=front-office-jobs-list) | Richardson, TX |  | Dec 28 |
-| Northeast Georgia Health System | [Medical Office Assistant - The Longstreet Clinic - Pediatrics](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-the-longstreet-clinic-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Braselton and Gainesville, GA |  | Dec 28 |
 | Northeast Georgia Health System | [Medical Office Assistant MOA - Northeast Georgia Physicians Group NGPG - Resource Pool - PRN Days](https://carejobs.now/jobs/northeast-georgia-health-system/medical-office-assistant-moa-northeast-georgia-physicians-group-ngpg-resource-pool-prn?utm_source=github&utm_medium=front-office-jobs-list) | Oakwood, GA |  | Dec 28 |
 | One Medical | [Administrative Assistant (Mission Bay)](https://carejobs.now/jobs/one-medical/administrative-assistant-mission-bay?utm_source=github&utm_medium=front-office-jobs-list) | Sunnyvale, CA | $24.00 per hour | Dec 28 |
 | One Medical | [Administrative Assistant (Sunnyvale)](https://carejobs.now/jobs/one-medical/administrative-assistant-sunnyvale?utm_source=github&utm_medium=front-office-jobs-list) | Sunnyvale, CA | $24.00 per hour | Dec 28 |
 | One Medical | [Phlebotomist / Administrative Assistant (Mission Bay)](https://carejobs.now/jobs/one-medical/phlebotomist-administrative-assistant-mission-bay?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $26.25 to $28.25 per hour | Dec 28 |
-| One Medical | [Phlebotomist/Administrative Assistant (Belvedere)](https://carejobs.now/jobs/one-medical/phlebotomist-administrative-assistant-belvedere?utm_source=github&utm_medium=front-office-jobs-list) | Decatur, GA | $19 to $21 per hour | Dec 28 |
 | Owensboro Health | [Medical Office Assistant - Cardiology Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-cardiology-owensboro?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | Owensboro Health | [Medical Office Assistant - Family Medicine Breckenridge](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-family-medicine-breckenridge?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | Owensboro Health | [Medical Office Assistant/Patient Reg Rep - Surgical Specialist Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-patient-reg-rep-surgical-specialist-owensboro?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
@@ -235,7 +261,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Salem Health | [Medical Office Assistant - Orthopedics Clinic](https://carejobs.now/jobs/salem-health/medical-office-assistant-orthopedics-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Salem, OR |  | Dec 28 |
 | Senior Lifestyle | [Administrative Assistant](https://carejobs.now/jobs/senior-lifestyle/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $17-$18.50/hr | Dec 28 |
 | Stanford Health Care | [Patient Administrative Specialist IV, Patient Access - Infusion Treatment Area (ITA)](https://carejobs.now/jobs/stanford-health-care/patient-administrative-specialist-iv-patient-access-infusion-treatment-area-ita?utm_source=github&utm_medium=front-office-jobs-list) | Palo Alto, CA | $37.21 - $41.92 per hour | Dec 28 |
-| Sutter Health | [Administrative Assistant II](https://carejobs.now/jobs/sutter-health/administrative-assistant-ii?utm_source=github&utm_medium=front-office-jobs-list) | Oakland, CA | $33.58 to $47.01 / hour | Dec 28 |
 | The Iowa Clinic | [Medical Secretary - Vascular Surgery (Full-Time)](https://carejobs.now/jobs/the-iowa-clinic/medical-secretary-vascular-surgery-full-time?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA |  | Dec 28 |
 | The Toledo Clinic | [Medical Office Assistant/Cardio (Oregon OH) T/TH/F](https://carejobs.now/jobs/the-toledo-clinic/medical-office-assistant-cardio-oregon-oh-t-th-f?utm_source=github&utm_medium=front-office-jobs-list) | Oregon, OH |  | Dec 28 |
 | University of Miami | [Administrative Assistant Full Time Bascom Palmer Eye Institute Miami, FL](https://carejobs.now/jobs/university-of-miami/administrative-assistant-full-time-bascom-palmer-eye-institute-miami-fl?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 28 |
@@ -246,28 +271,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Ark healthcare & Rehabilitation at St. Camillus Center | [Medical Records/Administrative Assistant](https://carejobs.now/jobs/ark-healthcare-and-rehabilitation-at-st-camillus-center/medical-records-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT | $20/hr | Dec 24 |
 | Avenues Recovery | [Administrative Assistant- Recovery Facility](https://carejobs.now/jobs/avenues-recovery/administrative-assistant-recovery-facility?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 24 |
 | Central Vermont Medical Center | [Administrative Assistant - Emergency Department](https://carejobs.now/jobs/central-vermont-medical-center/administrative-assistant-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Berlin, VT | $23.64 - $34.46/hour | Dec 24 |
-| DaVita | [Administrative Assistant (AA)](https://carejobs.now/jobs/davita/administrative-assistant-aa?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 24 |
-| Deaconess Health System | [Medical Office Assistant - Neurology Jasper](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-neurology-jasper?utm_source=github&utm_medium=front-office-jobs-list) | Jasper, IN |  | Dec 24 |
-| Erickson Senior Living | [Centralized Medical Office Assistant](https://carejobs.now/jobs/erickson-senior-living/centralized-medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $20.00 - $22.50 per hour | Dec 24 |
-| Harmony United Psychiatric Care | [Office Assistant/Outpatient Clinic/Full-time Employment/Winter Garden](https://carejobs.now/jobs/harmony-united-psychiatric-care/office-assistant-outpatient-clinic-full-time-employment-winter-garden?utm_source=github&utm_medium=front-office-jobs-list) | Winter Garden, FL |  | Dec 24 |
-| Monarch Communities | [Wellness Administrative Assistant](https://carejobs.now/jobs/monarch-communities/wellness-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Rehoboth Beach, DE | $24-$27/hr | Dec 24 |
-| SSM Health | [Medical Office Assistant -Clinic- Podiatry](https://carejobs.now/jobs/ssm-health/medical-office-assistant-clinic-podiatry?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, WI |  | Dec 24 |
-| Saint Luke's Health System | [Medical Office Specialist, Employee Health](https://carejobs.now/jobs/saint-lukes-health-system/medical-office-specialist-employee-health?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, MO |  | Dec 24 |
-| Sentara Health | [Administrative Associate](https://carejobs.now/jobs/sentara-health/administrative-associate?utm_source=github&utm_medium=front-office-jobs-list) | Newport News, Hampton and 3 more, VA | $19.53-$28.86/hr | Dec 24 |
-| Stanford Medicine Children's Health | [Office Assistant IV - Sacramento Clinic](https://carejobs.now/jobs/stanford-medicine-childrens-health/office-assistant-iv-sacramento-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Sacramento, CA | $38.46 - $43.63/hour | Dec 24 |
-| University Health System - San Antonio | [Administrative Assistant](https://carejobs.now/jobs/university-health-system-san-antonio/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $18.9-$25.25/hr | Dec 24 |
-| University Hospitals | [Provider Administrative Assistant, Pediatric Critical Care](https://carejobs.now/jobs/university-hospitals/provider-administrative-assistant-pediatric-critical-care?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 24 |
-| Albany Med Health System | [Nursing Administrative Assistant: D4N (Medical Cardiology), 40 hrs/week, Days](https://carejobs.now/jobs/albany-med-health-system/nursing-administrative-assistant-d4n-medical-cardiology-40-hrs-week-days?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $46,947.00 - $65,726.00/year | Dec 23 |
-| Allegheny Health Network | [Department Secretary - Cardiac Cath Lab - Full Time - Day - SVH - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/department-secretary-cardiac-cath-lab-full-time-day-svh-erie-pa?utm_source=github&utm_medium=front-office-jobs-list) | Erie, PA |  | Dec 23 |
-| AtlantiCare | [Administrative Secretary](https://carejobs.now/jobs/atlanticare/administrative-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Atlantic City, NJ | $16.65-$23.31/hr | Dec 23 |
-| Ballad Health | [Department Secretary](https://carejobs.now/jobs/ballad-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Greeneville, TN |  | Dec 23 |
-| Baptist Health South Florida | [Administrative Assistant 3, Endoscopy Center – Flagler, FT, 08:30A-5P](https://carejobs.now/jobs/baptist-health-south-florida/administrative-assistant-3-endoscopy-center-flagler-ft-08-30a-5p?utm_source=github&utm_medium=front-office-jobs-list) | West Palm Beach, FL | $20.42 - $25.93 / hour | Dec 23 |
-| Catholic Charities Brooklyn and Queens | [Secretary - Full-Time Positions Available in Queens and Brooklyn](https://carejobs.now/jobs/catholic-charities-brooklyn-and-queens/secretary-full-time-positions-available-in-queens-and-brooklyn?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $19.25-$21.56/hr | Dec 23 |
-| Chapters Health System | [Department Secretary](https://carejobs.now/jobs/chapters-health-system/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL | $18.43 - $27.43/hour | Dec 23 |
-| Cheer Home Care | [Administrative Assistant in La Jolla](https://carejobs.now/jobs/cheer-home-care/administrative-assistant-in-la-jolla?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $23/hour | Dec 23 |
-| Conway Medical Center | [Medical Practice Assistant](https://carejobs.now/jobs/conway-medical-center/medical-practice-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Conway, SC |  | Dec 23 |
-| Cowlitz Family Health Center | [Office Assistant - Part Time](https://carejobs.now/jobs/cowlitz-family-health-center/office-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Kelso, WA | $19.83-$21.36/hr | Dec 23 |
-| Crestwood Behavioral Health | [Office Assistant / Receptionist](https://carejobs.now/jobs/crestwood-behavioral-health/office-assistant-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fallbrook and Lompoc, CA | $23-$25.89/hr | Dec 23 |
-| Deaconess Health System | [Medical Office Assistant- PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-prn?utm_source=github&utm_medium=front-office-jobs-list) | West Frankfort, IL |  | Dec 23 |
-| Deaconess Health System | [Medical Office Assistant; Express Care](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-express-care?utm_source=github&utm_medium=front-office-jobs-list) | Mount Vernon, IL |  | Dec 23 |
-| Doral Medical and Multi Specialty Facility | [Health Home Administrative Assistant - Brooklyn, NY](https://carejobs.now/jobs/doral-medical-and-multi-specialty-facility/health-home-administrative-assistant-brooklyn-ny?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $22-$24/hr | Dec 23 |

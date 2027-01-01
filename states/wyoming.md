@@ -7,7 +7,7 @@ description: "20 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Patient access representatives
 
-**13 open in Wyoming. Updated Dec 31, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open in Wyoming. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Medical administrative assistants
 
-**7 open in Wyoming. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Wyoming. Updated Jan 1, 2027.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wyoming?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

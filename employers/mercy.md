@@ -5,24 +5,23 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Mercy: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**22 open healthcare front office, scheduling, billing and coding jobs at Mercy on this list. Updated Dec 31, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**21 open healthcare front office, scheduling, billing and coding jobs at Mercy on this list. Updated Jan 1, 2027.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Access Representative (Non-Exempt)](https://carejobs.now/jobs/mercy/patient-access-representative-non-exempt?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
+| [Patient Access Representative I - Branson Multi Specialty](https://carejobs.now/jobs/mercy/patient-access-representative-i-branson-multi-specialty?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 31 |
+| [Patient Services Rep- FT, Days, Evenings, Jackson Convenient Care](https://carejobs.now/jobs/mercy/patient-services-rep-ft-days-evenings-jackson-convenient-care?utm_source=github&utm_medium=front-office-jobs-list) | Cape Girardeau, MO |  | Dec 31 |
 | [Administrative Assistant II, Full Time](https://carejobs.now/jobs/mercy/administrative-assistant-ii-full-time?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 30 |
-| [Financial Counselor - Heartcare](https://carejobs.now/jobs/mercy/financial-counselor-heartcare?utm_source=github&utm_medium=front-office-jobs-list) | Joplin, MO |  | Dec 30 |
-| [Patient Service Rep-Mercy Lincoln Orthopedics Clinic](https://carejobs.now/jobs/mercy/patient-service-rep-mercy-lincoln-orthopedics-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Troy, MO |  | Dec 30 |
-| [Patient Service Representative - Pediatrics](https://carejobs.now/jobs/mercy/patient-service-representative-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 30 |
 | [Patient Service Rep - ENT Clinic - Edmond I-35](https://carejobs.now/jobs/mercy/patient-service-rep-ent-clinic-edmond-i-35?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 29 |
 | [Patient Service Rep - Full Time - Coletta Surgery](https://carejobs.now/jobs/mercy/patient-service-rep-full-time-coletta-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 29 |
 | [Patient Service Representative (OBGYN) - Mercy Clinic Siloam Springs](https://carejobs.now/jobs/mercy/patient-service-representative-obgyn-mercy-clinic-siloam-springs?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 29 |
 | [Scheduling Coordinator - ENT Clinic - Edmond I-35](https://carejobs.now/jobs/mercy/scheduling-coordinator-ent-clinic-edmond-i-35?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 29 |
 | [Unit Secretary - Radiology - PRN](https://carejobs.now/jobs/mercy/unit-secretary-radiology-prn?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, MO |  | Dec 29 |
-| [Patient Service Representative (PSR) – Chemotherapy – Full-Time Days](https://carejobs.now/jobs/mercy/patient-service-representative-psr-chemotherapy-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Ada, OK |  | Dec 28 |
 | [Patient Service Representative - Mercy Infectious Disease](https://carejobs.now/jobs/mercy/patient-service-representative-mercy-infectious-disease?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 28 |
 | [Scheduling Coordinator - Oncology](https://carejobs.now/jobs/mercy/scheduling-coordinator-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 28 |
 | [Unit Secretary 7 Cardiac](https://carejobs.now/jobs/mercy/unit-secretary-7-cardiac?utm_source=github&utm_medium=front-office-jobs-list) | Joplin, MO |  | Dec 23 |

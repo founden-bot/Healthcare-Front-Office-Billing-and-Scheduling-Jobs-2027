@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Penn State Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**5 open healthcare front office, scheduling, billing and coding jobs at Penn State Health on this list. Updated Dec 31, 2026.** [Penn State Health on CareJobs.Now](https://carejobs.now/employers/penn-state-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**6 open healthcare front office, scheduling, billing and coding jobs at Penn State Health on this list. Updated Jan 1, 2027.** [Penn State Health on CareJobs.Now](https://carejobs.now/employers/penn-state-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -18,3 +18,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Administrative Associate - Care Management](https://carejobs.now/jobs/penn-state-health/administrative-associate-care-management?utm_source=github&utm_medium=front-office-jobs-list) | Hershey, PA |  | Dec 17 |
 | [Secretary Patient Care - Heart and Vascular Outpatient Unit](https://carejobs.now/jobs/penn-state-health/secretary-patient-care-heart-and-vascular-outpatient-unit?utm_source=github&utm_medium=front-office-jobs-list) | Hershey, PA |  | Dec 17 |
 | [Surgical Scheduler - Medical Office Building Cardiac Medical](https://carejobs.now/jobs/penn-state-health/surgical-scheduler-medical-office-building-cardiac-medical?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Nov 30 |
+| [Unit Coordinator - Medicine/Surgery](https://carejobs.now/jobs/penn-state-health/unit-coordinator-medicine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Reading, PA |  | Oct 28 |

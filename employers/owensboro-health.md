@@ -5,15 +5,14 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Owensboro Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**9 open healthcare front office, scheduling, billing and coding jobs at Owensboro Health on this list. Updated Dec 31, 2026.** [Owensboro Health on CareJobs.Now](https://carejobs.now/employers/owensboro-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at Owensboro Health on this list. Updated Jan 1, 2027.** [Owensboro Health on CareJobs.Now](https://carejobs.now/employers/owensboro-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Insurance Verification Specialist - Home Health](https://carejobs.now/jobs/owensboro-health/insurance-verification-specialist-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | [Medical Office Assistant - Cardiology Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-cardiology-owensboro?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | [Medical Office Assistant - Family Medicine Breckenridge](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-family-medicine-breckenridge?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |
 | [Medical Office Assistant/Patient Reg Rep - Surgical Specialist Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-patient-reg-rep-surgical-specialist-owensboro?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Dec 28 |

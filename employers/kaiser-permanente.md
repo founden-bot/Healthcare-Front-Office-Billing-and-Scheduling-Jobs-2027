@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Kaiser Permanente: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at Kaiser Permanente on this list. Updated Dec 31, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at Kaiser Permanente on this list. Updated Jan 1, 2027.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -21,6 +21,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Access Coordinator](https://carejobs.now/jobs/kaiser-permanente/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Reno, NV | $21.15-$27.34/hr | Dec 18 |
 | [Surgery Scheduling Representative II SH-OC](https://carejobs.now/jobs/kaiser-permanente/surgery-scheduling-representative-ii-sh-oc?utm_source=github&utm_medium=front-office-jobs-list) | Hyattsville, MD | $33.3-$48.27/hr | Dec 18 |
 | [Patient Registration Associate](https://carejobs.now/jobs/kaiser-permanente/patient-registration-associate?utm_source=github&utm_medium=front-office-jobs-list) | Lakewood, CO | $26.4-$35.95/hr | Dec 17 |
+| [Hospital Unit Coordinator](https://carejobs.now/jobs/kaiser-permanente/hospital-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | San Diego, CA | $33.1-$38.69/hr | Dec 16 |
 | [WARD CLERK; FT40, Day, Mixed MedSurg/Tele Unit 5, MMMC](https://carejobs.now/jobs/kaiser-permanente/ward-clerk-ft40-day-mixed-medsurg-tele-unit-5-mmmc?utm_source=github&utm_medium=front-office-jobs-list) | Wailuku, HI | $25.79-$27.16/hr | Dec 14 |
 | [Representative, Patient Access II 12 HR- KSMC](https://carejobs.now/jobs/kaiser-permanente/representative-patient-access-ii-12-hr-ksmc?utm_source=github&utm_medium=front-office-jobs-list) | Clackamas, OR | $32.08-$39.78/hr | Dec 1 |
 | [Risk Adjustment Specialist III, Medical Coding](https://carejobs.now/jobs/kaiser-permanente/risk-adjustment-specialist-iii-medical-coding?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, CA | $87200-$112750/yr | Dec 1 |

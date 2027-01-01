@@ -5,14 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Tampa General Hospital: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at Tampa General Hospital on this list. Updated Dec 31, 2026.** [Tampa General Hospital on CareJobs.Now](https://carejobs.now/employers/tampa-general-hospital?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**7 open healthcare front office, scheduling, billing and coding jobs at Tampa General Hospital on this list. Updated Jan 1, 2027.** [Tampa General Hospital on CareJobs.Now](https://carejobs.now/employers/tampa-general-hospital?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Administrative Assistant Senior - TGH Rehabilitation Westshore](https://carejobs.now/jobs/tampa-general-hospital/administrative-assistant-senior-tgh-rehabilitation-westshore?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 31 |
 | [Patient Services Rep 1 - TGH Imaging Wesley Chapel](https://carejobs.now/jobs/tampa-general-hospital/patient-services-rep-1-tgh-imaging-wesley-chapel?utm_source=github&utm_medium=front-office-jobs-list) | Wesley Chapel, FL |  | Dec 30 |
 | [Patient Access Specialist 1- USFTGP UMSA Patient Access Center](https://carejobs.now/jobs/tampa-general-hospital/patient-access-specialist-1-usftgp-umsa-patient-access-center?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 29 |
 | [Cancer Institute Oncology Scheduling Coordinator 1 - TGH Access Operations](https://carejobs.now/jobs/tampa-general-hospital/cancer-institute-oncology-scheduling-coordinator-1-tgh-access-operations?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 22 |

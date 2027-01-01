@@ -5,15 +5,17 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # UnitedHealth Group: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**40 open healthcare front office, scheduling, billing and coding jobs at UnitedHealth Group on this list. Updated Dec 31, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**43 open healthcare front office, scheduling, billing and coding jobs at UnitedHealth Group on this list. Updated Jan 1, 2027.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
+| [Healthcare Services Representative I - Kelsey Seybold Clinic - Patient Access Center](https://carejobs.now/jobs/unitedhealth-group/healthcare-services-representative-i-kelsey-seybold-clinic-patient-access-center?utm_source=github&utm_medium=front-office-jobs-list) | Pearland, TX | $16.00 to $29.00 per hour | Dec 31 |
+| [Scheduling Specialist- Home Health](https://carejobs.now/jobs/unitedhealth-group/scheduling-specialist-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Clermont, FL | $16.00 to $22.85 per hour | Dec 31 |
 | [Patient Scheduler (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/patient-scheduler-berkley-home-health-aurora?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $17.65 to $26.45 per hour | Dec 30 |
 | [Patient Services Coordinator](https://carejobs.now/jobs/unitedhealth-group/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $20.50 to $30.80 per hour | Dec 30 |
 | [Part Time Administrative Assistant - Ambulatory Infusion Center](https://carejobs.now/jobs/unitedhealth-group/part-time-administrative-assistant-ambulatory-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Northport, AL | $18 - $32 hourly | Dec 29 |
@@ -26,7 +28,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Radiology Scheduler Call Center](https://carejobs.now/jobs/unitedhealth-group/radiology-scheduler-call-center?utm_source=github&utm_medium=front-office-jobs-list) | Middletown, NY | $16.00 to $29.00 per hour | Dec 23 |
 | [Part Time Administrative Assistant](https://carejobs.now/jobs/unitedhealth-group/part-time-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK | $18.00 to $32.00 per hour | Dec 22 |
 | [Per Diem Patient Access Representative Associate](https://carejobs.now/jobs/unitedhealth-group/per-diem-patient-access-representative-associate?utm_source=github&utm_medium=front-office-jobs-list) | New Ulm, Cambridge and 3 more, MN | $16-$29/hr | Dec 22 |
-| [Senior Billing Representative](https://carejobs.now/jobs/unitedhealth-group/senior-billing-representative?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX | $20.00 to $36.00 per hour | Dec 22 |
 | [Medical Coder - Pro-Fee](https://carejobs.now/jobs/unitedhealth-group/medical-coder-pro-fee?utm_source=github&utm_medium=front-office-jobs-list) | Eden Prairie, MN | $20.00 to $36.00 per hour | Dec 21 |
 | [Part-Time Patient Access Representative Associate](https://carejobs.now/jobs/unitedhealth-group/part-time-patient-access-representative-associate?utm_source=github&utm_medium=front-office-jobs-list) | Faribault, Plymouth and 2 more, MN | $16-$29/hr | Dec 21 |
 | [Per Diem Emergency Department Patient Registration Representative](https://carejobs.now/jobs/unitedhealth-group/per-diem-emergency-department-patient-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY | $16.00 to $29.00 per hour | Dec 21 |
@@ -38,6 +39,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Service Coordinator - Clinical](https://carejobs.now/jobs/unitedhealth-group/patient-service-coordinator-clinical?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Dec 18 |
 | [Patient Services Scheduler Home Health](https://carejobs.now/jobs/unitedhealth-group/patient-services-scheduler-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC | $16.95 to $25.45 per hour | Dec 18 |
 | [Patient Access Specialist](https://carejobs.now/jobs/unitedhealth-group/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $16 - $29 per hour | Dec 17 |
+| [Patient Scheduler](https://carejobs.now/jobs/unitedhealth-group/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Thomasville, GA | $16.00 to $20.00 per hour | Dec 17 |
 | [Medical Coder - Emergency Department](https://carejobs.now/jobs/unitedhealth-group/medical-coder-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Eden Prairie, MN | $20.00 to $36.00 per hour | Dec 16 |
 | [Per Diem Registration Representative](https://carejobs.now/jobs/unitedhealth-group/per-diem-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Portland, ME | $16.00 to $29.00 per hour | Dec 2 |
 | [Radiology Scheduler](https://carejobs.now/jobs/unitedhealth-group/radiology-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Brewer, ME | $16.00 to $29.00 per hour | Dec 1 |
@@ -51,5 +53,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Release of Information Technician](https://carejobs.now/jobs/unitedhealth-group/release-of-information-technician?utm_source=github&utm_medium=front-office-jobs-list) | Novato, CA | $18.00 to $32.00 per hour | Nov 13 |
 | [Patient Services Coordinator and Home Health Scheduler](https://carejobs.now/jobs/unitedhealth-group/patient-services-coordinator-and-home-health-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, TN | $16.00 to $22.75 per hour | Nov 6 |
 | [Medical Coder - Surgical](https://carejobs.now/jobs/unitedhealth-group/medical-coder-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY | $20 - $36 per hour | Oct 23 |
+| [Care Coordinator/Scheduler- Hospice Home Office- Flagstaff, AZ](https://carejobs.now/jobs/unitedhealth-group/care-coordinator-scheduler-hospice-home-office-flagstaff-az?utm_source=github&utm_medium=front-office-jobs-list) | Flagstaff, AZ | $16.05 to $24.05 per hour | Oct 14 |
 | [Medical Coder - Orthopedics and Podiatry Services](https://carejobs.now/jobs/unitedhealth-group/medical-coder-orthopedics-and-podiatry-services?utm_source=github&utm_medium=front-office-jobs-list) | Albany, GA | $20 to $36 per hour | Oct 14 |
 | [Senior Medical Coder](https://carejobs.now/jobs/unitedhealth-group/senior-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | El Segundo, CA | $24.00 to $43.00 per hour | Oct 14 |

@@ -5,21 +5,21 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # HealthPartners: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at HealthPartners on this list. Updated Dec 31, 2026.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at HealthPartners on this list. Updated Jan 1, 2027.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.13-$30.19/hr | Sep 24 |
 | [Medical Receptionist](https://carejobs.now/jobs/healthpartners/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Burnsville, MN | $20.13-$30.19/hr | Dec 30 |
-| [Medical II Receptionist](https://carejobs.now/jobs/healthpartners/medical-ii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.54-$29.32/hr | Dec 29 |
+| [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.13-$30.19/hr | Sep 24 |
+| [Lead, Patient Access Representative](https://carejobs.now/jobs/healthpartners/lead-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stillwater, MN | $20.13-$30.19/hr | Dec 31 |
+| [Medical II Receptionist](https://carejobs.now/jobs/healthpartners/medical-ii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Maple Grove and St. Louis Park, MN | $19.54-$29.32/hr | Dec 31 |
+| [Medical Receptionist – Allergy & Asthma](https://carejobs.now/jobs/healthpartners/medical-receptionist-allergy-asthma?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.54-$29.32/hr | Dec 31 |
 | [Team Lead, Patient Financial Services, Patient Access](https://carejobs.now/jobs/healthpartners/team-lead-patient-financial-services-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $24.76-$37.14/hr | Dec 22 |
 | [Ambulatory Reception Scheduler Coordinator](https://carejobs.now/jobs/healthpartners/ambulatory-reception-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $20.13-$30.19/hr | Dec 21 |
-| [Patient Access Representative](https://carejobs.now/jobs/healthpartners/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stillwater, MN | $18.42-$27.64/hr | Dec 18 |
-| [Medical III Receptionist](https://carejobs.now/jobs/healthpartners/medical-iii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park and Wayzata, MN | $20.13-$30.19/hr | Dec 17 |
 | [RideCare Scheduler](https://carejobs.now/jobs/healthpartners/ridecare-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $24.34-$29.21/hr | Dec 17 |
 | [Senior Administrative Assistant-Hospital Care Management](https://carejobs.now/jobs/healthpartners/senior-administrative-assistant-hospital-care-management?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $24.76-$37.14/hr | Dec 17 |
 | [Senior Administrative Assistant](https://carejobs.now/jobs/healthpartners/senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, MN | $25.51-$38.27/hr | Dec 15 |

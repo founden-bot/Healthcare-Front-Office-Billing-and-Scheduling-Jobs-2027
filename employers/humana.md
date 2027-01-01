@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Humana: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**18 open healthcare front office, scheduling, billing and coding jobs at Humana on this list. Updated Dec 31, 2026.** [Humana on CareJobs.Now](https://carejobs.now/employers/humana?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**20 open healthcare front office, scheduling, billing and coding jobs at Humana on this list. Updated Jan 1, 2027.** [Humana on CareJobs.Now](https://carejobs.now/employers/humana?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -15,8 +15,10 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 |---|---|---|---|
 | [Float Medical Receptionist](https://carejobs.now/jobs/humana/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, TX | $39,000 - $49,400 per year | Dec 15 |
 | [Medical Receptionist](https://carejobs.now/jobs/humana/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $38,000 - $45,800 per year | Oct 14 |
+| [IPA Consultative Coder - Phoenix](https://carejobs.now/jobs/humana/ipa-consultative-coder-phoenix?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $59,300 - $80,900 per year | Dec 31 |
+| [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, Mesa and 2 more, AZ | $38,000-$50,400/yr | Dec 31 |
+| [Receptionist 2](https://carejobs.now/jobs/humana/receptionist-2?utm_source=github&utm_medium=front-office-jobs-list) | North Miami, FL |  | Dec 31 |
 | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Cullman, AL | $40,000-$57,500/yr | Dec 30 |
-| [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, Mesa and 2 more, AZ | $38,000-$50,400/yr | Dec 30 |
 | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $38,000-$50,400/yr | Dec 29 |
 | [IPA Consultative Coder - Atlanta](https://carejobs.now/jobs/humana/ipa-consultative-coder-atlanta?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA | $59,300 - $80,900 per year | Dec 29 |
 | [IPA Consultative Coder - Ft. Myers](https://carejobs.now/jobs/humana/ipa-consultative-coder-ft-myers?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $59,300 - $80,900 per year | Dec 29 |

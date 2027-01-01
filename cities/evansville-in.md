@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Evansville, IN (2027)"
-description: "8 open healthcare front office, scheduling, billing and coding jobs in Evansville, Indiana, with the pay each posting states. Updated every day."
+description: "10 open healthcare front office, scheduling, billing and coding jobs in Evansville, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Evansville, IN (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs in Evansville, IN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Indiana: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/indiana?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open healthcare front office, scheduling, billing and coding jobs in Evansville, IN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Indiana: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/indiana?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/indiana?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Indiana](../states/indiana.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -20,4 +20,6 @@ description: "8 open healthcare front office, scheduling, billing and coding job
 | Owensboro Health | [Medical Office Assistant - Urgent Care Evansville S Green River](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-urgent-care-evansville-s-green-river?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 21 |
 | Owensboro Health | [Medical Receptionist - Urgent Care Evansville N Green River](https://carejobs.now/jobs/owensboro-health/medical-receptionist-urgent-care-evansville-n-green-river?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 16 |
 | Deaconess Health System | [Coding Specialist II](https://carejobs.now/jobs/deaconess-health-system/coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 15 |
+| Deaconess Health System | [Scheduling Specialist II](https://carejobs.now/jobs/deaconess-health-system/scheduling-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |
+| Deaconess Health System | [Scheduling Specialist OR Cath Lab](https://carejobs.now/jobs/deaconess-health-system/scheduling-specialist-or-cath-lab?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 4 |
 | Heart to Heart Hospice | [Patient Care Secretary](https://carejobs.now/jobs/heart-to-heart-hospice/patient-care-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 13 |

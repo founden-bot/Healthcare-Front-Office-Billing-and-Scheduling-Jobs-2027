@@ -1,22 +1,21 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Grand Rapids, MI (2027)"
-description: "19 open healthcare front office, scheduling, billing and coding jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
+description: "18 open healthcare front office, scheduling, billing and coding jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Grand Rapids, MI (2027)
 
-**19 open healthcare front office, scheduling, billing and coding jobs in Grand Rapids, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/michigan?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/michigan?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/michigan?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open healthcare front office, scheduling, billing and coding jobs in Grand Rapids, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/michigan?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/michigan?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/michigan?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/michigan?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
 | Amergis Healthcare Staffing | [Administrative Assistant](https://carejobs.now/jobs/amergis/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | $19-$26/hr | Dec 30 |
 | Corewell Health | [Unit Secretary](https://carejobs.now/jobs/corewell-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
-| Corewell Health | [Unit Secretary Helen DeVos](https://carejobs.now/jobs/corewell-health/unit-secretary-helen-devos?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
-| Corewell Health | [Unit Secretary PICU](https://carejobs.now/jobs/corewell-health/unit-secretary-picu?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Corewell Health | [Patient Services Representative](https://carejobs.now/jobs/corewell-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Corewell Health | [Patient Services Representative Associate](https://carejobs.now/jobs/corewell-health/patient-services-representative-associate?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Mary Free Bed Rehabilitation Hospital | [Patient Service Representative / Career Opportunities](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/patient-service-representative-career-opportunities?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
@@ -29,6 +28,6 @@ description: "19 open healthcare front office, scheduling, billing and coding jo
 | Corewell Health | [Administrative Secretary HDVCH Emergency Department](https://carejobs.now/jobs/corewell-health/administrative-secretary-hdvch-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 21 |
 | EyeCare Partners | [Coding Specialist - Grand Rapids, MI](https://carejobs.now/jobs/eyecare-partners/coding-specialist-grand-rapids-mi?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 20 |
 | Corewell Health | [Medical Assistant Procedure Scheduler](https://carejobs.now/jobs/corewell-health/medical-assistant-procedure-scheduler?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 22 |
+| Mary Free Bed Rehabilitation Hospital | [Unit Secretary Days](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/unit-secretary-days?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 19 |
 | The Cancer & Hematology Centers | [Medical Office Assistant](https://carejobs.now/jobs/the-cancer-and-hematology-centers/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 19 |
-| Homewatch CareGivers | [Administrative Assistant / Scheduler](https://carejobs.now/jobs/homewatch-caregivers/administrative-assistant-scheduler?utm_source=github&utm_medium=front-office-jobs-list) |  | Jun 22 |
 | Dermatology Associates of West Michigan | [Medical Biller](https://carejobs.now/jobs/dermatology-associates-of-west-michigan/medical-biller?utm_source=github&utm_medium=front-office-jobs-list) |  | Jul 31, 2023 |

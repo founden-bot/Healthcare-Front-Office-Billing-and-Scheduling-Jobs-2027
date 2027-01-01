@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Crossroads Treatment Centers: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at Crossroads Treatment Centers on this list. Updated Dec 31, 2026.** [Crossroads Treatment Centers on CareJobs.Now](https://carejobs.now/employers/crossroads-treatment-centers?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**6 open healthcare front office, scheduling, billing and coding jobs at Crossroads Treatment Centers on this list. Updated Jan 1, 2027.** [Crossroads Treatment Centers on CareJobs.Now](https://carejobs.now/employers/crossroads-treatment-centers?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Team Lead, Patient Access Contact Center](https://carejobs.now/jobs/crossroads-treatment-centers/team-lead-patient-access-contact-center?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 24 |
+| [Medical Receptionist - Asheville, NC](https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-asheville-nc?utm_source=github&utm_medium=front-office-jobs-list) | Asheville, NC |  | Dec 31 |
 | [Medical Receptionist - Duffield, VA](https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-duffield-va?utm_source=github&utm_medium=front-office-jobs-list) | Duffield, VA |  | Dec 18 |
 | [Medical Receptionist - Galloway, Lanoka Harbor, Pennsauken and Rio Grande, NJ](https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-galloway-lanoka-harbor-pennsauken-and-rio-grande-nj?utm_source=github&utm_medium=front-office-jobs-list) | Pennsauken Township, Lanoka Harbor and 2 more, NJ |  | Dec 18 |
 | [Patient Access Specialist - Greenville, SC](https://carejobs.now/jobs/crossroads-treatment-centers/patient-access-specialist-greenville-sc?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 18 |

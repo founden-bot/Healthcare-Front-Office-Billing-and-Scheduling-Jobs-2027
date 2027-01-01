@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Rhode Island (2027)"
-description: "87 open healthcare front office, scheduling, billing and coding jobs in Rhode Island, at Brown University Health, Care New England, CharterCARE Health Partners and others, with the pay each posting states. Updated every day."
+description: "94 open healthcare front office, scheduling, billing and coding jobs in Rhode Island, at Brown University Health, Care New England, CharterCARE Health Partners and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Rhode Island (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (27), [Warwick](../cities/warwick-ri.md) (7)
+By city: [Providence](../cities/providence-ri.md) (30), [Warwick](../cities/warwick-ri.md) (7), [East Providence](../cities/east-providence-ri.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (29), [Medical receptionists](#medical-receptionists) (15), [Medical administrative assistants](#medical-administrative-assistants) (21), [Health unit coordinators](#health-unit-coordinators) (9), [Medical coders](#medical-coders) (5), [Medical billers](#medical-billers) (8)
+Jump to: [Patient access representatives](#patient-access-representatives) (28), [Medical receptionists](#medical-receptionists) (17), [Medical administrative assistants](#medical-administrative-assistants) (22), [Medical schedulers](#medical-schedulers) (5), [Health unit coordinators](#health-unit-coordinators) (9), [Medical coders](#medical-coders) (5), [Medical billers](#medical-billers) (8)
 
 ## Patient access representatives
 
-**29 open in Rhode Island. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Rhode Island. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -39,12 +39,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical receptionists
 
-**15 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.50 and $21.00, with $19.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.26 and $22.50, with $19.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Dental365 | [Front Desk Coordinator](https://carejobs.now/jobs/dental365/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Woonsocket, RI | $20-$28/hr | Dec 31 |
+| AdviniaCare Waterview Villa | [Daytime Receptionist](https://carejobs.now/jobs/adviniacare-waterview-villa/daytime-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | East Providence, RI | $16.5/hr | Dec 31 |
+| Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | North Kingstown, RI | $12.41-$20/hr | Dec 31 |
 | Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 30 |
-| Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | North Kingstown, RI | $17-$20/hr | Dec 29 |
 | South County Hospital | [Medical Receptionist](https://carejobs.now/jobs/south-county-hospital/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wakefield, RI |  | Dec 29 |
 | University Orthopedics | [Front Desk Receptionist](https://carejobs.now/jobs/university-orthopedics/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 28 |
 | Refocus Eye Health | [Scheduling Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/scheduling-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI | $20-$22/hr | Dec 3 |
@@ -61,15 +63,15 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical administrative assistants
 
-**21 open in Rhode Island. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Rhode Island. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Brown University Health | [Scheduling Secretary Outpatient Diagnostic Imaging Services - Providence, RI](https://carejobs.now/jobs/brown-university-health/scheduling-secretary-outpatient-diagnostic-imaging-services-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 31 |
 | Brown University Health | [medical secretary - East Providence, RI](https://carejobs.now/jobs/brown-university-health/medical-secretary-east-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | East Providence, RI |  | Dec 28 |
 | Brown University Health | [Secretary C - Providence, RI](https://carejobs.now/jobs/brown-university-health/secretary-c-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 21 |
 | CharterCARE Health Partners | [Secretary, Medical - CCMA](https://carejobs.now/jobs/chartercare-health-partners/secretary-medical-ccma?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 18 |
 | Care New England | [DI Secretary PD](https://carejobs.now/jobs/care-new-england/di-secretary-pd?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 16 |
-| Brown University Health | [Medical Secretary - Providence, RI](https://carejobs.now/jobs/brown-university-health/medical-secretary-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 15 |
 | CharterCARE Health Partners | [Emergency Department Assistant](https://carejobs.now/jobs/chartercare-health-partners/emergency-department-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 15 |
 | Care New England | [Medical Secretary, Physician Practice (Temporary)](https://carejobs.now/jobs/care-new-england/medical-secretary-physician-practice-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Warwick and East Greenwich, RI |  | Dec 14 |
 | University Orthopedics | [Administrative Assistant Float](https://carejobs.now/jobs/university-orthopedics/administrative-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | East Providence, RI |  | Dec 14 |
@@ -80,9 +82,21 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 | Akido | [Medical Secretary](https://carejobs.now/jobs/akido/medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Rhode Island | $37,440 - $45,760/year | Sep 16 |
 | CharterCARE Health Partners | [Secretary, Unit (SW)](https://carejobs.now/jobs/chartercare-health-partners/secretary-unit-sw?utm_source=github&utm_medium=front-office-jobs-list) | North Providence, RI |  | Aug 14 |
 
+## Medical schedulers
+
+**5 open in Rhode Island. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| AdviniaCare Newport | [Scheduler](https://carejobs.now/jobs/adviniacare-newport/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Newport, RI |  | Dec 31 |
+| Greenville Center (3) | [Scheduler](https://carejobs.now/jobs/greenville-center-3/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Smithfield, RI |  | Dec 31 |
+| Highbar Physical Therapy | [Patient Scheduler](https://carejobs.now/jobs/highbar-physical-therapy/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI | $18/hour | Dec 23 |
+| Brown University Health | [patient scheduler - Providence, RI](https://carejobs.now/jobs/brown-university-health/patient-scheduler-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Nov 18 |
+| Brown University Health | [Sr Patient Scheduler - Providence, RI](https://carejobs.now/jobs/brown-university-health/sr-patient-scheduler-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Nov 10 |
+
 ## Health unit coordinators
 
-**9 open in Rhode Island. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Rhode Island. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -97,7 +111,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical coders
 
-**5 open in Rhode Island. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Rhode Island. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -109,7 +123,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (29),
 
 ## Medical billers
 
-**8 open in Rhode Island. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Rhode Island. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/rhode-island?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

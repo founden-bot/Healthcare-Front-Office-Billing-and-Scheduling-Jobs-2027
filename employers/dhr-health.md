@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # DHR Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at DHR Health on this list. Updated Dec 31, 2026.** [DHR Health on CareJobs.Now](https://carejobs.now/employers/dhr-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**7 open healthcare front office, scheduling, billing and coding jobs at DHR Health on this list. Updated Jan 1, 2027.** [DHR Health on CareJobs.Now](https://carejobs.now/employers/dhr-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -19,3 +19,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Billing Specialist,-FT- Outreach Lab](https://carejobs.now/jobs/dhr-health/billing-specialist-ft-outreach-lab?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 22 |
 | [Patient Scheduler- FT- Days- Radiology Admissions](https://carejobs.now/jobs/dhr-health/patient-scheduler-ft-days-radiology-admissions?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 22 |
 | [Unit Clerk- FT- Days- BH Children](https://carejobs.now/jobs/dhr-health/unit-clerk-ft-days-bh-children?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 22 |
+| [Unit Clerk- FT- Days- Medical MT 4th Floor](https://carejobs.now/jobs/dhr-health/unit-clerk-ft-days-medical-mt-4th-floor?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 1 |

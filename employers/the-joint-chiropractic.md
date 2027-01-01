@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The Joint Chiropractic: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**30 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Dec 31, 2026.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**31 open healthcare front office, scheduling, billing and coding jobs at The Joint Chiropractic on this list. Updated Jan 1, 2027.** [The Joint Chiropractic on CareJobs.Now](https://carejobs.now/employers/the-joint-chiropractic?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -43,3 +43,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Front Desk Coordinator - WA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-wa?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $18/hr | Oct 29 |
 | [Front Desk Coordinator - West Jordan, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-west-jordan-ut?utm_source=github&utm_medium=front-office-jobs-list) | West Jordan, UT | $14-16/hr | Oct 29 |
 | [Front Desk Coordinator - West Valley, UT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-west-valley-ut?utm_source=github&utm_medium=front-office-jobs-list) | West Valley City, UT | $14-$16/hr | Oct 29 |
+| [Front Desk Coordinator - Woodinville, WA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-woodinville-wa?utm_source=github&utm_medium=front-office-jobs-list) | Woodinville, WA | $18-$20/hr | Oct 29 |

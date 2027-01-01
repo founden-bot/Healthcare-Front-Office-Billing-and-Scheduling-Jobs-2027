@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CHRISTUS Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**24 open healthcare front office, scheduling, billing and coding jobs at CHRISTUS Health on this list. Updated Dec 31, 2026.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**24 open healthcare front office, scheduling, billing and coding jobs at CHRISTUS Health on this list. Updated Jan 1, 2027.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -29,7 +29,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Unit Secretary - Monitoring Central Telemetry - Beaumont, TX](https://carejobs.now/jobs/christus-health/unit-secretary-monitoring-central-telemetry-beaumont-tx?utm_source=github&utm_medium=front-office-jobs-list) | Beaumont, TX |  | Dec 3 |
 | [Office Assistant - Primary Sr Health - Santa Fe, NM](https://carejobs.now/jobs/christus-health/office-assistant-primary-sr-health-santa-fe-nm?utm_source=github&utm_medium=front-office-jobs-list) | Santa Fe, NM |  | Dec 1 |
 | [Patient Access Representative - PhysMed Therapy - Shreveport, LA](https://carejobs.now/jobs/christus-health/patient-access-representative-physmed-therapy-shreveport-la?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Nov 20 |
-| [Unit Secretary - IMC MedSurgical E - San Antonio, TX](https://carejobs.now/jobs/christus-health/unit-secretary-imc-medsurgical-e-san-antonio-tx?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Nov 12 |
+| [Outpatient Coder - Coding HB - Irving, TX](https://carejobs.now/jobs/christus-health/outpatient-coder-coding-hb-irving-tx?utm_source=github&utm_medium=front-office-jobs-list) | Irving, TX |  | Nov 17 |
 | [Unit Secretary - Acute Med/Surg - Lake Charles, LA](https://carejobs.now/jobs/christus-health/unit-secretary-acute-med-surg-lake-charles-la?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Sep 29 |
 | [Billing Specialist - Lab Reference - Tyler, TX](https://carejobs.now/jobs/christus-health/billing-specialist-lab-reference-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Sep 17 |
 | [Patient Account Specialist Senior - TLRA - Houston, TX](https://carejobs.now/jobs/christus-health/patient-account-specialist-senior-tlra-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Aug 10 |

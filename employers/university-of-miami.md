@@ -5,21 +5,20 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # University of Miami: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**15 open healthcare front office, scheduling, billing and coding jobs at University of Miami on this list. Updated Dec 31, 2026.** [University of Miami on CareJobs.Now](https://carejobs.now/employers/university-of-miami?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at University of Miami on this list. Updated Jan 1, 2027.** [University of Miami on CareJobs.Now](https://carejobs.now/employers/university-of-miami?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Access Representative 3 (On-Site)](https://carejobs.now/jobs/university-of-miami/patient-access-representative-3-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Doral, FL |  | Dec 31 |
 | [Administrative Assistant (H)](https://carejobs.now/jobs/university-of-miami/administrative-assistant-h?utm_source=github&utm_medium=front-office-jobs-list) | Coral Springs and Miami, FL |  | Dec 30 |
 | [HIM Technician 1 (H)](https://carejobs.now/jobs/university-of-miami/him-technician-1-h?utm_source=github&utm_medium=front-office-jobs-list) | Medley, Deerfield Beach and 1 more, FL |  | Dec 30 |
 | [Patient Access Representative 3 (On-Site) (H)](https://carejobs.now/jobs/university-of-miami/patient-access-representative-3-on-site-h?utm_source=github&utm_medium=front-office-jobs-list) | Miami and Coral Gables, FL |  | Dec 30 |
 | [Unit Secretary, Full Time](https://carejobs.now/jobs/university-of-miami/unit-secretary-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 29 |
 | [Administrative Assistant Full Time Bascom Palmer Eye Institute Miami, FL](https://carejobs.now/jobs/university-of-miami/administrative-assistant-full-time-bascom-palmer-eye-institute-miami-fl?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 28 |
-| [Patient Access Associate - UHealth SoLé Mia](https://carejobs.now/jobs/university-of-miami/patient-access-associate-uhealth-sole-mia?utm_source=github&utm_medium=front-office-jobs-list) | North Miami, FL |  | Dec 28 |
-| [Patient Access Representative 1 (On-Site) (H)](https://carejobs.now/jobs/university-of-miami/patient-access-representative-1-on-site-h?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL |  | Dec 28 |
 | [Master Scheduler (REMOTE)](https://carejobs.now/jobs/university-of-miami/master-scheduler-remote?utm_source=github&utm_medium=front-office-jobs-list) | Medley, FL |  | Dec 22 |
 | [Sr. Administrative Assistant- Onsite](https://carejobs.now/jobs/university-of-miami/sr-administrative-assistant-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 22 |
 | [Unit Secretary, Per Diem](https://carejobs.now/jobs/university-of-miami/unit-secretary-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 22 |

@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Dent Neurologic Institute: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**5 open healthcare front office, scheduling, billing and coding jobs at Dent Neurologic Institute on this list. Updated Dec 31, 2026.** [Dent Neurologic Institute on CareJobs.Now](https://carejobs.now/employers/dent-neurologic-institute?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**5 open healthcare front office, scheduling, billing and coding jobs at Dent Neurologic Institute on this list. Updated Jan 1, 2027.** [Dent Neurologic Institute on CareJobs.Now](https://carejobs.now/employers/dent-neurologic-institute?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

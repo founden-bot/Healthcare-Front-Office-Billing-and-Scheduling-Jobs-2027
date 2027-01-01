@@ -1,26 +1,27 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Louisiana (2027)"
-description: "205 open healthcare front office, scheduling, billing and coding jobs in Louisiana, at Ochsner Health, Ochsner LSU Health System of North Louisiana, Thibodaux Regional Health System and others, with the pay each posting states. Updated every day."
+description: "203 open healthcare front office, scheduling, billing and coding jobs in Louisiana, at Ochsner Health, Ochsner LSU Health System of North Louisiana, Thibodaux Regional Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baton Rouge](../cities/baton-rouge-la.md) (18), [Shreveport](../cities/shreveport-la.md) (13), [Lake Charles](../cities/lake-charles-la.md) (12), [New Orleans](../cities/new-orleans-la.md) (12), [Lafayette](../cities/lafayette-la.md) (10), [Thibodaux](../cities/thibodaux-la.md) (7)
+By city: [Baton Rouge](../cities/baton-rouge-la.md) (17), [New Orleans](../cities/new-orleans-la.md) (14), [Shreveport](../cities/shreveport-la.md) (13), [Lake Charles](../cities/lake-charles-la.md) (12), [Lafayette](../cities/lafayette-la.md) (10), [Thibodaux](../cities/thibodaux-la.md) (8)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (126), [Medical receptionists](#medical-receptionists) (20), [Medical administrative assistants](#medical-administrative-assistants) (9), [Medical schedulers](#medical-schedulers) (12), [Health unit coordinators](#health-unit-coordinators) (10), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (7)
+Jump to: [Patient access representatives](#patient-access-representatives) (121), [Medical receptionists](#medical-receptionists) (22), [Medical administrative assistants](#medical-administrative-assistants) (10), [Medical schedulers](#medical-schedulers) (12), [Health unit coordinators](#health-unit-coordinators) (10), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (7)
 
 ## Patient access representatives
 
-**126 open in Louisiana. Updated Dec 31, 2026.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**121 open in Louisiana. Updated Jan 1, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| FMOL Health | [Patient Access Representative - Cardiology Associates](https://carejobs.now/jobs/fmol-health/patient-access-representative-cardiology-associates?utm_source=github&utm_medium=front-office-jobs-list) | Monroe, LA |  | Dec 31 |
 | CHRISTUS Health | [Patient Access Representative - Admitting - Mamou, LA](https://carejobs.now/jobs/christus-health/patient-access-representative-admitting-mamou-la?utm_source=github&utm_medium=front-office-jobs-list) | Mamou, LA |  | Dec 31 |
 | FMOL Health | [Patient Access Representative - Women's and Children's Hospital (Full-Time, 11a-11p)](https://carejobs.now/jobs/fmol-health/patient-access-representative-women-s-and-children-s-hospital-full-time-11a-11p?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Dec 30 |
 | Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Dec 30 |
@@ -30,20 +31,19 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 | Imperial Health | [Patient Access Representative - Dr. Williams, Wilder, Rasul, & Smith - Lake Charles, LA](https://carejobs.now/jobs/imperial-health/patient-access-representative-dr-williams-wilder-rasul-smith-lake-charles-la?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Dec 30 |
 | Imperial Health | [Patient Access Representative - GI Clinic - Lake Charles, LA](https://carejobs.now/jobs/imperial-health/patient-access-representative-gi-clinic-lake-charles-la?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Dec 30 |
 | LCMC Health | [Patient Access Associate (Full-time; Days) - University Medical Center](https://carejobs.now/jobs/lcmc-health/patient-access-associate-full-time-days-university-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 30 |
+| Ochsner Health | [Medical Assistant/Patient Access Rep - Occupational Health - Full Time - Elmwood](https://carejobs.now/jobs/ochsner-health/medical-assistant-patient-access-rep-occupational-health-full-time-elmwood?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 30 |
 | Ochsner LSU Health System of North Louisiana | [Patient Access Rep/Medical Assistant - St. Mary Peds. Urgent Care](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/patient-access-rep-medical-assistant-st-mary-peds-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Ochsner LSU Health System of North Louisiana | [Patient Access Rep- Ob/Gyn Specialists](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/patient-access-rep-ob-gyn-specialists?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Ochsner LSU Health System of North Louisiana | [Patient Access Rep - St. Vincent Primary Care Clinic](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/patient-access-rep-st-vincent-primary-care-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
-| FMOL Health | [Patient Access Representative - Patient Scheduling](https://carejobs.now/jobs/fmol-health/patient-access-representative-patient-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 29 |
 | Lake Charles Memorial Health System | [Patient Access Specialist](https://carejobs.now/jobs/lake-charles-memorial-health-system/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Dec 29 |
 | LCMC Health | [Patient Access Associate - Central Scheduling (Full-time; Days) - LCMC Health Westpark Campus](https://carejobs.now/jobs/lcmc-health/patient-access-associate-central-scheduling-full-time-days-lcmc-health-westpark-campus?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 29 |
 | LCMC Health | [Patient Access Associate (PRN; Days) - Flex Pool Oncology Service Line](https://carejobs.now/jobs/lcmc-health/patient-access-associate-prn-days-flex-pool-oncology-service-line?utm_source=github&utm_medium=front-office-jobs-list) | Metairie, LA |  | Dec 29 |
 | Ochsner Health | [Sr. Patient Access Rep - Pediatric Cardiology](https://carejobs.now/jobs/ochsner-health/sr-patient-access-rep-pediatric-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 29 |
 | Terrebonne General Health System | [Patient Access Representative- Endocrinology Care](https://carejobs.now/jobs/terrebonne-general-health-system/patient-access-representative-endocrinology-care?utm_source=github&utm_medium=front-office-jobs-list) | Houma, LA |  | Dec 29 |
 | Willis-Knighton Health System | [Access Associate](https://carejobs.now/jobs/willis-knighton-health-system/access-associate?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 28 |
-| Ochsner Health | [Patient Access Rep/Phlebotomist- Outpatient Diagnostic Lab- OLG Broussard - Part Time](https://carejobs.now/jobs/ochsner-health/patient-access-rep-phlebotomist-outpatient-diagnostic-lab-olg-broussard-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Dec 27 |
 | St. Tammany Health System | [Patient Access Specialist - Pre-Access Center](https://carejobs.now/jobs/st-tammany-health-system/patient-access-specialist-pre-access-center?utm_source=github&utm_medium=front-office-jobs-list) | Madisonville, LA |  | Dec 24 |
 | SWLA Center for Health Services | [Pharmacy Patient Access Representative](https://carejobs.now/jobs/swla-center-for-health-services/pharmacy-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette and Lake Charles, LA |  | Dec 23 |
-| Ochsner Health | [Patient Access Rep- OUHC Sub Specialty Clinic- Full Time](https://carejobs.now/jobs/ochsner-health/patient-access-rep-ouhc-sub-specialty-clinic-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Dec 22 |
+| Ochsner Health | [Patient Access Rep/Phlebotomist- BRACC Outpatient Diagnostic Lab- Full Time](https://carejobs.now/jobs/ochsner-health/patient-access-rep-phlebotomist-bracc-outpatient-diagnostic-lab-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Dec 22 |
 | Imperial Health | [Patient Access Representative - ENT & Allergy Clinic - Lake Charles, LA](https://carejobs.now/jobs/imperial-health/patient-access-representative-ent-allergy-clinic-lake-charles-la?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Dec 18 |
 | Lake Charles Memorial Health System | [Patient Access Representative](https://carejobs.now/jobs/lake-charles-memorial-health-system/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Moss Bluff and Lake Charles, LA |  | Dec 12 |
 | Thibodaux Regional Health System | [Registration Clerk](https://carejobs.now/jobs/thibodaux-regional-health-system/registration-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Dec 11 |
@@ -54,25 +54,27 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 
 ## Medical receptionists
 
-**20 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Nexion Health | [Receptionist - Thibodaux Healthcare & Rehab](https://carejobs.now/jobs/nexion-health/receptionist-thibodaux-healthcare-rehab?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Dec 31 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Slidell and Denham Springs, LA | $38,000-$50,400/yr | Dec 31 |
 | HealthCARE Express | [Front Desk - Shreveport, LA](https://carejobs.now/jobs/healthcare-express/front-desk-shreveport-la?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Dec 30 |
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Slidell and Denham Springs, LA | $38,000-$50,400/yr | Dec 30 |
 | Alexandria Eye & Laser Center | [Front Desk R](https://carejobs.now/jobs/alexandria-eye-and-laser-center/front-desk-r?utm_source=github&utm_medium=front-office-jobs-list) | Ville Platte and New Iberia, LA |  | Dec 28 |
 | Sono Bello | [Medical Receptionist - Patient Experience Specialist Temporary Contract](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist-temporary-contract?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA | $15.75 - $18.90/hour | Dec 22 |
 | Neuromedical Center | [IMAGING Front Desk - 1st Floor](https://carejobs.now/jobs/neuromedical-center/imaging-front-desk-1st-floor?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 17 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 17 |
 | Franklin Medical Center | [Receptionist- Full Time](https://carejobs.now/jobs/franklin-medical-center/receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Winnsboro, LA |  | Dec 17 |
 | Fast Pace Health | [Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sulphur, LA |  | Dec 16 |
-| Louisiana ENT Specialists | [Medical Front Desk](https://carejobs.now/jobs/louisiana-ent-specialists/medical-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Opelousas and Denham Springs, LA |  | Dec 15 |
+| Louisiana ENT Specialists | [Medical Front Desk](https://carejobs.now/jobs/louisiana-ent-specialists/medical-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Opelousas, LA |  | Dec 15 |
 | Prime Occupational Medicine | [Clinic Receptionist - Baton Rouge, LA](https://carejobs.now/jobs/prime-occupational-medicine/clinic-receptionist-baton-rouge-la?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 15 |
 | Prime Occupational Medicine | [Clinic Receptionist - Port Allen, LA](https://carejobs.now/jobs/prime-occupational-medicine/clinic-receptionist-port-allen-la?utm_source=github&utm_medium=front-office-jobs-list) | Port Allen, LA |  | Dec 15 |
 | Access Health Louisiana | [Front Desk/Medical Assistant](https://carejobs.now/jobs/access-health-louisiana/front-desk-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 14 |
 | Access Health Louisiana | [Front Desk Clerk-Bilingual](https://carejobs.now/jobs/access-health-louisiana/front-desk-clerk-bilingual?utm_source=github&utm_medium=front-office-jobs-list) | Kenner, LA |  | Dec 10 |
 | Mary Bird Perkins Cancer Center | [Receptionist](https://carejobs.now/jobs/mary-bird-perkins-cancer-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Covington, LA |  | Dec 9 |
 | Minden Medical Center | [Medical Office Receptionist - Women\\'s Wellness](https://carejobs.now/jobs/minden-medical-center/medical-office-receptionist-women-s-wellness?utm_source=github&utm_medium=front-office-jobs-list) | Minden, LA |  | Dec 7 |
+| Louisiana Orthopaedic Specialists | [Front Office Representative](https://carejobs.now/jobs/louisiana-orthopaedic-specialists/front-office-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Nov 25 |
 | Access Health Louisiana | [Front Desk Clerk- Ophthalmology](https://carejobs.now/jobs/access-health-louisiana/front-desk-clerk-ophthalmology?utm_source=github&utm_medium=front-office-jobs-list) | Marrero, LA |  | Nov 23 |
 | Topaz Fiscal Services | [Receptionist](https://carejobs.now/jobs/topaz-fiscal-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Shreveport, LA |  | Oct 30 |
 | The Joint Chiropractic | [Front Desk Coordinator - Lafayette, LA](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-lafayette-la?utm_source=github&utm_medium=front-office-jobs-list) | Lafayette, LA |  | Oct 29 |
@@ -81,7 +83,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 
 ## Medical administrative assistants
 
-**9 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -92,12 +94,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 | Lake Charles Memorial Health System | [Histology Administrative Assistant / Part-Time](https://carejobs.now/jobs/lake-charles-memorial-health-system/histology-administrative-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Dec 3 |
 | Community Connection Programs | [Home Care Office Assistant](https://carejobs.now/jobs/community-connection-programs/home-care-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA | $14-$18/hour | Nov 24 |
 | Carpenter Health Network | [Business Office Assistant](https://carejobs.now/jobs/carpenter-health-network/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Nov 17 |
+| Ochsner Health | [Administrative Assistant Surgical ICU- Days Jefferson Highway](https://carejobs.now/jobs/ochsner-health/administrative-assistant-surgical-icu-days-jefferson-highway?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Nov 11 |
 | Opelousas General Health System | [Department Level Secretary - Laboratory](https://carejobs.now/jobs/opelousas-general-health-system/department-level-secretary-laboratory?utm_source=github&utm_medium=front-office-jobs-list) | Opelousas, LA |  | Oct 30 |
 | Thibodaux Regional Health System | [Administrative Assistant/Medical Staff Coordinator](https://carejobs.now/jobs/thibodaux-regional-health-system/administrative-assistant-medical-staff-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Jul 16 |
 
 ## Medical schedulers
 
-**12 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -116,12 +119,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 
 ## Health unit coordinators
 
-**10 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Terrebonne General Health System | [Unit Secretary/Monitor Tech](https://carejobs.now/jobs/terrebonne-general-health-system/unit-secretary-monitor-tech?utm_source=github&utm_medium=front-office-jobs-list) | Houma, LA |  | Dec 30 |
-| Ochsner Health | [Unit Secretary - Med Surg - PRN](https://carejobs.now/jobs/ochsner-health/unit-secretary-med-surg-prn?utm_source=github&utm_medium=front-office-jobs-list) | Slidell, LA |  | Dec 29 |
 | Carpenter Health Network | [Ward Clerk - Weekends](https://carejobs.now/jobs/carpenter-health-network/ward-clerk-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Baton Rouge, LA |  | Dec 23 |
 | Ochsner Health | [Unit Secretary - Women's Services - Ochsner Westbank](https://carejobs.now/jobs/ochsner-health/unit-secretary-women-s-services-ochsner-westbank?utm_source=github&utm_medium=front-office-jobs-list) | Terrytown, LA |  | Dec 21 |
 | Ochsner Health | [Unit Secretary - Ochsner Baptist - NICU - F/T](https://carejobs.now/jobs/ochsner-health/unit-secretary-ochsner-baptist-nicu-f-t?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Dec 17 |
@@ -130,10 +132,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 | Opelousas General Health System | [Unit Secretary (PRN) - Emergency Dept](https://carejobs.now/jobs/opelousas-general-health-system/unit-secretary-prn-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Opelousas, LA |  | Nov 12 |
 | Terrebonne General Health System | [Patient Activity Coordinator/Unit Secretary](https://carejobs.now/jobs/terrebonne-general-health-system/patient-activity-coordinator-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Houma, LA |  | Oct 26 |
 | CHRISTUS Health | [Unit Secretary - Acute Med/Surg - Lake Charles, LA](https://carejobs.now/jobs/christus-health/unit-secretary-acute-med-surg-lake-charles-la?utm_source=github&utm_medium=front-office-jobs-list) | Lake Charles, LA |  | Sep 29 |
+| Ochsner Health | [Unit Secretary - Med Telemetry - -Days - Part time](https://carejobs.now/jobs/ochsner-health/unit-secretary-med-telemetry-days-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Slidell, LA |  | Sep 22 |
 
 ## Medical coders
 
-**15 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -148,14 +151,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 | LCMC Health | [Senior Inpatient DRG Coder - Remote](https://carejobs.now/jobs/lcmc-health/senior-inpatient-drg-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Louisiana |  | Oct 22 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Louisiana, LA |  | Oct 18 |
 | Northern Louisiana Medical Center | [Coder](https://carejobs.now/jobs/northern-louisiana-medical-center/coder?utm_source=github&utm_medium=front-office-jobs-list) | Ruston, LA |  | Jul 31 |
-| Ochsner Health | [Sr. Coder- Dickory- Remote](https://carejobs.now/jobs/ochsner-health/sr-coder-dickory-remote?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Jun 22 |
+| Ochsner Health | [Sr. Inpatient Coder- Remote](https://carejobs.now/jobs/ochsner-health/sr-inpatient-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | New Orleans, LA |  | Jun 22 |
 | LCMC Health | [Lead Inpatient DRG Coder - Remote](https://carejobs.now/jobs/lcmc-health/lead-inpatient-drg-coder-remote?utm_source=github&utm_medium=front-office-jobs-list) | Louisiana |  | Oct 29, 2025 |
 | Thibodaux Regional Health System | [Flex Coder II](https://carejobs.now/jobs/thibodaux-regional-health-system/flex-coder-ii?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Aug 14, 2025 |
 | Thibodaux Regional Health System | [Flex Coder III](https://carejobs.now/jobs/thibodaux-regional-health-system/flex-coder-iii?utm_source=github&utm_medium=front-office-jobs-list) | Thibodaux, LA |  | Jul 18, 2025 |
 
 ## Medical billers
 
-**6 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -168,7 +171,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (126)
 
 ## Health information technicians
 
-**7 open in Louisiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Louisiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/louisiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

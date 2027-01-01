@@ -1,26 +1,29 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in South Carolina (2027)"
-description: "221 open healthcare front office, scheduling, billing and coding jobs in South Carolina, at MUSC Health, Roper St. Francis Healthcare, AnMed and others, with the pay each posting states. Updated every day."
+description: "218 open healthcare front office, scheduling, billing and coding jobs in South Carolina, at MUSC Health, Roper St. Francis Healthcare, AnMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in South Carolina (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Charleston](../cities/charleston-sc.md) (16), [Greenville](../cities/greenville-sc.md) (14), [Columbia](../cities/columbia-sc.md) (10), [Anderson](../cities/anderson-sc.md) (9), [Spartanburg](../cities/spartanburg-sc.md) (9), [Conway](../cities/conway-sc.md) (7), [Mount Pleasant](../cities/mount-pleasant-sc.md) (7), [Summerville](../cities/summerville-sc.md) (5)
+By city: [Charleston](../cities/charleston-sc.md) (15), [Greenville](../cities/greenville-sc.md) (12), [Anderson](../cities/anderson-sc.md) (10), [Columbia](../cities/columbia-sc.md) (9), [Spartanburg](../cities/spartanburg-sc.md) (9), [Conway](../cities/conway-sc.md) (7), [Mount Pleasant](../cities/mount-pleasant-sc.md) (7), [Florence](../cities/florence-sc.md) (5), [Summerville](../cities/summerville-sc.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (116), [Medical receptionists](#medical-receptionists) (29), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (21), [Health unit coordinators](#health-unit-coordinators) (12), [Medical coders](#medical-coders) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (115), [Medical receptionists](#medical-receptionists) (29), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (20), [Health unit coordinators](#health-unit-coordinators) (12), [Medical coders](#medical-coders) (9)
 
 ## Patient access representatives
 
-**116 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.42 and $20.17, with $19.56 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**115 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.42 and $20.17, with $19.56 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant, Greenville and 4 more, SC |  | Dec 31 |
+| MUSC Health | [Financial Counselor I](https://carejobs.now/jobs/musc-health/financial-counselor-i?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, SC |  | Dec 31 |
+| MUSC Health | [Patient Access Representative I](https://carejobs.now/jobs/musc-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Orangeburg, North Charleston and 2 more, SC |  | Dec 31 |
 | Spartanburg Regional Healthcare System | [PT Rep-Patient Access - EMS](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/pt-rep-patient-access-ems?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | Respire Homecare Services | [Documentation & Prior Authorization Specialist](https://carejobs.now/jobs/respire-homecare-services/documentation-prior-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC | $20-24/hour | Dec 30 |
 | Spartanburg Regional Healthcare System | [Patient Access Rep-Cherokee Medical Center](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/patient-access-rep-cherokee-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | Gaffney, SC |  | Dec 30 |
@@ -28,17 +31,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 | Roper St. Francis Healthcare | [Patient Services Representative - Partners OBGYN - Berkeley Medical Office Building](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-partners-obgyn-berkeley-medical-office-building?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, SC |  | Dec 30 |
 | Shriners Children's | [Patient Registrar](https://carejobs.now/jobs/shriners-childrens/patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 30 |
 | McLeod Health | [Patient Access Rep (As Needed All Shifts) - Seacoast](https://carejobs.now/jobs/mcleod-health/patient-access-rep-as-needed-all-shifts-seacoast?utm_source=github&utm_medium=front-office-jobs-list) | Little River, SC |  | Dec 29 |
+| Flagship Specialty Partners | [Patient Experience Coordinator](https://carejobs.now/jobs/flagship-specialty-partners/patient-experience-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | West Columbia and Anderson, SC |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, SC |  | Dec 29 |
 | MUSC Health | [Financial Counselor - MUSCP](https://carejobs.now/jobs/musc-health/financial-counselor-muscp?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Dec 29 |
-| MUSC Health | [Patient Access Coordinator](https://carejobs.now/jobs/musc-health/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 29 |
-| MUSC Health | [Patient Access Representative I](https://carejobs.now/jobs/musc-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | North Charleston, Orangeburg and 2 more, SC |  | Dec 29 |
 | Bon Secours | [Patient Services Representative - Physician Practice - Palmetto Greenville Urology](https://carejobs.now/jobs/bon-secours/patient-services-representative-physician-practice-palmetto-greenville-urology?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 28 |
 | Bon Secours | [Patient Services Representative - Physician Practice - Premier Family Medicine](https://carejobs.now/jobs/bon-secours/patient-services-representative-physician-practice-premier-family-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 28 |
 | Bon Secours | [Patient Services Representative - Physician Practice - Upstate Cardiology](https://carejobs.now/jobs/bon-secours/patient-services-representative-physician-practice-upstate-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 28 |
 | Roper St. Francis Healthcare | [Patient Services Representative - Coastal Cardiology - West Ashley](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-coastal-cardiology-west-ashley?utm_source=github&utm_medium=front-office-jobs-list) | Charleston, SC |  | Dec 28 |
 | Roper St. Francis Healthcare | [Patient Services Representative - Oncology - Multiple Locations](https://carejobs.now/jobs/roper-st-francis-healthcare/patient-services-representative-oncology-multiple-locations?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant and Charleston, SC |  | Dec 28 |
-| Crossroads Treatment Centers | [Team Lead, Patient Access Contact Center](https://carejobs.now/jobs/crossroads-treatment-centers/team-lead-patient-access-contact-center?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 24 |
-| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant, Greenville and 4 more, SC |  | Dec 23 |
 | Ensemble Health Partners | [Patient Access Specialist - PRN](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Summerville, SC |  | Dec 23 |
 | Tidelands Health | [Patient Services Representative I/Rehabilitation Technician](https://carejobs.now/jobs/tidelands-health/patient-services-representative-i-rehabilitation-technician?utm_source=github&utm_medium=front-office-jobs-list) | Conway, Georgetown and 1 more, SC |  | Dec 23 |
 | Tidelands Health | [Clinical Patient Services Representative](https://carejobs.now/jobs/tidelands-health/clinical-patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
@@ -54,18 +54,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 
 ## Medical receptionists
 
-**29 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.00 and $18.25, with $15.50 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**29 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.00 and $17.00, with $15.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Columbia and Spartanburg, SC | $38,000-$50,400/yr | Dec 30 |
+| Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC | $38,000-$50,400/yr | Dec 31 |
+| Trusted Results Therapy Group | [Mental Health Front Desk Receptionist](https://carejobs.now/jobs/trusted-results-therapy-group/mental-health-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant, SC |  | Dec 31 |
 | The Joint Chiropractic | [Front Desk Receptionist/ Wellness Coordinator](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-receptionist-wellness-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC | $14-$18/hr | Dec 29 |
 | PACS Group | [Receptionist / Medical Records Assistant](https://carejobs.now/jobs/pacs-group/receptionist-medical-records-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC | $18-$20/hour | Dec 28 |
 | Premise Health | [Medical Office Receptionist](https://carejobs.now/jobs/premise-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Greer, SC |  | Dec 22 |
 | Lone Peak Dental Group | [Dental Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Myrtle Beach, SC |  | Dec 19 |
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Fort Mill, SC](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-fort-mill-sc?utm_source=github&utm_medium=front-office-jobs-list) | Fort Mill, SC |  | Dec 17 |
 | PruittHealth | [Receptionist HCC](https://carejobs.now/jobs/pruitthealth/receptionist-hcc?utm_source=github&utm_medium=front-office-jobs-list) | Ridgeway, SC |  | Dec 17 |
-| Trusted Results Therapy Group | [Mental Health Front Desk Receptionist (4pm-8pm, M-F, Some Saturdays)](https://carejobs.now/jobs/trusted-results-therapy-group/mental-health-front-desk-receptionist-4pm-8pm-m-f-some-saturdays?utm_source=github&utm_medium=front-office-jobs-list) | Mount Pleasant, SC | $18-$22/hr | Dec 17 |
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Spartanburg, SC](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-spartanburg-sc?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC |  | Dec 16 |
 | ScionHealth | [Receptionist - Pulmonology](https://carejobs.now/jobs/scionhealth/receptionist-pulmonology?utm_source=github&utm_medium=front-office-jobs-list) | Hartsville, SC |  | Dec 16 |
 | Guardian Dentistry Partners | [Dental Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/dental-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Spartanburg, SC |  | Dec 15 |
@@ -85,7 +85,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 
 ## Medical administrative assistants
 
-**33 open in South Carolina. Updated Dec 31, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in South Carolina. Updated Jan 1, 2027.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -105,11 +105,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 
 ## Medical schedulers
 
-**21 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.40 and $22.88, with $22.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.40 and $22.88, with $22.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bon Secours | [Scheduling Specialist - St. Francis Breast Health Specialists, PT](https://carejobs.now/jobs/bon-secours/scheduling-specialist-st-francis-breast-health-specialists-pt?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, SC |  | Dec 28 |
 | MUSC Health | [Clinic Scheduler](https://carejobs.now/jobs/musc-health/clinic-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | PPCP Appian and Charleston, SC |  | Dec 23 |
 | Tidelands Health | [Patient Scheduler ll](https://carejobs.now/jobs/tidelands-health/patient-scheduler-ll?utm_source=github&utm_medium=front-office-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
 | UnitedHealth Group | [Patient Services Scheduler Home Health](https://carejobs.now/jobs/unitedhealth-group/patient-services-scheduler-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC | $16.95 to $25.45 per hour | Dec 18 |
@@ -133,7 +132,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 
 ## Health unit coordinators
 
-**12 open in South Carolina. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in South Carolina. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -149,11 +148,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 
 ## Medical coders
 
-**10 open in South Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in South Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BayCare Health System | [Advanced Inpatient Coder Specialist (REMOTE)](https://carejobs.now/jobs/baycare-health-system/advanced-inpatient-coder-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Columbia, SC |  | Dec 18 |
 | Spartanburg Regional Healthcare System | [Certified Procedures Coder Ortho & Spine Surgery Pelham](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/certified-procedures-coder-ortho-spine-surgery-pelham?utm_source=github&utm_medium=front-office-jobs-list) | Greer, SC |  | Dec 14 |
 | AnMed | [Coder I - Professional](https://carejobs.now/jobs/anmed/coder-i-professional?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC |  | Dec 3 |
 | Prisma Health | [Ambulatory Coder III, FT, Days, - Remote](https://carejobs.now/jobs/prisma-health/ambulatory-coder-iii-ft-days-remote?utm_source=github&utm_medium=front-office-jobs-list) | Greenville and Columbia, SC |  | Oct 22 |
@@ -162,5 +160,5 @@ Jump to: [Patient access representatives](#patient-access-representatives) (116)
 | AnMed | [Coder II - Hospital](https://carejobs.now/jobs/anmed/coder-ii-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC |  | Sep 30 |
 | Conway Medical Center | [Coding Specialist III](https://carejobs.now/jobs/conway-medical-center/coding-specialist-iii?utm_source=github&utm_medium=front-office-jobs-list) | Conway, SC |  | Aug 11 |
 | McLeod Health | [Inpatient Coder/Abstractor - Health Information Management](https://carejobs.now/jobs/mcleod-health/inpatient-coder-abstractor-health-information-management?utm_source=github&utm_medium=front-office-jobs-list) | Florence, SC |  | Jul 23 |
-| McLeod Health | [Inpatient Coder/Abstractor Sr - Health Information Management](https://carejobs.now/jobs/mcleod-health/inpatient-coder-abstractor-sr-health-information-management?utm_source=github&utm_medium=front-office-jobs-list) | South Carolina |  | Jul 22 |
+| McLeod Health | [Inpatient Coder/Abstractor Sr - Health Information Management](https://carejobs.now/jobs/mcleod-health/inpatient-coder-abstractor-sr-health-information-management?utm_source=github&utm_medium=front-office-jobs-list) | Florence, SC |  | Jul 22 |
 
