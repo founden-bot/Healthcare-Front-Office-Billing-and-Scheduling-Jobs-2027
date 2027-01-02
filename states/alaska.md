@@ -72,12 +72,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Internal Medicine Associates | [Patient Care Coordinator/Scheduler](https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $21/hour | Oct 19 |
 | Providence | [Procedural Scheduler - PeriOp - Providence Anchorage](https://carejobs.now/jobs/providence/procedural-scheduler-periop-providence-anchorage?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $22.44-$34.33/hr | Dec 19 |
 | Foundation Health Partners | [Registration & Scheduling Representative I - Osteopathic Manipulative Medicine Clinic](https://carejobs.now/jobs/foundation-health/registration-scheduling-representative-i-osteopathic-manipulative-medicine-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Fairbanks, AK | $20 to $26.75 hourly | Dec 10 |
 | Foundation Health Partners | [Registration & Scheduling Representative I - TVC 1st Care Clinic](https://carejobs.now/jobs/foundation-health/registration-scheduling-representative-i-tvc-1st-care-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Fairbanks, AK | $20 to $26.75 hourly | Dec 8 |
 | Foundation Health Partners | [Registration & Scheduling Representative I - Cardiology Clinic](https://carejobs.now/jobs/foundation-health/registration-scheduling-representative-i-cardiology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Fairbanks, AK |  | Dec 2 |
 | Alaska Native Tribal Health Consortium | [Senior Staffing and Scheduling Specialist](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/senior-staffing-and-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK |  | Oct 21 |
-| Internal Medicine Associates | [Patient Care Coordinator/Scheduler](https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $21/hour | Oct 19 |
 
 ## Medical billers
 

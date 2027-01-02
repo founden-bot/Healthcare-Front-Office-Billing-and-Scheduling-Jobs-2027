@@ -5253,19 +5253,6 @@
    "url": "https://carejobs.now/jobs/primary-health-care/patient-access-representative-ii-marshalltown-clinic?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
-   "title": "PRN Patient Access Representative - Louisburg, Ks",
-   "employer": "The University of Kansas Health System",
-   "kinds": [
-    "patient-access-representative"
-   ],
-   "where": "Louisburg, KS",
-   "states": [
-    "KS"
-   ],
-   "posted_on": "2026-10-23",
-   "url": "https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-patient-access-representative-louisburg-ks?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
    "title": "Rehab Registration Clerk",
    "employer": "The University of Kansas Health System",
    "kinds": [
@@ -5569,6 +5556,20 @@
    "pay": "$17/hour",
    "posted_on": "2025-10-14",
    "url": "https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-overland-park-north?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Patient Experience Coordinator (Overland Park Central)",
+   "employer": "TVG-Medulla (Chiro One)",
+   "kinds": [
+    "patient-access-representative"
+   ],
+   "where": "Overland Park, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$17/hour",
+   "posted_on": "2025-10-14",
+   "url": "https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-overland-park-central?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Registration Clerk",
@@ -23821,6 +23822,32 @@
    "url": "https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Medical Receptionist - Willing to Train! - Columbus, OH",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Columbus, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
+   "title": "Medical Receptionist - Columbus, OH",
+   "employer": "EyeCare Partners",
+   "kinds": [
+    "medical-receptionist"
+   ],
+   "where": "Columbus, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Medical Receptionist",
    "employer": "The US Oncology Network",
    "kinds": [
@@ -23833,19 +23860,6 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Medical Receptionist - Willing to Train! - Columbus, OH",
-   "employer": "EyeCare Partners",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Columbus, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-01",
-   "url": "https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist (Voice Center)",
@@ -24064,20 +24078,6 @@
    "pay": "$13.89/hr",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/holzer-health-system/receptionist-centralized-scheduling-remote-hybrid-or-on-site?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Receptionist",
-   "employer": "Oaks of Brecksville",
-   "kinds": [
-    "medical-receptionist"
-   ],
-   "where": "Brecksville, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$15/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/oaks-of-brecksville/receptionist?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Medical Receptionist - Willing to Train! - Oklahoma City, OK",
@@ -37303,6 +37303,20 @@
    "url": "https://carejobs.now/jobs/childrens-of-alabama/surgical-services-flow-and-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
+   "title": "Patient Care Coordinator/Scheduler",
+   "employer": "Internal Medicine Associates",
+   "kinds": [
+    "medical-scheduler"
+   ],
+   "where": "Anchorage, AK",
+   "states": [
+    "AK"
+   ],
+   "pay": "$21/hour",
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
+  },
+  {
    "title": "Procedural Scheduler - PeriOp - Providence Anchorage",
    "employer": "Providence",
    "kinds": [
@@ -37369,20 +37383,6 @@
    ],
    "posted_on": "2026-10-21",
    "url": "https://carejobs.now/jobs/alaska-native-tribal-health-consortium/senior-staffing-and-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list"
-  },
-  {
-   "title": "Patient Care Coordinator/Scheduler",
-   "employer": "Internal Medicine Associates",
-   "kinds": [
-    "medical-scheduler"
-   ],
-   "where": "Anchorage, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": "$21/hour",
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list"
   },
   {
    "title": "Outpatient Scheduler (Full Time) - Centralized Scheduling",

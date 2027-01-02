@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The University of Kansas Health System: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at The University of Kansas Health System on this list. Updated Jan 1, 2027.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at The University of Kansas Health System on this list. Updated Jan 1, 2027.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PRN Patient Access Representative - Louisburg, Ks](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-patient-access-representative-louisburg-ks?utm_source=github&utm_medium=front-office-jobs-list) | Louisburg, KS |  | Oct 23 |
 | [Outpatient Oncology - Unit Coordinator](https://carejobs.now/jobs/the-university-of-kansas-health-system/outpatient-oncology-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS |  | Jan 1 |
 | [Rehab Registration Clerk](https://carejobs.now/jobs/the-university-of-kansas-health-system/rehab-registration-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS |  | Jan 1 |
 | [Unit Secretary - Behavioral Health](https://carejobs.now/jobs/the-university-of-kansas-health-system/unit-secretary-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Jan 1 |

@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Overland Park](../cities/overland-park-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (8), [Olathe](../cities/olathe-ks.md) (8), [Topeka](../cities/topeka-ks.md) (6), [Wichita](../cities/wichita-ks.md) (6), [Prairie Village](../cities/prairie-village-ks.md) (5)
+By city: [Overland Park](../cities/overland-park-ks.md) (11), [Kansas City](../cities/kansas-city-ks.md) (8), [Olathe](../cities/olathe-ks.md) (8), [Topeka](../cities/topeka-ks.md) (6), [Wichita](../cities/wichita-ks.md) (6), [Prairie Village](../cities/prairie-village-ks.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (59), [Medical receptionists](#medical-receptionists) (19), [Medical administrative assistants](#medical-administrative-assistants) (11), [Medical schedulers](#medical-schedulers) (10), [Health unit coordinators](#health-unit-coordinators) (17), [Medical billers](#medical-billers) (5)
 
@@ -21,7 +21,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [PRN Patient Access Representative - Louisburg, Ks](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-patient-access-representative-louisburg-ks?utm_source=github&utm_medium=front-office-jobs-list) | Louisburg, KS |  | Oct 23 |
 | The University of Kansas Health System | [Rehab Registration Clerk](https://carejobs.now/jobs/the-university-of-kansas-health-system/rehab-registration-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS |  | Jan 1 |
 | William Newton Hospital - Winfield, Kansas | [Patient Access Representative - Hospital Front Desk](https://carejobs.now/jobs/william-newton-hospital-winfield-kansas/patient-access-representative-hospital-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, KS |  | Dec 31 |
 | Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Dec 31 |
@@ -51,6 +50,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 | The US Oncology Network | [Patient Financial Counselor](https://carejobs.now/jobs/the-us-oncology-network/patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS |  | Jul 30 |
 | Citizens Health | [Registration Clerk](https://carejobs.now/jobs/citizens-health/registration-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Colby, KS |  | May 20 |
 | TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Overland Park North)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-overland-park-north?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $17/hour | Oct 14, 2025 |
+| TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Overland Park Central)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-overland-park-central?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $17/hour | Oct 14, 2025 |
 
 ## Medical receptionists
 

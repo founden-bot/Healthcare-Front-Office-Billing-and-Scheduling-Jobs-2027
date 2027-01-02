@@ -5,7 +5,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # EyeCare Partners: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**23 open healthcare front office, scheduling, billing and coding jobs at EyeCare Partners on this list. Updated Jan 1, 2027.** [EyeCare Partners on CareJobs.Now](https://carejobs.now/employers/eyecare-partners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**24 open healthcare front office, scheduling, billing and coding jobs at EyeCare Partners on this list. Updated Jan 1, 2027.** [EyeCare Partners on CareJobs.Now](https://carejobs.now/employers/eyecare-partners?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -17,6 +17,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Receptionist - Largo, FL](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 19 |
 | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | [Medical Receptionist - Patient Coordinator -Full-Time, Benefits Offered - Walker, MI](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-patient-coordinator-full-time-benefits-offered-walker-mi?utm_source=github&utm_medium=front-office-jobs-list) | Walker, MI |  | Dec 13 |
+| [Medical Receptionist - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
 | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
 | [Medical Receptionist - Willing to Train! - Leawood, KS](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-leawood-ks?utm_source=github&utm_medium=front-office-jobs-list) | Leawood, KS |  | Nov 12 |
 | [Medical Receptionist - PRN - Elizabethtown, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-prn-elizabethtown-ky?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, KY |  | Nov 5 |

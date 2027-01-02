@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (36), [Cincinnati](../cities/cincinnati-oh.md) (26), [Cleveland](../cities/cleveland-oh.md) (14), [Lima](../cities/lima-oh.md) (9), [Akron](../cities/akron-oh.md) (7), [Toledo](../cities/toledo-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6), [Norwood](../cities/norwood-oh.md) (6), [West Chester Township](../cities/west-chester-township-oh.md) (6), [Westerville](../cities/westerville-oh.md) (6), [Youngstown](../cities/youngstown-oh.md) (5)
+By city: [Columbus](../cities/columbus-oh.md) (37), [Cincinnati](../cities/cincinnati-oh.md) (26), [Cleveland](../cities/cleveland-oh.md) (14), [Lima](../cities/lima-oh.md) (9), [Akron](../cities/akron-oh.md) (7), [Toledo](../cities/toledo-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6), [Norwood](../cities/norwood-oh.md) (6), [West Chester Township](../cities/west-chester-township-oh.md) (6), [Westerville](../cities/westerville-oh.md) (6), [Youngstown](../cities/youngstown-oh.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (230), [Medical receptionists](#medical-receptionists) (107), [Medical administrative assistants](#medical-administrative-assistants) (67), [Medical schedulers](#medical-schedulers) (65), [Health unit coordinators](#health-unit-coordinators) (49), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (26), [Health information technicians](#health-information-technicians) (7)
 
@@ -58,8 +58,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
+| EyeCare Partners | [Medical Receptionist - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
+| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
 | Southwest Ohio ENT Specialists | [Medical Receptionist (Voice Center)](https://carejobs.now/jobs/southwest-ohio-ent-specialists/medical-receptionist-voice-center?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, OH | $16-$18/hr | Oct 19 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Medina and Columbus, OH |  | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Akron and Columbus, OH |  | Dec 31 |
@@ -87,7 +88,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | Face Forward Aesthetics | [Part-Time Front Desk Coordinator - Grandview](https://carejobs.now/jobs/face-forward-aesthetics/part-time-front-desk-coordinator-grandview?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $17.00 to $19.00 per hour | Dec 28 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfield, West Chester Township and 3 more, OH |  | Dec 28 |
 | Holzer Health System | [Receptionist - Centralized Scheduling (Remote, Hybrid or On-Site)](https://carejobs.now/jobs/holzer-health-system/receptionist-centralized-scheduling-remote-hybrid-or-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Bidwell, OH | $13.89/hr | Dec 28 |
-| Oaks of Brecksville | [Receptionist](https://carejobs.now/jobs/oaks-of-brecksville/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brecksville, OH | $15/hr | Dec 28 |
 
 ## Medical administrative assistants
 

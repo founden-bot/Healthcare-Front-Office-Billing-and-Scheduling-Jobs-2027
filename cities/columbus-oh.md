@@ -1,11 +1,11 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Columbus, OH (2027)"
-description: "36 open healthcare front office, scheduling, billing and coding jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
+description: "37 open healthcare front office, scheduling, billing and coding jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Columbus, OH (2027)
 
-**36 open healthcare front office, scheduling, billing and coding jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**37 open healthcare front office, scheduling, billing and coding jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "36 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| EyeCare Partners | [Medical Receptionist - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 1 |
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 1 |
 | Bickford Senior Living | [Administrative Assistant - Columbus, OH](https://carejobs.now/jobs/bickford-senior-living/administrative-assistant-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | $16-$18.5/hr | Jan 1 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |

@@ -13,6 +13,7 @@ description: "22 open healthcare front office, scheduling, billing and coding jo
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Internal Medicine Associates | [Patient Care Coordinator/Scheduler](https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $21/hour | Oct 19 |
 | Providence | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $15.40-$34.69/hr | Dec 31 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
 | Alaska Native Tribal Health Consortium | [Medical Billing Specialist II - Patient Lodging, Hotel Billing](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/medical-billing-specialist-ii-patient-lodging-hotel-billing?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
@@ -30,7 +31,6 @@ description: "22 open healthcare front office, scheduling, billing and coding jo
 | Hearts and Hands of Care | [Administrative Assistant / Front Desk](https://carejobs.now/jobs/hearts-and-hands-of-care/administrative-assistant-front-desk?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 29 |
 | Alaska Native Tribal Health Consortium | [Senior Staffing and Scheduling Specialist](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/senior-staffing-and-scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Oct 21 |
 | Internal Medicine Associates | [Front Desk Receptionist](https://carejobs.now/jobs/internal-medicine-associates/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18-$24/hr | Oct 19 |
-| Internal Medicine Associates | [Patient Care Coordinator/Scheduler](https://carejobs.now/jobs/internal-medicine-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $21/hour | Oct 19 |
 | btyDENTAL (Anchorage, AK) | [Administrative Assistant 12302026](https://carejobs.now/jobs/btydental-anchorage-ak/administrative-assistant-12302026?utm_source=github&utm_medium=front-office-jobs-list) | $18-$30/hr | Sep 8 |
 | btyDENTAL (Anchorage, AK) | [Administrative Assistant/ Clinic Assistant 12302026](https://carejobs.now/jobs/btydental-anchorage-ak/administrative-assistant-clinic-assistant-12302026?utm_source=github&utm_medium=front-office-jobs-list) | $18-$30/hr | Sep 8 |
 | TVG-Medulla (Chiro One) | [Patient Experience Coordinator (Anchorage Diamond)](https://carejobs.now/jobs/tvg-medulla-chiro-one/patient-experience-coordinator-anchorage-diamond?utm_source=github&utm_medium=front-office-jobs-list) | $20 - $21/hour | Sep 3, 2025 |
