@@ -1,39 +1,37 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Virginia (2027)"
-description: "298 open healthcare front office, scheduling, billing and coding jobs in Virginia, at VCU Health, Riverside Health, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "296 open healthcare front office, scheduling, billing and coding jobs in Virginia, at VCU Health, Riverside Health, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (16), [Norfolk](../cities/norfolk-va.md) (12), [Newport News](../cities/newport-news-va.md) (10), [Virginia Beach](../cities/virginia-beach-va.md) (8), [Arlington](../cities/arlington-va.md) (7), [Alexandria](../cities/alexandria-va.md) (6), [Fairfax](../cities/fairfax-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Mechanicsville](../cities/mechanicsville-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (17), [Norfolk](../cities/norfolk-va.md) (12), [Newport News](../cities/newport-news-va.md) (10), [Virginia Beach](../cities/virginia-beach-va.md) (8), [Arlington](../cities/arlington-va.md) (7), [Alexandria](../cities/alexandria-va.md) (6), [Fredericksburg](../cities/fredericksburg-va.md) (6), [Mechanicsville](../cities/mechanicsville-va.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (122), [Medical receptionists](#medical-receptionists) (94), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (25), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (6), [Medical billers](#medical-billers) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (120), [Medical receptionists](#medical-receptionists) (94), [Medical administrative assistants](#medical-administrative-assistants) (32), [Medical schedulers](#medical-schedulers) (25), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (6), [Medical billers](#medical-billers) (5)
 
 ## Patient access representatives
 
-**122 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.43 and $20.71, with $20.71 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**120 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.34 and $20.71, with $20.71 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Inova | [Patient Access Associate Inova Fairfax-Mixed Departments](https://carejobs.now/jobs/inova/patient-access-associate-inova-fairfax-mixed-departments?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA | $19.12-$31.17/hr | Jan 1 |
 | LifePoint Health | [Patient Access Coordinator - PRN - Emergency Dept](https://carejobs.now/jobs/lifepoint-health/patient-access-coordinator-prn-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Danville, VA |  | Dec 31 |
-| Inova | [Patient Access Associate- Healthplex](https://carejobs.now/jobs/inova/patient-access-associate-healthplex?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, VA | $19.12-$31.17/hr | Dec 31 |
 | CORA Physical Therapy | [Patient Services Coordinator - Midlothian, VA](https://carejobs.now/jobs/cora-physical-therapy/patient-services-coordinator-midlothian-va?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, VA |  | Dec 31 |
 | Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Suffolk, Portsmouth and 3 more, VA |  | Dec 31 |
 | CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Petersburg, Newport News and 2 more, VA |  | Dec 30 |
 | Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, VA | $40,000-$57,500/yr | Dec 30 |
-| Inova | [Patient Access Specialist Sr](https://carejobs.now/jobs/inova/patient-access-specialist-sr?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA | $22.76-$37.1/hr | Dec 29 |
-| Inova | [Patient Access Specialist](https://carejobs.now/jobs/inova/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, Leesburg and 2 more, VA | $20.3-$33.09/hr | Dec 29 |
 | Bon Secours | [Patient Services Representative - Physician Practice - St. Mary's Hospital](https://carejobs.now/jobs/bon-secours/patient-services-representative-physician-practice-st-mary-s-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA | $16.76 - $24.65/hour | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kilmarnock, Christiansburg and 3 more, VA |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist - Full Time](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Newport News and Winchester, VA | $16.83-$21.88/hr | Dec 29 |
-| Patient First | [Patient Service Representative](https://carejobs.now/jobs/patient-first/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stafford, Manassas and 9 more, VA |  | Dec 28 |
+| Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Petersburg and Richmond, VA | $18.65-$25/hr | Dec 29 |
+| Patient First | [Patient Service Representative](https://carejobs.now/jobs/patient-first/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Manassas, Fredericksburg and 7 more, VA |  | Dec 28 |
 | Arete Health | [Patient Experience Coordinator](https://carejobs.now/jobs/arete-health/patient-experience-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Herndon, VA | $17.00 - $20.00/hour | Dec 28 |
 | Bon Secours | [Patient Services Representative - Physician Practice - Neuroscience Center](https://carejobs.now/jobs/bon-secours/patient-services-representative-physician-practice-neuroscience-center?utm_source=github&utm_medium=front-office-jobs-list) | Suffix, VA | $16.76 - $24.65/hour | Dec 24 |
 | Children's Hospital of The King's Daughters | [Patient Registration Technician](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/patient-registration-technician?utm_source=github&utm_medium=front-office-jobs-list) | Newport News and Norfolk, VA | $17.01-$25.52/hr | Dec 24 |
@@ -51,17 +49,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 | Riverside Health | [Patient Access Representative (Emergency Department)](https://carejobs.now/jobs/riverside-health/patient-access-representative-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Newport News, VA | $16.20 - $21.08/Hourly | Dec 17 |
 | The US Oncology Network | [Patient Services Coordinator](https://carejobs.now/jobs/the-us-oncology-network/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Newport News, Williamsburg and 1 more, VA |  | Dec 16 |
 | Forefront Dermatology | [Patient Service Representative](https://carejobs.now/jobs/forefront-dermatology/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA |  | Dec 16 |
+| The US Oncology Network | [Patient Service Representative](https://carejobs.now/jobs/the-us-oncology-network/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Leesburg and Vienna, VA |  | Dec 16 |
+| Patient First | [Patient Service Coordinator](https://carejobs.now/jobs/patient-first/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Virginia Beach, VA | $24-$31/hr | Dec 16 |
 
 ## Medical receptionists
 
-**94 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.00, with $17.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**94 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.00, with $17.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, Norfolk and 1 more, VA |  | Dec 30 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Midlothian, VA |  | Dec 28 |
 | American Family Care | [Medical Receptionist-PRN](https://carejobs.now/jobs/american-family-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Dale City and Woodbridge, VA |  | Sep 23 |
-| Trusted Doctors | [Medical Receptionist](https://carejobs.now/jobs/trusted-doctors/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA | $19-$21/hr | Jun 4 |
 | Lone Peak Dental Group | [Front Desk Coordinator](https://carejobs.now/jobs/lone-peak-dental-group/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Woodbridge, VA |  | Jan 1 |
 | Silverado | [Full Time Receptionist (AM)](https://carejobs.now/jobs/silverado/full-time-receptionist-am?utm_source=github&utm_medium=front-office-jobs-list) | Alexandria, VA | $17-$21/hr | Dec 31 |
 | EHG | [Receptionist](https://carejobs.now/jobs/ehg/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Suffolk, VA | $17/hr | Dec 31 |
@@ -71,7 +70,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 | Saber Health Group | [Receptionist](https://carejobs.now/jobs/saber-health-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mechanicsville and Charlottesville, VA | $14-$19/hr | Dec 30 |
 | StrideCare | [Front Office Associate](https://carejobs.now/jobs/stridecare/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Henrico, VA |  | Dec 29 |
 | Allegro Senior Living | [Concierge / Receptionist](https://carejobs.now/jobs/allegro-senior-living/concierge-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlottesville and Orange, VA | $17-$18/hr | Dec 29 |
-| Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, Virginia Beach and 1 more, VA |  | Dec 29 |
+| Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salem, Fredericksburg and 1 more, VA |  | Dec 29 |
 | August Healthcare at Richmond | [Receptionist](https://carejobs.now/jobs/august-healthcare-at-richmond/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Richmond, VA |  | Dec 29 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, Alexandria and 2 more, VA |  | Dec 28 |
 | One Medical | [Medical Receptionist](https://carejobs.now/jobs/one-medical/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Reston, VA | $21.50 per hour | Dec 28 |
@@ -88,10 +87,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Ashburn, VA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-ashburn-va?utm_source=github&utm_medium=front-office-jobs-list) | Ashburn, VA |  | Dec 17 |
 | EVMS | [Medical Receptionist](https://carejobs.now/jobs/evms/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Norfolk, VA |  | Dec 17 |
 | Burke Health & Rehabilitation Center | [Receptionist / Service Ambassador](https://carejobs.now/jobs/burke-health-and-rehabilitation-center/receptionist-service-ambassador?utm_source=github&utm_medium=front-office-jobs-list) | Burke, VA |  | Dec 17 |
+| Concentra | [Front Office Specialist](https://carejobs.now/jobs/concentra/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Sterling, VA |  | Dec 16 |
 
 ## Medical administrative assistants
 
-**32 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.76 and $23.76, with $21.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**32 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.76 and $23.76, with $21.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 
 ## Medical schedulers
 
-**25 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.85 and $22.78, with $22.12 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.85 and $22.78, with $22.12 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -157,7 +157,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 
 ## Health unit coordinators
 
-**14 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.61 and $21.69, with $19.61 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.61 and $21.69, with $19.61 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 
 ## Medical coders
 
-**6 open in Virginia. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Virginia. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -189,7 +189,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (122)
 
 ## Medical billers
 
-**5 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $21.25, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.00 and $21.25, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/virginia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

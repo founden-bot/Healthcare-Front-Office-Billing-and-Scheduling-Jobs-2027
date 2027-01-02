@@ -5,9 +5,9 @@ description: "6 open healthcare front office, scheduling, billing and coding job
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Boise, ID (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs in Boise, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/idaho?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/idaho?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open healthcare front office, scheduling, billing and coding jobs in Boise, ID, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Idaho: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/idaho?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/idaho?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

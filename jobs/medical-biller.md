@@ -1,15 +1,15 @@
 ---
 title: "Medical Biller Jobs by State (2027)"
-description: "414 open jobs for medical billers, by state, with the pay each posting states. Updated every day."
+description: "413 open jobs for medical billers, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Biller Jobs by State (2027)
 
-**414 open in 29 states. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $20.86 and $25.20, with $23.35 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-biller?utm_source=github&utm_medium=front-office-jobs-list).
+**413 open in 29 states. Updated Jan 2, 2027.** Half of the hourly pay in the postings is between $20.68 and $25.20, with $23.34 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-biller?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/medical-biller?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -26,7 +26,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Colorado](../states/colorado.md) | 6 | $21.26 to $23.78 |
 | [Connecticut](../states/connecticut.md) | 6 |  |
 | [Florida](../states/florida.md) | 29 | $18.00 to $24.00 |
-| [Georgia](../states/georgia.md) | 15 | $20.38 to $22.00 |
+| [Georgia](../states/georgia.md) | 15 | $20.00 to $21.50 |
 | [Illinois](../states/illinois.md) | 8 | $20.94 to $23.29 |
 | [Indiana](../states/indiana.md) | 8 |  |
 | [Iowa](../states/iowa.md) | 12 | $20.95 to $23.03 |
@@ -39,13 +39,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Minnesota](../states/minnesota.md) | 6 | $23.00 to $24.14 |
 | [Missouri](../states/missouri.md) | 12 |  |
 | [New Jersey](../states/new-jersey.md) | 22 | $21.93 to $27.13 |
-| [New York](../states/new-york.md) | 37 | $20.20 to $24.61 |
-| [North Carolina](../states/north-carolina.md) | 16 |  |
+| [New York](../states/new-york.md) | 38 | $20.20 to $24.61 |
+| [North Carolina](../states/north-carolina.md) | 15 |  |
 | [Ohio](../states/ohio.md) | 26 | $18.00 to $18.52 |
 | [Pennsylvania](../states/pennsylvania.md) | 12 | $18.75 to $21.02 |
 | [Rhode Island](../states/rhode-island.md) | 8 |  |
 | [Tennessee](../states/tennessee.md) | 12 |  |
-| [Texas](../states/texas.md) | 27 | $18.00 to $22.94 |
+| [Texas](../states/texas.md) | 26 | $18.00 to $22.94 |
 | [Virginia](../states/virginia.md) | 5 | $21.00 to $21.25 |
 | [Wisconsin](../states/wisconsin.md) | 8 |  |
 
@@ -56,18 +56,18 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Bickford Senior Living | [Pharmacy Billing Associate - Sioux City, IA](https://carejobs.now/jobs/bickford-senior-living/pharmacy-billing-associate-sioux-city-ia?utm_source=github&utm_medium=front-office-jobs-list) | Sioux City, IA |  | Jan 1 |
-| Right at Home Peachtree City | [Admin Assist & Billing Specialist - Home Care - Same Day Pay - Ben Pkg](https://carejobs.now/jobs/right-at-home-peachtree-city/admin-assist-billing-specialist-home-care-same-day-pay-ben-pkg?utm_source=github&utm_medium=front-office-jobs-list) | Peachtree City, GA |  | Jan 1 |
+| CoxHealth | [Billing Specialist, Patient Financial Services](https://carejobs.now/jobs/coxhealth/billing-specialist-patient-financial-services?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Jan 1 |
 | AdventHealth | [Billing Specialist & Account Rep II](https://carejobs.now/jobs/adventhealth/billing-specialist-account-rep-ii?utm_source=github&utm_medium=front-office-jobs-list) | Copperas Cove, TX | $18.37 - $29.39/hour | Dec 31 |
 | Driscoll Children's Hospital | [Patient Account Specialist](https://carejobs.now/jobs/driscoll-childrens-hospital/patient-account-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Corpus Christi, TX |  | Dec 31 |
 | Favorite Staffing | [Medical Biller - San Antonio, TX](https://carejobs.now/jobs/favorite-staffing/medical-biller-san-antonio-tx?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $19/hr | Dec 31 |
 | MAX Surgical Specialty Management | [Revenue Cycle Specialist-Full Cycle/Oral Surgery](https://carejobs.now/jobs/max-surgical-specialty-management/revenue-cycle-specialist-full-cycle-oral-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Parsippany, NJ | $27-33 per hour | Dec 31 |
+| Right at Home Peachtree City | [Admin Assist & Billing Specialist - Home Care - Same Day Pay - Ben Pkg](https://carejobs.now/jobs/right-at-home-peachtree-city/admin-assist-billing-specialist-home-care-same-day-pay-ben-pkg?utm_source=github&utm_medium=front-office-jobs-list) | Peachtree City, GA | $19-$21/hr | Dec 31 |
 | Sunnyside Care Center | [Medical Billing Specialist needed in our Business Office Location](https://carejobs.now/jobs/sunnyside-care-center/medical-billing-specialist-needed-in-our-business-office-location?utm_source=github&utm_medium=front-office-jobs-list) | Central Square, NY | $21-$26/hr | Dec 31 |
 | GastroMed | [Billing Specialist](https://carejobs.now/jobs/gastromed/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL | $17-$23/hr | Dec 30 |
 | LUX Infusion | [Infusion Billing Specialist](https://carejobs.now/jobs/lux-infusion/infusion-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Plantation, FL | $25-$28/hr | Dec 30 |
 | UMass Memorial Health | [Lead Medical Billing AR Specialist II](https://carejobs.now/jobs/umass-memorial-health/lead-medical-billing-ar-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Worcester, MA | $22.29 - $32.04/hour | Dec 30 |
 | Valley Health System (New Jersey) | [Billing Specialist](https://carejobs.now/jobs/valley-health-system-nj/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Paramus, NJ | $20.86 - $26.07/hour | Dec 30 |
 | 7 to 7 Dental & Orthodontics | [Dental Billing Specialist – $18/hr](https://carejobs.now/jobs/7-to-7-dental-and-orthodontics/dental-billing-specialist-18-hr?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $18/hr | Dec 29 |
-| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 29 |
 | Cape Fear Valley Health | [Physician Billing Specialist-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/physician-billing-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, NC |  | Dec 29 |
 | Community Options | [Billing Specialist](https://carejobs.now/jobs/community-options/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Princeton, NJ | $55,000 per year | Dec 29 |
 | Giving Home Health Care | [Billing Coordinator](https://carejobs.now/jobs/giving-home-health-care/billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Oak Ridge, TN |  | Dec 29 |
@@ -86,19 +86,19 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Guardian Pharmacy | [Pharmacy Billing Specialist](https://carejobs.now/jobs/guardian-pharmacy/pharmacy-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN |  | Dec 23 |
 | Guardian Pharmacy | [Pharmacy Billing Specialist - FT Days](https://carejobs.now/jobs/guardian-pharmacy/pharmacy-billing-specialist-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 23 |
 | Henry Ford Health | [Pharmacy Revenue Cycle Specialist](https://carejobs.now/jobs/henry-ford-health/pharmacy-revenue-cycle-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Troy, MI |  | Dec 23 |
+| Mosaic Health | [Medical Billing & Collections Specialist I](https://carejobs.now/jobs/mosaic-health/medical-billing-collections-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $17.10 - $25.65/hour | Dec 23 |
 | University Otolaryngologists | [Medical Billing Specialist (Hybrid)](https://carejobs.now/jobs/university-otolaryngologists/medical-billing-specialist-hybrid?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 23 |
 | University of Iowa Health Care | [Revenue Cycle Representative - Emergency Department (ED) - Medical Center on the University Campus (MCU) - Patient Access Management (PAM) - PFS](https://carejobs.now/jobs/university-of-iowa-health-care/revenue-cycle-representative-emergency-department-ed-medical-center-on-the-university?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Dec 23 |
 | Women's Health Arizona | [Medical Billing Specialist](https://carejobs.now/jobs/womens-health-arizona/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gilbert and Chandler, AZ |  | Dec 23 |
 | DHR Health | [Billing Specialist,-FT- Outreach Lab](https://carejobs.now/jobs/dhr-health/billing-specialist-ft-outreach-lab?utm_source=github&utm_medium=front-office-jobs-list) | Edinburg, TX |  | Dec 22 |
-| Mosaic Health | [Medical Billing & Collections Specialist I](https://carejobs.now/jobs/mosaic-health/medical-billing-collections-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $17.10 - $25.65/hour | Dec 22 |
 | St. Clair Hospital | [Physician Practice Billing Clerk SCMG \#8927](https://carejobs.now/jobs/st-clair-hospital/physician-practice-billing-clerk-scmg-8927?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 22 |
 | Trinity Health | [Medical Billing/Revenue Cycle – Ortho Team - Albany](https://carejobs.now/jobs/trinity-health/medical-billing-revenue-cycle-ortho-team-albany?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $20.285 - $28.12/hour | Dec 22 |
-| Abil-ot Kids Therapy | [Medical Billing & Revenue Cycle Specialist (CCS Certified Preferred)](https://carejobs.now/jobs/abil-ot-kids-therapy/medical-billing-revenue-cycle-specialist-ccs-certified-preferred?utm_source=github&utm_medium=front-office-jobs-list) | Clayton, NC | $47000-$55000/yr | Dec 21 |
 | Aegis Healthcare | [Medical Billing & Insurance Specialist - Mesa, AZ](https://carejobs.now/jobs/aegis-healthcare/medical-billing-insurance-specialist-mesa-az?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, AZ | $22-$24/hr | Dec 21 |
 | Quipt Home Medical | [Billing Specialist](https://carejobs.now/jobs/quipt-home-medical/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, AZ |  | Dec 21 |
 | Riveon Healthcare | [Billing Specialist](https://carejobs.now/jobs/riveon-healthcare/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lorain, OH | $16.75-$20.42/hr | Dec 21 |
 | TriHealth | [Medical Biller I – TriHealth Norwood](https://carejobs.now/jobs/trihealth/medical-biller-i-trihealth-norwood?utm_source=github&utm_medium=front-office-jobs-list) | Norwood, OH |  | Dec 21 |
 | Ascension | [Billing Representative](https://carejobs.now/jobs/ascension/billing-representative?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS | $18.74-$26.70/hr | Dec 19 |
+| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 19 |
 | Blessing Hospital | [Billing Specialist](https://carejobs.now/jobs/blessing-hospital/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Quincy, IL | $17.80 - $24.04/hour | Dec 18 |
 | Cape Fear Valley Health | [Patient Account Specialist-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/patient-account-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville and CFV Gastro VG East, NC |  | Dec 18 |
 | Family Service Association - Fall River | [Billing Specialist](https://carejobs.now/jobs/family-service-association-fall-river/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, MA | $25/hr | Dec 18 |
@@ -118,7 +118,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SUNY Downstate University Hospital | [Medicare Billing Specialist](https://carejobs.now/jobs/suny-downstate-university-hospital/medicare-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Brooklyn, NY | $55000-$57000/yr | Dec 17 |
 | Trinity Health | [Medical Billing/Revenue Cycle – Saugerties, NY](https://carejobs.now/jobs/trinity-health/medical-billing-revenue-cycle-saugerties-ny?utm_source=github&utm_medium=front-office-jobs-list) | Saugerties, NY | $20.85 - $28.12/hour | Dec 17 |
 | Beacon Health System | [Billing Specialist Rep BHS](https://carejobs.now/jobs/beacon-health-system/billing-specialist-rep-bhs?utm_source=github&utm_medium=front-office-jobs-list) | Granger, IN |  | Dec 16 |
-| CoxHealth | [Billing Specialist- Patient Financial Services](https://carejobs.now/jobs/coxhealth/billing-specialist-patient-financial-services?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 16 |
 | DHVAJ | [Medical Billing Specialist](https://carejobs.now/jobs/dhvaj/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Clarksville, IN | $17-$19/hr | Dec 16 |
 | Prime Healthcare | [Biller/Coder - Admin/Billing](https://carejobs.now/jobs/prime-healthcare/biller-coder-admin-billing?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, IN |  | Dec 16 |
 | Rotech Healthcare | [Medical Billing Customer Support 1st SHIFT REMOTE](https://carejobs.now/jobs/rotech-healthcare/medical-billing-customer-support-1st-shift-remote?utm_source=github&utm_medium=front-office-jobs-list) | Murray, KY |  | Dec 16 |
@@ -153,7 +152,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Advanced Pain Care | [Medical Billing/ AR and Appeals Specialist](https://carejobs.now/jobs/advanced-pain-care/medical-billing-ar-and-appeals-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Austin, TX | $25-$28/hr | Dec 9 |
 | BrightSpring Health Services | [Medicare D Billing Representative](https://carejobs.now/jobs/brightspring-health-services/medicare-d-billing-representative?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 9 |
 | Brown University Health | [Medical Billing Specialist-3 - Providence, RI](https://carejobs.now/jobs/brown-university-health/medical-billing-specialist-3-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 9 |
-| CoxHealth | [Billing Specialist](https://carejobs.now/jobs/coxhealth/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, MO |  | Dec 9 |
 | Gentiva | [Revenue Cycle Senior Billing Specialist](https://carejobs.now/jobs/gentiva/revenue-cycle-senior-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Atlanta, GA |  | Dec 9 |
 | Hackensack Meridian Health | [Billing Representative - Home Care-FT](https://carejobs.now/jobs/hackensack-meridian-health/billing-representative-home-care-ft?utm_source=github&utm_medium=front-office-jobs-list) | Brick Township, NJ | $20.68 Hourly | Dec 9 |
 | Mercy Health (Ohio and Kentucky) | [Scheduling and Billing Specialist - The Jewish Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/scheduling-and-billing-specialist-the-jewish-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 9 |
@@ -171,6 +169,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Family Health Center | [Medical Billing & Coding Specialist](https://carejobs.now/jobs/family-health-center/medical-billing-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kalamazoo, MI |  | Dec 7 |
 | Guardian Pharmacy | [Pharmacy Billing Specialist - Mon - Fri 8:30am - 5:00pm](https://carejobs.now/jobs/guardian-pharmacy/pharmacy-billing-specialist-mon-fri-8-30am-5-00pm?utm_source=github&utm_medium=front-office-jobs-list) | Grand Rapids, MI |  | Dec 7 |
 | Pioneers Memorial Healthcare District | [Billing Coordinator - FT](https://carejobs.now/jobs/pioneers-memorial-healthcare-district/billing-coordinator-ft?utm_source=github&utm_medium=front-office-jobs-list) | California | $19.28-$27.45/hr | Dec 7 |
+| Supplemental Health Care | [Medical Biller Administrative Support](https://carejobs.now/jobs/supplemental-health-care/medical-biller-administrative-support?utm_source=github&utm_medium=front-office-jobs-list) | Valhalla, NY | $826 - $1,010 per week | Dec 7 |
 | Pioneers Memorial Healthcare District | [Billing Coordinator - PD](https://carejobs.now/jobs/pioneers-memorial-healthcare-district/billing-coordinator-pd?utm_source=github&utm_medium=front-office-jobs-list) | California | $19.28-$27.45/hr | Dec 5 |
 | Apple Tree Dental | [Dental Claims Specialist](https://carejobs.now/jobs/apple-tree-dental/dental-claims-specialist?utm_source=github&utm_medium=front-office-jobs-list) | New Brighton, MN | $22-24 per hour | Dec 4 |
 | Benedictine | [A/R Billing Specialist Long Term Care](https://carejobs.now/jobs/benedictine/a-r-billing-specialist-long-term-care?utm_source=github&utm_medium=front-office-jobs-list) | Twin Cities, MN | $24-$27/hr | Dec 4 |
@@ -255,3 +254,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | St. Joseph's Health | [Billing Coordinator](https://carejobs.now/jobs/st-josephs-health/billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Paterson, NJ | $21.16-$29.62/hr | Nov 5 |
 | St. Joseph's Health | [Certified Billing Coordinator](https://carejobs.now/jobs/st-josephs-health/certified-billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | New Jersey | $21.16-$29.62/hr | Nov 5 |
 | TPC Wellness | [Billing Specialist](https://carejobs.now/jobs/tpc-wellness/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ironton, OH | $16-$20/hr | Nov 5 |
+| Blue Ridge Health | [Billing Specialist](https://carejobs.now/jobs/blue-ridge-health/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, NC |  | Nov 4 |

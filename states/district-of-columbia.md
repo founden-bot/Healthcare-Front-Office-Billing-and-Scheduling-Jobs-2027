@@ -7,7 +7,7 @@ description: "33 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (17),
 
 ## Patient access representatives
 
-**17 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.71 and $26.39, with $26.39 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in District of Columbia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.71 and $26.39, with $26.39 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -33,11 +33,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (17),
 
 ## Medical receptionists
 
-**8 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $21.50, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in District of Columbia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.13 and $22.25, with $21.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| PM Pediatric Care | [Front Desk Associate (Per-diem) Float Between Columbia Heights, DC & District Heights, MD](https://carejobs.now/jobs/pm-pediatric-care/front-desk-associate-per-diem-float-between-columbia-heights-dc-district-heights-md?utm_source=github&utm_medium=front-office-jobs-list) | Columbia Heights, DC |  | Jan 1 |
+| PM Pediatric Care | [Front Desk Associate (Per-diem) Float Between Columbia Heights, DC & District Heights, MD](https://carejobs.now/jobs/pm-pediatric-care/front-desk-associate-per-diem-float-between-columbia-heights-dc-district-heights-md?utm_source=github&utm_medium=front-office-jobs-list) | Columbia Heights, DC | $17 - $28/hour | Dec 31 |
 | Integrated Dermatology | [Medical Receptionist](https://carejobs.now/jobs/integrated-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC |  | Dec 30 |
 | One Medical | [Medical Receptionist (Farragut Square)](https://carejobs.now/jobs/one-medical/medical-receptionist-farragut-square?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $21.50 per hour | Dec 22 |
 | One Medical | [Medical Receptionist (Metro Center)](https://carejobs.now/jobs/one-medical/medical-receptionist-metro-center?utm_source=github&utm_medium=front-office-jobs-list) | Washington, DC | $21.50 per hour | Dec 22 |
@@ -48,7 +48,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (17),
 
 ## Medical administrative assistants
 
-**8 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.85 and $27.87, with $25.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in District of Columbia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.85 and $27.87, with $25.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/district-of-columbia?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

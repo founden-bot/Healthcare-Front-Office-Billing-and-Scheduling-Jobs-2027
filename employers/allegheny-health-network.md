@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Allegheny Health Network: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**20 open healthcare front office, scheduling, billing and coding jobs at Allegheny Health Network on this list. Updated Jan 1, 2027.** [Allegheny Health Network on CareJobs.Now](https://carejobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**20 open healthcare front office, scheduling, billing and coding jobs at Allegheny Health Network on this list. Updated Jan 2, 2027.** [Allegheny Health Network on CareJobs.Now](https://carejobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -28,7 +28,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Unit Secretary - 12A Cardiac Telemetry - AGH - Full Time - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/unit-secretary-12a-cardiac-telemetry-agh-full-time-pittsburgh-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 23 |
 | [Department Secretary - Outpatient Therapy - Float - Wexford, PA](https://carejobs.now/jobs/allegheny-health-network/department-secretary-outpatient-therapy-float-wexford-pa?utm_source=github&utm_medium=front-office-jobs-list) | Wexford, PA |  | Dec 16 |
 | [Coder - Inpatient (CCS/CIC REQUIRED), Remote, Sign on Bonus Eligible - Home, PA](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient-ccs-cic-required-remote-sign-on-bonus-eligible-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 7 |
-| [Department Secretary - Cardiac Rehab - Jefferson Hospital - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/department-secretary-cardiac-rehab-jefferson-hospital-jefferson-hills-pa?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson Hills, PA |  | Dec 3 |
+| [Administrative Secretary - Orthopedic Institute - Federal North - Full time - Daylight - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/administrative-secretary-orthopedic-institute-federal-north-full-time-daylight-pittsburgh?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Nov 25 |
 | [Payment Integrity Clinician - (Remote) Certified Inpatient Coder (CIC) - Home, PA](https://carejobs.now/jobs/allegheny-health-network/payment-integrity-clinician-remote-certified-inpatient-coder-cic-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Nov 21 |
 | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Alabama, AL |  | Oct 18 |
 | [Billing Associate - AHN Cancer Institute - Allegheny General Hospital - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/billing-associate-ahn-cancer-institute-allegheny-general-hospital-pittsburgh-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Oct 7 |

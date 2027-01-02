@@ -7,17 +7,17 @@ description: "256 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (19), [Evansville](../cities/evansville-in.md) (10), [Fort Wayne](../cities/fort-wayne-in.md) (10), [Terre Haute](../cities/terre-haute-in.md) (8), [Bloomington](../cities/bloomington-in.md) (6), [Goshen](../cities/goshen-in.md) (5), [Granger](../cities/granger-in.md) (5), [Newburgh](../cities/newburgh-in.md) (5), [South Bend](../cities/south-bend-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (19), [Evansville](../cities/evansville-in.md) (11), [Fort Wayne](../cities/fort-wayne-in.md) (10), [Terre Haute](../cities/terre-haute-in.md) (8), [Bloomington](../cities/bloomington-in.md) (6), [Goshen](../cities/goshen-in.md) (5), [Granger](../cities/granger-in.md) (5), [South Bend](../cities/south-bend-in.md) (5)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (90), [Medical receptionists](#medical-receptionists) (64), [Medical administrative assistants](#medical-administrative-assistants) (30), [Medical schedulers](#medical-schedulers) (33), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (8)
 
 ## Patient access representatives
 
-**90 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $21.55, with $21.27 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**90 open in Indiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.50 and $21.55, with $21.27 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,7 +27,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 | Franciscan Health | [Patient Service Representative II](https://carejobs.now/jobs/franciscan-health/patient-service-representative-ii?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | Greene County General Hospital | [Patient Access Representative](https://carejobs.now/jobs/greene-county-general-hospital/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Linton, IN |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Fort Wayne and Indianapolis, IN |  | Dec 30 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Clinton, IN |  | Dec 29 |
 | CHS (Community Health Systems) | [Patient Access Coordinator PRN](https://carejobs.now/jobs/chs-community-health-systems/patient-access-coordinator-prn?utm_source=github&utm_medium=front-office-jobs-list) | Fort Wayne, IN |  | Dec 28 |
 | HealthNet | [Patient Access Specialist](https://carejobs.now/jobs/healthnet/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 28 |
 | American Oncology Network | [Financial Counselor](https://carejobs.now/jobs/american-oncology-network/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN | $16-$30.21/hr | Dec 28 |
@@ -51,10 +50,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 | Uropartners | [Patient Service Representative I](https://carejobs.now/jobs/uropartners/patient-service-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Schererville, IN |  | Dec 16 |
 | Acadia Healthcare | [Financial Counselor](https://carejobs.now/jobs/acadia-healthcare/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Fort Wayne, IN |  | Dec 16 |
 | Urology of Indiana | [Patient Access Represetative](https://carejobs.now/jobs/urology-of-indiana/patient-access-represetative?utm_source=github&utm_medium=front-office-jobs-list) | Bloomington, IN |  | Dec 16 |
+| Norton Healthcare | [Medical Assistant/Registrar, Infusion Center, 7:30a-4p](https://carejobs.now/jobs/norton-healthcare/medical-assistant-registrar-infusion-center-7-30a-4p?utm_source=github&utm_medium=front-office-jobs-list) | Madison, IN |  | Dec 15 |
 
 ## Medical receptionists
 
-**64 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $20.41, with $16.63 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**64 open in Indiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.00 and $20.41, with $16.63 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,16 +91,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 ## Medical administrative assistants
 
-**30 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.32 and $17.66, with $17.63 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**30 open in Indiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.32 and $17.66, with $17.63 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Newburgh, IN |  | Dec 9 |
-| Deaconess Health System | [Medical Office Assistant](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Jasper, Newburgh and 1 more, IN |  | Dec 31 |
+| Deaconess Health System | [Medical Office Assistant](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Jasper, Evansville and 1 more, IN |  | Dec 31 |
 | Our Best Life Management | [Administrative Assistant](https://carejobs.now/jobs/our-best-life-management/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Goshen and Granger, IN | $17.27-$18/hr | Dec 30 |
 | Avenues Recovery | [Administrative Assistant](https://carejobs.now/jobs/avenues-recovery/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | Deaconess Health System | [Medical Office Assistant Float](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-float?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, Washington and 1 more, IN |  | Dec 29 |
 | Parkview Health | [Department Secretary](https://carejobs.now/jobs/parkview-health/department-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Warsaw, IN |  | Dec 29 |
+| GLC Group (GLC On-The-Go) | [Administrative Assistant - Indianapolis, IN](https://carejobs.now/jobs/glc-on-the-go/administrative-assistant-indianapolis-in?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 28 |
 | IU Health | [Secretary Departmental Part time](https://carejobs.now/jobs/iu-health/secretary-departmental-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 22 |
 | IU Health | [Senior Administrative Assistant - Fort Wayne - Full Time Days](https://carejobs.now/jobs/iu-health/senior-administrative-assistant-fort-wayne-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, IN |  | Dec 21 |
 | Owensboro Health | [Medical Office Assistant - Urgent Care Evansville S Green River](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-urgent-care-evansville-s-green-river?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 21 |
@@ -108,7 +109,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 | Owensboro Health | [Medical Office Assistant - Surgical Specialist Tell City](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-surgical-specialist-tell-city?utm_source=github&utm_medium=front-office-jobs-list) | Tell City, IN |  | Dec 18 |
 | Deaconess Health System | [Medical Office Assistant - Weight Loss Solutions Gateway](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-weight-loss-solutions-gateway?utm_source=github&utm_medium=front-office-jobs-list) | Newburgh, IN | $15.37 - $19.98/hour | Dec 13 |
 | IU Health | [Secretary-Unit-Part Time-Ft Wayne Hospital](https://carejobs.now/jobs/iu-health/secretary-unit-part-time-ft-wayne-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Roanoke, IN |  | Dec 11 |
-| GLC Group (GLC On-The-Go) | [Administrative Assistant - Indianapolis, IN](https://carejobs.now/jobs/glc-on-the-go/administrative-assistant-indianapolis-in?utm_source=github&utm_medium=front-office-jobs-list) | Indianapolis, IN |  | Dec 9 |
 | Concept Therapy | [Medical Secretary / Front Office Receptionist](https://carejobs.now/jobs/concept-therapy/medical-secretary-front-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | South Bend, IN |  | Nov 30 |
 | Bionic Prosthetics and Orthotics | [Administrative / Office Assistant](https://carejobs.now/jobs/bionic-prosthetics-and-orthotics/administrative-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Merrillville, IN | $16-$18/hr | Nov 25 |
 | Heart to Heart Hospice | [Patient Care Secretary](https://carejobs.now/jobs/heart-to-heart-hospice/patient-care-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Evansville and Logansport, IN |  | Nov 13 |
@@ -117,7 +117,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 ## Medical schedulers
 
-**33 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.07 and $21.57, with $21.14 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in Indiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.07 and $21.57, with $21.14 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 ## Health unit coordinators
 
-**14 open in Indiana. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Indiana. Updated Jan 2, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -173,7 +173,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 ## Medical coders
 
-**17 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.50 and $28.77, with $27.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Indiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.50 and $28.77, with $27.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -197,7 +197,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (90),
 
 ## Medical billers
 
-**8 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/indiana?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Indiana. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/indiana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

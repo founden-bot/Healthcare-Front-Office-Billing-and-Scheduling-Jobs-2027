@@ -1,26 +1,28 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Florida (2027)"
-description: "929 open healthcare front office, scheduling, billing and coding jobs in Florida, at University of Miami, BayCare Health System, AdventHealth and others, with the pay each posting states. Updated every day."
+description: "933 open healthcare front office, scheduling, billing and coding jobs in Florida, at University of Miami, BayCare Health System, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Florida (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tampa](../cities/tampa-fl.md) (17), [Miami](../cities/miami-fl.md) (14), [Jacksonville](../cities/jacksonville-fl.md) (10), [Orlando](../cities/orlando-fl.md) (8), [West Palm Beach](../cities/west-palm-beach-fl.md) (8), [Naples](../cities/naples-fl.md) (7), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (6), [Boynton Beach](../cities/boynton-beach-fl.md) (5), [Hollywood](../cities/hollywood-fl.md) (5)
+By city: [Tampa](../cities/tampa-fl.md) (17), [Miami](../cities/miami-fl.md) (15), [Jacksonville](../cities/jacksonville-fl.md) (9), [West Palm Beach](../cities/west-palm-beach-fl.md) (8), [Naples](../cities/naples-fl.md) (7), [Orlando](../cities/orlando-fl.md) (7), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (6), [Boynton Beach](../cities/boynton-beach-fl.md) (5), [Bradenton](../cities/bradenton-fl.md) (5), [Hollywood](../cities/hollywood-fl.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (314), [Medical receptionists](#medical-receptionists) (238), [Medical administrative assistants](#medical-administrative-assistants) (104), [Medical schedulers](#medical-schedulers) (119), [Health unit coordinators](#health-unit-coordinators) (55), [Medical coders](#medical-coders) (55), [Medical billers](#medical-billers) (29), [Health information technicians](#health-information-technicians) (15)
+Jump to: [Patient access representatives](#patient-access-representatives) (316), [Medical receptionists](#medical-receptionists) (239), [Medical administrative assistants](#medical-administrative-assistants) (104), [Medical schedulers](#medical-schedulers) (123), [Health unit coordinators](#health-unit-coordinators) (53), [Medical coders](#medical-coders) (54), [Medical billers](#medical-billers) (29), [Health information technicians](#health-information-technicians) (15)
 
 ## Patient access representatives
 
-**314 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.03 and $21.11, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**316 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.02 and $21.16, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AdventHealth | [Registration Representative](https://carejobs.now/jobs/adventhealth/registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Tampa and Land O' Lakes, FL | $15.61 - $24.97/hour | Jan 1 |
+| Mosaic Health | [Eligibility Authorization Specialist](https://carejobs.now/jobs/mosaic-health/eligibility-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $19.00 - $28.50/hour | Jan 1 |
 | Jackson County Hospital District | [ER Registrar (3P-11P)](https://carejobs.now/jobs/jackson-county-hospital-district/er-registrar-3p-11p?utm_source=github&utm_medium=front-office-jobs-list) | Marianna, FL |  | Dec 31 |
 | AdventHealth | [Financial Counselor II](https://carejobs.now/jobs/adventhealth/financial-counselor-ii?utm_source=github&utm_medium=front-office-jobs-list) | Tarpon Springs, FL | $19.41 - $36.10/hour | Dec 31 |
 | AdventHealth | [Imaging Registrar](https://carejobs.now/jobs/adventhealth/imaging-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Ocala, FL | $16.30 - $26.08/hour | Dec 31 |
@@ -36,42 +38,33 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | CHS (Community Health Systems) | [ER Registrar (Full-time, Days)](https://carejobs.now/jobs/chs-community-health-systems/er-registrar-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Naples, FL |  | Dec 30 |
 | SimonMed Imaging | [Patient Services Specialist](https://carejobs.now/jobs/simonmed-imaging/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pinellas Park, Winter Park and 4 more, FL |  | Dec 30 |
 | CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 30 |
-| AdventHealth | [Financial Counselor I](https://carejobs.now/jobs/adventhealth/financial-counselor-i?utm_source=github&utm_medium=front-office-jobs-list) | Port Charlotte, FL | $18.87 - $30.19/hour | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Sarasota and Tampa, FL |  | Dec 30 |
 | Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Port Charlotte and The Villages, FL | $40,000-$57,500/yr | Dec 30 |
+| Lakeland Regional Health | [LRHPG Patient Access Representative-Ambulatory Registration](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-access-representative-ambulatory-registration?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 30 |
 | Tampa General Hospital | [Patient Services Rep 1 - TGH Imaging Wesley Chapel](https://carejobs.now/jobs/tampa-general-hospital/patient-services-rep-1-tgh-imaging-wesley-chapel?utm_source=github&utm_medium=front-office-jobs-list) | Wesley Chapel, FL |  | Dec 30 |
 | University of Miami | [Patient Access Representative 3 (On-Site) (H)](https://carejobs.now/jobs/university-of-miami/patient-access-representative-3-on-site-h?utm_source=github&utm_medium=front-office-jobs-list) | Miami and Coral Gables, FL |  | Dec 30 |
 | Ascension | [Patient Access Representative Outpatient Therapy](https://carejobs.now/jobs/ascension/patient-access-representative-outpatient-therapy?utm_source=github&utm_medium=front-office-jobs-list) | Pace, FL | $16.48-$22.29/hr | Dec 29 |
 | CHS (Community Health Systems) | [Registrar (Full-time, 3-11:30PM)](https://carejobs.now/jobs/chs-community-health-systems/registrar-full-time-3-11-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Key West, FL |  | Dec 29 |
 | Flagship Specialty Partners | [Patient Experience Coordinator](https://carejobs.now/jobs/flagship-specialty-partners/patient-experience-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 29 |
+| CORA Physical Therapy | [Patient Services Coordinator - Miami, FL](https://carejobs.now/jobs/cora-physical-therapy/patient-services-coordinator-miami-fl?utm_source=github&utm_medium=front-office-jobs-list) | Miami, FL |  | Dec 29 |
 | Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Jupiter, FL | $18.65-$25/hr | Dec 29 |
 | Nutex Health | [Patient Service Representative (Mid-Shift, PRN)](https://carejobs.now/jobs/nutex-health/patient-service-representative-mid-shift-prn?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Dec 29 |
 | Tampa General Hospital | [Patient Access Specialist 1- USFTGP UMSA Patient Access Center](https://carejobs.now/jobs/tampa-general-hospital/patient-access-specialist-1-usftgp-umsa-patient-access-center?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 29 |
 | Ascension | [Patient Access Representative](https://carejobs.now/jobs/ascension/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Miramar Beach, FL | $17.39-$24.77/hr | Dec 28 |
-| Parrish Medical Center | [Patient Access Representative I](https://carejobs.now/jobs/parrish-medical-center/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Titusville, FL |  | Dec 28 |
-| Baptist Health South Florida | [Patient Access Front Desk Scheduler, Center For Hematology & Oncology, FT, 9A-5:30P](https://carejobs.now/jobs/baptist-health-south-florida/patient-access-front-desk-scheduler-center-for-hematology-oncology-ft-9a-5-30p?utm_source=github&utm_medium=front-office-jobs-list) | Boca Raton, FL | $17.62 - $22.38 / hour | Dec 28 |
-| Baptist Health South Florida | [Float Patient Access Associate, Patient Access - Outpatient-Rehab & Imaging, FT, Shift Varies](https://carejobs.now/jobs/baptist-health-south-florida/float-patient-access-associate-patient-access-outpatient-rehab-imaging-ft-shift-varies?utm_source=github&utm_medium=front-office-jobs-list) | Boca Raton, FL | $17.62 - $22.38 / hour | Dec 28 |
 
 ## Medical receptionists
 
-**238 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**239 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.38 and $19.00, with $17.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DNA Comprehensive Therapy Services | [Front Desk Receptionist / Medical Assistant](https://carejobs.now/jobs/dna-comprehensive-therapy-services/front-desk-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Vero Beach and Winter Haven, FL |  | Dec 15 |
-| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, Saint Lucie and 13 more, FL |  | Dec 29 |
-| United Vein & Vascular Centers | [Medical Receptionist](https://carejobs.now/jobs/united-vein-and-vascular-centers/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brandon, FL |  | Dec 22 |
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Boca Raton, FL](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-boca-raton-fl?utm_source=github&utm_medium=front-office-jobs-list) | Boynton Beach and Boca Raton, FL |  | Dec 22 |
 | EyeCare Partners | [Medical Receptionist - Largo, FL](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 19 |
-| ArchWell Health | [Medical Receptionist, Bilingual](https://carejobs.now/jobs/archwell-health/medical-receptionist-bilingual?utm_source=github&utm_medium=front-office-jobs-list) | Port Charlotte, FL |  | Dec 18 |
 | ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Dunedin and Jacksonville, FL |  | Dec 10 |
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist (Part Time)- Debary/Orange City, FL](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-part-time-debary-orange-city-fl?utm_source=github&utm_medium=front-office-jobs-list) | DeLand, Orange City and 1 more, FL |  | Nov 24 |
-| Pediatric Associates Family of Companies | [020 - Front Office - (01) Primary Care - Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/020-front-office-01-primary-care-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, FL |  | Nov 2 |
-| Sunshine Pediatrics of Florida | [Medical Receptionist - Lutz, FL](https://carejobs.now/jobs/sunshine-pediatrics-of-florida/medical-receptionist-lutz-fl?utm_source=github&utm_medium=front-office-jobs-list) | Lutz, FL |  | Aug 17 |
 | ENT and Allergy of FL | [Medical Receptionist-Part Time - Wesley Chapel, FL](https://carejobs.now/jobs/ent-and-allergy-of-fl/medical-receptionist-part-time-wesley-chapel-fl?utm_source=github&utm_medium=front-office-jobs-list) | Wesley Chapel, FL | $17-$19/hr | Jul 1 |
 | Bluebird Kids Health | [Medical Receptionist](https://carejobs.now/jobs/bluebird-kids-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Feb 23, 2026 |
-| Retina Group of Florida | [Medical Receptionist](https://carejobs.now/jobs/retina-group-of-florida/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jupiter and Sarasota, FL |  | Dec 9, 2021 |
-| McIver Urological Clinic | [Medical Receptionist](https://carejobs.now/jobs/mciver-urological-clinic/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville and St Johns, FL |  | Dec 14 |
 | DNA Comprehensive Therapy Services | [Medical Assistant/ Front Desk Receptionist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/medical-assistant-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bradenton, FL |  | Nov 16 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | West Palm Beach, Lauderhill and 2 more, FL |  | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Sarasota, Orlando and 1 more, FL |  | Dec 31 |
@@ -81,17 +74,24 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | Humana | [Receptionist 2](https://carejobs.now/jobs/humana/receptionist-2?utm_source=github&utm_medium=front-office-jobs-list) | North Miami, FL |  | Dec 31 |
 | PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | St. Petersburg, FL |  | Dec 31 |
 | LCS (Life Care Services) | [Receptionist(PT)](https://carejobs.now/jobs/lcs-life-care-services/receptionist-pt?utm_source=github&utm_medium=front-office-jobs-list) | Bradenton, FL | $15.25-$27.88/hr | Dec 30 |
-| AdventHealth | [Medical Front Office Assistant](https://carejobs.now/jobs/adventhealth/medical-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Ocala and Tampa, FL | $15.84 - $25.34/hour | Dec 30 |
 | ENT and Allergy of FL | [Medical Front Desk - Largo, FL](https://carejobs.now/jobs/ent-and-allergy-of-fl/medical-front-desk-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 30 |
-| Parkside Health and Rehabilitation Center | [Receptionist (FT)](https://carejobs.now/jobs/parkside-health-and-rehabilitation-center/receptionist-ft?utm_source=github&utm_medium=front-office-jobs-list) | DeLand, FL |  | Dec 30 |
+| Parkside Health and Rehabilitation Center | [Receptionist](https://carejobs.now/jobs/parkside-health-and-rehabilitation-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | DeLand, FL |  | Dec 30 |
 | Subsero Health | [Medical Receptionist - Bradenton](https://carejobs.now/jobs/subsero-health/medical-receptionist-bradenton?utm_source=github&utm_medium=front-office-jobs-list) | Bradenton, FL | $17/hr | Dec 30 |
 | OrthoSynetics | [Orthodontic Front Desk Representative](https://carejobs.now/jobs/orthosynetics/orthodontic-front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | Plantation and Pembroke Pines, FL | $19-$23/hr | Dec 29 |
 | Celebration Health & Wellness | [Front Desk Medical Receptionist - Celebration OBGYN - Celebration, FL](https://carejobs.now/jobs/celebration-health-and-wellness/front-desk-medical-receptionist-celebration-obgyn-celebration-fl?utm_source=github&utm_medium=front-office-jobs-list) | Celebration, FL |  | Dec 29 |
+| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, Saint Lucie and 13 more, FL |  | Dec 29 |
 | Pediatric Associates Family of Companies | [Medical Receptionist Floater](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist-floater?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, FL |  | Dec 29 |
+| Coast Dental | [Receptionist - North Lakeland ( MUST HAVE DENTAL EXPERIENCE )](https://carejobs.now/jobs/coast-dental/receptionist-north-lakeland-must-have-dental-experience?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 29 |
+| Coast Dental | [Receptionist - South Lakeland ( MUST HAVE DENTAL EXPERIENCE )](https://carejobs.now/jobs/coast-dental/receptionist-south-lakeland-must-have-dental-experience?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 29 |
+| ENT and Allergy Associates of Florida | [Medical Front Desk - Hollywood, FL](https://carejobs.now/jobs/ent-and-allergy-associates-of-florida/medical-front-desk-hollywood-fl?utm_source=github&utm_medium=front-office-jobs-list) | Hollywood, FL | $18-$20/hr | Dec 29 |
+| Isle Health and Rehab | [Receptionist](https://carejobs.now/jobs/isle-health-and-rehab/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Fleming Island, FL |  | Dec 29 |
+| PACS Group | [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 29 |
+| Subsero Health | [Medical Receptionist - Bradenton- 53rd Ave](https://carejobs.now/jobs/subsero-health/medical-receptionist-bradenton-53rd-ave?utm_source=github&utm_medium=front-office-jobs-list) | Bradenton, FL | $17/hr | Dec 29 |
+| Centrum Health | [Front Desk Receptionist - West Hialeah Clinic](https://carejobs.now/jobs/centrum-health/front-desk-receptionist-west-hialeah-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Hialeah, FL |  | Dec 28 |
 
 ## Medical administrative assistants
 
-**104 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $23.18, with $23.18 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**104 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.50 and $23.18, with $23.18 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -128,7 +128,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 
 ## Medical schedulers
 
-**119 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.06 and $22.57, with $21.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**123 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.19 and $22.57, with $20.60 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -137,7 +137,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | UnitedHealth Group | [Scheduling Specialist- Home Health](https://carejobs.now/jobs/unitedhealth-group/scheduling-specialist-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Clermont, FL | $16.00 to $22.85 per hour | Dec 31 |
 | Vertus HealthCare | [Intake Coordinator / Scheduler](https://carejobs.now/jobs/vertus-healthcare/intake-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Boynton Beach, FL |  | Dec 31 |
 | Concierge Home Care | [Clinical Team Support (Scheduling Coordinator) – Home Health](https://carejobs.now/jobs/concierge-home-care/clinical-team-support-scheduling-coordinator-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Orange Park, FL | $18-$20/hr | Dec 30 |
-| Ascension | [Surgical Scheduler](https://carejobs.now/jobs/ascension/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Pensacola, FL | $17.69-$25.02/hr | Dec 30 |
 | Broward Health | [Coordinator Surgical Scheduler](https://carejobs.now/jobs/broward-health/coordinator-surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 30 |
 | SunState Medical Specialists | [Scheduler](https://carejobs.now/jobs/sunstate-medical-specialists/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Aventura and Fort Myers, FL |  | Dec 30 |
 | VITAS Healthcare | [Program Scheduler](https://carejobs.now/jobs/vitas-healthcare/program-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Miami Lakes, Clewiston and 4 more, FL |  | Dec 29 |
@@ -146,8 +145,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | Trinity Health | [Scheduling Specialist, Per Diem](https://carejobs.now/jobs/trinity-health/scheduling-specialist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 29 |
 | Baptist Health South Florida | [Patient Scheduler 3, Infusion Therapy at SMH, FT, 7:30A-4P](https://carejobs.now/jobs/baptist-health-south-florida/patient-scheduler-3-infusion-therapy-at-smh-ft-7-30a-4p?utm_source=github&utm_medium=front-office-jobs-list) | South Miami, FL | $20.42 - $25.93 / hour | Dec 28 |
 | ClearChoice | [Nurse Scheduling Coordinator(Part-time/Weekend)](https://carejobs.now/jobs/clearchoice/nurse-scheduling-coordinator-part-time-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Niceville, FL | $18-$24/hr | Dec 28 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler II - Ambulatory Scheduling](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-ii-ambulatory-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 28 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler IV - Scheduling and Authorization](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-iv-scheduling-and-authorization?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 28 |
 | Mount Sinai Medical Center (Miami Beach) | [Scheduling Coordinator II](https://carejobs.now/jobs/mount-sinai-medical-center-miami/scheduling-coordinator-ii?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL |  | Dec 28 |
 | VITAS Healthcare | [Admissions Scheduler - Hospice](https://carejobs.now/jobs/vitas-healthcare/admissions-scheduler-hospice?utm_source=github&utm_medium=front-office-jobs-list) | Clewiston, FL |  | Dec 24 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler II - Hospitalists](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-ii-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $17.12 - $19.69/hour | Dec 23 |
+| Ascension | [Surgical Scheduler](https://carejobs.now/jobs/ascension/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Pensacola, FL | $17.69-$23.71/hr | Dec 22 |
 | Tampa General Hospital | [Cancer Institute Oncology Scheduling Coordinator 1 - TGH Access Operations](https://carejobs.now/jobs/tampa-general-hospital/cancer-institute-oncology-scheduling-coordinator-1-tgh-access-operations?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 22 |
 | University of Miami | [Master Scheduler (REMOTE)](https://carejobs.now/jobs/university-of-miami/master-scheduler-remote?utm_source=github&utm_medium=front-office-jobs-list) | Medley, FL |  | Dec 22 |
 | EyeCare Partners | [Surgery Scheduler - Willing to Train! - Largo, FL](https://carejobs.now/jobs/eyecare-partners/surgery-scheduler-willing-to-train-largo-fl?utm_source=github&utm_medium=front-office-jobs-list) | Largo, FL |  | Dec 20 |
@@ -159,13 +162,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | Orlando Health | [Scheduling Coordinator - OHMG Urology, Downtown Orlando](https://carejobs.now/jobs/orlando-health/scheduling-coordinator-ohmg-urology-downtown-orlando?utm_source=github&utm_medium=front-office-jobs-list) | Orlando, FL |  | Dec 16 |
 | CHS (Community Health Systems) | [Scheduling Specialist (Full-time, 7AM-3:30PM)](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-full-time-7am-3-30pm?utm_source=github&utm_medium=front-office-jobs-list) | Naples, FL |  | Dec 16 |
 | CHS (Community Health Systems) | [Scheduling Specialist - Urology Clinic](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-urology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Naples, FL |  | Dec 16 |
-| AdventHealth | [Surgical Scheduler, Urology](https://carejobs.now/jobs/adventhealth/surgical-scheduler-urology?utm_source=github&utm_medium=front-office-jobs-list) | Port Charlotte, FL | $17.80 - $28.48/hour | Dec 16 |
-| Orlando Health | [Scheduling Coordinator - Imaging Department](https://carejobs.now/jobs/orlando-health/scheduling-coordinator-imaging-department?utm_source=github&utm_medium=front-office-jobs-list) | Orlando, FL |  | Dec 15 |
-| UF Health | [OR Scheduler / Central Florida Leesburg / Day / Full-Time](https://carejobs.now/jobs/uf-health/or-scheduler-central-florida-leesburg-day-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Leesburg, FL |  | Dec 15 |
 
 ## Health unit coordinators
 
-**55 open in Florida. Updated Jan 1, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**53 open in Florida. Updated Jan 2, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -202,7 +202,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 
 ## Medical coders
 
-**55 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.82 and $34.68, with $28.74 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**54 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.00 and $30.72, with $28.10 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -210,7 +210,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | Mosaic Health | [Risk Adjustment Coding Specialist II](https://carejobs.now/jobs/mosaic-health/risk-adjustment-coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $22.99 - $34.49/hour | Dec 31 |
 | GastroMed | [Medical Coder - GI](https://carejobs.now/jobs/gastromed/medical-coder-gi?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL |  | Dec 30 |
 | Humana | [IPA Consultative Coder - Ft. Myers](https://carejobs.now/jobs/humana/ipa-consultative-coder-ft-myers?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $59,300 - $80,900 per year | Dec 29 |
-| AdventHealth | [Inpatient Surgical Coder](https://carejobs.now/jobs/adventhealth/inpatient-surgical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Altamonte Springs, FL | $26.55 - $49.39/hour | Dec 22 |
 | AdventHealth | [Outpatient Coder Surgery and Observation](https://carejobs.now/jobs/adventhealth/outpatient-coder-surgery-and-observation?utm_source=github&utm_medium=front-office-jobs-list) | Orlando, FL | $21.95 - $40.82/hour | Dec 18 |
 | BayCare Health System | [Advanced Inpatient Coder Specialist (REMOTE)](https://carejobs.now/jobs/baycare-health-system/advanced-inpatient-coder-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | North Carolina, South Carolina and 3 more, FL |  | Dec 18 |
 | Moffitt Cancer Center | [Hospital Outpatient Coder](https://carejobs.now/jobs/moffitt-cancer-center/hospital-outpatient-coder?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $30.47 - $46.49/hour | Dec 18 |
@@ -236,17 +235,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Florida, FL |  | Oct 18 |
 | UF Health | [Coder Ancillary](https://carejobs.now/jobs/uf-health/coder-ancillary?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Oct 13 |
 | UF Health | [Coder OP / Health Information Management (HIM)](https://carejobs.now/jobs/uf-health/coder-op-health-information-management-him?utm_source=github&utm_medium=front-office-jobs-list) | Jacksonville, FL |  | Oct 13 |
+| UF Health | [Physician Billing Coder](https://carejobs.now/jobs/uf-health/physician-billing-coder?utm_source=github&utm_medium=front-office-jobs-list) | Gainesville, FL |  | Oct 13 |
 
 ## Medical billers
 
-**29 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $24.00, with $21.38 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**29 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.00 and $24.00, with $21.38 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | GastroMed | [Billing Specialist](https://carejobs.now/jobs/gastromed/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL | $17-$23/hr | Dec 30 |
 | LUX Infusion | [Infusion Billing Specialist](https://carejobs.now/jobs/lux-infusion/infusion-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Plantation, FL | $25-$28/hr | Dec 30 |
 | VNA of Florida | [Medicare Billing Specialist / Home Health / Stuart Branch / Full Time + Benefits](https://carejobs.now/jobs/vna-of-florida/medicare-billing-specialist-home-health-stuart-branch-full-time-benefits?utm_source=github&utm_medium=front-office-jobs-list) | Stuart, FL |  | Dec 28 |
-| Mosaic Health | [Medical Billing & Collections Specialist I](https://carejobs.now/jobs/mosaic-health/medical-billing-collections-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $17.10 - $25.65/hour | Dec 22 |
+| Mosaic Health | [Medical Billing & Collections Specialist I](https://carejobs.now/jobs/mosaic-health/medical-billing-collections-specialist-i?utm_source=github&utm_medium=front-office-jobs-list) | Fort Myers, FL | $17.10 - $25.65/hour | Dec 23 |
 | Tampa General Hospital | [ASC Revenue Cycle Billing Specialist](https://carejobs.now/jobs/tampa-general-hospital/asc-revenue-cycle-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 18 |
 | NYU Langone Health | [Billing Representative II - Boynton Beach, Florida](https://carejobs.now/jobs/nyu-langone-health/billing-representative-ii-boynton-beach-florida?utm_source=github&utm_medium=front-office-jobs-list) | Boynton Beach, FL |  | Dec 17 |
 | LUX Infusion | [Infusion Billing Specialist- EVERGREEN](https://carejobs.now/jobs/lux-infusion/infusion-billing-specialist-evergreen?utm_source=github&utm_medium=front-office-jobs-list) | Plantation, FL | $25 - $27/hour | Dec 17 |
@@ -274,7 +274,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (314)
 
 ## Health information technicians
 
-**15 open in Florida. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/florida?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Florida. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/florida?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

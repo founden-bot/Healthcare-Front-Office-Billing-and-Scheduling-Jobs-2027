@@ -7,7 +7,7 @@ description: "32 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (21),
 
 ## Patient access representatives
 
-**21 open in Idaho. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/idaho?utm_source=github&utm_medium=front-office-jobs-list).
+**21 open in Idaho. Updated Jan 2, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/idaho?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (21),
 
 ## Medical receptionists
 
-**11 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.13 and $21.38, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/idaho?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.13 and $21.38, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/idaho?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

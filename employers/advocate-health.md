@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Advocate Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**16 open healthcare front office, scheduling, billing and coding jobs at Advocate Health on this list. Updated Jan 1, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**15 open healthcare front office, scheduling, billing and coding jobs at Advocate Health on this list. Updated Jan 2, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -19,7 +19,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Service Representative](https://carejobs.now/jobs/advocate-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Cartersville, GA | $19.80-$31.20/hr | Dec 16 |
 | [Clinical Office Assistant - Aurora Sports Health - New Berlin](https://carejobs.now/jobs/advocate-health/clinical-office-assistant-aurora-sports-health-new-berlin?utm_source=github&utm_medium=front-office-jobs-list) | New Berlin, WI | $20.8-$31.2/hr | Dec 15 |
 | [Health Unit Coordinator HUC](https://carejobs.now/jobs/advocate-health/health-unit-coordinator-huc?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI | $19.8-$29.7/hr | Dec 14 |
-| [Clinical Office Assistant- Pediatrics](https://carejobs.now/jobs/advocate-health/clinical-office-assistant-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL | $20.8-$31.2/hr | Dec 11 |
 | [Diet Office Assistant](https://carejobs.now/jobs/advocate-health/diet-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Elgin, IL | $19.8-$29.7/hr | Nov 30 |
 | [Clinical Office Assistant (PRN) - CV Coordinated Clinic](https://carejobs.now/jobs/advocate-health/clinical-office-assistant-prn-cv-coordinated-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Park Ridge, IL | $20.8-$31.2/hr | Nov 17 |
 | [Surgery Scheduler - Gastroenterology Clinic](https://carejobs.now/jobs/advocate-health/surgery-scheduler-gastroenterology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Milwaukee, WI | $21.85-$32.8/hr | Nov 11 |

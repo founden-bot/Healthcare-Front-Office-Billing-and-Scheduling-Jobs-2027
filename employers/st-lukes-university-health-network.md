@@ -5,19 +5,18 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # St. Luke's University Health Network: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at St. Luke's University Health Network on this list. Updated Jan 1, 2027.** [St. Luke's University Health Network on CareJobs.Now](https://carejobs.now/employers/st-lukes-university-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**12 open healthcare front office, scheduling, billing and coding jobs at St. Luke's University Health Network on this list. Updated Jan 2, 2027.** [St. Luke's University Health Network on CareJobs.Now](https://carejobs.now/employers/st-lukes-university-health-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [ED/OP Patient Access Representative (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-op-patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Jan 1 |
 | [Scheduling Coordinator, Plastic & Reconstructive Surgery](https://carejobs.now/jobs/st-lukes-university-health-network/scheduling-coordinator-plastic-reconstructive-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Stroudsburg, PA |  | Jan 1 |
-| [ED Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Coaldale, Easton and 1 more, PA |  | Dec 30 |
-| [OP Patient Access Representative (Part Time, Evenings)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Orwigsburg, Sellersville and 1 more, PA |  | Dec 30 |
-| [OP Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Clinton and Belvidere, NJ |  | Dec 23 |
+| [ED/OP Patient Access Representative (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-op-patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Dec 31 |
+| [ED Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Coaldale, Easton and 1 more, PA |  | Dec 29 |
+| [OP Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Clinton and Belvidere, NJ |  | Dec 22 |
 | [Coding Specialist](https://carejobs.now/jobs/st-lukes-university-health-network/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Allentown, PA |  | Dec 18 |
 | [ED Patient Access Representative (Part Time, Nights)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-nights?utm_source=github&utm_medium=front-office-jobs-list) | Phillipsburg, NJ |  | Dec 18 |
 | [Financial Counselor](https://carejobs.now/jobs/st-lukes-university-health-network/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Phillipsburg, NJ |  | Dec 18 |

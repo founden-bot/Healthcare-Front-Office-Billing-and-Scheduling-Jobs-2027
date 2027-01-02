@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Alaska Native Tribal Health Consortium: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**6 open healthcare front office, scheduling, billing and coding jobs at Alaska Native Tribal Health Consortium on this list. Updated Jan 1, 2027.** [Alaska Native Tribal Health Consortium on CareJobs.Now](https://carejobs.now/employers/alaska-native-tribal-health-consortium?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**6 open healthcare front office, scheduling, billing and coding jobs at Alaska Native Tribal Health Consortium on this list. Updated Jan 2, 2027.** [Alaska Native Tribal Health Consortium on CareJobs.Now](https://carejobs.now/employers/alaska-native-tribal-health-consortium?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Wisconsin (2027)"
-description: "312 open healthcare front office, scheduling, billing and coding jobs in Wisconsin, at Aspirus Health, Children's Wisconsin, UW Health and others, with the pay each posting states. Updated every day."
+description: "311 open healthcare front office, scheduling, billing and coding jobs in Wisconsin, at Aspirus Health, Children's Wisconsin, UW Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Wisconsin (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Madison](../cities/madison-wi.md) (23), [Milwaukee](../cities/milwaukee-wi.md) (19), [Appleton](../cities/appleton-wi.md) (9), [Wausau](../cities/wausau-wi.md) (9), [Janesville](../cities/janesville-wi.md) (8), [Green Bay](../cities/green-bay-wi.md) (7)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (146), [Medical receptionists](#medical-receptionists) (55), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (25), [Health unit coordinators](#health-unit-coordinators) (26), [Medical coders](#medical-coders) (14), [Medical billers](#medical-billers) (8), [Health information technicians](#health-information-technicians) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (146), [Medical receptionists](#medical-receptionists) (55), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (26), [Medical coders](#medical-coders) (14), [Medical billers](#medical-billers) (8), [Health information technicians](#health-information-technicians) (5)
 
 ## Patient access representatives
 
-**146 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.56 and $24.75, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**146 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.56 and $24.75, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Medical receptionists
 
-**55 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.88 and $21.11, with $17.82 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**55 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $15.88 and $21.11, with $17.82 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Medical administrative assistants
 
-**33 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $26.00, with $26.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.50 and $26.00, with $26.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -122,7 +122,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Medical schedulers
 
-**25 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.28 and $23.54, with $22.28 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**24 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.21 and $23.88, with $22.91 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -147,7 +147,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Health unit coordinators
 
-**26 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.75 and $24.00, with $22.28 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**26 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.75 and $24.00, with $22.28 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -178,7 +178,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Medical coders
 
-**14 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $26.38 and $31.30, with $28.38 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Wisconsin. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $26.38 and $31.30, with $28.38 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -199,7 +199,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Medical billers
 
-**8 open in Wisconsin. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Wisconsin. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -214,7 +214,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (146)
 
 ## Health information technicians
 
-**5 open in Wisconsin. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Wisconsin. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/wisconsin?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Maryland (2027)"
-description: "260 open healthcare front office, scheduling, billing and coding jobs in Maryland, at University of Maryland Medical System, MedStar Health, GBMC HealthCare and others, with the pay each posting states. Updated every day."
+description: "264 open healthcare front office, scheduling, billing and coding jobs in Maryland, at University of Maryland Medical System, MedStar Health, GBMC HealthCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Maryland (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (34), [Annapolis](../cities/annapolis-md.md) (8), [Columbia](../cities/columbia-md.md) (8), [Silver Spring](../cities/silver-spring-md.md) (6), [Towson](../cities/towson-md.md) (6), [Westminster](../cities/westminster-md.md) (6), [Frederick](../cities/frederick-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (33), [Annapolis](../cities/annapolis-md.md) (8), [Columbia](../cities/columbia-md.md) (8), [Towson](../cities/towson-md.md) (7), [Silver Spring](../cities/silver-spring-md.md) (6), [Westminster](../cities/westminster-md.md) (6), [Frederick](../cities/frederick-md.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (101), [Medical receptionists](#medical-receptionists) (57), [Medical administrative assistants](#medical-administrative-assistants) (47), [Medical schedulers](#medical-schedulers) (19), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (7)
+Jump to: [Patient access representatives](#patient-access-representatives) (103), [Medical receptionists](#medical-receptionists) (57), [Medical administrative assistants](#medical-administrative-assistants) (49), [Medical schedulers](#medical-schedulers) (19), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (7)
 
 ## Patient access representatives
 
-**101 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.75 and $26.39, with $24.90 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**103 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.75 and $26.39, with $24.90 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,11 +26,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 | Johns Hopkins Medicine | [Patient Access Specialist III (Bethesda) - Bethesda, MD](https://carejobs.now/jobs/johns-hopkins-medicine/patient-access-specialist-iii-bethesda-bethesda-md?utm_source=github&utm_medium=front-office-jobs-list) | Bethesda, MD |  | Dec 30 |
 | University of Maryland Medical System | [Patient Access Representative I](https://carejobs.now/jobs/university-of-maryland-medical-system/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Bel Air, Towson and 4 more, MD | $17-$21.39/hr | Dec 30 |
 | Clinical Associates | [PSR/ Administrative Support Coordinator](https://carejobs.now/jobs/clinical-associates/psr-administrative-support-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Pikesville, MD |  | Dec 29 |
-| Patient First | [Patient Service Representative](https://carejobs.now/jobs/patient-first/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Beltsville, Waldorf and 3 more, MD |  | Dec 28 |
+| Patient First | [Patient Service Representative](https://carejobs.now/jobs/patient-first/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Beltsville, Waldorf and 1 more, MD |  | Dec 28 |
 | American Oncology Network | [Financial Counselor](https://carejobs.now/jobs/american-oncology-network/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Easton and Centreville, MD | $16-$30.21/hr | Dec 28 |
 | Sage Health | [Patient Experience Associate (Front Desk) - Woodlawn](https://carejobs.now/jobs/sage-health/patient-experience-associate-front-desk-woodlawn?utm_source=github&utm_medium=front-office-jobs-list) | Woodlawn, MD |  | Dec 23 |
 | Lone Peak Dental Group | [Patient Services Coordinator I Part-Time](https://carejobs.now/jobs/lone-peak-dental-group/patient-services-coordinator-i-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Bowie, MD |  | Dec 23 |
 | Johns Hopkins Medicine | [Pharmacy Patient Access Specialist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/pharmacy-patient-access-specialist-baltimore-md?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD |  | Dec 23 |
+| Sheppard Pratt | [Registrar (Towson) - Towson, MD](https://carejobs.now/jobs/sheppard-pratt/registrar-towson-towson-md?utm_source=github&utm_medium=front-office-jobs-list) | Towson, MD |  | Dec 22 |
+| Sheppard Pratt | [Registrar (Balt/Wash Campus) - Elkridge, MD](https://carejobs.now/jobs/sheppard-pratt/registrar-balt-wash-campus-elkridge-md?utm_source=github&utm_medium=front-office-jobs-list) | Elkridge, MD |  | Dec 22 |
 | Ascension | [Patient Service Representative](https://carejobs.now/jobs/ascension/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Columbia and Baltimore, MD | $20.14-$27.25/hr | Dec 18 |
 | GBMC HealthCare | [Patient Services Assistant - Eye Center - Full-Time](https://carejobs.now/jobs/gbmc-healthcare/patient-services-assistant-eye-center-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $17.30 - $25.11/hour | Dec 18 |
 | WVU Medicine | [Lead Registration Specialist](https://carejobs.now/jobs/wvu-medicine/lead-registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Oakland, MD |  | Dec 18 |
@@ -49,12 +51,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 | The US Oncology Network | [Patient Services Rep](https://carejobs.now/jobs/the-us-oncology-network/patient-services-rep?utm_source=github&utm_medium=front-office-jobs-list) | Bowie, MD | $18-$31.89/hr | Dec 15 |
 | Select Medical | [Medical Front Office - Patient Service Specialist, Float](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist-float?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD | $15-$21/hr | Dec 12 |
 | GBMC HealthCare | [ED Patient Access Representative](https://carejobs.now/jobs/gbmc-healthcare/ed-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $17.35 - $26.36/hour | Dec 11 |
-| GBMC HealthCare | [Patient Services Assistant - General Surgery - Full-Time](https://carejobs.now/jobs/gbmc-healthcare/patient-services-assistant-general-surgery-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $17.30 - $25.11/hour | Dec 11 |
-| University of Maryland Medical System | [Patient Access Representative I, PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/patient-access-representative-i-prn?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, La Plata and 1 more, MD | $17-$21.39/hr | Dec 10 |
 
 ## Medical receptionists
 
-**57 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $20.34, with $18.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**57 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.00 and $20.34, with $18.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,15 +91,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 
 ## Medical administrative assistants
 
-**47 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $24.81, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**49 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.50 and $24.81, with $22.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| University of Maryland Medical System | [Administrative Assistant](https://carejobs.now/jobs/university-of-maryland-medical-system/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Largo, MD |  | Jan 1 |
 | Luminis Health | [Office Assistant](https://carejobs.now/jobs/luminis-health/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, Bowie and 3 more, MD | $18 - $26/hour | Dec 31 |
 | GBMC HealthCare | [Senior Medical Secretary](https://carejobs.now/jobs/gbmc-healthcare/senior-medical-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $19.92 - $29.87/hour | Dec 31 |
 | ChristianaCare | [Office Assistant I, Oncology Hematology at Union](https://carejobs.now/jobs/christianacare/office-assistant-i-oncology-hematology-at-union?utm_source=github&utm_medium=front-office-jobs-list) | Elkton, MD | $17.67 - $25.62/hour | Dec 30 |
 | Johns Hopkins Medicine | [Medical Office Assistant I - Rockville, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-office-assistant-i-rockville-md?utm_source=github&utm_medium=front-office-jobs-list) | Rockville, MD |  | Dec 28 |
 | Erickson Senior Living | [Centralized Medical Office Assistant](https://carejobs.now/jobs/erickson-senior-living/centralized-medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $20.00 - $22.50 per hour | Dec 24 |
+| Sheppard Pratt | [Administrative Assistant - Rehabilitation & Recovery - Baltimore City - Baltimore, MD](https://carejobs.now/jobs/sheppard-pratt/administrative-assistant-rehabilitation-recovery-baltimore-city-baltimore-md?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD |  | Dec 23 |
 | Luminis Health | [Office Assistant - Lead](https://carejobs.now/jobs/luminis-health/office-assistant-lead?utm_source=github&utm_medium=front-office-jobs-list) | Annapolis, MD | $19 - $23.83/hour | Dec 22 |
 | Johns Hopkins Medicine | [Medical Office Assistant I-Heart Care Frederick-Day - Frederick, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-office-assistant-i-heart-care-frederick-day-frederick-md?utm_source=github&utm_medium=front-office-jobs-list) | Frederick, MD |  | Dec 22 |
 | University of Maryland Medical System | [Medical Secretary, Behavioral Health, Part Time](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-secretary-behavioral-health-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Bel Air, MD |  | Dec 21 |
@@ -119,16 +121,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 | Calvert Health System | [Office Assistant - CHMG](https://carejobs.now/jobs/calvert-health-system/office-assistant-chmg?utm_source=github&utm_medium=front-office-jobs-list) | Prince Frederick, MD | $17-$23/hr | Dec 8 |
 | Luminis Health | [Office Assistant-MultiSpec DCSA GI Lanham](https://carejobs.now/jobs/luminis-health/office-assistant-multispec-dcsa-gi-lanham?utm_source=github&utm_medium=front-office-jobs-list) | Lanham, MD | $18 - $26/hour | Dec 7 |
 | MedStar Health | [Administrative Assistant (PRN)](https://carejobs.now/jobs/medstar-health/administrative-assistant-prn?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $20.98 - $37.36 /Hr | Dec 7 |
-| University of Maryland Medical System | [Medical Secretary, Behavioral Health](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-secretary-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Bel Air, MD |  | Dec 4 |
 | Fresenius Medical Care | [Clinical Administrative Assistant - Essex, MD](https://carejobs.now/jobs/fresenius-medical-care/clinical-administrative-assistant-essex-md?utm_source=github&utm_medium=front-office-jobs-list) | Essex, MD | $15.00 - $25.00/hour | Dec 2 |
 | MedStar Health | [Office Assistant / Therapy at Germantown](https://carejobs.now/jobs/medstar-health/office-assistant-therapy-at-germantown?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, MD | $18.40 - $29.74 /Hr | Dec 1 |
 | Mercy Medical Center Baltimore | [Administrative Assistant](https://carejobs.now/jobs/mercy-medical-center-baltimore/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $21.98 - $36.27/Hr | Nov 19 |
 | EyeCare Services Partners | [Optical Administrative Assistant - Reisterstown, MD](https://carejobs.now/jobs/eyecare-services-partners/optical-administrative-assistant-reisterstown-md?utm_source=github&utm_medium=front-office-jobs-list) | Reisterstown, MD | $18-$21/hr | Nov 13 |
-| Providence of Maryland | [Pottery and Arts Studio Retail and Administrative Assistant](https://carejobs.now/jobs/providence-of-maryland/pottery-and-arts-studio-retail-and-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Arnold, MD | $22.00-$23.00/ hr | Nov 10 |
 
 ## Medical schedulers
 
-**19 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.38 and $25.40, with $21.98 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**19 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.38 and $25.40, with $21.98 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 
 ## Health unit coordinators
 
-**14 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.93 and $22.00, with $20.93 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.93 and $22.00, with $20.93 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -168,12 +168,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 | University of Maryland Medical System | [Unit Secretary, Trauma Resuscitation Unit, Rotating Shift](https://carejobs.now/jobs/university-of-maryland-medical-system/unit-secretary-trauma-resuscitation-unit-rotating-shift?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD |  | Dec 3 |
 | GBMC HealthCare | [Unit Secretary Special Care Nursery 7p-7a](https://carejobs.now/jobs/gbmc-healthcare/unit-secretary-special-care-nursery-7p-7a?utm_source=github&utm_medium=front-office-jobs-list) | Baltimore, MD | $16.86 - $25.00/hour | Nov 26 |
 | Autumn Lake Healthcare at Loch Raven | [Ward Clerk / Unit Secretary](https://carejobs.now/jobs/autumn-lake-healthcare-at-loch-raven/ward-clerk-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Parkville, MD | $15.5-$17/hr | Nov 24 |
-| Trinity Health | [Health Unit Coordinator](https://carejobs.now/jobs/trinity-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD |  | Nov 21 |
+| Trinity Health | [Health Unit Coordinator](https://carejobs.now/jobs/trinity-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD |  | Nov 6 |
 | FutureCare | [Unit Secretary](https://carejobs.now/jobs/futurecare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Randallstown, MD | $16.94-$25.42/HR | Nov 6 |
 
 ## Medical coders
 
-**15 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.51 and $37.82, with $35.72 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $27.51 and $37.82, with $35.72 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -189,7 +189,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (101)
 
 ## Medical billers
 
-**7 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.76 and $26.85, with $24.90 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/maryland?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Maryland. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $24.76 and $26.85, with $24.90 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/maryland?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

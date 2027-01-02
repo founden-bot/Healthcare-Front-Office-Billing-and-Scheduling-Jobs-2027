@@ -7,7 +7,7 @@ description: "38 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (33),
 
 ## Patient access representatives
 
-**33 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.63 and $19.97, with $19.63 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/north-dakota?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in North Dakota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.63 and $19.97, with $19.63 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/north-dakota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (33),
 
 ## Medical receptionists
 
-**5 open in North Dakota. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/north-dakota?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in North Dakota. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/north-dakota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

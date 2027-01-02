@@ -1,36 +1,36 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Minnesota (2027)"
-description: "237 open healthcare front office, scheduling, billing and coding jobs in Minnesota, at HealthPartners, Fairview Health Services, Mayo Clinic and others, with the pay each posting states. Updated every day."
+description: "239 open healthcare front office, scheduling, billing and coding jobs in Minnesota, at HealthPartners, Fairview Health Services, Mayo Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Minnesota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (21), [St. Paul](../cities/st-paul-mn.md) (12), [Duluth](../cities/duluth-mn.md) (10), [Rochester](../cities/rochester-mn.md) (10), [Bloomington](../cities/bloomington-mn.md) (8), [St. Louis Park](../cities/st-louis-park-mn.md) (8), [Edina](../cities/edina-mn.md) (6), [Burnsville](../cities/burnsville-mn.md) (5), [Woodbury](../cities/woodbury-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (21), [St. Paul](../cities/st-paul-mn.md) (12), [Rochester](../cities/rochester-mn.md) (9), [Bloomington](../cities/bloomington-mn.md) (8), [Duluth](../cities/duluth-mn.md) (8), [St. Louis Park](../cities/st-louis-park-mn.md) (8), [Edina](../cities/edina-mn.md) (6), [Burnsville](../cities/burnsville-mn.md) (5), [Woodbury](../cities/woodbury-mn.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (89), [Medical receptionists](#medical-receptionists) (36), [Medical administrative assistants](#medical-administrative-assistants) (19), [Medical schedulers](#medical-schedulers) (34), [Health unit coordinators](#health-unit-coordinators) (22), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (91), [Medical receptionists](#medical-receptionists) (36), [Medical administrative assistants](#medical-administrative-assistants) (19), [Medical schedulers](#medical-schedulers) (34), [Health unit coordinators](#health-unit-coordinators) (22), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (6)
 
 ## Patient access representatives
 
-**89 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $25.25, with $24.27 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**91 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.50 and $25.20, with $24.02 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Essentia Health | [Patient Access Representative - 24 hours a week - Virginia, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-24-hours-a-week-virginia-mn?utm_source=github&utm_medium=front-office-jobs-list) | Virginia, MN |  | Jan 1 |
+| Essentia Health | [Patient Access Representative - 28 hours a week - Brainerd, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-28-hours-a-week-brainerd-mn?utm_source=github&utm_medium=front-office-jobs-list) | Brainerd, MN |  | Jan 1 |
+| Essentia Health | [Patient Access Representative - Casual - Virginia, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-casual-virginia-mn?utm_source=github&utm_medium=front-office-jobs-list) | Virginia, MN |  | Jan 1 |
 | HealthPartners | [Lead, Patient Access Representative](https://carejobs.now/jobs/healthpartners/lead-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Stillwater, MN | $20.13-$30.19/hr | Dec 31 |
 | CentraCare | [Patient Access Assistant / Hospital](https://carejobs.now/jobs/centracare/patient-access-assistant-hospital?utm_source=github&utm_medium=front-office-jobs-list) | St. Cloud, MN | $20.31-$30.47/hr | Dec 30 |
 | Allina Health | [Clinic Patient Access Representative](https://carejobs.now/jobs/allina-health/clinic-patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge and Shakopee, MN | $22.04 to $30.01 per hour | Dec 30 |
-| Essentia Health | [Patient Access Representative - Lakeside - Duluth, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-lakeside-duluth-mn?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN |  | Dec 29 |
 | Midwest Ear, Nose & Throat Specialists | [Patient Services Representative](https://carejobs.now/jobs/midwest-ear-nose-and-throat-specialists/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Woodbury, MN |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN |  | Dec 29 |
 | Mille Lacs Health System | [Patient Access Specialist 1- (40hours per pay period, Multiple Clinic Locations)](https://carejobs.now/jobs/mille-lacs-health-system/patient-access-specialist-1-40hours-per-pay-period-multiple-clinic-locations?utm_source=github&utm_medium=front-office-jobs-list) | Onamia, MN | $18.22-$27.33/hr | Dec 28 |
 | Children's Minnesota | [Patient Service Coordinator](https://carejobs.now/jobs/childrens-minnesota/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis and Maple Grove, MN | $20-$28.03/hr | Dec 24 |
 | Hennepin Healthcare | [Patient Service Coordinator Ambulatory I - FOH, Radiology Administration](https://carejobs.now/jobs/hennepin-healthcare/patient-service-coordinator-ambulatory-i-foh-radiology-administration?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $21.35-$27.82/hr | Dec 23 |
-| Essentia Health | [Patient Access Representative (0.7 FTE) - Detroit Lakes, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-0-7-fte-detroit-lakes-mn?utm_source=github&utm_medium=front-office-jobs-list) | Detroit Lakes, MN |  | Dec 23 |
 | Sanford Health | [Patient Access Representative - AF / Float Pool / 40hrs/week](https://carejobs.now/jobs/sanford-health/patient-access-representative-af-float-pool-40hrs-week?utm_source=github&utm_medium=front-office-jobs-list) | Bemidji, MN | $17.93 - $24.26/hour | Dec 23 |
 | Sanford Health | [Patient Access Representative / Behavioral Health / 40hrs/week](https://carejobs.now/jobs/sanford-health/patient-access-representative-behavioral-health-40hrs-week?utm_source=github&utm_medium=front-office-jobs-list) | Bemidji, MN | $16.25 - $23.00/hour | Dec 23 |
 | HealthPartners | [Team Lead, Patient Financial Services, Patient Access](https://carejobs.now/jobs/healthpartners/team-lead-patient-financial-services-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $24.76-$37.14/hr | Dec 22 |
@@ -39,8 +39,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 | UnitedHealth Group | [Part-Time Patient Access Representative Associate](https://carejobs.now/jobs/unitedhealth-group/part-time-patient-access-representative-associate?utm_source=github&utm_medium=front-office-jobs-list) | Faribault, Plymouth and 2 more, MN | $16-$29/hr | Dec 21 |
 | Sanford Health | [Patient Access Representative, Float / Thief River Falls Medical Center / 40hrs/week](https://carejobs.now/jobs/sanford-health/patient-access-representative-float-thief-river-falls-medical-center-40hrs-week?utm_source=github&utm_medium=front-office-jobs-list) | Thief River Falls, MN | $16.25 - $23.00/hour | Dec 18 |
 | UnitedHealth Group | [Part-Time Patient Access Representative Intermediate](https://carejobs.now/jobs/unitedhealth-group/part-time-patient-access-representative-intermediate?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MN | $18.00 to $32.00 per hour | Dec 18 |
-| Essentia Health | [Patient Access Representative - Casual - Duluth, MN](https://carejobs.now/jobs/essentia-health/patient-access-representative-casual-duluth-mn?utm_source=github&utm_medium=front-office-jobs-list) | Duluth, MN |  | Dec 17 |
-| Mayo Clinic | [Financial Counselor-On Site-Rochester](https://carejobs.now/jobs/mayo-clinic/financial-counselor-on-site-rochester?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $25.38-$34.27/hr | Dec 17 |
 | CentraCare | [Patient Access Assistant](https://carejobs.now/jobs/centracare/patient-access-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Willmar, MN | $20.31-$30.47/hr | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Vadnais Heights, Maple Grove and 4 more, MN |  | Dec 17 |
 | Dental Care Alliance | [Patient Service Representative](https://carejobs.now/jobs/dental-care-alliance/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Wayzata, MN |  | Dec 17 |
@@ -50,23 +48,25 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 | CommonSpirit Health | [Patient Access Representative](https://carejobs.now/jobs/commonspirit-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Park Rapids, MN | $15.67-$35.58/hr | Dec 16 |
 | Mayo Clinic | [Registration Rep- .6 FTE - RST](https://carejobs.now/jobs/mayo-clinic/registration-rep-6-fte-rst?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, MN | $25.38-$34.27/hr | Dec 15 |
 | Hennepin Healthcare | [Registration Specialist Senior](https://carejobs.now/jobs/hennepin-healthcare/registration-specialist-senior?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $22.29-$28.11/hr | Dec 15 |
+| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN |  | Dec 15 |
 | Fairview Health Services | [Patient Registration (OBGYN)](https://carejobs.now/jobs/fairview-health-services/patient-registration-obgyn?utm_source=github&utm_medium=front-office-jobs-list) | Edina, MN | $20.83-$29.4/hr | Dec 14 |
+| Riverwood Healthcare | [Therapy Patient Access Clerk](https://carejobs.now/jobs/riverwood-healthcare/therapy-patient-access-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Aitkin, MN | $19.15-$22.5/hr | Dec 14 |
 
 ## Medical receptionists
 
-**36 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $24.43, with $20.36 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**36 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.00 and $24.43, with $20.36 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Herself Health | [Medical Receptionist (Per Diem)](https://carejobs.now/jobs/herself-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $24.00/hour | May 20 |
-| HealthPartners | [Medical Receptionist](https://carejobs.now/jobs/healthpartners/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Burnsville, MN | $20.13-$30.19/hr | Dec 30 |
-| HealthPartners | [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.13-$30.19/hr | Sep 24 |
+| HealthPartners | [Medical Receptionist III, Gastroenterology](https://carejobs.now/jobs/healthpartners/medical-receptionist-iii-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $20.63-$30.95/hr | Oct 7 |
 | The Lorenz Clinic | [Mental Health Receptionist](https://carejobs.now/jobs/the-lorenz-clinic/mental-health-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Apple Valley and Burnsville, MN | $19/hr | Dec 31 |
 | HealthPartners | [Medical Receptionist – Allergy & Asthma](https://carejobs.now/jobs/healthpartners/medical-receptionist-allergy-asthma?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $19.54-$29.32/hr | Dec 31 |
 | HealthPartners | [Medical II Receptionist](https://carejobs.now/jobs/healthpartners/medical-ii-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Maple Grove and St. Louis Park, MN | $19.54-$29.32/hr | Dec 31 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Minnetonka, Golden Valley and 2 more, MN | $15-$19.50/hr | Dec 31 |
 | RAYUS Radiology | [Float Front Office Associate](https://carejobs.now/jobs/rayus-radiology/float-front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis Park, MN | $17.14-$25/hr | Dec 31 |
 | SilverCrest | [Receptionist](https://carejobs.now/jobs/silvercrest/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Eden Prairie, MN | $16 - $18/hour | Dec 31 |
+| HealthPartners | [Medical Receptionist](https://carejobs.now/jobs/healthpartners/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Burnsville, MN | $20.13-$30.19/hr | Dec 30 |
 | Ansible Government Solutions | [Medical Support Assistant (Medical Receptionist)](https://carejobs.now/jobs/ansible-government-solutions/medical-support-assistant-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Albert Lea, Minneapolis and 7 more, MN |  | Dec 29 |
 | Covenant Living | [Receptionist- PT every other weekend 3pm-11pm](https://carejobs.now/jobs/covenant-living/receptionist-pt-every-other-weekend-3pm-11pm?utm_source=github&utm_medium=front-office-jobs-list) | Golden Valley, MN | $16.30 - $21.58 per hour | Dec 29 |
 | The Waters | [Concierge/Front Desk - Casual](https://carejobs.now/jobs/the-waters/concierge-front-desk-casual?utm_source=github&utm_medium=front-office-jobs-list) | Excelsior, MN | $16/hr | Dec 29 |
@@ -91,7 +91,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Medical administrative assistants
 
-**19 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $26.40, with $25.89 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**19 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.00 and $26.40, with $25.89 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Medical schedulers
 
-**34 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.03 and $26.59, with $25.16 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**34 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.03 and $26.59, with $25.16 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Health unit coordinators
 
-**22 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.53 and $25.83, with $23.54 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**22 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.53 and $25.83, with $23.54 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -175,7 +175,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Medical coders
 
-**31 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.00 and $33.53, with $31.58 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**31 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $28.00 and $33.53, with $31.58 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -196,7 +196,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (89),
 
 ## Medical billers
 
-**6 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $24.14, with $23.34 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.00 and $24.14, with $23.34 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/minnesota?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

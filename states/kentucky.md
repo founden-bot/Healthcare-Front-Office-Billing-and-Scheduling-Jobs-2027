@@ -1,35 +1,34 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Kentucky (2027)"
-description: "193 open healthcare front office, scheduling, billing and coding jobs in Kentucky, at Baptist Health (Kentucky), Norton Healthcare, UofL Health and others, with the pay each posting states. Updated every day."
+description: "195 open healthcare front office, scheduling, billing and coding jobs in Kentucky, at Baptist Health (Kentucky), Norton Healthcare, UofL Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Kentucky (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (44), [Owensboro](../cities/owensboro-ky.md) (13), [Lexington](../cities/lexington-ky.md) (12), [Edgewood](../cities/edgewood-ky.md) (5), [Elizabethtown](../cities/elizabethtown-ky.md) (5), [Paducah](../cities/paducah-ky.md) (5)
+By city: [Louisville](../cities/louisville-ky.md) (44), [Lexington](../cities/lexington-ky.md) (12), [Owensboro](../cities/owensboro-ky.md) (12), [Ashland](../cities/ashland-ky.md) (5), [Edgewood](../cities/edgewood-ky.md) (5), [Elizabethtown](../cities/elizabethtown-ky.md) (5), [Paducah](../cities/paducah-ky.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (57), [Medical receptionists](#medical-receptionists) (35), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (28), [Health unit coordinators](#health-unit-coordinators) (9), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (8)
+Jump to: [Patient access representatives](#patient-access-representatives) (57), [Medical receptionists](#medical-receptionists) (37), [Medical administrative assistants](#medical-administrative-assistants) (33), [Medical schedulers](#medical-schedulers) (28), [Health unit coordinators](#health-unit-coordinators) (9), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (8)
 
 ## Patient access representatives
 
-**57 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.25 and $22.50, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**57 open in Kentucky. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.25 and $22.50, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Registrar](https://carejobs.now/jobs/lifepoint-health/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Mayfield, Paris and 1 more, KY |  | Dec 31 |
-| LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Georgetown and Flemingsburg, KY |  | Dec 31 |
+| LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Flemingsburg, KY |  | Dec 31 |
 | Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Paducah, KY |  | Dec 31 |
 | Baptist Health (Kentucky) | [Patient Access Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, Lexington and 5 more, KY |  | Dec 30 |
 | Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Elizabethtown, KY | $40,000-$57,500/yr | Dec 30 |
 | Med Center Health | [Registration Clerk](https://carejobs.now/jobs/med-center-health/registration-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Albany, KY | $11.55-$17.32/hr | Dec 30 |
 | Shriners Children's | [Patient Registrar](https://carejobs.now/jobs/shriners-childrens/patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Lexington, KY |  | Dec 30 |
 | UK King's Daughters | [Patient Registration Assistant](https://carejobs.now/jobs/uk-kings-daughters/patient-registration-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Ukkd, FAC Russell Orthopedics and 3 more, KY |  | Dec 30 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Paducah, KY |  | Dec 29 |
 | St. Elizabeth Healthcare | [Patient Service Rep I - Highland Heights Women's Health](https://carejobs.now/jobs/st-elizabeth-healthcare/patient-service-rep-i-highland-heights-women-s-health?utm_source=github&utm_medium=front-office-jobs-list) | Highland Heights and Florence, KY |  | Dec 29 |
 | UK King's Daughters | [Patient Registration Representative](https://carejobs.now/jobs/uk-kings-daughters/patient-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Morehead and Ukkd, KY |  | Dec 29 |
 | UK St. Claire | [Patient Registration Assistant](https://carejobs.now/jobs/uk-st-claire/patient-registration-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Pediatrics, KY |  | Dec 29 |
@@ -48,21 +47,21 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 | Ensemble Health Partners | [Patient Access Associate Specialist - PRN](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Paducah, KY |  | Dec 16 |
 | Norton Healthcare | [Registrar PRN, Norton Cancer Institute - Audubon Clinic, Shift Times Vary, As Needed](https://carejobs.now/jobs/norton-healthcare/registrar-prn-norton-cancer-institute-audubon-clinic-shift-times-vary-as-needed?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 15 |
 | Norton Healthcare | [Registrar, Norton Cancer Institute-St. Matthews Clinic, Shift Varies](https://carejobs.now/jobs/norton-healthcare/registrar-norton-cancer-institute-st-matthews-clinic-shift-varies?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 15 |
+| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Paducah, KY |  | Dec 15 |
 | Select Medical | [Medical Front Office - Patient Service Specialist - KORT](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist-kort?utm_source=github&utm_medium=front-office-jobs-list) | Crestwood, Shelbyville and 5 more, KY | $16-$18/hr | Dec 15 |
 | Select Medical | [Medical Front Office - Patient Service Specialist - KORT - Float](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist-kort-float?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY | $16-$19/hr | Dec 15 |
 | Norton Healthcare | [Registration Representative, 3:30p-10:30p](https://carejobs.now/jobs/norton-healthcare/registration-representative-3-30p-10-30p?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 14 |
 
 ## Medical receptionists
 
-**35 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $12.02 and $17.00, with $13.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**37 open in Kentucky. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $12.39 and $15.00, with $12.75 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Louisville, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 16 |
 | EyeCare Partners | [Medical Receptionist - PRN - Elizabethtown, KY](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-prn-elizabethtown-ky?utm_source=github&utm_medium=front-office-jobs-list) | Elizabethtown, KY |  | Nov 5 |
-| Ortho Louisville | [Medical Receptionist](https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 3 |
-| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Edgewood, KY |  | Nov 3 |
-| Mercy Urgent Care | [Medical Receptionist - PRN](https://carejobs.now/jobs/mercy-urgent-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Owensboro, KY |  | Aug 29 |
+| Visionworks | [Receptionist - U](https://carejobs.now/jobs/visionworks/receptionist-u?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY | $12 - $13.50 /hr | Jan 1 |
+| Visionworks | [Receptionist - U Part Time](https://carejobs.now/jobs/visionworks/receptionist-u-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY | $12 - $13.50 /hr | Jan 1 |
 | Visionworks | [Retail Receptionist Part Time](https://carejobs.now/jobs/visionworks/retail-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Paducah, Elizabethtown and 3 more, KY | $9.95-$14.10/hr | Dec 31 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Frankfort, KY | $38,000-$50,400/yr | Dec 31 |
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Paris, KY |  | Dec 30 |
@@ -81,17 +80,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 | HighFive Healthcare | [Front Office Assistant](https://carejobs.now/jobs/highfive-healthcare/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Georgetown, KY |  | Dec 14 |
 | Ellis and Badenhausen Ortho | [Front Desk Coordinator - Physical Therapy](https://carejobs.now/jobs/ellis-and-badenhausen-ortho/front-desk-coordinator-physical-therapy?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 12 |
 | PACS Group | [Front Desk Receptionist](https://carejobs.now/jobs/pacs-group/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lexington, KY |  | Dec 10 |
-| Visionworks | [Retail Receptionist](https://carejobs.now/jobs/visionworks/retail-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Georgetown, KY | $9.95 - 13.18 /hr | Dec 7 |
 | LifePoint Health | [Receptionist - Lung](https://carejobs.now/jobs/lifepoint-health/receptionist-lung?utm_source=github&utm_medium=front-office-jobs-list) | Somerset, KY |  | Dec 3 |
 | MB2 Dental | [Front Desk Coordinator](https://carejobs.now/jobs/mb2-dental/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Dec 1 |
 | Fast Pace Health | [PRN - Patient Care Specialist (Medical Receptionist)](https://carejobs.now/jobs/fast-pace-health/prn-patient-care-specialist-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville, KY |  | Nov 19 |
 | Affordable Dentures & Implants | [Dental Front Office Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Florence, KY |  | Nov 13 |
 | Ellis and Badenhausen Ortho | [Front Desk Coordinator](https://carejobs.now/jobs/ellis-and-badenhausen-ortho/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 5 |
 | Smile Doctors | [Front Desk Coordinator](https://carejobs.now/jobs/smile-doctors/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Ashland, KY |  | Nov 5 |
+| Ortho Louisville | [Medical Receptionist](https://carejobs.now/jobs/ortho-louisville/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Nov 3 |
+| OrthoCincy | [Medical Receptionist](https://carejobs.now/jobs/orthocincy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Louisville and Edgewood, KY |  | Nov 3 |
 
 ## Medical administrative assistants
 
-**33 open in Kentucky. Updated Jan 1, 2027.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in Kentucky. Updated Jan 2, 2027.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 ## Medical schedulers
 
-**28 open in Kentucky. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Kentucky. Updated Jan 2, 2027.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 ## Health unit coordinators
 
-**9 open in Kentucky. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Kentucky. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -162,7 +162,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 ## Medical coders
 
-**17 open in Kentucky. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Kentucky. Updated Jan 2, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -185,7 +185,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 ## Medical billers
 
-**6 open in Kentucky. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Kentucky. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -198,7 +198,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (57),
 
 ## Health information technicians
 
-**8 open in Kentucky. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Kentucky. Updated Jan 2, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

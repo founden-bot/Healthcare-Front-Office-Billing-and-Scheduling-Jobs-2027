@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Colorado (2027)"
-description: "193 open healthcare front office, scheduling, billing and coding jobs in Colorado, at Denver Health, CommonSpirit Health, Intermountain Health and others, with the pay each posting states. Updated every day."
+description: "191 open healthcare front office, scheduling, billing and coding jobs in Colorado, at Denver Health, CommonSpirit Health, Grand River Health Main Campus and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Colorado (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Denver](../cities/denver-co.md) (33), [Colorado Springs](../cities/colorado-springs-co.md) (13), [Englewood](../cities/englewood-co.md) (8), [Rifle](../cities/rifle-co.md) (6), [Aurora](../cities/aurora-co.md) (5), [Boulder](../cities/boulder-co.md) (5), [Broomfield](../cities/broomfield-co.md) (5), [Littleton](../cities/littleton-co.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (80), [Medical receptionists](#medical-receptionists) (45), [Medical administrative assistants](#medical-administrative-assistants) (15), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (6), [Medical coders](#medical-coders) (7), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (79), [Medical receptionists](#medical-receptionists) (45), [Medical administrative assistants](#medical-administrative-assistants) (15), [Medical schedulers](#medical-schedulers) (23), [Health unit coordinators](#health-unit-coordinators) (6), [Medical coders](#medical-coders) (7), [Medical billers](#medical-billers) (6), [Health information technicians](#health-information-technicians) (10)
 
 ## Patient access representatives
 
-**80 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.45 and $23.78, with $22.97 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**79 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.45 and $23.78, with $22.97 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,26 +54,26 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Medical receptionists
 
-**45 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $21.75, with $19.92 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**45 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.50 and $21.75, with $19.92 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Salida, Frisco and 1 more, CO |  | Dec 28 |
-| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 18 |
-| American Family Care | [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $14-$22/hr | Oct 12 |
+| American Family Care | [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $14-$22/hr | Oct 29 |
 | American Family Care | [Medical Receptionist Urgent Care](https://carejobs.now/jobs/american-family-care/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Grand Junction, CO | $18-$22/hr | Sep 23 |
+| PACS Group | [Receptionist-Part Time](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO |  | Jan 1 |
 | Brookdale Senior Living | [Receptionist - Part Time, Monday - Wednesday](https://carejobs.now/jobs/brookdale-senior-living/receptionist-part-time-monday-wednesday?utm_source=github&utm_medium=front-office-jobs-list) | Greenwood Village, CO |  | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, CO |  | Dec 31 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Littleton, CO |  | Dec 31 |
 | Orthopedic Centers of Colorado | [Front Desk](https://carejobs.now/jobs/orthopedic-centers-of-colorado/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO | $17-$20/hr | Dec 31 |
 | Epic4 Specialty Partners | [Front Office Coordinator](https://carejobs.now/jobs/epic4-specialty-partners/front-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lone Tree, CO | $18 - $22/hour | Dec 31 |
-| PACS Group | [Receptionist- Part Time](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO |  | Dec 31 |
 | Brookdale Senior Living | [Part time Receptionist](https://carejobs.now/jobs/brookdale-senior-living/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 30 |
 | OnPoint Medical Group | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/onpoint-medical-group/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Castle Pines and Highlands Ranch, CO | $19-$23/hr | Dec 30 |
 | Fresenius Medical Care | [Front Desk Coordinator Part Time - Denver, CO](https://carejobs.now/jobs/fresenius-medical-care/front-desk-coordinator-part-time-denver-co?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $19.00 - $29.00/hour | Dec 23 |
 | University of Colorado | [Admin III – Front Desk Lead](https://carejobs.now/jobs/university-of-colorado/admin-iii-front-desk-lead?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, CO | $50,856 - $61,020 per year | Dec 23 |
 | Denver Health | [Front Desk Receptionist, Patient Relations - PRN](https://carejobs.now/jobs/denver-health/front-desk-receptionist-patient-relations-prn?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $21.00 - $24.57 / hr | Dec 22 |
 | Thornton Care Center | [Receptionist - Denver, CO](https://carejobs.now/jobs/thornton-care-center/receptionist-denver-co?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $17-$19/hr | Dec 21 |
+| Sono Bello | [Medical Receptionist - Patient Experience Specialist](https://carejobs.now/jobs/sono-bello/medical-receptionist-patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 18 |
 | American Family Care | [Front Desk Receptionist](https://carejobs.now/jobs/american-family-care/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Centennial and Englewood, CO | $19-$20.50/hr | Dec 18 |
 | Risas Dental and Braces | [Front Office Assistant](https://carejobs.now/jobs/risas-dental-and-braces/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $19.84/hr | Dec 18 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Littleton, CO |  | Dec 17 |
@@ -91,12 +91,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Medical administrative assistants
 
-**15 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.34 and $22.25, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.34 and $22.75, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Northpoint Recovery | [Administrative Assistant](https://carejobs.now/jobs/northpoint-recovery/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Loveland, CO | $19-$21.50/hr | Dec 29 |
-| Innovative Renal Care | [Administrative Assistant](https://carejobs.now/jobs/innovative-renal-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Parker, CO | $18-$28/hr | Dec 29 |
 | San Luis Valley Health | [Medical Office Assistant - Primary Care](https://carejobs.now/jobs/san-luis-valley-health/medical-office-assistant-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Alamosa, CO | $15.71-$21.64/hr | Dec 29 |
 | PACS Group | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 28 |
 | Avenues Recovery | [Administrative Assistant- Recovery Facility](https://carejobs.now/jobs/avenues-recovery/administrative-assistant-recovery-facility?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO |  | Dec 24 |
@@ -105,6 +104,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 | Centennial Mental Health Center | [Office Assistant](https://carejobs.now/jobs/centennial-mental-health-center/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Elizabeth and Sterling, CO | $16.01-$18.82/hr | Dec 19 |
 | University of Colorado | [Temporary Administrative Assistant](https://carejobs.now/jobs/university-of-colorado/temporary-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, CO | $25.00 to $30.00 / hour | Dec 15 |
 | ARC Health Partners | [Administrative Assistant](https://carejobs.now/jobs/arc-health-partners/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $20-$23/hr | Dec 8 |
+| Innovative Renal Care | [Administrative Assistant - Part-Time](https://carejobs.now/jobs/innovative-renal-care/administrative-assistant-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Parker, CO | $20 - $28 / hour | Dec 1 |
 | UnitedHealth Group | [Administrative Assistant - Ambulatory Infusion Center](https://carejobs.now/jobs/unitedhealth-group/administrative-assistant-ambulatory-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO | $18.00 to $32.00 per hour | Nov 25 |
 | Namaste Home Health and Hospice | [Administrative Assistant](https://carejobs.now/jobs/namaste-home-health-and-hospice/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Denver, CO | $15.75 - $20.00/hour | Nov 13 |
 | Northpoint Recovery | [Administrative Assistant (PRN)](https://carejobs.now/jobs/northpoint-recovery/administrative-assistant-prn?utm_source=github&utm_medium=front-office-jobs-list) | Loveland, CO | $19-21/hour | Sep 8 |
@@ -113,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Medical schedulers
 
-**24 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.25 and $24.40, with $23.66 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.15 and $24.45, with $23.66 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -122,7 +122,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 | Orthopedic Centers of Colorado | [Scheduler](https://carejobs.now/jobs/orthopedic-centers-of-colorado/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Parker, CO | $21 per hour | Dec 29 |
 | Critical Care Pulmonary and Sleep Associates | [Patient Care Coordinator/Scheduler](https://carejobs.now/jobs/critical-care-pulmonary-and-sleep-associates/patient-care-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Parker, CO | $21-$25/hr | Dec 28 |
 | Mountain Family Health Centers | [Appointment Scheduler](https://carejobs.now/jobs/mountain-family-health-centers/appointment-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Rilfe, Gypsum and 1 more, CO | $21-$27/hr | Dec 23 |
-| Intermountain Health | [Surgery Scheduler](https://carejobs.now/jobs/intermountain-health/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Wheat Ridge, CO | $19.41 - $28.14/hour | Dec 23 |
 | Brookdale Senior Living | [Scheduler](https://carejobs.now/jobs/brookdale-senior-living/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Englewood, CO |  | Dec 22 |
 | Intermountain Health | [Pre-Access Central Scheduler I PRN](https://carejobs.now/jobs/intermountain-health/pre-access-central-scheduler-i-prn?utm_source=github&utm_medium=front-office-jobs-list) | Broomfield, CO | $19.29 - $25.61/hour | Dec 22 |
 | University of Colorado | [Senior Surgery Scheduler - Orthopedics, Inverness](https://carejobs.now/jobs/university-of-colorado/senior-surgery-scheduler-orthopedics-inverness?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, CO | $51,360 - $61,632/year | Dec 18 |
@@ -144,7 +143,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Health unit coordinators
 
-**6 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.00, with $22.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.00, with $22.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -157,7 +156,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Medical coders
 
-**7 open in Colorado. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Colorado. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -169,7 +168,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 
 ## Medical billers
 
-**6 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.26 and $23.78, with $23.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.26 and $23.78, with $23.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -177,12 +176,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (80),
 | Intermountain Health | [Patient Account Associate II](https://carejobs.now/jobs/intermountain-health/patient-account-associate-ii?utm_source=github&utm_medium=front-office-jobs-list) | Broomfield, CO | $19.41 - $28.14/hour | Dec 10 |
 | University of Colorado | [3rd Party Billing Specialist](https://carejobs.now/jobs/university-of-colorado/3rd-party-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Colorado Springs, CO | $46,030.00 - $55,000.00/year | Oct 30 |
 | Power Health | [Medical Biller](https://carejobs.now/jobs/power-health/medical-biller?utm_source=github&utm_medium=front-office-jobs-list) | Greenwood Village, CO | $22-$26/hr | Oct 29 |
-| Sangre De Cristo Hospice & Palliative Care | [Billing Specialist](https://carejobs.now/jobs/sangre-de-cristo-hospice-and-palliative-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pueblo, CO | $21-$25/hr | Sep 18 |
+| Sangre De Cristo Hospice & Palliative Care | [Billing Specialist](https://carejobs.now/jobs/sangre-de-cristo-hospice-and-palliative-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pueblo, CO | $21-$25/hr | Oct 20 |
 | Grand River Health Main Campus | [Medical Biller](https://carejobs.now/jobs/grand-river-health-main-campus/medical-biller?utm_source=github&utm_medium=front-office-jobs-list) | Rifle, CO | $18.9-$23.62/hr | Aug 6 |
 
 ## Health information technicians
 
-**10 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.27 and $24.03, with $23.48 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/colorado?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Colorado. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.27 and $24.03, with $23.48 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/colorado?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

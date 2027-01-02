@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # St. Josephs Candler: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at St. Josephs Candler on this list. Updated Jan 1, 2027.** [St. Josephs Candler on CareJobs.Now](https://carejobs.now/employers/st-josephs-candler?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**10 open healthcare front office, scheduling, billing and coding jobs at St. Josephs Candler on this list. Updated Jan 2, 2027.** [St. Josephs Candler on CareJobs.Now](https://carejobs.now/employers/st-josephs-candler?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

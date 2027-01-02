@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Prime Healthcare: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**32 open healthcare front office, scheduling, billing and coding jobs at Prime Healthcare on this list. Updated Jan 1, 2027.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**31 open healthcare front office, scheduling, billing and coding jobs at Prime Healthcare on this list. Updated Jan 2, 2027.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -33,7 +33,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Account Specialist](https://carejobs.now/jobs/prime-healthcare/patient-account-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, CA | $23.7/hr | Dec 4 |
 | [Administrative Assistant](https://carejobs.now/jobs/prime-healthcare/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Aurora, IL | $15.89 - $23.01/hour | Dec 1 |
 | [Health Information Tech II](https://carejobs.now/jobs/prime-healthcare/health-information-tech-ii?utm_source=github&utm_medium=front-office-jobs-list) | National City, CA |  | Nov 25 |
-| [Department Secretary - Clinic](https://carejobs.now/jobs/prime-healthcare/department-secretary-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Passaic, NJ |  | Nov 24 |
 | [Medical Receptionist - Full Circle Health Clinic](https://carejobs.now/jobs/prime-healthcare/medical-receptionist-full-circle-health-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Woonsocket, RI |  | Nov 21 |
 | [Medical Receptionist - Pulmonary Clinic](https://carejobs.now/jobs/prime-healthcare/medical-receptionist-pulmonary-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Woonsocket, RI |  | Nov 21 |
 | [Unit Secretary - ER](https://carejobs.now/jobs/prime-healthcare/unit-secretary-er?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, MI |  | Nov 20 |

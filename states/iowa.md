@@ -7,7 +7,7 @@ description: "152 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Patient access representatives
 
-**62 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.89 and $21.25, with $18.89 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**62 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.89 and $21.25, with $18.89 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,14 +54,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Medical receptionists
 
-**51 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.31, with $17.13 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**51 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.31, with $17.13 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| PainPoint Health | [Medical Receptionist - Front Desk](https://carejobs.now/jobs/painpoint-health/medical-receptionist-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA | $20/hr | Dec 30 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Coralville, IA |  | Dec 31 |
 | StoryPoint | [Receptionist](https://carejobs.now/jobs/storypoint/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bettendorf and Pleasant Hill, IA | $15-$19.50/hr | Dec 31 |
 | Nebraska Methodist Health System | [Medical Receptionist - Council Bluffs Urgent Care - Full Time](https://carejobs.now/jobs/nebraska-methodist-health-system/medical-receptionist-council-bluffs-urgent-care-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Council Bluffs, IA |  | Dec 30 |
+| PainPoint Health | [Medical Receptionist - Front Desk](https://carejobs.now/jobs/painpoint-health/medical-receptionist-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA | $20/hr | Dec 30 |
 | Trinity Health | [Receptionist - OB/Gyn - Bettendorf](https://carejobs.now/jobs/trinity-health/receptionist-ob-gyn-bettendorf?utm_source=github&utm_medium=front-office-jobs-list) | Bettendorf, IA |  | Dec 29 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Des Moines and Coralville, IA |  | Dec 28 |
 | Trinity Health | [Receptionist - Clinton North Health Plaza - Full Time](https://carejobs.now/jobs/trinity-health/receptionist-clinton-north-health-plaza-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Clinton, IA |  | Dec 28 |
@@ -79,7 +79,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Medical administrative assistants
 
-**12 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $18.50, with $18.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.00 and $18.50, with $18.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Medical schedulers
 
-**9 open in Iowa. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Iowa. Updated Jan 2, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Health unit coordinators
 
-**6 open in Iowa. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Iowa. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (62),
 
 ## Medical billers
 
-**12 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.95 and $23.03, with $22.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/iowa?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.95 and $23.03, with $22.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/iowa?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

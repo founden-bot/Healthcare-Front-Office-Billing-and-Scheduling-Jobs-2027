@@ -1,21 +1,20 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Memphis, TN (2027)"
-description: "21 open healthcare front office, scheduling, billing and coding jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "20 open healthcare front office, scheduling, billing and coding jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Memphis, TN (2027)
 
-**21 open healthcare front office, scheduling, billing and coding jobs in Memphis, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open healthcare front office, scheduling, billing and coding jobs in Memphis, TN, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Tennessee: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist-AFTERNOON SHIFT](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-afternoon-shift?utm_source=github&utm_medium=front-office-jobs-list) | $16.83-$26.20/hr | Dec 23 |
+| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 19 |
 | MB2 Dental | [Front Office Assistant](https://carejobs.now/jobs/mb2-dental/front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | University Clinical Health | [Patient Services Coordinator](https://carejobs.now/jobs/university-clinical-health/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | West Cancer Center | [Master Scheduling Coordinator - Breast Survivorship Care Clinic - Full Time - Lifesigns](https://carejobs.now/jobs/west-cancer-center/master-scheduling-coordinator-breast-survivorship-care-clinic-full-time-lifesigns?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 16 |

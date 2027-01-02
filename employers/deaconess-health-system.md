@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Deaconess Health System: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at Deaconess Health System on this list. Updated Jan 1, 2027.** [Deaconess Health System on CareJobs.Now](https://carejobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at Deaconess Health System on this list. Updated Jan 2, 2027.** [Deaconess Health System on CareJobs.Now](https://carejobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -22,7 +22,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Coder III](https://carejobs.now/jobs/deaconess-health-system/coder-iii?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 22 |
 | [Scheduling Specialist II-GI](https://carejobs.now/jobs/deaconess-health-system/scheduling-specialist-ii-gi?utm_source=github&utm_medium=front-office-jobs-list) | Newburgh, IN |  | Dec 17 |
 | [Coding Specialist II](https://carejobs.now/jobs/deaconess-health-system/coding-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 15 |
-| [Medical Records Specialist ROI](https://carejobs.now/jobs/deaconess-health-system/medical-records-specialist-roi?utm_source=github&utm_medium=front-office-jobs-list) | Mount Vernon, IL |  | Dec 15 |
 | [Medical Office Assistant - Weight Loss Solutions Gateway](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-weight-loss-solutions-gateway?utm_source=github&utm_medium=front-office-jobs-list) | Newburgh, IN | $15.37 - $19.98/hour | Dec 13 |
 | [Scheduling Specialist II](https://carejobs.now/jobs/deaconess-health-system/scheduling-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 11 |
 | [Scheduling Specialist OR Cath Lab](https://carejobs.now/jobs/deaconess-health-system/scheduling-specialist-or-cath-lab?utm_source=github&utm_medium=front-office-jobs-list) | Evansville, IN |  | Dec 4 |

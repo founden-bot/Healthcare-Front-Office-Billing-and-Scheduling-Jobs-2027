@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # CommonSpirit Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**35 open healthcare front office, scheduling, billing and coding jobs at CommonSpirit Health on this list. Updated Jan 1, 2027.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**36 open healthcare front office, scheduling, billing and coding jobs at CommonSpirit Health on this list. Updated Jan 2, 2027.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -16,6 +16,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Receptionist](https://carejobs.now/jobs/commonspirit-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $18-$22.19/hr | Dec 15 |
 | [Medical Receptionist Cardiology](https://carejobs.now/jobs/commonspirit-health/medical-receptionist-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Prescott Valley and Prescott, AZ | $18-$22.19/hr | Oct 7 |
 | [Clinic Registrar Scheduler](https://carejobs.now/jobs/commonspirit-health/clinic-registrar-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Glendale, CA | $25.25-$35.67/hr | Sep 23 |
+| [POS/Scheduler](https://carejobs.now/jobs/commonspirit-health/pos-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Woodland, CA | $27.5-$31.23/hr | Dec 16 |
 | [Patient Access Representative](https://carejobs.now/jobs/commonspirit-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Morrilton, AR | $15.67-$35.58/hr | Dec 16 |
 | [Patient Access Representative Sr](https://carejobs.now/jobs/commonspirit-health/patient-access-representative-sr?utm_source=github&utm_medium=front-office-jobs-list) | Hot Springs, AR | $17.24-$29.54/hr | Dec 16 |
 | [Patient Access Team Lead](https://carejobs.now/jobs/commonspirit-health/patient-access-team-lead?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR | $18.96-$35.65/hr | Dec 16 |

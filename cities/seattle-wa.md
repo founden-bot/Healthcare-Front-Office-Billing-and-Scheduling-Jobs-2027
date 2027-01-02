@@ -1,18 +1,20 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Seattle, WA (2027)"
-description: "30 open healthcare front office, scheduling, billing and coding jobs in Seattle, Washington, with the pay each posting states. Updated every day."
+description: "31 open healthcare front office, scheduling, billing and coding jobs in Seattle, Washington, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Seattle, WA (2027)
 
-**30 open healthcare front office, scheduling, billing and coding jobs in Seattle, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Washington: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
+**31 open healthcare front office, scheduling, billing and coding jobs in Seattle, WA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Washington: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/washington?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/washington?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/washington?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/washington?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Washington](../states/washington.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [Medical Assistant Certified (MA-C) - Patient Access](https://carejobs.now/jobs/providence/medical-assistant-certified-ma-c-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | $26.47-$40.49/hr | Dec 15 |
+| Providence | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | $26.47-$40.49/hr | Dec 9 |
 | Proliance Surgeons | [Surgery Scheduler](https://carejobs.now/jobs/proliance-surgeons/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $21.13-$35.92/hr | Dec 31 |
 | UW Medicine | [Coding Specialist 3](https://carejobs.now/jobs/uw-medicine/coding-specialist-3?utm_source=github&utm_medium=front-office-jobs-list) | $47.93 hourly | Dec 31 |
 | Sea Mar Community Health Centers | [Receptionist](https://carejobs.now/jobs/sea-mar-community-health-centers/receptionist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 30 |
@@ -34,7 +36,6 @@ description: "30 open healthcare front office, scheduling, billing and coding jo
 | UW Medicine | [Coding Specialist 2 - GIM/Hospitalists](https://carejobs.now/jobs/uw-medicine/coding-specialist-2-gim-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | $46.03 hourly | Dec 15 |
 | CommonSpirit Health | [Hospital Coding Specialist](https://carejobs.now/jobs/commonspirit-health/hospital-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | $32.32-$53.32/hr | Dec 10 |
 | CommonSpirit Health | [Surgery Scheduler](https://carejobs.now/jobs/commonspirit-health/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $29.99-$46.16/hr | Dec 10 |
-| Providence | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | $26.47-$40.49/hr | Dec 9 |
 | Seattle Children's | [Unit Coordinator](https://carejobs.now/jobs/seattle-childrens/unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | $22.18 - $33.27 per hour | Dec 9 |
 | UW Medicine | [Health Information Technician 2 (On-Site)](https://carejobs.now/jobs/uw-medicine/health-information-technician-2-on-site?utm_source=github&utm_medium=front-office-jobs-list) | $27.44 hourly | Dec 7 |
 | ScionHealth | [HIM Technician Full Time Days](https://carejobs.now/jobs/scionhealth/him-technician-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | $21.68 - $27.50/Hr | Dec 3 |

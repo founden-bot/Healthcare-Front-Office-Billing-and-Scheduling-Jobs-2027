@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # USA Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs at USA Health on this list. Updated Jan 1, 2027.** [USA Health on CareJobs.Now](https://carejobs.now/employers/usa-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at USA Health on this list. Updated Jan 2, 2027.** [USA Health on CareJobs.Now](https://carejobs.now/employers/usa-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

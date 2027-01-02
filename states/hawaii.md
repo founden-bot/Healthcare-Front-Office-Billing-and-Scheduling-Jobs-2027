@@ -7,7 +7,7 @@ description: "45 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,24 +17,24 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Patient access representatives
 
-**20 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.79 and $24.64, with $24.54 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.79 and $24.64, with $24.54 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Patient Access Representative, Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/patient-access-representative-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Kailua, HI | $20.76-$28.13/hr | Jan 1 |
+| Adventist Health | [Patient Access Representative, Part Time, Day Shift](https://carejobs.now/jobs/adventist-health/patient-access-representative-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Kailua, HI | $20.76-$28.13/hr | Jan 1 |
 | Hawaii Health Systems | [Patient Access Rep I](https://carejobs.now/jobs/hawaii-health-systems/patient-access-rep-i?utm_source=github&utm_medium=front-office-jobs-list) | Big Island, HI |  | Dec 29 |
 | Hawaii Health Systems | [Patient Access Rep IV - Admitting - ER](https://carejobs.now/jobs/hawaii-health-systems/patient-access-rep-iv-admitting-er?utm_source=github&utm_medium=front-office-jobs-list) | Big Island, HI |  | Dec 29 |
-| Kaiser Permanente | [Patient Access Services Clerk](https://carejobs.now/jobs/kaiser-permanente/patient-access-services-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wailuku, HI | $27.78-$30.72/hr | Dec 29 |
 | Adventist Health | [Patient Access Scheduling Representative (Outpatient), FT and Day shift](https://carejobs.now/jobs/adventist-health/patient-access-scheduling-representative-outpatient-ft-and-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Kailua, HI | $21.38-$27.9/hr | Dec 28 |
+| Kaiser Permanente | [Patient Access Services Clerk](https://carejobs.now/jobs/kaiser-permanente/patient-access-services-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wailuku, HI | $27.78-$30.72/hr | Dec 23 |
 | Hawaii Health Systems | [Patient Access Rep II - Imaging](https://carejobs.now/jobs/hawaii-health-systems/patient-access-rep-ii-imaging?utm_source=github&utm_medium=front-office-jobs-list) | Big Island, HI | $46,800 - $54,756/year | Dec 11 |
-| Adventist Health | [Patient Access Representative (Part-time, Day shift)](https://carejobs.now/jobs/adventist-health/patient-access-representative-part-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Kailua, HI | $20.76-$27.09/hr | Dec 9 |
 | Shriners Children's | [Patient Registrar - Full Time](https://carejobs.now/jobs/shriners-childrens/patient-registrar-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Honolulu, HI | $18.54 - $27.81/hour | Dec 9 |
-| Adventist Health | [Patient Access Representative, Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/patient-access-representative-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Kailua, HI | $20.76-$28.13/hr | Dec 8 |
 | Shriners Children's | [US - Patient Registrar](https://carejobs.now/jobs/shriners-childrens/us-patient-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Honolulu, HI | $18.54 - $27.81/hour | Oct 27 |
 | REHAB Hospital of the Pacific | [Patient Services Representative - Hilo (Call-in)](https://carejobs.now/jobs/rehab-hospital-of-the-pacific/patient-services-representative-hilo-call-in?utm_source=github&utm_medium=front-office-jobs-list) | Hilo, HI | $18.70 per hour to $28.06 per hour | Sep 18 |
 
 ## Medical administrative assistants
 
-**14 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.39 and $23.37, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.39 and $23.37, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Health unit coordinators
 
-**11 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.56 and $27.31, with $26.48 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $24.56 and $27.31, with $26.48 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/hawaii?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

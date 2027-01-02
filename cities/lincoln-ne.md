@@ -5,9 +5,9 @@ description: "10 open healthcare front office, scheduling, billing and coding jo
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Lincoln, NE (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs in Lincoln, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open healthcare front office, scheduling, billing and coding jobs in Lincoln, NE, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Nebraska: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

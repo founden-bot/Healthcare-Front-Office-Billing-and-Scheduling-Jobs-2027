@@ -1,34 +1,33 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)"
-description: "297 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, Vanderbilt University Medical Center and others, with the pay each posting states. Updated every day."
+description: "294 open healthcare front office, scheduling, billing and coding jobs in Tennessee, at CHS (Community Health Systems), Vanderbilt University Medical Center, Covenant Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Tennessee (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashville](../cities/nashville-tn.md) (25), [Knoxville](../cities/knoxville-tn.md) (23), [Memphis](../cities/memphis-tn.md) (21), [Franklin](../cities/franklin-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (9), [Cookeville](../cities/cookeville-tn.md) (6), [Germantown](../cities/germantown-tn.md) (6), [Murfreesboro](../cities/murfreesboro-tn.md) (6)
+By city: [Knoxville](../cities/knoxville-tn.md) (24), [Nashville](../cities/nashville-tn.md) (24), [Memphis](../cities/memphis-tn.md) (20), [Franklin](../cities/franklin-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (9), [Germantown](../cities/germantown-tn.md) (7), [Cookeville](../cities/cookeville-tn.md) (6), [Murfreesboro](../cities/murfreesboro-tn.md) (6), [Johnson City](../cities/johnson-city-tn.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (127), [Medical receptionists](#medical-receptionists) (48), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (28), [Health unit coordinators](#health-unit-coordinators) (33), [Medical coders](#medical-coders) (31), [Medical billers](#medical-billers) (12)
+Jump to: [Patient access representatives](#patient-access-representatives) (125), [Medical receptionists](#medical-receptionists) (48), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (28), [Health unit coordinators](#health-unit-coordinators) (33), [Medical coders](#medical-coders) (30), [Medical billers](#medical-billers) (12)
 
 ## Patient access representatives
 
-**127 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.41 and $21.15, with $20.45 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**125 open in Tennessee. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.41 and $21.15, with $20.45 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Williamson Health | [Patient Services Specialist - Main Campus - Full Time Days](https://carejobs.now/jobs/williamson-health/patient-services-specialist-main-campus-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Jan 1 |
 | LifePoint Health | [Registrar](https://carejobs.now/jobs/lifepoint-health/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, TN |  | Dec 31 |
 | Erlanger Health | [Patient Service Rep Lead, Pediatric Referral Center](https://carejobs.now/jobs/erlanger-health/patient-service-rep-lead-pediatric-referral-center?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Dec 31 |
-| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City, Mountain City and 1 more, TN |  | Dec 31 |
+| Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City, Kingsport and 1 more, TN |  | Dec 31 |
 | Solis Mammography | [Patient Service Representative](https://carejobs.now/jobs/solis-mammography/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 30 |
 | Vanderbilt University Medical Center | [Registration Specialist, ED (Shift: 10:00a - 10:00p) - ONSITE](https://carejobs.now/jobs/vanderbilt-university-medical-center/registration-specialist-ed-shift-10-00a-10-00p-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 30 |
 | CHS (Community Health Systems) | [ER Registrar](https://carejobs.now/jobs/chs-community-health-systems/er-registrar?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson City, TN |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, Elizabethton and 2 more, TN |  | Dec 29 |
 | Quest Diagnostics | [PSC Registration Representative](https://carejobs.now/jobs/quest-diagnostics/psc-registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Bristol, TN | $17.20-$23.70/hr | Dec 29 |
 | CHS (Community Health Systems) | [Admitting Clerk](https://carejobs.now/jobs/chs-community-health-systems/admitting-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville and Powell, TN |  | Dec 28 |
 | Option Care Health | [Patient Registration Specialist](https://carejobs.now/jobs/option-care-health/patient-registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN | $17.02 - $28.38/hour | Dec 28 |
@@ -41,8 +40,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 | Ballad Health | [Patient Service Representative](https://carejobs.now/jobs/ballad-health/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Kingsport, Johnson City and 1 more, TN |  | Dec 23 |
 | East Tennessee Children's Hospital | [ER Registration Rep PRN DAYS](https://carejobs.now/jobs/east-tennessee-childrens-hospital/er-registration-rep-prn-days?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 23 |
 | Ensemble Health Partners | [Patient Access Specialist-AFTERNOON SHIFT](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-afternoon-shift?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN | $16.83-$26.20/hr | Dec 23 |
+| Ensemble Health Partners | [Patient Access Specialist - PART TIME WEEKENDS](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-part-time-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN | $16.83 - $21.88/hour | Dec 23 |
 | University Physicians' Association | [Patient Service Rep - Cole Neuroscience Center Northshore](https://carejobs.now/jobs/university-physicians-association/patient-service-rep-cole-neuroscience-center-northshore?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 22 |
-| LifePoint Health | [Financial Counselor](https://carejobs.now/jobs/lifepoint-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Athens, TN |  | Dec 22 |
 | University Physicians' Association | [Patient Service Rep - University Colon & Rectal Surgeons](https://carejobs.now/jobs/university-physicians-association/patient-service-rep-university-colon-rectal-surgeons?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 21 |
 | Cookeville Regional Medical Center | [Registration Representative- Patient Registration](https://carejobs.now/jobs/cookeville-regional-medical-center/registration-representative-patient-registration?utm_source=github&utm_medium=front-office-jobs-list) | Cookeville, TN |  | Dec 21 |
 | Tennessee Oncology | [Patient Services Coordinator, TSC](https://carejobs.now/jobs/tennessee-oncology/patient-services-coordinator-tsc?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Dec 21 |
@@ -51,10 +50,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 | University Physicians' Association | [Check-Out Patient Service Rep](https://carejobs.now/jobs/university-physicians-association/check-out-patient-service-rep?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 17 |
 | Murfreesboro Medical Clinic | [Rheumatology - Patient Experience Associate - Full-Time](https://carejobs.now/jobs/murfreesboro-medical-clinic/rheumatology-patient-experience-associate-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Murfreesboro, TN |  | Dec 17 |
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Dickson and Hendersonville, TN |  | Dec 17 |
+| The US Oncology Network | [Patient Services Coordinator](https://carejobs.now/jobs/the-us-oncology-network/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City and Knoxville, TN |  | Dec 16 |
 
 ## Medical receptionists
 
-**48 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.91, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**48 open in Tennessee. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.91, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 
 ## Medical administrative assistants
 
-**18 open in Tennessee. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Tennessee. Updated Jan 2, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 
 ## Medical schedulers
 
-**28 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.07, with $18.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Tennessee. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.07, with $18.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 
 ## Health unit coordinators
 
-**33 open in Tennessee. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**33 open in Tennessee. Updated Jan 2, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -171,7 +171,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 
 ## Medical coders
 
-**31 open in Tennessee. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**30 open in Tennessee. Updated Jan 2, 2027.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -189,7 +189,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 | CHS (Community Health Systems) | [Remote Physician Pro Fee Coding Specialist - Cardio, Pulmonary and Urology](https://carejobs.now/jobs/chs-community-health-systems/remote-physician-pro-fee-coding-specialist-cardio-pulmonary-and-urology?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Nov 20 |
 | Campbell Clinic | [Tier 1 Coder](https://carejobs.now/jobs/campbell-clinic/tier-1-coder?utm_source=github&utm_medium=front-office-jobs-list) | Cookeville, TN |  | Nov 17 |
 | Erlanger Health | [Physician Coder III, Remote](https://carejobs.now/jobs/erlanger-health/physician-coder-iii-remote?utm_source=github&utm_medium=front-office-jobs-list) | Chattanooga, TN |  | Nov 13 |
-| Bookmark Medical | [Coder, Clinical Documentation (Remote)](https://carejobs.now/jobs/bookmark-medical/coder-clinical-documentation-remote?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Nov 11 |
 | Vanderbilt University Medical Center | [Senior Coding Specialist, PRN](https://carejobs.now/jobs/vanderbilt-university-medical-center/senior-coding-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Nashville, TN |  | Nov 6 |
 | Allegheny Health Network | [Coder - Inpatient](https://carejobs.now/jobs/allegheny-health-network/coder-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Tennessee |  | Oct 18 |
 | Baptist Memorial Health Care | [Medical Coder 3](https://carejobs.now/jobs/baptist-memorial-health-care/medical-coder-3?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Oct 14 |
@@ -200,13 +199,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (127)
 
 ## Medical billers
 
-**12 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Tennessee. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Giving Home Health Care | [Billing Coordinator](https://carejobs.now/jobs/giving-home-health-care/billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Oak Ridge, TN |  | Dec 29 |
-| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 29 |
 | Guardian Pharmacy | [Pharmacy Billing Specialist - FT Days](https://carejobs.now/jobs/guardian-pharmacy/pharmacy-billing-specialist-ft-days?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 23 |
+| Baptist Memorial Health Care | [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 19 |
 | University Physicians' Association | [Medical & Dental Billing Specialist / Patient Financial & Surgery Coordinator](https://carejobs.now/jobs/university-physicians-association/medical-dental-billing-specialist-patient-financial-surgery-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Knoxville, TN |  | Dec 8 |
 | Ballad Health | [Home Health Intravenous Billing Coordinator](https://carejobs.now/jobs/ballad-health/home-health-intravenous-billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Johnson City, TN |  | Nov 16 |
 | Guardian Pharmacy | [Billing Specialist](https://carejobs.now/jobs/guardian-pharmacy/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Nov 12 |

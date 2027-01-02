@@ -7,7 +7,7 @@ description: "47 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Patient access representatives
 
-**20 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $24.52, with $21.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**20 open in Alaska. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.50 and $24.52, with $21.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Medical receptionists
 
-**7 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.25 and $22.13, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Alaska. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.25 and $22.13, with $21.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Medical administrative assistants
 
-**5 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Alaska. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Medical schedulers
 
-**9 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.38 and $23.38, with $23.38 in the middle. The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Alaska. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.38 and $23.38, with $23.38 in the middle. The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (20),
 
 ## Medical billers
 
-**6 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alaska?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Alaska. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alaska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

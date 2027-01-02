@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # University of Arkansas for Medical Sciences: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at University of Arkansas for Medical Sciences on this list. Updated Jan 1, 2027.** [University of Arkansas for Medical Sciences on CareJobs.Now](https://carejobs.now/employers/university-of-arkansas-for-medical-sciences?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at University of Arkansas for Medical Sciences on this list. Updated Jan 2, 2027.** [University of Arkansas for Medical Sciences on CareJobs.Now](https://carejobs.now/employers/university-of-arkansas-for-medical-sciences?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 

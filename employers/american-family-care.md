@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # American Family Care: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**12 open healthcare front office, scheduling, billing and coding jobs at American Family Care on this list. Updated Jan 1, 2027.** [American Family Care on CareJobs.Now](https://carejobs.now/employers/american-family-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**12 open healthcare front office, scheduling, billing and coding jobs at American Family Care on this list. Updated Jan 2, 2027.** [American Family Care on CareJobs.Now](https://carejobs.now/employers/american-family-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 |---|---|---|---|
 | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Athens and Huntsville, AL |  | Dec 30 |
 | [Medical Receptionist- Woodstock](https://carejobs.now/jobs/american-family-care/medical-receptionist-woodstock?utm_source=github&utm_medium=front-office-jobs-list) | Kennesaw, GA |  | Nov 5 |
-| [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $14-$22/hr | Oct 12 |
+| [Medical Receptionist-Full time](https://carejobs.now/jobs/american-family-care/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Boulder, CO | $14-$22/hr | Oct 29 |
 | [Medical Receptionist Urgent Care](https://carejobs.now/jobs/american-family-care/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Grand Junction, CO | $18-$22/hr | Sep 23 |
 | [Medical Receptionist-PRN](https://carejobs.now/jobs/american-family-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Mobile, AL |  | Sep 23 |
 | [Medical Receptionist/Medical Assistant](https://carejobs.now/jobs/american-family-care/medical-receptionist-medical-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Naperville, IL |  | Jun 23 |

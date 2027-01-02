@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Ohio (2027)"
-description: "570 open healthcare front office, scheduling, billing and coding jobs in Ohio, at Cleveland Clinic, TriHealth, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "567 open healthcare front office, scheduling, billing and coding jobs in Ohio, at Cleveland Clinic, TriHealth, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Ohio (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (37), [Cincinnati](../cities/cincinnati-oh.md) (26), [Cleveland](../cities/cleveland-oh.md) (14), [Lima](../cities/lima-oh.md) (9), [Akron](../cities/akron-oh.md) (7), [Toledo](../cities/toledo-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6), [Norwood](../cities/norwood-oh.md) (6), [West Chester Township](../cities/west-chester-township-oh.md) (6), [Westerville](../cities/westerville-oh.md) (6), [Youngstown](../cities/youngstown-oh.md) (5)
+By city: [Columbus](../cities/columbus-oh.md) (37), [Cincinnati](../cities/cincinnati-oh.md) (25), [Cleveland](../cities/cleveland-oh.md) (13), [Akron](../cities/akron-oh.md) (8), [Lima](../cities/lima-oh.md) (8), [Toledo](../cities/toledo-oh.md) (7), [Norwood](../cities/norwood-oh.md) (6), [West Chester Township](../cities/west-chester-township-oh.md) (6), [Westerville](../cities/westerville-oh.md) (6), [Dayton](../cities/dayton-oh.md) (5), [Youngstown](../cities/youngstown-oh.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (230), [Medical receptionists](#medical-receptionists) (107), [Medical administrative assistants](#medical-administrative-assistants) (67), [Medical schedulers](#medical-schedulers) (65), [Health unit coordinators](#health-unit-coordinators) (49), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (26), [Health information technicians](#health-information-technicians) (7)
+Jump to: [Patient access representatives](#patient-access-representatives) (228), [Medical receptionists](#medical-receptionists) (108), [Medical administrative assistants](#medical-administrative-assistants) (65), [Medical schedulers](#medical-schedulers) (65), [Health unit coordinators](#health-unit-coordinators) (49), [Medical coders](#medical-coders) (19), [Medical billers](#medical-billers) (26), [Health information technicians](#health-information-technicians) (7)
 
 ## Patient access representatives
 
-**230 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.34 and $21.25, with $21.08 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**228 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.45 and $21.16, with $21.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | Adena Health System | [Patient Access Representative- Same Day (PT) Days](https://carejobs.now/jobs/adena-health-system/patient-access-representative-same-day-pt-days?utm_source=github&utm_medium=front-office-jobs-list) | Washington Court House, OH |  | Dec 31 |
 | Cleveland Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/cleveland-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Beachwood and Avon, OH |  | Dec 31 |
 | Cleveland Clinic | [Patient Access Representative I](https://carejobs.now/jobs/cleveland-clinic/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Canton and Cleveland, OH |  | Dec 31 |
-| Cleveland Clinic | [Patient Service Specialist](https://carejobs.now/jobs/cleveland-clinic/patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Solon, Carrollton and 14 more, OH |  | Dec 31 |
+| Cleveland Clinic | [Patient Service Specialist](https://carejobs.now/jobs/cleveland-clinic/patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Solon, Carrollton and 13 more, OH |  | Dec 31 |
 | Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Chillicothe, Oregon and 12 more, OH |  | Dec 31 |
 | OhioHealth | [Senior Financial Counselor](https://carejobs.now/jobs/ohiohealth/senior-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Ohio | $21.25 - $25.36 Per hour | Dec 31 |
 | Trinity Health | [Phlebotomy Registration Specialist](https://carejobs.now/jobs/trinity-health/phlebotomy-registration-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Grove City and Columbus, OH | $18.15 - $26.74 per hour | Dec 31 |
@@ -42,7 +42,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | UC Health (Cincinnati) | [Access Representative, Admitting & Registration, Full Time, First Shift](https://carejobs.now/jobs/uc-health-cincinnati/access-representative-admitting-registration-full-time-first-shift?utm_source=github&utm_medium=front-office-jobs-list) | West Chester Township, OH |  | Dec 29 |
 | Akron Children's | [Patient Access Service Representative](https://carejobs.now/jobs/akron-childrens/patient-access-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Akron, OH |  | Dec 29 |
 | Aultman Health Foundation | [Registrar - PAT Admitting - Carrollton](https://carejobs.now/jobs/aultman-health-foundation/registrar-pat-admitting-carrollton?utm_source=github&utm_medium=front-office-jobs-list) | Orrville, OH |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lima, Defiance and 8 more, OH |  | Dec 29 |
 | Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lima, Youngstown and 1 more, OH | $18.65-$25/hr | Dec 29 |
 | Nationwide Children's Hospital | [Ambulatory Patient Access Rep- Westerville Primary Care](https://carejobs.now/jobs/nationwide-childrens-hospital/ambulatory-patient-access-rep-westerville-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Westerville, OH |  | Dec 29 |
 | The Ohio State University Wexner Medical Center | [Registration Coordinator - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/registration-coordinator-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 29 |
@@ -50,18 +49,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | UnitedHealth Group | [Patient Services Representative](https://carejobs.now/jobs/unitedhealth-group/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Gahanna, OH | $16.00 to $29.00 per hour | Dec 29 |
 | University Hospitals | [Patient Access Representative II Psychiatry](https://carejobs.now/jobs/university-hospitals/patient-access-representative-ii-psychiatry?utm_source=github&utm_medium=front-office-jobs-list) | Ohio |  | Dec 29 |
 | University Hospitals | [Patient Access Representative - Tripoint Medical Center](https://carejobs.now/jobs/university-hospitals/patient-access-representative-tripoint-medical-center?utm_source=github&utm_medium=front-office-jobs-list) | Concord Township, OH |  | Dec 29 |
-| University Hospitals | [Patient Access Representative - Weekends Only](https://carejobs.now/jobs/university-hospitals/patient-access-representative-weekends-only?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 29 |
+| Avita Health System | [Registration Representative](https://carejobs.now/jobs/avita-health-system/registration-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ontario and Galion, OH |  | Dec 28 |
+| Akron Children's | [Patient Service Representative - Locust Pediatrics](https://carejobs.now/jobs/akron-childrens/patient-service-representative-locust-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | Akron, OH |  | Dec 28 |
 
 ## Medical receptionists
 
-**107 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.50 and $18.81, with $17.75 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**108 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.50 and $18.75, with $17.72 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | EyeCare Partners | [Medical Receptionist - Willing to Train! - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-willing-to-train-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
 | EyeCare Partners | [Medical Receptionist - Columbus, OH](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 1 |
-| The US Oncology Network | [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
-| Southwest Ohio ENT Specialists | [Medical Receptionist (Voice Center)](https://carejobs.now/jobs/southwest-ohio-ent-specialists/medical-receptionist-voice-center?utm_source=github&utm_medium=front-office-jobs-list) | Dayton, OH | $16-$18/hr | Oct 19 |
+| ChenMed | [Front Desk Receptionist](https://carejobs.now/jobs/chenmed/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $14.6 - $20.83 Hourly | Jan 1 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Medina and Columbus, OH |  | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Akron and Columbus, OH |  | Dec 31 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Toledo and Dayton, OH |  | Dec 31 |
@@ -88,10 +87,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | Face Forward Aesthetics | [Part-Time Front Desk Coordinator - Grandview](https://carejobs.now/jobs/face-forward-aesthetics/part-time-front-desk-coordinator-grandview?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $17.00 to $19.00 per hour | Dec 28 |
 | Clarkson Eyecare | [Front Office Specialist](https://carejobs.now/jobs/clarkson-eyecare/front-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Fairfield, West Chester Township and 3 more, OH |  | Dec 28 |
 | Holzer Health System | [Receptionist - Centralized Scheduling (Remote, Hybrid or On-Site)](https://carejobs.now/jobs/holzer-health-system/receptionist-centralized-scheduling-remote-hybrid-or-on-site?utm_source=github&utm_medium=front-office-jobs-list) | Bidwell, OH | $13.89/hr | Dec 28 |
+| Oaks of Brecksville | [Receptionist](https://carejobs.now/jobs/oaks-of-brecksville/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Brecksville, OH | $15/hr | Dec 28 |
 
 ## Medical administrative assistants
 
-**67 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.25 and $23.81, with $22.74 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**65 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.25 and $23.81, with $22.74 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -99,7 +99,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Orthopaedic and Spine Surgery](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-orthopaedic-and-spine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 20 |
 | Cleveland Clinic | [Nursing Department Assistant (NDA) III - Med/Surg & Telemetry](https://carejobs.now/jobs/cleveland-clinic/nursing-department-assistant-nda-iii-med-surg-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Oct 8 |
 | Bickford Senior Living | [Administrative Assistant - Columbus, OH](https://carejobs.now/jobs/bickford-senior-living/administrative-assistant-columbus-oh?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH | $16-$18.5/hr | Jan 1 |
-| Sevita | [Administrative Assistant](https://carejobs.now/jobs/sevita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Dec 31 |
 | DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 31 |
 | University Hospitals | [Sr. Provider Administrative Asst., Pediatrics - Main Campus](https://carejobs.now/jobs/university-hospitals/sr-provider-administrative-asst-pediatrics-main-campus?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 31 |
 | Fresenius Medical Care | [Clinic Administrative Assistant - Warrensville Heights, OH](https://carejobs.now/jobs/fresenius-medical-care/clinic-administrative-assistant-warrensville-heights-oh?utm_source=github&utm_medium=front-office-jobs-list) | Warrensville Heights, OH |  | Dec 30 |
@@ -125,10 +124,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | The Toledo Clinic | [Medical Secretary - Ambulatory Surgery Center - Per Diem](https://carejobs.now/jobs/the-toledo-clinic/medical-secretary-ambulatory-surgery-center-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Toledo, OH |  | Dec 1 |
 | The Toledo Clinic | [Medical Secretary - Ambulatory Surgery Center](https://carejobs.now/jobs/the-toledo-clinic/medical-secretary-ambulatory-surgery-center?utm_source=github&utm_medium=front-office-jobs-list) | Toledo, OH |  | Dec 1 |
 | University Otolaryngologists | [Clinical Administrative Assistant - ENT](https://carejobs.now/jobs/university-otolaryngologists/clinical-administrative-assistant-ent?utm_source=github&utm_medium=front-office-jobs-list) | Dublin and Columbus, OH |  | Nov 30 |
+| UPMC | [Office Assistant - Twin City Medical Group (Dennison, OH)](https://carejobs.now/jobs/upmc/office-assistant-twin-city-medical-group-dennison-oh?utm_source=github&utm_medium=front-office-jobs-list) | Dennison, OH |  | Nov 25 |
 
 ## Medical schedulers
 
-**65 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.19 and $21.92, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**65 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.19 and $21.92, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -165,10 +165,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 
 ## Health unit coordinators
 
-**49 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.10 and $19.97, with $19.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**49 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.10 and $19.97, with $19.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Beachwood, OH |  | Jan 1 |
 | TriHealth | [Unit Coordinator/Infant Feeding Tech - NICU](https://carejobs.now/jobs/trihealth/unit-coordinator-infant-feeding-tech-nicu?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 30 |
 | Cleveland Clinic | [Health Unit Coordinator - Medical Telemetry](https://carejobs.now/jobs/cleveland-clinic/health-unit-coordinator-medical-telemetry?utm_source=github&utm_medium=front-office-jobs-list) | Canton, OH |  | Dec 30 |
 | Cleveland Clinic | [Surgery/Special Unit Coordinator – Cardiovascular Medicine](https://carejobs.now/jobs/cleveland-clinic/surgery-special-unit-coordinator-cardiovascular-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Cleveland, OH |  | Dec 30 |
@@ -198,11 +199,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 | Trinity Health | [Unit Coordinator - Emergency Department - Nights](https://carejobs.now/jobs/trinity-health/unit-coordinator-emergency-department-nights?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Nov 11 |
 | Kettering Health | [HUC/NA - 4S Med Surg](https://carejobs.now/jobs/kettering-health/huc-na-4s-med-surg?utm_source=github&utm_medium=front-office-jobs-list) | Kettering, OH |  | Oct 29 |
 | Akron Children's | [Unit Secretary NICU @ Summa](https://carejobs.now/jobs/akron-childrens/unit-secretary-nicu-summa?utm_source=github&utm_medium=front-office-jobs-list) | Akron, OH |  | Oct 22 |
-| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Beachwood, OH |  | Oct 21 |
 
 ## Medical coders
 
-**19 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.55 and $32.50, with $28.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**19 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.55 and $32.50, with $28.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -228,7 +228,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 
 ## Medical billers
 
-**26 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $18.52, with $18.25 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**26 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.00 and $18.52, with $18.25 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-biller/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -256,7 +256,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (230)
 
 ## Health information technicians
 
-**7 open in Ohio. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Ohio. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/ohio?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

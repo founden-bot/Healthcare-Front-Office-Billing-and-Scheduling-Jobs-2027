@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Alabama (2027)"
-description: "232 open healthcare front office, scheduling, billing and coding jobs in Alabama, at Huntsville Hospital Health System, USA Health, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
+description: "231 open healthcare front office, scheduling, billing and coding jobs in Alabama, at Huntsville Hospital Health System, USA Health, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (27), [Mobile](../cities/mobile-al.md) (22), [Huntsville](../cities/huntsville-al.md) (17), [Montgomery](../cities/montgomery-al.md) (16)
+By city: [Birmingham](../cities/birmingham-al.md) (27), [Mobile](../cities/mobile-al.md) (21), [Huntsville](../cities/huntsville-al.md) (17), [Montgomery](../cities/montgomery-al.md) (16)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (77), [Medical receptionists](#medical-receptionists) (50), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (36), [Health unit coordinators](#health-unit-coordinators) (18), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (9)
+Jump to: [Patient access representatives](#patient-access-representatives) (77), [Medical receptionists](#medical-receptionists) (49), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (36), [Health unit coordinators](#health-unit-coordinators) (18), [Medical coders](#medical-coders) (17), [Medical billers](#medical-billers) (7), [Health information technicians](#health-information-technicians) (9)
 
 ## Patient access representatives
 
-**77 open in Alabama. Updated Jan 1, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**77 open in Alabama. Updated Jan 2, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Medical receptionists
 
-**50 open in Alabama. Updated Jan 1, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**49 open in Alabama. Updated Jan 2, 2027.** The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -80,7 +80,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 | Guardian Dentistry Partners | [Front Desk](https://carejobs.now/jobs/guardian-dentistry-partners/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, Birmingham and 2 more, AL |  | Dec 9 |
 | Aliceville Manor Nursing Home | [Receptionist - Tuscaloosa, AL](https://carejobs.now/jobs/aliceville-manor-nursing-home/receptionist-tuscaloosa-al?utm_source=github&utm_medium=front-office-jobs-list) | Tuscaloosa, AL |  | Dec 4 |
 | Bradford Health Services | [Receptionist](https://carejobs.now/jobs/bradford-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Warrior, AL |  | Dec 3 |
-| Labcorp | [Specimen Processor-Front Desk 2nd Shift - Mobile, AL](https://carejobs.now/jobs/labcorp/specimen-processor-front-desk-2nd-shift-mobile-al?utm_source=github&utm_medium=front-office-jobs-list) | Mobile, AL |  | Dec 2 |
 | HighFive Healthcare | [Part Time Front Office Assistant](https://carejobs.now/jobs/highfive-healthcare/part-time-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Florence, AL |  | Dec 1 |
 | EyeCare Partners | [Front Office Specialist - Northport, AL](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-northport-al?utm_source=github&utm_medium=front-office-jobs-list) | Northport, AL |  | Nov 30 |
 | CHS (Community Health Systems) | [Receptionist - FMG Cardiology](https://carejobs.now/jobs/chs-community-health-systems/receptionist-fmg-cardiology?utm_source=github&utm_medium=front-office-jobs-list) | Dothan, AL |  | Nov 25 |
@@ -88,10 +87,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 | MB2 Dental | [Orthodontic Front Office Assistant](https://carejobs.now/jobs/mb2-dental/orthodontic-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hoover, AL |  | Nov 11 |
 | Jackson Hospital and Clinic | [Front Office Coordinator - Prattville Clinic](https://carejobs.now/jobs/jackson-hospital-and-clinic/front-office-coordinator-prattville-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery, AL |  | Nov 5 |
 | Alabama Oncology | [Receptionist - Alabama Oncology - St. Vincent's Birmingham Clinic](https://carejobs.now/jobs/alabama-oncology/receptionist-alabama-oncology-st-vincent-s-birmingham-clinic?utm_source=github&utm_medium=front-office-jobs-list) | birmigham, AL |  | Nov 5 |
+| Rock Dental Brands | [Receptionist - Birmingham Orthodontics](https://carejobs.now/jobs/rock-dental-brands/receptionist-birmingham-orthodontics?utm_source=github&utm_medium=front-office-jobs-list) | Alabaster, AL |  | Nov 2 |
 
 ## Medical administrative assistants
 
-**18 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.44 and $24.54, with $24.08 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Alabama. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.44 and $24.54, with $24.08 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -114,7 +114,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Medical schedulers
 
-**36 open in Alabama. Updated Jan 1, 2027.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**36 open in Alabama. Updated Jan 2, 2027.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Health unit coordinators
 
-**18 open in Alabama. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Alabama. Updated Jan 2, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -168,7 +168,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Medical coders
 
-**17 open in Alabama. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Alabama. Updated Jan 2, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -191,7 +191,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Medical billers
 
-**7 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Alabama. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -205,7 +205,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (77),
 
 ## Health information technicians
 
-**9 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/alabama?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Alabama. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/alabama?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

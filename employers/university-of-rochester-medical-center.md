@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # University of Rochester Medical Center: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at University of Rochester Medical Center on this list. Updated Jan 1, 2027.** [University of Rochester Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-rochester-medical-center?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**7 open healthcare front office, scheduling, billing and coding jobs at University of Rochester Medical Center on this list. Updated Jan 2, 2027.** [University of Rochester Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-rochester-medical-center?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -20,4 +20,3 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Med Records Coder IV, Complex](https://carejobs.now/jobs/university-of-rochester-medical-center/med-records-coder-iv-complex?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $25.14 - $35.24/hour | Dec 4 |
 | [Medical Records Coder IV, Complex](https://carejobs.now/jobs/university-of-rochester-medical-center/medical-records-coder-iv-complex?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $25.14 - $35.24/hour | Dec 2 |
 | [Medical Records Tech II](https://carejobs.now/jobs/university-of-rochester-medical-center/medical-records-tech-ii?utm_source=github&utm_medium=front-office-jobs-list) | New York | $18.00 - $25.14/hour | Nov 18 |
-| [SEIU Patient Unit Secretary](https://carejobs.now/jobs/university-of-rochester-medical-center/seiu-patient-unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Rochester, NY | $18.75 - $25.44/hour | Oct 7 |

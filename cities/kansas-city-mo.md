@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Kansas City, MO (2027)"
-description: "19 open healthcare front office, scheduling, billing and coding jobs in Kansas City, Missouri, with the pay each posting states. Updated every day."
+description: "18 open healthcare front office, scheduling, billing and coding jobs in Kansas City, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Kansas City, MO (2027)
 
-**19 open healthcare front office, scheduling, billing and coding jobs in Kansas City, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/missouri?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/missouri?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open healthcare front office, scheduling, billing and coding jobs in Kansas City, MO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Missouri: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/missouri?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/missouri?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/missouri?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -24,7 +24,6 @@ description: "19 open healthcare front office, scheduling, billing and coding jo
 | Saint Luke's Health System | [Medical Office Specialist, Employee Health](https://carejobs.now/jobs/saint-lukes-health-system/medical-office-specialist-employee-health?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 24 |
 | Saint Luke's Health System | [Medical Assistant Medical Office Specialist - Convenient Care](https://carejobs.now/jobs/saint-lukes-health-system/medical-assistant-medical-office-specialist-convenient-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 23 |
 | Saint Luke's Health System | [Patient Access Representative - Primary Care](https://carejobs.now/jobs/saint-lukes-health-system/patient-access-representative-primary-care?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 18 |
-| Prime Healthcare | [Patient Account Registrar](https://carejobs.now/jobs/prime-healthcare/patient-account-registrar?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Prime Healthcare | [Unit Secretary](https://carejobs.now/jobs/prime-healthcare/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 17 |
 | Saint Luke's Health System | [Receptionist, PRN](https://carejobs.now/jobs/saint-lukes-health-system/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 16 |
 | Saint Luke's Health System | [Coding Specialist](https://carejobs.now/jobs/saint-lukes-health-system/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 15 |

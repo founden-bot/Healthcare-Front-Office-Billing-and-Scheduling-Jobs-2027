@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # The US Oncology Network: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**27 open healthcare front office, scheduling, billing and coding jobs at The US Oncology Network on this list. Updated Jan 1, 2027.** [The US Oncology Network on CareJobs.Now](https://carejobs.now/employers/the-us-oncology-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**26 open healthcare front office, scheduling, billing and coding jobs at The US Oncology Network on this list. Updated Jan 2, 2027.** [The US Oncology Network on CareJobs.Now](https://carejobs.now/employers/the-us-oncology-network?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cincinnati, OH |  | Dec 16 |
+| [Medical Receptionist](https://carejobs.now/jobs/the-us-oncology-network/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Tigard, OR |  | Dec 16 |
 | [Patient Service Representative](https://carejobs.now/jobs/the-us-oncology-network/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Frederick, MD |  | Dec 16 |
 | [Patient Services Coordinator](https://carejobs.now/jobs/the-us-oncology-network/patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Mobile and Foley, AL |  | Dec 16 |
 | [Scheduler Coordinator](https://carejobs.now/jobs/the-us-oncology-network/scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hackensack, NJ | $15.58 - $21.00 Per Hour | Dec 16 |
@@ -32,7 +32,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Temporary Receptionist](https://carejobs.now/jobs/the-us-oncology-network/temporary-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hudson, WI | $20 - $26 per hour | Nov 19 |
 | [Patient Account Specialist - Remote](https://carejobs.now/jobs/the-us-oncology-network/patient-account-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Norfolk, VA | $20 - $22/hour | Nov 17 |
 | [Central Scheduler](https://carejobs.now/jobs/the-us-oncology-network/central-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | St. Paul, MN | $21.50 - $29.00 per hour | Nov 12 |
-| [Coding Specialist Sr - Breast & Gen Surgery](https://carejobs.now/jobs/the-us-oncology-network/coding-specialist-sr-breast-gen-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Richardson, TX |  | Nov 11 |
 | [Medical Appointment Scheduler](https://carejobs.now/jobs/the-us-oncology-network/medical-appointment-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Fairfax, VA |  | Nov 10 |
 | [Patient Account Specialist](https://carejobs.now/jobs/the-us-oncology-network/patient-account-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Melbourne, FL |  | Nov 4 |
 | [Billing Specialist - Temp](https://carejobs.now/jobs/the-us-oncology-network/billing-specialist-temp?utm_source=github&utm_medium=front-office-jobs-list) | Antioch, CA |  | Nov 2 |

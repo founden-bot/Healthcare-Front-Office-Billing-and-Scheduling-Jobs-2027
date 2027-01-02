@@ -1,20 +1,19 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Owensboro, KY (2027)"
-description: "13 open healthcare front office, scheduling, billing and coding jobs in Owensboro, Kentucky, with the pay each posting states. Updated every day."
+description: "12 open healthcare front office, scheduling, billing and coding jobs in Owensboro, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Owensboro, KY (2027)
 
-**13 open healthcare front office, scheduling, billing and coding jobs in Owensboro, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open healthcare front office, scheduling, billing and coding jobs in Owensboro, KY, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Kentucky: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/kentucky?utm_source=github&utm_medium=front-office-jobs-list), [health information technicians](https://carejobs.now/occupations/health-information-technician/kentucky?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Deaconess Health System | [Medical Office Assistant Urgent Care-PRN](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant-urgent-care-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
-| Mercy Urgent Care | [Medical Receptionist - PRN](https://carejobs.now/jobs/mercy-urgent-care/medical-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Aug 29 |
 | Deaconess Health System | [Medical Office Assistant](https://carejobs.now/jobs/deaconess-health-system/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 31 |
 | Owensboro Health | [Medical Office Assistant - Cardiology Owensboro](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-cardiology-owensboro?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |
 | Owensboro Health | [Medical Office Assistant - Family Medicine Breckenridge](https://carejobs.now/jobs/owensboro-health/medical-office-assistant-family-medicine-breckenridge?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 28 |

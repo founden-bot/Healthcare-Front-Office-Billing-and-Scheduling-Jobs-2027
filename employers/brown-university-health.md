@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Brown University Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**21 open healthcare front office, scheduling, billing and coding jobs at Brown University Health on this list. Updated Jan 1, 2027.** [Brown University Health on CareJobs.Now](https://carejobs.now/employers/brown-university-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**21 open healthcare front office, scheduling, billing and coding jobs at Brown University Health on this list. Updated Jan 2, 2027.** [Brown University Health on CareJobs.Now](https://carejobs.now/employers/brown-university-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -24,7 +24,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Experience Specialist - Taunton, MA](https://carejobs.now/jobs/brown-university-health/patient-experience-specialist-taunton-ma?utm_source=github&utm_medium=front-office-jobs-list) | Taunton, MA |  | Dec 26 |
 | [Unit Secretary - Emergency Department - Providence, RI](https://carejobs.now/jobs/brown-university-health/unit-secretary-emergency-department-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 26 |
 | [Patient Access Rep PD - Newport, RI](https://carejobs.now/jobs/brown-university-health/patient-access-rep-pd-newport-ri?utm_source=github&utm_medium=front-office-jobs-list) | Newport, RI |  | Dec 22 |
-| [Coding Specialist - Outpatient Telecommute - Providence, RI](https://carejobs.now/jobs/brown-university-health/coding-specialist-outpatient-telecommute-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 21 |
 | [Secretary C - Providence, RI](https://carejobs.now/jobs/brown-university-health/secretary-c-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Dec 21 |
 | [Per Diem Unit Secretary - Newport, RI](https://carejobs.now/jobs/brown-university-health/per-diem-unit-secretary-newport-ri?utm_source=github&utm_medium=front-office-jobs-list) | Newport, RI |  | Dec 15 |
 | [Medical Imaging Scheduling Coordinator - Fall River, MA](https://carejobs.now/jobs/brown-university-health/medical-imaging-scheduling-coordinator-fall-river-ma?utm_source=github&utm_medium=front-office-jobs-list) | Fall River, MA |  | Dec 10 |
@@ -34,3 +33,4 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Billing Specialist - Providence, RI](https://carejobs.now/jobs/brown-university-health/billing-specialist-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Nov 20 |
 | [patient scheduler - Providence, RI](https://carejobs.now/jobs/brown-university-health/patient-scheduler-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Nov 18 |
 | [Sr Patient Scheduler - Providence, RI](https://carejobs.now/jobs/brown-university-health/sr-patient-scheduler-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Nov 10 |
+| [Coding Specialist - Outpatient Telecommute - Providence, RI](https://carejobs.now/jobs/brown-university-health/coding-specialist-outpatient-telecommute-providence-ri?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI |  | Oct 27 |

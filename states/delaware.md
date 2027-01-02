@@ -7,7 +7,7 @@ description: "30 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Patient access representatives
 
-**13 open in Delaware. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/delaware?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open in Delaware. Updated Jan 2, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/delaware?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,14 +36,14 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Medical administrative assistants
 
-**12 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.73 and $23.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/delaware?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.65 and $22.75, with $21.82 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/delaware?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ChristianaCare | [Office Assistant I, Women's Health at Smyrna](https://carejobs.now/jobs/christianacare/office-assistant-i-women-s-health-at-smyrna?utm_source=github&utm_medium=front-office-jobs-list) | Smyrna, DE | $17.67 - $25.62/hour | Dec 31 |
 | ChristianaCare | [Office Assistant, Center for Women's Emotional Wellness at Newark](https://carejobs.now/jobs/christianacare/office-assistant-center-for-women-s-emotional-wellness-at-newark?utm_source=github&utm_medium=front-office-jobs-list) | Newark, DE | $17.67 - $25.62/hour | Dec 30 |
 | Harmony Senior Services | [Administrative Assistant](https://carejobs.now/jobs/harmony-senior-services/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hockessin and Dover, DE |  | Dec 30 |
-| Innovative Renal Care | [Administrative Assistant](https://carejobs.now/jobs/innovative-renal-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Newark, DE | $18-$28/hr | Dec 29 |
+| Innovative Renal Care | [Administrative Assistant](https://carejobs.now/jobs/innovative-renal-care/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Newark, DE | $18-$25/hr | Dec 29 |
 | Monarch Communities | [Wellness Administrative Assistant](https://carejobs.now/jobs/monarch-communities/wellness-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Rehoboth Beach, DE | $24-$27/hr | Dec 24 |
 | Freedom Dental Health | [Administrative Assistant](https://carejobs.now/jobs/freedom-dental-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Millsboro, DE | $21-$25/hr | Dec 15 |
 | VITAS Healthcare | [Patient Care Secretary Home Care](https://carejobs.now/jobs/vitas-healthcare/patient-care-secretary-home-care?utm_source=github&utm_medium=front-office-jobs-list) | Newark, DE |  | Dec 14 |
@@ -55,7 +55,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (13),
 
 ## Health unit coordinators
 
-**5 open in Delaware. Updated Jan 1, 2027.** The 4 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/delaware?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Delaware. Updated Jan 2, 2027.** The 4 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/delaware?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

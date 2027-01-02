@@ -5,14 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # UTMB Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**10 open healthcare front office, scheduling, billing and coding jobs at UTMB Health on this list. Updated Jan 1, 2027.** [UTMB Health on CareJobs.Now](https://carejobs.now/employers/utmb-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**11 open healthcare front office, scheduling, billing and coding jobs at UTMB Health on this list. Updated Jan 2, 2027.** [UTMB Health on CareJobs.Now](https://carejobs.now/employers/utmb-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Health Unit Coordinator TDCJ Medicine](https://carejobs.now/jobs/utmb-health/health-unit-coordinator-tdcj-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Nov 5 |
 | [Surgery Scheduler - League City](https://carejobs.now/jobs/utmb-health/surgery-scheduler-league-city?utm_source=github&utm_medium=front-office-jobs-list) | League City, TX |  | Dec 22 |
 | [Coder - Sealy Heart & Vascular (Galveston)](https://carejobs.now/jobs/utmb-health/coder-sealy-heart-vascular-galveston?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Dec 21 |
 | [Senior Administrative Specialist - Development Services](https://carejobs.now/jobs/utmb-health/senior-administrative-specialist-development-services?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Dec 16 |

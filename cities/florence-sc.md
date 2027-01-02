@@ -1,18 +1,19 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Florence, SC (2027)"
-description: "5 open healthcare front office, scheduling, billing and coding jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
+description: "6 open healthcare front office, scheduling, billing and coding jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Florence, SC (2027)
 
-**5 open healthcare front office, scheduling, billing and coding jobs in Florence, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Carolina: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open healthcare front office, scheduling, billing and coding jobs in Florence, SC, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in South Carolina: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/south-carolina?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/south-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| MUSC Health | [Medical Office Assistant](https://carejobs.now/jobs/musc-health/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 22 |
 | Comfort Keepers | [Front Desk Receptionist](https://carejobs.now/jobs/comfort-keepers/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | $18/hr | Dec 11 |
 | Right at Home Florence, SC | [Hiring experienced Home Care Scheduler](https://carejobs.now/jobs/right-at-home-florence-sc/hiring-experienced-home-care-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | $22-$24/hr | Dec 10 |
 | Select Medical | [Unit Secretary / PRN Nights](https://carejobs.now/jobs/select-medical/unit-secretary-prn-nights?utm_source=github&utm_medium=front-office-jobs-list) | $20.00 per hour | Dec 4 |

@@ -5,18 +5,18 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # PACS Group: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at PACS Group on this list. Updated Jan 1, 2027.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at PACS Group on this list. Updated Jan 2, 2027.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Receptionist-Part Time](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Lakeport, Los Angeles and 2 more, CA |  | Jan 1 |
 | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ |  | Dec 31 |
-| [Receptionist- Part Time](https://carejobs.now/jobs/pacs-group/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, San Diego and 1 more, CA |  | Dec 31 |
 | [Receptionist-H](https://carejobs.now/jobs/pacs-group/receptionist-h?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, CA |  | Dec 29 |
-| [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nampa, ID |  | Dec 29 |
+| [Weekend Receptionist](https://carejobs.now/jobs/pacs-group/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lakeland, FL |  | Dec 29 |
 | [Business Office Assistant](https://carejobs.now/jobs/pacs-group/business-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Live Oak and San Diego, CA |  | Dec 28 |
 | [Receptionist / Medical Records Assistant](https://carejobs.now/jobs/pacs-group/receptionist-medical-records-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Anderson, SC | $18-$20/hour | Dec 28 |
 | [Weekend Receptionist - Palm Valley Post Acute](https://carejobs.now/jobs/pacs-group/weekend-receptionist-palm-valley-post-acute?utm_source=github&utm_medium=front-office-jobs-list) | Goodyear, AZ |  | Dec 23 |

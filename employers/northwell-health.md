@@ -5,18 +5,16 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Northwell Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at Northwell Health on this list. Updated Jan 1, 2027.** [Northwell Health on CareJobs.Now](https://carejobs.now/employers/northwell-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**12 open healthcare front office, scheduling, billing and coding jobs at Northwell Health on this list. Updated Jan 2, 2027.** [Northwell Health on CareJobs.Now](https://carejobs.now/employers/northwell-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [(RN) Registered Nurse Coding Auditor - HCS-D, COS-C](https://carejobs.now/jobs/northwell-health/rn-registered-nurse-coding-auditor-hcs-d-cos-c?utm_source=github&utm_medium=front-office-jobs-list) | Garden City, NY | $90000-$145000/yr | Nov 11 |
-| [Medical Receptionist - FlexStaff](https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New Hyde Park, NY | $20/hr | Oct 28 |
 | [Medical Receptionist (Temp) FlexStaff](https://carejobs.now/jobs/northwell-health/medical-receptionist-temp-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New York, Staten Island and 4 more, NY | $20/hr | Oct 7 |
-| [Medical Receptionist – FlexStaff (Temp)](https://carejobs.now/jobs/northwell-health/medical-receptionist-flexstaff-temp?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY | $20/hr | Oct 7 |
 | [Unit Secretary-PART TIME](https://carejobs.now/jobs/northwell-health/unit-secretary-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Riverhead, NY | $28.26-$29.25/hr | Dec 31 |
 | [Associate Patient Access Services Representative](https://carejobs.now/jobs/northwell-health/associate-patient-access-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Riverhead, NY | $34820-$51950/yr | Dec 30 |
 | [Medical Office Assistant (TEMP) FlexStaff](https://carejobs.now/jobs/northwell-health/medical-office-assistant-temp-flexstaff?utm_source=github&utm_medium=front-office-jobs-list) | New Hyde Park, Staten Island and 18 more, NY | $22-$25/hr | Dec 30 |

@@ -7,24 +7,24 @@ description: "345 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Durham](../cities/durham-nc.md) (13), [Raleigh](../cities/raleigh-nc.md) (12), [Fayetteville](../cities/fayetteville-nc.md) (8), [Greensboro](../cities/greensboro-nc.md) (7), [Hickory](../cities/hickory-nc.md) (7), [Pinehurst](../cities/pinehurst-nc.md) (7), [Winston-Salem](../cities/winston-salem-nc.md) (7), [Asheboro](../cities/asheboro-nc.md) (6), [Hendersonville](../cities/hendersonville-nc.md) (6), [Statesville](../cities/statesville-nc.md) (6), [Wilmington](../cities/wilmington-nc.md) (6), [Charlotte](../cities/charlotte-nc.md) (5), [Gastonia](../cities/gastonia-nc.md) (5), [Greenville](../cities/greenville-nc.md) (5)
+By city: [Durham](../cities/durham-nc.md) (12), [Raleigh](../cities/raleigh-nc.md) (12), [Fayetteville](../cities/fayetteville-nc.md) (8), [Greensboro](../cities/greensboro-nc.md) (8), [Hickory](../cities/hickory-nc.md) (7), [Pinehurst](../cities/pinehurst-nc.md) (7), [Statesville](../cities/statesville-nc.md) (7), [Winston-Salem](../cities/winston-salem-nc.md) (7), [Asheboro](../cities/asheboro-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Hendersonville](../cities/hendersonville-nc.md) (6), [Wilmington](../cities/wilmington-nc.md) (6), [Charlotte](../cities/charlotte-nc.md) (5), [Gastonia](../cities/gastonia-nc.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (131), [Medical receptionists](#medical-receptionists) (83), [Medical administrative assistants](#medical-administrative-assistants) (36), [Medical schedulers](#medical-schedulers) (35), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (21), [Medical billers](#medical-billers) (16), [Health information technicians](#health-information-technicians) (9)
+Jump to: [Patient access representatives](#patient-access-representatives) (131), [Medical receptionists](#medical-receptionists) (83), [Medical administrative assistants](#medical-administrative-assistants) (37), [Medical schedulers](#medical-schedulers) (35), [Health unit coordinators](#health-unit-coordinators) (14), [Medical coders](#medical-coders) (21), [Medical billers](#medical-billers) (15), [Health information technicians](#health-information-technicians) (9)
 
 ## Patient access representatives
 
-**131 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.43 and $24.86, with $20.85 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**131 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.43 and $24.86, with $20.85 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ECU Health | [Patient Access Representative III - Business Office](https://carejobs.now/jobs/ecu-health/patient-access-representative-iii-business-office?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, NC | $16.97 - $24.74/hour | Jan 1 |
 | LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Sanford and Roxboro, NC |  | Dec 31 |
 | ECU Health | [Patient Access Representative - Family Medicine Edenton](https://carejobs.now/jobs/ecu-health/patient-access-representative-family-medicine-edenton?utm_source=github&utm_medium=front-office-jobs-list) | Edenton, NC |  | Dec 31 |
 | ECU Health | [Patient Access Representative - Internal Medicine Edenton](https://carejobs.now/jobs/ecu-health/patient-access-representative-internal-medicine-edenton?utm_source=github&utm_medium=front-office-jobs-list) | Edenton, NC |  | Dec 31 |
-| ECU Health | [Patient Access Representative - Pediatrics Edenton](https://carejobs.now/jobs/ecu-health/patient-access-representative-pediatrics-edenton?utm_source=github&utm_medium=front-office-jobs-list) | Edenton, NC | $16.00 - $22.86/hour | Dec 31 |
 | Granville Medical Center | [Patient Services Representative - ER](https://carejobs.now/jobs/granville-medical-center/patient-services-representative-er?utm_source=github&utm_medium=front-office-jobs-list) | Oxford, NC |  | Dec 31 |
 | Duke Health | [Patient Service Associate- 1J](https://carejobs.now/jobs/duke-health/patient-service-associate-1j?utm_source=github&utm_medium=front-office-jobs-list) | Durham, NC |  | Dec 30 |
 | Duke Health | [Patient Service Associate- Infectious Disease 1K](https://carejobs.now/jobs/duke-health/patient-service-associate-infectious-disease-1k?utm_source=github&utm_medium=front-office-jobs-list) | Durham, NC |  | Dec 30 |
@@ -42,7 +42,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 | UNC Health Blue Ridge | [Registrar](https://carejobs.now/jobs/unc-health-blue-ridge/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Morganton, NC | $9.27-$13.91/hr | Dec 28 |
 | Centers for Advanced Urology | [Patient Service Representative I](https://carejobs.now/jobs/centers-for-advanced-urology/patient-service-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 23 |
 | Cone Health | [Patient Access Advocate - Allergy and Asthma Center, Greensboro](https://carejobs.now/jobs/cone-health/patient-access-advocate-allergy-and-asthma-center-greensboro?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro, NC |  | Dec 23 |
-| LifePoint Health | [Financial Counselor](https://carejobs.now/jobs/lifepoint-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 22 |
 | Ashe Memorial Hospital | [Full-Time Patient Financial Counselor](https://carejobs.now/jobs/ashe-memorial-hospital/full-time-patient-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson, NC |  | Dec 22 |
 | MAHEC | [Patient Access Scheduling Coordinator II](https://carejobs.now/jobs/mahec/patient-access-scheduling-coordinator-ii?utm_source=github&utm_medium=front-office-jobs-list) | North Carolina |  | Dec 22 |
 | Blue Ridge Health | [Patient Access Representative (Front Desk)](https://carejobs.now/jobs/blue-ridge-health/patient-access-representative-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, NC |  | Dec 21 |
@@ -51,20 +50,21 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 | Cape Fear Valley Health | [Financial Counselor-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/financial-counselor-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Raeford, NC |  | Dec 20 |
 | Associated Urologists of North Carolina | [Patient Service Representative I](https://carejobs.now/jobs/associated-urologists-of-north-carolina/patient-service-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 18 |
 | Iredell Memorial Hospital | [Registration Clerk (ED), Full Time](https://carejobs.now/jobs/iredell-memorial-hospital/registration-clerk-ed-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Statesville, NC |  | Dec 18 |
+| Cone Health | [Patient Access Advocate - Wendover Commons, Rotating Weekends Required](https://carejobs.now/jobs/cone-health/patient-access-advocate-wendover-commons-rotating-weekends-required?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro, NC |  | Dec 18 |
 
 ## Medical receptionists
 
-**83 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.06, with $16.88 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**83 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.06, with $16.88 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Piedmont HealthCare PA | [Medical Receptionist](https://carejobs.now/jobs/piedmont-healthcare-pa/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Statesville and Mooresville, NC |  | Dec 30 |
-| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hickory, Durham and 9 more, NC |  | Dec 30 |
+| American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, Hickory and 9 more, NC |  | Dec 30 |
 | Arthritis Knee Pain Centers | [Medical Receptionist I](https://carejobs.now/jobs/arthritis-knee-pain-centers/medical-receptionist-i?utm_source=github&utm_medium=front-office-jobs-list) | Cary, NC |  | Dec 28 |
 | ArchWell Health | [Medical Receptionist](https://carejobs.now/jobs/archwell-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Charlotte, NC |  | Dec 10 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, Cary and 3 more, NC |  | Dec 31 |
 | Crossroads Treatment Centers | [Medical Receptionist - Asheville, NC](https://carejobs.now/jobs/crossroads-treatment-centers/medical-receptionist-asheville-nc?utm_source=github&utm_medium=front-office-jobs-list) | Asheville, NC |  | Dec 31 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh and Burlington, NC | $38,000-$50,400/yr | Dec 31 |
+| Piedmont HealthCare PA | [Medical Receptionist](https://carejobs.now/jobs/piedmont-healthcare-pa/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Statesville and Mooresville, NC |  | Dec 30 |
 | High Country Community Health | [Front Desk Receptionist](https://carejobs.now/jobs/high-country-community-health/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Elkin, Newland and 2 more, NC | $15-$17/hr | Dec 30 |
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Clyde, NC |  | Dec 30 |
 | Allegro Senior Living | [Part-Time - Receptionist](https://carejobs.now/jobs/allegro-senior-living/part-time-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wilson, NC |  | Dec 30 |
@@ -91,10 +91,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 
 ## Medical administrative assistants
 
-**36 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.38 and $22.13, with $19.76 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**37 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.38 and $22.13, with $19.76 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Iredell Memorial Hospital | [Medical Office Assistant / Front Desk / Float Pool / FT](https://carejobs.now/jobs/iredell-memorial-hospital/medical-office-assistant-front-desk-float-pool-ft?utm_source=github&utm_medium=front-office-jobs-list) | Statesville, NC |  | Jan 1 |
 | Duke Health | [Administrative Assistant I](https://carejobs.now/jobs/duke-health/administrative-assistant-i?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 31 |
 | AdventHealth | [Medical Office Assistant](https://carejobs.now/jobs/adventhealth/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Brevard, NC | $15.20 - $24.32/hour | Dec 30 |
 | Cone Health | [GYN ONC Nursing Secretary/NT II](https://carejobs.now/jobs/cone-health/gyn-onc-nursing-secretary-nt-ii?utm_source=github&utm_medium=front-office-jobs-list) | Greensboro, NC |  | Dec 30 |
@@ -121,14 +122,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 | Monarch | [Administrative Assistant, Behavioral Health](https://carejobs.now/jobs/monarch/administrative-assistant-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Pittsboro, NC |  | Oct 27 |
 | Piedmont HealthCare PA | [Medical Office Assistant](https://carejobs.now/jobs/piedmont-healthcare-pa/medical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Statesville and Mooresville, NC |  | Oct 20 |
 | LifePoint Health | [Medical Office Assistant - Family Care](https://carejobs.now/jobs/lifepoint-health/medical-office-assistant-family-care?utm_source=github&utm_medium=front-office-jobs-list) | Bryson City, NC |  | Oct 19 |
-| Iredell Memorial Hospital | [Medical Office Assistant / Front Desk / Surgery Center on Bluefield / Part-Time](https://carejobs.now/jobs/iredell-memorial-hospital/medical-office-assistant-front-desk-surgery-center-on-bluefield-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Mooresville, NC |  | Oct 19 |
 | SouthernMED | [Certified/Registered Medical Assistant/Medical Office Specialist](https://carejobs.now/jobs/southernmed/certified-registered-medical-assistant-medical-office-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Wilmington, NC |  | Oct 19 |
 | Therapeutic Alternatives | [Administrative Assistant](https://carejobs.now/jobs/therapeutic-alternatives/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Randleman, NC |  | Oct 19 |
 | Cape Fear Valley Health | [Service Line Secretary - Speech Language Pathology, Full Time, Days](https://carejobs.now/jobs/cape-fear-valley-health/service-line-secretary-speech-language-pathology-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, NC |  | Oct 9 |
 
 ## Medical schedulers
 
-**35 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.54 and $21.56, with $21.03 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**35 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.54 and $21.56, with $21.03 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -165,7 +165,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 
 ## Health unit coordinators
 
-**14 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.05 and $19.39, with $19.21 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.05 and $19.39, with $19.21 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 
 ## Medical coders
 
-**21 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.65 and $28.90, with $28.90 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**21 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.65 and $28.90, with $28.90 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -212,12 +212,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 
 ## Medical billers
 
-**16 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in North Carolina. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Cape Fear Valley Health | [Physician Billing Specialist-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/physician-billing-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville, NC |  | Dec 29 |
-| Abil-ot Kids Therapy | [Medical Billing & Revenue Cycle Specialist (CCS Certified Preferred)](https://carejobs.now/jobs/abil-ot-kids-therapy/medical-billing-revenue-cycle-specialist-ccs-certified-preferred?utm_source=github&utm_medium=front-office-jobs-list) | Clayton, NC | $47000-$55000/yr | Dec 21 |
 | Cape Fear Valley Health | [Patient Account Specialist-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/patient-account-specialist-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Fayetteville and CFV Gastro VG East, NC |  | Dec 18 |
 | BrightSpring Health Services | [Billing Specialist](https://carejobs.now/jobs/brightspring-health-services/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Washington, NC |  | Nov 21 |
 | FirstHealth of the Carolinas | [Billing Coordinator](https://carejobs.now/jobs/firsthealth-of-the-carolinas/billing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Southern Pines and Pinehurst, NC |  | Nov 13 |
@@ -226,8 +225,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 | Blue Ridge Health | [Billing Specialist](https://carejobs.now/jobs/blue-ridge-health/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Hendersonville, NC |  | Nov 4 |
 | ECU Health | [Lead Billing Specialist](https://carejobs.now/jobs/ecu-health/lead-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Greenville, NC | $18.74 - $27.32/hr | Nov 2 |
 | SanStone Health & Rehabilitation | [Regional A/R Billing Specialist – Sandhills Region North Carolina](https://carejobs.now/jobs/sanstone-health-and-rehabilitation/regional-a-r-billing-specialist-sandhills-region-north-carolina?utm_source=github&utm_medium=front-office-jobs-list) | N/a, NC |  | Oct 29 |
+| First Choice Community Health Centers | [Medical Billing Specialist](https://carejobs.now/jobs/first-choice-community-health-centers/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lillington, NC |  | Oct 29 |
 | MAHEC | [Revenue Cycle Billing Specialist](https://carejobs.now/jobs/mahec/revenue-cycle-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Asheville, NC | $23.65/hour | Oct 8 |
-| First Choice Community Health Centers | [Medical Billing Specialist](https://carejobs.now/jobs/first-choice-community-health-centers/medical-billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lillington, NC |  | Sep 28 |
 | Cape Fear Valley Health | [Billing Coordinator-Full Time-Days](https://carejobs.now/jobs/cape-fear-valley-health/billing-coordinator-full-time-days?utm_source=github&utm_medium=front-office-jobs-list) | CFV Gastro VG West, NC |  | Jul 31 |
 | 3MS Services | [Billing Specialist](https://carejobs.now/jobs/3ms-services/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Gastonia, NC |  | Jul 20 |
 | Southeastern Medical Oncology Center | [Billing Specialist](https://carejobs.now/jobs/southeastern-medical-oncology-center/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Goldsboro, NC |  | May 19 |
@@ -235,7 +234,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (131)
 
 ## Health information technicians
 
-**9 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in North Carolina. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/north-carolina?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

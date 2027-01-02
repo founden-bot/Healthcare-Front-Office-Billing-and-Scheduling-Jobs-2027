@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Kansas (2027)"
-description: "121 open healthcare front office, scheduling, billing and coding jobs in Kansas, at The University of Kansas Health System, HaysMed, KVC Health Systems and others, with the pay each posting states. Updated every day."
+description: "124 open healthcare front office, scheduling, billing and coding jobs in Kansas, at The University of Kansas Health System, EyeCare Partners, HaysMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Kansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Overland Park](../cities/overland-park-ks.md) (11), [Kansas City](../cities/kansas-city-ks.md) (8), [Olathe](../cities/olathe-ks.md) (8), [Topeka](../cities/topeka-ks.md) (6), [Wichita](../cities/wichita-ks.md) (6), [Prairie Village](../cities/prairie-village-ks.md) (5)
+By city: [Overland Park](../cities/overland-park-ks.md) (12), [Kansas City](../cities/kansas-city-ks.md) (8), [Olathe](../cities/olathe-ks.md) (8), [Topeka](../cities/topeka-ks.md) (7), [Wichita](../cities/wichita-ks.md) (6), [Lawrence](../cities/lawrence-ks.md) (5), [Prairie Village](../cities/prairie-village-ks.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (59), [Medical receptionists](#medical-receptionists) (19), [Medical administrative assistants](#medical-administrative-assistants) (11), [Medical schedulers](#medical-schedulers) (10), [Health unit coordinators](#health-unit-coordinators) (17), [Medical billers](#medical-billers) (5)
+Jump to: [Patient access representatives](#patient-access-representatives) (59), [Medical receptionists](#medical-receptionists) (21), [Medical administrative assistants](#medical-administrative-assistants) (11), [Medical schedulers](#medical-schedulers) (11), [Health unit coordinators](#health-unit-coordinators) (17), [Medical billers](#medical-billers) (5)
 
 ## Patient access representatives
 
-**59 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.50, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**59 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.50, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,7 +25,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 | William Newton Hospital - Winfield, Kansas | [Patient Access Representative - Hospital Front Desk](https://carejobs.now/jobs/william-newton-hospital-winfield-kansas/patient-access-representative-hospital-front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, KS |  | Dec 31 |
 | Ensemble Health Partners | [Patient Access Associate Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-associate-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Dec 31 |
 | The University of Kansas Health System | [Patient Access Representative, Pediatrics Olathe Campus](https://carejobs.now/jobs/the-university-of-kansas-health-system/patient-access-representative-pediatrics-olathe-campus?utm_source=github&utm_medium=front-office-jobs-list) | Olathe, KS |  | Dec 30 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Topeka, KS |  | Dec 29 |
 | Ascension | [Patient Access Representative](https://carejobs.now/jobs/ascension/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS | $17.39-$24.77/hr | Dec 28 |
 | The University of Kansas Health System | [Patient Service Represenative - Center for Advanced Medicine](https://carejobs.now/jobs/the-university-of-kansas-health-system/patient-service-represenative-center-for-advanced-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, KS |  | Dec 24 |
 | HaysMed | [Patient Access Representative](https://carejobs.now/jobs/haysmed/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Hays, KS | $16-$23/hr | Dec 22 |
@@ -34,6 +33,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 | Select Medical | [Medical Front Office - Patient Service Specialist](https://carejobs.now/jobs/select-medical/medical-front-office-patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Lenexa, KS |  | Dec 17 |
 | PT Solutions | [Patient Access Coordinator](https://carejobs.now/jobs/pt-solutions/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Merriam and Lenexa, KS | $16-$22/hr | Dec 16 |
 | Mercy | [Patient Access Representative (NEW HIRE SiGN ON BONUS Non-Exempt)](https://carejobs.now/jobs/mercy/patient-access-representative-new-hire-sign-on-bonus-non-exempt?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburg, KS |  | Dec 16 |
+| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Topeka, KS |  | Dec 15 |
 | Mercy | [Patient Access Representative (Part Time- Pittsburg, KS)](https://carejobs.now/jobs/mercy/patient-access-representative-part-time-pittsburg-ks?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburg, KS |  | Dec 15 |
 | Prime Healthcare | [Insurance Verification Specialist](https://carejobs.now/jobs/prime-healthcare/insurance-verification-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, KS |  | Dec 10 |
 | American Oncology Network | [Patient Services Specialist Float](https://carejobs.now/jobs/american-oncology-network/patient-services-specialist-float?utm_source=github&utm_medium=front-office-jobs-list) | Kansas City, KS | $15.60-$26.58/hr | Dec 3 |
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 ## Medical receptionists
 
-**19 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.75 and $20.00, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**21 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.75 and $20.00, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,6 +64,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 | Integrity Care Group | [Medical Receptionist - Part Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Garden City and Lawrence, KS |  | Dec 31 |
 | Humana | [Receptionist](https://carejobs.now/jobs/humana/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Wichita, KS | $38,000-$50,400/yr | Dec 31 |
 | SGA Dental Partners | [Front Office Associate - Lawrence Dental Center](https://carejobs.now/jobs/sga-dental-partners/front-office-associate-lawrence-dental-center?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, KS | $19 - 21 / hr | Dec 31 |
+| EyeCare Partners | [Front Office Specialist - Training Provided! - Topeka, KS](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-training-provided-topeka-ks?utm_source=github&utm_medium=front-office-jobs-list) | Topeka, KS |  | Dec 30 |
+| EyeCare Partners | [Front Office Specialist - Training Provided! - Lawrence, KS](https://carejobs.now/jobs/eyecare-partners/front-office-specialist-training-provided-lawrence-ks?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, KS |  | Dec 30 |
 | Integrity Care Group | [Medical Receptionist - Full Time](https://carejobs.now/jobs/integrity-care-group/medical-receptionist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Andover, Lawrence and 1 more, KS |  | Dec 28 |
 | Erickson Senior Living | [Front Desk / Receptionist](https://carejobs.now/jobs/erickson-senior-living/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $16/hr | Dec 28 |
 | AirSculpt | [Front Desk Receptionist](https://carejobs.now/jobs/airsculpt/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Prairie Village, KS | $18-20/hr | Dec 17 |
@@ -80,7 +82,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 ## Medical administrative assistants
 
-**11 open in Kansas. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Kansas. Updated Jan 2, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -95,12 +97,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 ## Medical schedulers
 
-**10 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.82 and $24.32, with $24.15 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.82 and $24.32, with $24.15 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | William Newton Hospital - Winfield, Kansas | [SCHEDULER](https://carejobs.now/jobs/william-newton-hospital-winfield-kansas/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, KS |  | Dec 31 |
 | Citizens Health | [Surgery Clinic Scheduler](https://carejobs.now/jobs/citizens-health/surgery-clinic-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Colby, KS |  | Dec 31 |
+| EyeCare Partners | [Surgery Scheduler - Overland Park, KS](https://carejobs.now/jobs/eyecare-partners/surgery-scheduler-overland-park-ks?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Dec 30 |
 | LUX Infusion | [AIC Scheduler / Medical Scheduler-Coordinator](https://carejobs.now/jobs/lux-infusion/aic-scheduler-medical-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $22 - $27/hour | Dec 29 |
 | AdventHealth | [Sr Surgery Scheduler](https://carejobs.now/jobs/adventhealth/sr-surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Shawnee Mission, KS | $18.57 - $29.72/hour | Dec 8 |
 | The University of Kansas Health System | [Patient Scheduling Associate](https://carejobs.now/jobs/the-university-of-kansas-health-system/patient-scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) | Westwood, KS |  | Nov 21 |
@@ -110,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 ## Health unit coordinators
 
-**17 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.88 and $21.53, with $20.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.88 and $21.53, with $20.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,7 +129,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (59),
 
 ## Medical billers
 
-**5 open in Kansas. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/kansas?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Kansas. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/kansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,15 +5,16 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # LifePoint Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**43 open healthcare front office, scheduling, billing and coding jobs at LifePoint Health on this list. Updated Jan 1, 2027.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**42 open healthcare front office, scheduling, billing and coding jobs at LifePoint Health on this list. Updated Jan 2, 2027.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
+| [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Sunnyvale, CA |  | Jan 1 |
 | [Patient Access Coordinator - PRN - Emergency Dept](https://carejobs.now/jobs/lifepoint-health/patient-access-coordinator-prn-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Danville, VA |  | Dec 31 |
 | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Dec 31 |
 | [Receptionist - PRN](https://carejobs.now/jobs/lifepoint-health/receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Tampa, FL |  | Dec 31 |
@@ -24,7 +25,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Receptionist - Float](https://carejobs.now/jobs/lifepoint-health/receptionist-float?utm_source=github&utm_medium=front-office-jobs-list) | Winchester, TN |  | Dec 24 |
 | [Medical Office Assistant - Orthopedics](https://carejobs.now/jobs/lifepoint-health/medical-office-assistant-orthopedics?utm_source=github&utm_medium=front-office-jobs-list) | Wilson, NC |  | Dec 23 |
 | [Patient Access Coordinator - Emergency Dept](https://carejobs.now/jobs/lifepoint-health/patient-access-coordinator-emergency-dept?utm_source=github&utm_medium=front-office-jobs-list) | Martinsville and Danville, VA |  | Dec 23 |
-| [Financial Counselor](https://carejobs.now/jobs/lifepoint-health/financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Raleigh, NC |  | Dec 22 |
 | [Health Unit Coordinator HUC](https://carejobs.now/jobs/lifepoint-health/health-unit-coordinator-huc?utm_source=github&utm_medium=front-office-jobs-list) | Missoula, MT |  | Dec 22 |
 | [Patient Access Coordinator III](https://carejobs.now/jobs/lifepoint-health/patient-access-coordinator-iii?utm_source=github&utm_medium=front-office-jobs-list) | Danville, VA |  | Dec 22 |
 | [Patient Services Representative](https://carejobs.now/jobs/lifepoint-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Dec 21 |
@@ -51,7 +51,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Health Information Management Coordinator](https://carejobs.now/jobs/lifepoint-health/health-information-management-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Longview, TX |  | Oct 29 |
 | [Unit Secretary PRN - Infusion Center](https://carejobs.now/jobs/lifepoint-health/unit-secretary-prn-infusion-center?utm_source=github&utm_medium=front-office-jobs-list) | Martinsville, VA |  | Oct 27 |
 | [Scheduler](https://carejobs.now/jobs/lifepoint-health/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces and Los Alamos, NM |  | Oct 21 |
-| [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Athens, GA |  | Oct 21 |
 | [Unit Secretary (HUC)](https://carejobs.now/jobs/lifepoint-health/unit-secretary-huc?utm_source=github&utm_medium=front-office-jobs-list) | Ottumwa, IA |  | Oct 21 |
 | [Medical Office Assistant - Family Care](https://carejobs.now/jobs/lifepoint-health/medical-office-assistant-family-care?utm_source=github&utm_medium=front-office-jobs-list) | Bryson City, NC |  | Oct 19 |
 | [Billing Specialist - Remote](https://carejobs.now/jobs/lifepoint-health/billing-specialist-remote?utm_source=github&utm_medium=front-office-jobs-list) | Brentwood, TN | $18-$22 per hour | Oct 1 |

@@ -7,7 +7,7 @@ description: "49 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (27),
 
 ## Patient access representatives
 
-**27 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.43 and $22.23, with $21.44 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/montana?utm_source=github&utm_medium=front-office-jobs-list).
+**27 open in Montana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.43 and $22.23, with $21.44 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/montana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -48,20 +48,20 @@ Jump to: [Patient access representatives](#patient-access-representatives) (27),
 
 ## Medical receptionists
 
-**6 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.32 and $19.82, with $19.65 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/montana?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Montana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.32 and $19.82, with $19.65 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/montana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Missoula, MT |  | Dec 30 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Great Falls, MT |  | Dec 28 |
 | Northern Montana Hospital | [Imaging Receptionist - FT](https://carejobs.now/jobs/northern-montana-hospital/imaging-receptionist-ft?utm_source=github&utm_medium=front-office-jobs-list) | Havre, MT |  | Dec 16 |
-| Stillwater Hospice | [Receptionist Part Time](https://carejobs.now/jobs/stillwater-hospice/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Bozeman, MT | $18-$22/hr | Dec 8 |
+| Stillwater Hospice | [Receptionist Part Time](https://carejobs.now/jobs/stillwater-hospice/receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Bozeman, MT | $18-$22/hr | Dec 9 |
 | The Joint Chiropractic | [Front Desk Coordinator - Missoula, MT](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-missoula-mt?utm_source=github&utm_medium=front-office-jobs-list) | Missoula, MT | $16 - $18/hr | Oct 29 |
 | Cabinet Peaks Medical Center | [Practice Receptionist, PRN](https://carejobs.now/jobs/cabinet-peaks-medical-center/practice-receptionist-prn?utm_source=github&utm_medium=front-office-jobs-list) | Libby, MT | $16.37-$22.92/hr | Mar 26, 2025 |
 
 ## Medical administrative assistants
 
-**5 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.76 and $22.32, with $19.65 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/montana?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Montana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.76 and $22.32, with $19.65 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/montana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (27),
 
 ## Health unit coordinators
 
-**6 open in Montana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/montana?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Montana. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/montana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (27),
 
 ## Medical coders
 
-**5 open in Montana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/montana?utm_source=github&utm_medium=front-office-jobs-list).
+**5 open in Montana. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/montana?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

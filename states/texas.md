@@ -1,27 +1,28 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Texas (2027)"
-description: "984 open healthcare front office, scheduling, billing and coding jobs in Texas, at CHRISTUS Health, UTMB Health, Houston Methodist and others, with the pay each posting states. Updated every day."
+description: "977 open healthcare front office, scheduling, billing and coding jobs in Texas, at UTMB Health, CHRISTUS Health, Houston Methodist and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Texas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (23), [San Antonio](../cities/san-antonio-tx.md) (23), [Dallas](../cities/dallas-tx.md) (16), [Austin](../cities/austin-tx.md) (10), [Amarillo](../cities/amarillo-tx.md) (8), [Galveston](../cities/galveston-tx.md) (8), [Edinburg](../cities/edinburg-tx.md) (7), [Fort Worth](../cities/fort-worth-tx.md) (6), [Longview](../cities/longview-tx.md) (6), [Tyler](../cities/tyler-tx.md) (6), [Lubbock](../cities/lubbock-tx.md) (5), [McAllen](../cities/mcallen-tx.md) (5), [Mesquite](../cities/mesquite-tx.md) (5), [The Woodlands](../cities/the-woodlands-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (24), [San Antonio](../cities/san-antonio-tx.md) (23), [Dallas](../cities/dallas-tx.md) (17), [Austin](../cities/austin-tx.md) (9), [Galveston](../cities/galveston-tx.md) (9), [Amarillo](../cities/amarillo-tx.md) (8), [Edinburg](../cities/edinburg-tx.md) (7), [Fort Worth](../cities/fort-worth-tx.md) (6), [Longview](../cities/longview-tx.md) (5), [Lubbock](../cities/lubbock-tx.md) (5), [McAllen](../cities/mcallen-tx.md) (5), [Mesquite](../cities/mesquite-tx.md) (5), [The Woodlands](../cities/the-woodlands-tx.md) (5), [Tyler](../cities/tyler-tx.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (470), [Medical receptionists](#medical-receptionists) (180), [Medical administrative assistants](#medical-administrative-assistants) (93), [Medical schedulers](#medical-schedulers) (80), [Health unit coordinators](#health-unit-coordinators) (56), [Medical coders](#medical-coders) (55), [Medical billers](#medical-billers) (27), [Health information technicians](#health-information-technicians) (23)
+Jump to: [Patient access representatives](#patient-access-representatives) (463), [Medical receptionists](#medical-receptionists) (180), [Medical administrative assistants](#medical-administrative-assistants) (92), [Medical schedulers](#medical-schedulers) (80), [Health unit coordinators](#health-unit-coordinators) (57), [Medical coders](#medical-coders) (56), [Medical billers](#medical-billers) (26), [Health information technicians](#health-information-technicians) (23)
 
 ## Patient access representatives
 
-**470 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.34 and $25.00, with $21.83 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**463 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.34 and $25.00, with $21.83 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Texas Children's | [Patient Access Specialist - Admissions Department](https://carejobs.now/jobs/texas-childrens/patient-access-specialist-admissions-department?utm_source=github&utm_medium=front-office-jobs-list) | Conroe, TX |  | Dec 14 |
+| Texas Children's | [Patient Access Coordinator](https://carejobs.now/jobs/texas-childrens/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Jan 1 |
+| Houston Methodist | [Insurance Authorization Specialist - Remote (Must Reside in TX) - Houston, TX](https://carejobs.now/jobs/houston-methodist/insurance-authorization-specialist-remote-must-reside-in-tx-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Jan 1 |
 | CHS (Community Health Systems) | [Registrar Evenings](https://carejobs.now/jobs/chs-community-health-systems/registrar-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Corsicana, TX |  | Dec 31 |
 | Baylor Scott & White Health | [Patient Services Specialist II](https://carejobs.now/jobs/baylor-scott-and-white-health/patient-services-specialist-ii?utm_source=github&utm_medium=front-office-jobs-list) | Temple, TX |  | Dec 31 |
 | Baylor Scott & White Health | [Patient Services Specialist I - M-F, 8am-5pm](https://carejobs.now/jobs/baylor-scott-and-white-health/patient-services-specialist-i-m-f-8am-5pm?utm_source=github&utm_medium=front-office-jobs-list) | Waco, TX |  | Dec 31 |
@@ -49,25 +50,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | CCRM Fertility | [Patient Access Coordinator](https://carejobs.now/jobs/ccrm-fertility/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Austin, TX |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Katy and Edinburg, TX |  | Dec 30 |
 | Houston Methodist | [Financial Counselor - Patient Access - Baytown, TX](https://carejobs.now/jobs/houston-methodist/financial-counselor-patient-access-baytown-tx?utm_source=github&utm_medium=front-office-jobs-list) | Baytown, TX |  | Dec 30 |
-| Houston Methodist | [Insurance Authorization Specialist - (Telecommute - Must Reside in TX) - Houston, TX](https://carejobs.now/jobs/houston-methodist/insurance-authorization-specialist-telecommute-must-reside-in-tx-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
 | Memorial Hermann Health System | [Patient Access Rep II - Outpatient Imaging](https://carejobs.now/jobs/memorial-hermann/patient-access-rep-ii-outpatient-imaging?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 30 |
 
 ## Medical receptionists
 
-**180 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $13.96 and $20.00, with $16.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**180 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $13.96 and $20.00, with $16.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Katy, Rowlett and 5 more, TX |  | Dec 30 |
-| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, Dallas and 9 more, TX |  | Dec 29 |
 | Epiphany Dermatology | [Medical Receptionist](https://carejobs.now/jobs/epiphany-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, Frisco and 4 more, TX |  | Dec 28 |
-| Texas Health Care | [Experienced Medical Receptionist](https://carejobs.now/jobs/texas-health-care/experienced-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Keller, TX | $18.50-$19.50/hour | Dec 22 |
 | Humana | [Float Medical Receptionist](https://carejobs.now/jobs/humana/float-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, TX | $39,000 - $49,400 per year | Dec 15 |
 | EyeCare Partners | [Medical Receptionist - Tyler, TX](https://carejobs.now/jobs/eyecare-partners/medical-receptionist-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Nov 5 |
-| Southwest Dermatology & Vein | [Medical Receptionist](https://carejobs.now/jobs/southwest-dermatology-and-vein/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Manor, Austin and 2 more, TX | $16-$21/hr | Oct 29 |
-| One Behavioral | [Mental Health Medical Receptionist](https://carejobs.now/jobs/one-behavioral/mental-health-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Oct 29 |
-| Total Rehab | [Medical Receptionist / Office runner](https://carejobs.now/jobs/total-rehab/medical-receptionist-office-runner?utm_source=github&utm_medium=front-office-jobs-list) | Harlingen, TX |  | Feb 23, 2026 |
-| Primary Care Solutions | [Medical Receptionist - Front Office - \#](https://carejobs.now/jobs/primary-care-solutions/medical-receptionist-front-office?utm_source=github&utm_medium=front-office-jobs-list) | Granbury, TX |  | Dec 7 |
 | Advanced Pain Care | [Front Desk Associate](https://carejobs.now/jobs/advanced-pain-care/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Round Rock, Amarillo and 1 more, TX | $18-$22/hr | Dec 31 |
 | Advanced Surgery Centers | [Front Desk Associate](https://carejobs.now/jobs/advanced-surgery-centers/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Round Rock, Amarillo and 1 more, TX | $18-$22/hr | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | McKinney and Amarillo, TX |  | Dec 31 |
@@ -88,10 +82,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | Brookdale Senior Living | [Lead Receptionist](https://carejobs.now/jobs/brookdale-senior-living/lead-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Amarillo, TX |  | Dec 29 |
 | National Vision | [Front Desk Receptionist - Part Time](https://carejobs.now/jobs/national-vision/front-desk-receptionist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Rockwall, TX |  | Dec 29 |
 | Pain Specialists of America | [Front Desk Office Coordinator](https://carejobs.now/jobs/pain-specialists-of-america/front-desk-office-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Georgetown, TX |  | Dec 29 |
+| IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Bellaire, TX |  | Dec 29 |
+| StrideCare | [Front Office Associate](https://carejobs.now/jobs/stridecare/front-office-associate?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, Sugar Land and 3 more, TX |  | Dec 29 |
+| Pediatric Associates Family of Companies | [Medical Receptionist](https://carejobs.now/jobs/pediatric-associates-family-of-companies/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Garland, Dallas and 9 more, TX |  | Dec 29 |
+| Humana | [Float Receptionist](https://carejobs.now/jobs/humana/float-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $38,000-$50,400/yr | Dec 29 |
+| Wellsential Health | [Receptionist](https://carejobs.now/jobs/wellsential-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Mission, Cuero and 6 more, TX |  | Dec 28 |
+| 7 to 7 Dental & Orthodontics | [Full-Time Receptionist (Texas Dental)](https://carejobs.now/jobs/7-to-7-dental-and-orthodontics/full-time-receptionist-texas-dental?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $16-$18/hr | Dec 28 |
 
 ## Medical administrative assistants
 
-**93 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $22.08, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**92 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.00 and $22.08, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -128,7 +128,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 
 ## Medical schedulers
 
-**80 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $22.25, with $20.80 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**80 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.50 and $22.25, with $20.80 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -165,10 +165,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 
 ## Health unit coordinators
 
-**56 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.49 and $19.68, with $18.80 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**57 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.49 and $19.68, with $18.80 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UTMB Health | [Health Unit Coordinator TDCJ Medicine](https://carejobs.now/jobs/utmb-health/health-unit-coordinator-tdcj-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Nov 5 |
+| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Denton, TX |  | Jan 1 |
 | CHS (Community Health Systems) | [Unit Secretary Days Full Time](https://carejobs.now/jobs/chs-community-health-systems/unit-secretary-days-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 30 |
 | ClearSky Health | [Unit Secretary (FT)](https://carejobs.now/jobs/clearsky-health/unit-secretary-ft?utm_source=github&utm_medium=front-office-jobs-list) | Harker Heights, TX |  | Dec 30 |
 | Encompass Health | [Unit Secretary](https://carejobs.now/jobs/encompass-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Houston, Dallas and 3 more, TX |  | Dec 29 |
@@ -197,12 +199,10 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | UT Health San Antonio | [Hospital - Unit Secretary (Day Shift)](https://carejobs.now/jobs/ut-health-san-antonio/hospital-unit-secretary-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Nov 23 |
 | UTMB Health | [Health Unit Coordinator - NICU Galveston (19.99 Hours or Less)](https://carejobs.now/jobs/utmb-health/health-unit-coordinator-nicu-galveston-19-99-hours-or-less?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Nov 20 |
 | Ernest Health | [Telemetry Monitor Technician / Unit Secretary full-time night](https://carejobs.now/jobs/ernest-health/telemetry-monitor-technician-unit-secretary-full-time-night?utm_source=github&utm_medium=front-office-jobs-list) | Mesquite, TX |  | Nov 19 |
-| University Health System - San Antonio | [Unit Clerk PRN](https://carejobs.now/jobs/university-health-system-san-antonio/unit-clerk-prn?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $17.85-$21.5/hr | Nov 16 |
-| Hospitality Health ER | [Health Unit Coordinator](https://carejobs.now/jobs/hospitality-health-er/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Tyler and Longview, TX |  | Nov 5 |
 
 ## Medical coders
 
-**55 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.00 and $33.50, with $30.52 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**56 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $24.00 and $33.50, with $30.52 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -228,18 +228,18 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | University Medical Center of El Paso | [Cert. Medical Coder-UMCEPH Central Business Office](https://carejobs.now/jobs/university-medical-center-of-el-paso/cert-medical-coder-umceph-central-business-office?utm_source=github&utm_medium=front-office-jobs-list) | El Paso, TX |  | Dec 8 |
 | UTMB Health | [Senior Coder - RCO Coding (Remote)](https://carejobs.now/jobs/utmb-health/senior-coder-rco-coding-remote?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Dec 7 |
 | Universal Health Services | [Risk Adjustment Coder (STX)](https://carejobs.now/jobs/universal-health-services/risk-adjustment-coder-stx?utm_source=github&utm_medium=front-office-jobs-list) | McAllen, TX | $22.84-$33/hr | Dec 4 |
+| Supplemental Health Care | [Clinic Medical Coder](https://carejobs.now/jobs/supplemental-health-care/clinic-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $1,148 - $1,246 per week | Dec 3 |
 | Methodist Health System (Dallas) | [Reimbursement Coding Specialist - Full Time - Cath Lab/IR](https://carejobs.now/jobs/methodist-health-system-dallas/reimbursement-coding-specialist-full-time-cath-lab-ir?utm_source=github&utm_medium=front-office-jobs-list) | Richardson, TX |  | Dec 3 |
+| Scottish Rite for Children | [Coder (Professional Services/Radiology)](https://carejobs.now/jobs/scottish-rite-for-children/coder-professional-services-radiology?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX |  | Dec 2 |
 | Houston Methodist | [Inpatient Coder - Houston, TX](https://carejobs.now/jobs/houston-methodist/inpatient-coder-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Dec 1 |
-| Scottish Rite for Children | [Coder (Professional Services/Radiology)](https://carejobs.now/jobs/scottish-rite-for-children/coder-professional-services-radiology?utm_source=github&utm_medium=front-office-jobs-list) | Dallas, TX |  | Dec 1 |
 | UTMB Health | [Senior DRG Coder - RCO Coding (Remote)](https://carejobs.now/jobs/utmb-health/senior-drg-coder-rco-coding-remote?utm_source=github&utm_medium=front-office-jobs-list) | Galveston, TX |  | Nov 24 |
 | Vibra Healthcare | [RN or HIM Coding Specialist Coder](https://carejobs.now/jobs/vibra-healthcare/rn-or-him-coding-specialist-coder?utm_source=github&utm_medium=front-office-jobs-list) | Abilene, TX |  | Nov 20 |
 | Retina Consultants of Houston | [Ophthalmic Coding Specialist](https://carejobs.now/jobs/retina-consultants-of-houston/ophthalmic-coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX | $22.00+ per hour | Nov 19 |
 | CHRISTUS Health | [Outpatient Coder - Coding HB - Irving, TX](https://carejobs.now/jobs/christus-health/outpatient-coder-coding-hb-irving-tx?utm_source=github&utm_medium=front-office-jobs-list) | Irving, TX |  | Nov 17 |
-| The US Oncology Network | [Coding Specialist Sr - Breast & Gen Surgery](https://carejobs.now/jobs/the-us-oncology-network/coding-specialist-sr-breast-gen-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Richardson, TX |  | Nov 11 |
 
 ## Medical billers
 
-**27 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $22.94, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**26 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.00 and $22.94, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -266,14 +266,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | Retina Consultants of Houston | [Patient Account Specialist](https://carejobs.now/jobs/retina-consultants-of-houston/patient-account-specialist?utm_source=github&utm_medium=front-office-jobs-list) | The Woodlands, TX | $18.00+ per hour | Oct 19 |
 | Sports Medicine Associates of San Antonio | [Medical Billing](https://carejobs.now/jobs/sports-medicine-associates-of-san-antonio/medical-billing?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Oct 6 |
 | CHRISTUS Health | [Billing Specialist - Lab Reference - Tyler, TX](https://carejobs.now/jobs/christus-health/billing-specialist-lab-reference-tyler-tx?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Sep 17 |
-| Nexus Health Systems | [Physician Medical Billing and Collections Specialist](https://carejobs.now/jobs/nexus-health-systems/physician-medical-billing-and-collections-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Sep 2 |
 | CHRISTUS Health | [Patient Account Specialist Senior - TLRA - Houston, TX](https://carejobs.now/jobs/christus-health/patient-account-specialist-senior-tlra-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Aug 10 |
 | CHRISTUS Health | [Patient Account Specialist Senior - TLRA Insurance - Houston, TX](https://carejobs.now/jobs/christus-health/patient-account-specialist-senior-tlra-insurance-houston-tx?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX |  | Mar 19 |
 | Reliant Healthcare Group | [Medical Billing Specialist (Revenue Cycle Management) – Non Remote](https://carejobs.now/jobs/reliant-healthcare-group/medical-billing-specialist-revenue-cycle-management-non-remote?utm_source=github&utm_medium=front-office-jobs-list) | Katy, TX | $20-$24/hr | Feb 12, 2026 |
 
 ## Health information technicians
 
-**23 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.50, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.50, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/texas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -298,6 +297,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (470)
 | Gentiva | [Medical Records Clerk](https://carejobs.now/jobs/gentiva/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Abilene, TX |  | Nov 14 |
 | Hospitality Health ER | [Medical Records Clerk](https://carejobs.now/jobs/hospitality-health-er/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Tyler, TX |  | Nov 5 |
 | LifePoint Health | [Health Information Management Coordinator](https://carejobs.now/jobs/lifepoint-health/health-information-management-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Longview, TX |  | Oct 29 |
-| El Centro Del Barrio | [Health Information Management Specialist (Medical Records)](https://carejobs.now/jobs/el-centro-del-barrio/health-information-management-specialist-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Oct 13 |
+| El Centro Del Barrio | [Health Information Management Specialist (Medical Records)](https://carejobs.now/jobs/el-centro-del-barrio/health-information-management-specialist-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | San Antonio, TX |  | Oct 20 |
 | Kelsey-Seybold Clinic | [HIM SPECIALIST](https://carejobs.now/jobs/kelsey-seybold-clinic/him-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Houston, TX | $35,996 - $44,466/year | Jan 17, 2025 |
 

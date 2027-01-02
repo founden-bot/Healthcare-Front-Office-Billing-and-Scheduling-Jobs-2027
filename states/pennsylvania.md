@@ -1,32 +1,32 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Pennsylvania (2027)"
-description: "646 open healthcare front office, scheduling, billing and coding jobs in Pennsylvania, at Allegheny Health Network, UPMC, Jefferson Health and others, with the pay each posting states. Updated every day."
+description: "643 open healthcare front office, scheduling, billing and coding jobs in Pennsylvania, at Allegheny Health Network, UPMC, Jefferson Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Pennsylvania (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Pittsburgh](../cities/pittsburgh-pa.md) (30), [Philadelphia](../cities/philadelphia-pa.md) (24), [Allentown](../cities/allentown-pa.md) (9), [Lancaster](../cities/lancaster-pa.md) (8), [State College](../cities/state-college-pa.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (295), [Medical receptionists](#medical-receptionists) (121), [Medical administrative assistants](#medical-administrative-assistants) (56), [Medical schedulers](#medical-schedulers) (64), [Health unit coordinators](#health-unit-coordinators) (62), [Medical coders](#medical-coders) (26), [Medical billers](#medical-billers) (12), [Health information technicians](#health-information-technicians) (10)
+Jump to: [Patient access representatives](#patient-access-representatives) (293), [Medical receptionists](#medical-receptionists) (122), [Medical administrative assistants](#medical-administrative-assistants) (56), [Medical schedulers](#medical-schedulers) (63), [Health unit coordinators](#health-unit-coordinators) (62), [Medical coders](#medical-coders) (25), [Medical billers](#medical-billers) (12), [Health information technicians](#health-information-technicians) (10)
 
 ## Patient access representatives
 
-**295 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.82 and $25.57, with $24.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**293 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.82 and $25.57, with $24.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| St. Luke's University Health Network | [ED/OP Patient Access Representative (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-op-patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Jan 1 |
 | Allegheny Health Network | [Patient Access Coordinator I - Century III Medical Assoc.- West Mifflin - FT - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/patient-access-coordinator-i-century-iii-medical-assoc-west-mifflin-ft-pittsburgh-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 31 |
 | Allegheny Health Network | [Patient Access Coordinator I - PMA - Primary Care - Irwin - Full Time - Irwin, PA](https://carejobs.now/jobs/allegheny-health-network/patient-access-coordinator-i-pma-primary-care-irwin-full-time-irwin-pa?utm_source=github&utm_medium=front-office-jobs-list) | Irwin, PA |  | Dec 31 |
 | Allegheny Health Network | [Patient Access Coordinator I - Cardiology - Monroeville - Full Time - Monroeville, PA](https://carejobs.now/jobs/allegheny-health-network/patient-access-coordinator-i-cardiology-monroeville-full-time-monroeville-pa?utm_source=github&utm_medium=front-office-jobs-list) | Monroeville, PA |  | Dec 31 |
 | LifePoint Health | [Patient Access Representative](https://carejobs.now/jobs/lifepoint-health/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Dec 31 |
 | Jefferson Health | [Patient Access Representative - FT, Night (11P-7:30A) - Center City ED](https://carejobs.now/jobs/jefferson-health/patient-access-representative-ft-night-11p-7-30a-center-city-ed?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 31 |
+| St. Luke's University Health Network | [ED/OP Patient Access Representative (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-op-patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Dec 31 |
 | Main Line Health | [Patient Services Representative - Audubon, PA](https://carejobs.now/jobs/main-line-health/patient-services-representative-audubon-pa?utm_source=github&utm_medium=front-office-jobs-list) | Audubon, PA |  | Dec 30 |
 | WellSpan Health | [Patient Access Assistant - Podiatry](https://carejobs.now/jobs/wellspan-health/patient-access-assistant-podiatry?utm_source=github&utm_medium=front-office-jobs-list) | Ephrata, PA |  | Dec 30 |
 | WellSpan Health | [Patient Access Assistant - Pediatrics](https://carejobs.now/jobs/wellspan-health/patient-access-assistant-pediatrics?utm_source=github&utm_medium=front-office-jobs-list) | York, PA |  | Dec 30 |
@@ -35,11 +35,9 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | UPMC | [Patient Services Representative- New Castle](https://carejobs.now/jobs/upmc/patient-services-representative-new-castle?utm_source=github&utm_medium=front-office-jobs-list) | New Castle, PA | $19.79-$29.52/hr | Dec 30 |
 | UPMC | [Patient Services Representative- McCandless](https://carejobs.now/jobs/upmc/patient-services-representative-mccandless?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh and McCandless Township, PA | $19.79-$29.52/hr | Dec 30 |
 | UPMC | [Patient Services Representative - Pinnacle Internal Medicine](https://carejobs.now/jobs/upmc/patient-services-representative-pinnacle-internal-medicine?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $20.6-$31.79/hr | Dec 30 |
-| St. Luke's University Health Network | [ED Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Coaldale, Easton and 1 more, PA |  | Dec 30 |
-| St. Luke's University Health Network | [OP Patient Access Representative (Part Time, Evenings)](https://carejobs.now/jobs/st-lukes-university-health-network/op-patient-access-representative-part-time-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Orwigsburg, Sellersville and 1 more, PA |  | Dec 30 |
 | Temple Health | [Rep Patient Access- Chestnut Hill/PT/4pm- 1230am/ Rotating weekends](https://carejobs.now/jobs/temple-health/rep-patient-access-chestnut-hill-pt-4pm-1230am-rotating-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 30 |
-| Geisinger | [Patient Access Representative](https://carejobs.now/jobs/geisinger/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Danville, Mifflintown and 4 more, PA |  | Dec 30 |
-| Geisinger | [Patient Access Representative - Emergency Department](https://carejobs.now/jobs/geisinger/patient-access-representative-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Danville, Bloomsburg and 1 more, PA |  | Dec 30 |
+| Geisinger | [Patient Access Representative](https://carejobs.now/jobs/geisinger/patient-access-representative?utm_source=github&utm_medium=front-office-jobs-list) | Danville, Mifflintown and 3 more, PA |  | Dec 30 |
+| Geisinger | [Patient Access Representative - Emergency Department](https://carejobs.now/jobs/geisinger/patient-access-representative-emergency-department?utm_source=github&utm_medium=front-office-jobs-list) | Danville, Bloomsburg and 2 more, PA |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Williamsport, PA |  | Dec 30 |
 | Humana | [Home Health Patient Services Coordinator](https://carejobs.now/jobs/humana/home-health-patient-services-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA | $40,000-$57,500/yr | Dec 30 |
 | Jefferson Health | [Patient Services Representative](https://carejobs.now/jobs/jefferson-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Scranton, East Stroudsburg and 9 more, PA |  | Dec 30 |
@@ -49,27 +47,28 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | Main Line Health | [Patient Services Representative - King of Prussia, PA](https://carejobs.now/jobs/main-line-health/patient-services-representative-king-of-prussia-pa?utm_source=github&utm_medium=front-office-jobs-list) | King of Prussia, PA |  | Dec 29 |
 | Guthrie | [Patient Service Specialist- OB/GYN - Per Diem](https://carejobs.now/jobs/guthrie/patient-service-specialist-ob-gyn-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Sayre, PA |  | Dec 29 |
 | WellSpan Health | [Patient Services Assistant - Inpatient](https://carejobs.now/jobs/wellspan-health/patient-services-assistant-inpatient?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon and Ephrata, PA |  | Dec 29 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, West Reading and 2 more, PA |  | Dec 29 |
 | Ensemble Health Partners | [Patient Access Specialist - Full Time](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Phoenixville and Butler, PA | $16.83-$21.88/hr | Dec 29 |
+| Ensemble Health Partners | [Senior Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/senior-patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $18.65-$25/hr | Dec 29 |
+| Geisinger | [Patient Access Representative- Per Diem](https://carejobs.now/jobs/geisinger/patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Philipsburg, Wilkes-Barre and 3 more, PA |  | Dec 29 |
+| St. Luke's University Health Network | [ED Patient Access Representative (Part Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/ed-patient-access-representative-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Coaldale, Easton and 1 more, PA |  | Dec 29 |
 
 ## Medical receptionists
 
-**121 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.00 and $19.25, with $16.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**122 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $15.00 and $19.38, with $16.45 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Trappe and Philadelphia, PA |  | Dec 30 |
 | American Family Care | [Medical Receptionist](https://carejobs.now/jobs/american-family-care/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Downingtown, Phoenixville and 7 more, PA |  | Dec 30 |
 | Concentra | [Medical Receptionist](https://carejobs.now/jobs/concentra/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 8 |
 | Advanced Dermatology and Cosmetic Surgery | [Medical Receptionist - Jefferson, PA](https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/medical-receptionist-jefferson-pa?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson, South Park Township and 6 more, PA |  | Nov 13 |
-| Refocus Eye Health | [Medical Receptionist - Per Diem](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | King of Prussia, PA | $17-$20/hr | Nov 3 |
-| The Dermatology Specialists | [Medical Receptionist- Old City](https://carejobs.now/jobs/the-dermatology-specialists/medical-receptionist-old-city?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $18.50 per hour | Jan 6, 2025 |
+| Horsham Center for Jewish Life | [Welcome Desk Receptionist](https://carejobs.now/jobs/horsham-center-for-jewish-life/welcome-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | North Wales, PA |  | Jan 1 |
 | Dental365 | [Dental Front Desk Coordinator](https://carejobs.now/jobs/dental365/dental-front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Hamburg, PA | $20-$28/hr | Dec 31 |
 | Sadler Health Center | [Front Desk Receptionist](https://carejobs.now/jobs/sadler-health-center/front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Carlisle and Mechanicsburg, PA | $18-20/hr | Dec 31 |
 | Chestnut Hill Lodge Health and Rehabilitation Center | [Temporary Receptionist](https://carejobs.now/jobs/chestnut-hill-lodge-health-and-rehabilitation-center/temporary-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Glenside, PA |  | Dec 31 |
 | Jefferson Health | [Front Desk Specialist](https://carejobs.now/jobs/jefferson-health/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Bartonsville and Tannersville, PA |  | Dec 31 |
 | Marquis Health Consulting Services | [Receptionist](https://carejobs.now/jobs/marquis-health-consulting-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $12.41-$20/hr | Dec 31 |
 | PACS Group | [Receptionist](https://carejobs.now/jobs/pacs-group/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 31 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Trappe and Philadelphia, PA |  | Dec 30 |
 | LifePoint Health | [Receptionist](https://carejobs.now/jobs/lifepoint-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Dec 30 |
 | Dental Dreams | [Dental Receptionist (Darby)](https://carejobs.now/jobs/dental-dreams/dental-receptionist-darby?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $15-$16/hr | Dec 30 |
 | Mid Atlantic Retina | [Front Desk](https://carejobs.now/jobs/mid-atlantic-retina/front-desk?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Dec 30 |
@@ -88,13 +87,15 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | Lehigh Valley Health Network | [Front Desk Specialist](https://carejobs.now/jobs/lehigh-valley-health-network/front-desk-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 24 |
 | Valor Healthcare | [Medical Office Receptionist](https://carejobs.now/jobs/valor-healthcare/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomsburg, Cranberry Township and 1 more, PA |  | Dec 23 |
 | Allaire Health Services | [Receptionist](https://carejobs.now/jobs/allaire-health-services/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville and Carlisle, PA |  | Dec 23 |
+| Grandview Nursing & Rehabilitation | [Receptionist](https://carejobs.now/jobs/grandview-nursing-and-rehabilitation/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danville, PA |  | Dec 23 |
 
 ## Medical administrative assistants
 
-**56 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $24.53, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**56 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.00 and $24.53, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Talent4Health | [Travel Non-Clinical - Office Assistant](https://carejobs.now/jobs/talent4health/travel-non-clinical-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | West Chester, PA | $1,040 - $1,095/week | Jan 2 |
 | DaVita | [Administrative Assistant](https://carejobs.now/jobs/davita/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Lancaster, PA |  | Dec 31 |
 | Malone Healthcare | [Administrative Assistant - Non-Clinical - Doylestown, PA](https://carejobs.now/jobs/malone-healthcare/administrative-assistant-non-clinical-doylestown-pa?utm_source=github&utm_medium=front-office-jobs-list) | Doylestown, PA | $856.86/week | Dec 30 |
 | UPMC | [Administrative Assistant - Senior (Procirca)](https://carejobs.now/jobs/upmc/administrative-assistant-senior-procirca?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.2-$32.97/hr | Dec 30 |
@@ -122,13 +123,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | Vibra Healthcare | [Administrative Assistant Full Time](https://carejobs.now/jobs/vibra-healthcare/administrative-assistant-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Mechanicsburg, PA |  | Dec 9 |
 | Keystone Human Services | [Senior Administrative Assistant](https://carejobs.now/jobs/keystone-human-services/senior-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Harrisburg, PA | $55,000,/year | Dec 7 |
 | KidsPeace Childrens Hospital | [SECRETARY](https://carejobs.now/jobs/kidspeace-childrens-hospital/secretary?utm_source=github&utm_medium=front-office-jobs-list) | Orefield, PA | $14.00 hourly | Dec 4 |
-| Allegheny Health Network | [Department Secretary - Cardiac Rehab - Jefferson Hospital - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/department-secretary-cardiac-rehab-jefferson-hospital-jefferson-hills-pa?utm_source=github&utm_medium=front-office-jobs-list) | Jefferson Hills, PA |  | Dec 3 |
 | ComForCare | [Administrative Assistant](https://carejobs.now/jobs/comforcare/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | West Chester, PA | $18-$22/hr | Nov 30 |
-| Clarvida | [Office Assistant](https://carejobs.now/jobs/clarvida/office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Chambersburg and Mifflintown, PA |  | Nov 24 |
+| Allegheny Health Network | [Administrative Secretary - Orthopedic Institute - Federal North - Full time - Daylight - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/administrative-secretary-orthopedic-institute-federal-north-full-time-daylight-pittsburgh?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Nov 25 |
 
 ## Medical schedulers
 
-**64 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.46 and $26.37, with $25.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**63 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $24.46 and $26.37, with $25.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -153,7 +153,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | Mount Nittany Health | [Medical Surgical Scheduling Specialist Cancer Care](https://carejobs.now/jobs/mount-nittany-health/medical-surgical-scheduling-specialist-cancer-care?utm_source=github&utm_medium=front-office-jobs-list) | State College, PA |  | Dec 17 |
 | The Orthopedic Institute of Pennsylvania | [Test Scheduler](https://carejobs.now/jobs/the-orthopedic-institute-of-pennsylvania/test-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Camp Hilll, PA |  | Dec 17 |
 | BrightSpring Health Services | [Scheduler - Home Health](https://carejobs.now/jobs/brightspring-health-services/scheduler-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Lemoyne, PA |  | Dec 17 |
-| Main Line Health | [Registration Scheduling Specialist - Bryn Mawr, PA](https://carejobs.now/jobs/main-line-health/registration-scheduling-specialist-bryn-mawr-pa?utm_source=github&utm_medium=front-office-jobs-list) | Bryn Mawr, PA |  | Dec 16 |
+| Main Line Health | [Registration Scheduling Specialist - Paoli, PA](https://carejobs.now/jobs/main-line-health/registration-scheduling-specialist-paoli-pa?utm_source=github&utm_medium=front-office-jobs-list) | Paoli, PA |  | Dec 16 |
 | St. Luke's University Health Network | [Scheduling Coordinator, Wind Gap ENT](https://carejobs.now/jobs/st-lukes-university-health-network/scheduling-coordinator-wind-gap-ent?utm_source=github&utm_medium=front-office-jobs-list) | Bethlehem, PA |  | Dec 14 |
 | START Center for Cancer Research | [Oncology Clinical Scheduler](https://carejobs.now/jobs/start-center-for-cancer-research/oncology-clinical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Dec 14 |
 | St. Luke's University Health Network | [Scheduling Coordinator; Orthopedics - Sellersville, Harleysville, Colmar](https://carejobs.now/jobs/st-lukes-university-health-network/scheduling-coordinator-orthopedics-sellersville-harleysville-colmar?utm_source=github&utm_medium=front-office-jobs-list) | Sellersville, Harleysville and 1 more, PA |  | Dec 10 |
@@ -165,10 +165,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 
 ## Health unit coordinators
 
-**62 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.97 and $22.00, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**62 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.97 and $22.00, with $19.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Langhorne, Lancaster and 1 more, PA |  | Jan 1 |
 | Jefferson Health | [Unit Secretary FT Day Telemetry Abington](https://carejobs.now/jobs/jefferson-health/unit-secretary-ft-day-telemetry-abington?utm_source=github&utm_medium=front-office-jobs-list) | Montgomery County, PA |  | Dec 31 |
 | Brookside Healthcare and Rehabilitation Center | [Unit Clerk](https://carejobs.now/jobs/brookside-healthcare-and-rehabilitation-center/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Roslyn, PA |  | Dec 30 |
 | Nationwide Healthcare Services | [Unit Clerk](https://carejobs.now/jobs/nationwide-healthcare-services/unit-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Roslyn, PA |  | Dec 30 |
@@ -198,18 +199,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | Prime Healthcare | [Unit Secretary - Behavioral Health](https://carejobs.now/jobs/prime-healthcare/unit-secretary-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Bristol, PA |  | Nov 11 |
 | UPMC | [Unit Clerk - Float / Western Psychiatric Hospital](https://carejobs.now/jobs/upmc/unit-clerk-float-western-psychiatric-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA |  | Nov 9 |
 | Penn State Health | [Unit Coordinator - Medicine/Surgery](https://carejobs.now/jobs/penn-state-health/unit-coordinator-medicine-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Reading, PA |  | Oct 28 |
-| LifePoint Health | [Unit Secretary](https://carejobs.now/jobs/lifepoint-health/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Langhorne, Lancaster and 1 more, PA |  | Oct 21 |
 
 ## Medical coders
 
-**26 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.98 and $40.15, with $31.55 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $28.98 and $38.72, with $30.26 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Allegheny Health Network | [Coder - Outpatient - Home, PA](https://carejobs.now/jobs/allegheny-health-network/coder-outpatient-home-pa?utm_source=github&utm_medium=front-office-jobs-list) | Pennsylvania |  | Dec 31 |
 | WellSpan Health | [Coder II- Neurology](https://carejobs.now/jobs/wellspan-health/coder-ii-neurology?utm_source=github&utm_medium=front-office-jobs-list) | Chambersburg, PA |  | Dec 30 |
 | Children's Hospital of Philadelphia | [Certified Medical Coder](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/certified-medical-coder?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA | $28.05 - $35.05 Hourly | Dec 29 |
-| UPMC | [Certified Coding Specialist I-Profee](https://carejobs.now/jobs/upmc/certified-coding-specialist-i-profee?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $28.73-$49.66/hr | Dec 24 |
 | St. Luke's University Health Network | [Coding Specialist](https://carejobs.now/jobs/st-lukes-university-health-network/coding-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Allentown, PA |  | Dec 18 |
 | UPMC | [Coder II - Technical](https://carejobs.now/jobs/upmc/coder-ii-technical?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.2-$32.97/hr | Dec 15 |
 | Universal Health Services | [Coder](https://carejobs.now/jobs/universal-health-services/coder?utm_source=github&utm_medium=front-office-jobs-list) | King of Prussia, PA |  | Dec 10 |
@@ -223,12 +222,13 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 | UPMC | [Certified Professional Coder (General Surgery Coding)](https://carejobs.now/jobs/upmc/certified-professional-coder-general-surgery-coding?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $21.77-$36.18/hr | Nov 18 |
 | Ensemble Health Partners | [Specialized Coder - Cardiology, Vascular and CVTS](https://carejobs.now/jobs/ensemble-health-partners/specialized-coder-cardiology-vascular-and-cvts?utm_source=github&utm_medium=front-office-jobs-list) | West Reading, PA | $32.70-$49.52/hr | Nov 13 |
 | Jefferson Health | [Research Billing Coder](https://carejobs.now/jobs/jefferson-health/research-billing-coder?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Nov 4 |
+| UPMC | [Retrospective Appeals Coder](https://carejobs.now/jobs/upmc/retrospective-appeals-coder?utm_source=github&utm_medium=front-office-jobs-list) | Pittsburgh, PA | $30.82-$53.34/hr | Oct 29 |
 | St. Luke's University Health Network | [Inpatient Coding Specialist (Remote – Full-Time & Part-Time)](https://carejobs.now/jobs/st-lukes-university-health-network/inpatient-coding-specialist-remote-full-time-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Allentown, PA |  | Oct 15 |
 | Jefferson Health | [Certified Outpatient Coder – Cardiac Surgery](https://carejobs.now/jobs/jefferson-health/certified-outpatient-coder-cardiac-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Philadelphia, PA |  | Oct 6 |
 
 ## Medical billers
 
-**12 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.75 and $21.02, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.75 and $21.02, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -247,7 +247,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (295)
 
 ## Health information technicians
 
-**10 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $19.25, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.00 and $19.25, with $19.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/pennsylvania?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -7,7 +7,7 @@ description: "59 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Patient access representatives
 
-**23 open in Nebraska. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in Nebraska. Updated Jan 2, 2027.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Medical receptionists
 
-**14 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $21.75, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Nebraska. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.50 and $21.75, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Medical schedulers
 
-**15 open in Nebraska. Updated Jan 1, 2027.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Nebraska. Updated Jan 2, 2027.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (23),
 
 ## Medical coders
 
-**7 open in Nebraska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Nebraska. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/nebraska?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

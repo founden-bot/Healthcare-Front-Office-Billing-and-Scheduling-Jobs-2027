@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Massachusetts (2027)"
-description: "747 open healthcare front office, scheduling, billing and coding jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, UMass Memorial Health and others, with the pay each posting states. Updated every day."
+description: "745 open healthcare front office, scheduling, billing and coding jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, UMass Memorial Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Boston](../cities/boston-ma.md) (34), [Worcester](../cities/worcester-ma.md) (11), [Barnstable](../cities/barnstable-ma.md) (9), [Fall River](../cities/fall-river-ma.md) (8), [Lowell](../cities/lowell-ma.md) (8), [Attleboro](../cities/attleboro-ma.md) (6), [Cambridge](../cities/cambridge-ma.md) (6), [Weymouth](../cities/weymouth-ma.md) (6), [Needham](../cities/needham-ma.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (198), [Medical receptionists](#medical-receptionists) (90), [Medical administrative assistants](#medical-administrative-assistants) (261), [Medical schedulers](#medical-schedulers) (69), [Health unit coordinators](#health-unit-coordinators) (85), [Medical coders](#medical-coders) (16), [Medical billers](#medical-billers) (17), [Health information technicians](#health-information-technicians) (11)
+Jump to: [Patient access representatives](#patient-access-representatives) (198), [Medical receptionists](#medical-receptionists) (90), [Medical administrative assistants](#medical-administrative-assistants) (260), [Medical schedulers](#medical-schedulers) (69), [Health unit coordinators](#health-unit-coordinators) (84), [Medical coders](#medical-coders) (16), [Medical billers](#medical-billers) (17), [Health information technicians](#health-information-technicians) (11)
 
 ## Patient access representatives
 
-**198 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.64 and $24.66, with $24.05 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**198 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.64 and $24.66, with $24.05 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Medical receptionists
 
-**90 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $23.46, with $20.81 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**90 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.97 and $23.27, with $20.81 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -62,7 +62,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, Westborough and 14 more, MA |  | Dec 29 |
 | Hilltown Community Health Center | [Medical Receptionist](https://carejobs.now/jobs/hilltown-community-health-center/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Huntington, MA | $17-$26/hr | Dec 10 |
 | ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | North Andover, MA |  | Dec 9 |
-| UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Westborough, Framingham and 1 more, MA |  | Nov 6 |
 | Cambridge Health Alliance | [Practice Medical Receptionist](https://carejobs.now/jobs/cambridge-health-alliance/practice-medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Cambridge, MA |  | Dec 23 |
 | Life Care Centers of America | [Receptionist](https://carejobs.now/jobs/life-care-centers-of-america/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Auburn, MA |  | Dec 31 |
 | Brookdale Senior Living | [Receptionist](https://carejobs.now/jobs/brookdale-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Framingham, MA |  | Dec 31 |
@@ -88,10 +87,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 | Hathorne Hill Rehabilitation and Healthcare Center | [Receptionist](https://carejobs.now/jobs/hathorne-hill-rehabilitation-and-healthcare-center/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Danvers, MA |  | Dec 18 |
 | Spero Health | [Front Desk Coordinator](https://carejobs.now/jobs/spero-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA |  | Dec 17 |
 | Excel Dental | [Dental Front Desk / Treatment Coordinator - Experience Required](https://carejobs.now/jobs/excel-dental/dental-front-desk-treatment-coordinator-experience-required?utm_source=github&utm_medium=front-office-jobs-list) | Revere, MA |  | Dec 17 |
+| Cape Cod Healthcare | [Urgent Care Receptionist (Falmouth)](https://carejobs.now/jobs/cape-cod-healthcare/urgent-care-receptionist-falmouth?utm_source=github&utm_medium=front-office-jobs-list) | Teaticket, MA |  | Dec 17 |
 
 ## Medical administrative assistants
 
-**261 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.42 and $24.63, with $23.54 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**260 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.42 and $24.63, with $23.54 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -128,7 +128,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Medical schedulers
 
-**69 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.74 and $25.25, with $23.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**69 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.74 and $25.25, with $23.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -165,7 +165,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Health unit coordinators
 
-**85 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.11 and $23.26, with $22.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**84 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.11 and $23.29, with $22.62 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -202,7 +202,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Medical coders
 
-**16 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.45 and $31.71, with $29.78 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $29.45 and $31.71, with $29.78 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -222,7 +222,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Medical billers
 
-**17 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.50 and $28.33, with $26.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**17 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.50 and $28.33, with $26.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -246,7 +246,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (198)
 
 ## Health information technicians
 
-**11 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.29 and $23.46, with $22.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.29 and $23.46, with $22.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-information-technician/massachusetts?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

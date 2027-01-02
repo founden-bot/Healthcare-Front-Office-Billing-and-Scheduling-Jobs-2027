@@ -7,7 +7,7 @@ description: "50 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (28),
 
 ## Patient access representatives
 
-**28 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.67 and $27.36, with $26.15 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Vermont. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.67 and $27.36, with $26.15 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (28),
 | Southwestern Vermont Health Care | [Centralized Medication Prior Authorization Specialist, Putnam Medical Practices](https://carejobs.now/jobs/southwestern-vermont-health-care/centralized-medication-prior-authorization-specialist-putnam-medical-practices?utm_source=github&utm_medium=front-office-jobs-list) | Bennington, VT | $18.5-$20.5/hr | Nov 25 |
 | Rutland Regional Medical Center | [Lead Financial Counselor](https://carejobs.now/jobs/rutland-regional-medical-center/lead-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Rutland, VT | $24.16-$35.19/hr | Nov 16 |
 | Porter Medical Center | [Patient Access Representative - Per Diem](https://carejobs.now/jobs/porter-medical-center/patient-access-representative-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Middlebury, VT | $21.56 - $32.04/hour | Nov 13 |
-| Community Health Centers of Burlington | [Patient Services Representative](https://carejobs.now/jobs/community-health-centers-of-burlington/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Burlington and Winooski, VT | $21-$26.23/hr | Nov 5 |
+| Community Health Centers of Burlington | [Patient Services Representative](https://carejobs.now/jobs/community-health-centers-of-burlington/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Burlington, VT | $21-$26.23/hr | Nov 5 |
 | Lamoille Health Partners | [Patient Access Representative/Dental Sterilization Tech](https://carejobs.now/jobs/lamoille-health-partners/patient-access-representative-dental-sterilization-tech?utm_source=github&utm_medium=front-office-jobs-list) | Morrisville, VT | $20-$25/hr | Nov 4 |
 | Central Vermont Medical Center | [Patient Service Specialist - Adult Primary Care Hem/Onc](https://carejobs.now/jobs/central-vermont-medical-center/patient-service-specialist-adult-primary-care-hem-onc?utm_source=github&utm_medium=front-office-jobs-list) | Berlin, VT | $22.72 - $33.13/hour | Nov 4 |
 | North Star Health | [Patient Access & HIM Reconciliation Specialist](https://carejobs.now/jobs/north-star-health/patient-access-him-reconciliation-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Springfield, VT | $23-$28/hr | Oct 30 |
@@ -47,7 +47,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (28),
 
 ## Medical receptionists
 
-**9 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.56 and $25.52, with $20.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Vermont. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.56 and $25.52, with $20.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (28),
 
 ## Medical administrative assistants
 
-**7 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $29.05, with $23.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Vermont. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.00 and $29.05, with $23.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-secretary/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (28),
 
 ## Medical schedulers
 
-**6 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.18 and $26.67, with $23.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/vermont?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Vermont. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.18 and $26.67, with $23.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/vermont?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

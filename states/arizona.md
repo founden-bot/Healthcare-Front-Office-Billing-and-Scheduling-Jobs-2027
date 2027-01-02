@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Arizona (2027)"
-description: "274 open healthcare front office, scheduling, billing and coding jobs in Arizona, at Kingman Regional Medical Center, Banner Health, Tohono O'odham Nation Healthcare and others, with the pay each posting states. Updated every day."
+description: "273 open healthcare front office, scheduling, billing and coding jobs in Arizona, at Kingman Regional Medical Center, Banner Health, Tohono O'odham Nation Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Arizona (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (40), [Tucson](../cities/tucson-az.md) (24), [Mesa](../cities/mesa-az.md) (14), [Chandler](../cities/chandler-az.md) (9), [Kingman](../cities/kingman-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (9), [Gilbert](../cities/gilbert-az.md) (8), [Peoria](../cities/peoria-az.md) (7), [Tempe](../cities/tempe-az.md) (6), [Prescott](../cities/prescott-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (41), [Tucson](../cities/tucson-az.md) (24), [Mesa](../cities/mesa-az.md) (14), [Chandler](../cities/chandler-az.md) (9), [Kingman](../cities/kingman-az.md) (9), [Gilbert](../cities/gilbert-az.md) (8), [Scottsdale](../cities/scottsdale-az.md) (8), [Peoria](../cities/peoria-az.md) (7), [Tempe](../cities/tempe-az.md) (6), [Prescott](../cities/prescott-az.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (92), [Medical receptionists](#medical-receptionists) (80), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (35), [Health unit coordinators](#health-unit-coordinators) (12), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (14), [Health information technicians](#health-information-technicians) (8)
+Jump to: [Patient access representatives](#patient-access-representatives) (92), [Medical receptionists](#medical-receptionists) (80), [Medical administrative assistants](#medical-administrative-assistants) (18), [Medical schedulers](#medical-schedulers) (34), [Health unit coordinators](#health-unit-coordinators) (12), [Medical coders](#medical-coders) (15), [Medical billers](#medical-billers) (14), [Health information technicians](#health-information-technicians) (8)
 
 ## Patient access representatives
 
-**92 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $23.14, with $22.57 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**92 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.50 and $23.14, with $22.57 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Medical receptionists
 
-**80 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.77 and $20.25, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**80 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.77 and $20.25, with $18.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Medical administrative assistants
 
-**18 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.63 and $22.78, with $21.56 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.63 and $22.78, with $21.56 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -114,7 +114,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Medical schedulers
 
-**35 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.28 and $23.85, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**34 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.28 and $23.85, with $22.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -133,7 +133,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 | CHS (Community Health Systems) | [Scheduling Clerk - Primary & Specialty Care - Houghton](https://carejobs.now/jobs/chs-community-health-systems/scheduling-clerk-primary-specialty-care-houghton?utm_source=github&utm_medium=front-office-jobs-list) | Tucson, AZ |  | Dec 3 |
 | Senior Helpers | [Weekend Scheduler](https://carejobs.now/jobs/senior-helpers/weekend-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Sierra Vista, AZ |  | Dec 1 |
 | Vitalant | [Onsite Outbound Donor Scheduler](https://carejobs.now/jobs/vitalant/onsite-outbound-donor-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Tempe, AZ |  | Dec 1 |
-| HonorHealth | [Registration & Scheduler- Gastro Shea](https://carejobs.now/jobs/honorhealth/registration-scheduler-gastro-shea?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Nov 25 |
 | American Vision Partners | [Scheduling Specialist](https://carejobs.now/jobs/american-vision-partners/scheduling-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Prescott, AZ |  | Nov 24 |
 | BrightSpring Health Services | [Scheduler - Home Health/Home Infusion](https://carejobs.now/jobs/brightspring-health-services/scheduler-home-health-home-infusion?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $21-$28/hr | Nov 19 |
 | Tenet Healthcare | [Surgery Scheduler - Hand Surgery](https://carejobs.now/jobs/tenet-healthcare/surgery-scheduler-hand-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Scottsdale, AZ |  | Nov 10 |
@@ -148,10 +147,11 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 | Northern Arizona Healthcare | [Surgical Department Scheduler and Assistant - Flagstaff, AZ](https://carejobs.now/jobs/northern-arizona-healthcare/surgical-department-scheduler-and-assistant-flagstaff-az?utm_source=github&utm_medium=front-office-jobs-list) | Flagstaff, AZ |  | Oct 19 |
 | UnitedHealth Group | [Care Coordinator/Scheduler- Hospice Home Office- Flagstaff, AZ](https://carejobs.now/jobs/unitedhealth-group/care-coordinator-scheduler-hospice-home-office-flagstaff-az?utm_source=github&utm_medium=front-office-jobs-list) | Flagstaff, AZ | $16.05 to $24.05 per hour | Oct 14 |
 | Bookmark Medical | [Scheduling Coordinator](https://carejobs.now/jobs/bookmark-medical/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Mesa, AZ |  | Oct 5 |
+| AZ Cosmetic & Family Dentistry (Phoenix, AZ) | [Dental Office Scheduler - Treatment Coordinator](https://carejobs.now/jobs/az-cosmetic-and-family-dentistry-phoenix-az/dental-office-scheduler-treatment-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Phoenix, AZ | $20-$25/hr | Feb 14, 2025 |
 
 ## Health unit coordinators
 
-**12 open in Arizona. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**12 open in Arizona. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -170,7 +170,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Medical coders
 
-**15 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.24 and $33.38, with $30.23 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**15 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $28.24 and $33.38, with $30.23 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -192,7 +192,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Medical billers
 
-**14 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**14 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.00 and $23.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -213,7 +213,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (92),
 
 ## Health information technicians
 
-**8 open in Arizona. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/arizona?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Arizona. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-information-technician/arizona?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

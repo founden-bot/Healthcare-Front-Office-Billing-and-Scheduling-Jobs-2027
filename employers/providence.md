@@ -5,14 +5,16 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Providence: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**31 open healthcare front office, scheduling, billing and coding jobs at Providence on this list. Updated Jan 1, 2027.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**32 open healthcare front office, scheduling, billing and coding jobs at Providence on this list. Updated Jan 2, 2027.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Assistant Certified (MA-C) - Patient Access](https://carejobs.now/jobs/providence/medical-assistant-certified-ma-c-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 15 |
+| [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 9 |
 | [Patient Services Specialist - GENERAL SURGERY](https://carejobs.now/jobs/providence/patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Hobbs, NM | $16.25-$24.36/hr | Dec 4 |
 | [Lead Patient Services Specialist - General Surgery](https://carejobs.now/jobs/providence/lead-patient-services-specialist-general-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Eureka and Fortuna, CA | $25-$37.98/hr | Nov 20 |
 | [Patient Services Specialist](https://carejobs.now/jobs/providence/patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $15.40-$34.69/hr | Dec 31 |
@@ -39,7 +41,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Records Clerk](https://carejobs.now/jobs/providence/medical-records-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Spokane, WA | $17.26-$29.08/hr | Dec 15 |
 | [Patient Admissions Coordinator - Patient Access](https://carejobs.now/jobs/providence/patient-admissions-coordinator-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Polson, MT | $16.50-$34.41/hr | Dec 15 |
 | [Patient Financial Counselor - Hematology Oncology](https://carejobs.now/jobs/providence/patient-financial-counselor-hematology-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Portland, OR | $22.44-$34.33/hr | Dec 12 |
-| [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 9 |
 | [Patient Scheduler - PACE](https://carejobs.now/jobs/providence/patient-scheduler-pace?utm_source=github&utm_medium=front-office-jobs-list) | Kent, WA | $21.3-$31.54/hr | Dec 4 |
 | [Coder- KC CODING](https://carejobs.now/jobs/providence/coder-kc-coding?utm_source=github&utm_medium=front-office-jobs-list) | Richland, WA | $26.49-$40.52/hr | Nov 13 |
 | [Lead Patient Services Specialist](https://carejobs.now/jobs/providence/lead-patient-services-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Anchorage, AK | $23.81-$36.44/hr | Nov 10 |

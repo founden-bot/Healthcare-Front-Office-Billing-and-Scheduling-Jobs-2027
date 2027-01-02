@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # UnityPoint Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at UnityPoint Health on this list. Updated Jan 1, 2027.** [UnityPoint Health on CareJobs.Now](https://carejobs.now/employers/unitypoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**13 open healthcare front office, scheduling, billing and coding jobs at UnityPoint Health on this list. Updated Jan 2, 2027.** [UnityPoint Health on CareJobs.Now](https://carejobs.now/employers/unitypoint-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Patient Access Team Lead](https://carejobs.now/jobs/unitypoint-health/patient-access-team-lead?utm_source=github&utm_medium=front-office-jobs-list) | Marshalltown, IA |  | Dec 11 |
 | [Procedural Services Scheduler-Operating Room](https://carejobs.now/jobs/unitypoint-health/procedural-services-scheduler-operating-room?utm_source=github&utm_medium=front-office-jobs-list) | Waterloo, IA |  | Dec 7 |
 | [Billing Specialist- Lakeview Behavioral Counseling](https://carejobs.now/jobs/unitypoint-health/billing-specialist-lakeview-behavioral-counseling?utm_source=github&utm_medium=front-office-jobs-list) | West Des Moines, IA |  | Nov 30 |
-| [Release of Information Specialist](https://carejobs.now/jobs/unitypoint-health/release-of-information-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Moline, IL |  | Nov 19 |
 | [Health Unit Coordinator (PRN)](https://carejobs.now/jobs/unitypoint-health/health-unit-coordinator-prn?utm_source=github&utm_medium=front-office-jobs-list) | Cedar Rapids, IA |  | Oct 22 |
 | [AbbeHealth Administrative Assistant](https://carejobs.now/jobs/unitypoint-health/abbehealth-administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Sep 2 |
 | [AbbeHealth Administrative Secretary (Iowa City)](https://carejobs.now/jobs/unitypoint-health/abbehealth-administrative-secretary-iowa-city?utm_source=github&utm_medium=front-office-jobs-list) | Iowa City, IA |  | Mar 19 |

@@ -7,7 +7,7 @@ description: "88 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Patient access representatives
 
-**42 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.15 and $22.15, with $22.15 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**42 open in Nevada. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.15 and $22.15, with $22.15 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical receptionists
 
-**16 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Nevada. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical schedulers
 
-**13 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $24.91, with $24.91 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**13 open in Nevada. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.00 and $24.91, with $24.91 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Health unit coordinators
 
-**8 open in Nevada. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Nevada. Updated Jan 2, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -104,7 +104,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical coders
 
-**9 open in Nevada. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/nevada?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Nevada. Updated Jan 2, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/nevada?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

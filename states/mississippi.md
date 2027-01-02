@@ -7,7 +7,7 @@ description: "79 open healthcare front office, scheduling, billing and coding jo
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (34),
 
 ## Patient access representatives
 
-**34 open in Mississippi. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**34 open in Mississippi. Updated Jan 2, 2027.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (34),
 
 ## Medical receptionists
 
-**19 open in Mississippi. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**19 open in Mississippi. Updated Jan 2, 2027.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (34),
 
 ## Medical administrative assistants
 
-**9 open in Mississippi. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in Mississippi. Updated Jan 2, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (34),
 
 ## Medical schedulers
 
-**7 open in Mississippi. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in Mississippi. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (34),
 
 ## Medical coders
 
-**10 open in Mississippi. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Mississippi. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/mississippi?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

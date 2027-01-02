@@ -7,7 +7,7 @@ description: "115 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,16 +17,16 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 
 ## Patient access representatives
 
-**48 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.35 and $23.95, with $20.95 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**48 open in Arkansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.35 and $23.95, with $20.95 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | White River Health | [Patient Access Representative I](https://carejobs.now/jobs/white-river-health/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 31 |
 | University of Arkansas for Medical Sciences | [Patient Services Associate - Behavioral Health Service Line](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/patient-services-associate-behavioral-health-service-line?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 30 |
-| Mercy | [Patient Service Representative (OBGYN) - Mercy Clinic Siloam Springs](https://carejobs.now/jobs/mercy/patient-service-representative-obgyn-mercy-clinic-siloam-springs?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 29 |
+| Mercy | [Patient Service Representative (OBGYN) - Mercy Clinic Siloam Springs](https://carejobs.now/jobs/mercy/patient-service-representative-obgyn-mercy-clinic-siloam-springs?utm_source=github&utm_medium=front-office-jobs-list) | Rogers, AR |  | Dec 29 |
 | Unity Health | [Patient Access Rep, FT](https://carejobs.now/jobs/unity-health/patient-access-rep-ft?utm_source=github&utm_medium=front-office-jobs-list) | Newport and Jacksonville, AR |  | Dec 28 |
 | Unity Health | [Patient Access Rep, FT, Days, Breast Center](https://carejobs.now/jobs/unity-health/patient-access-rep-ft-days-breast-center?utm_source=github&utm_medium=front-office-jobs-list) | Searcy, AR |  | Dec 28 |
-| Mercy | [Patient Service Representative - Mercy Infectious Disease](https://carejobs.now/jobs/mercy/patient-service-representative-mercy-infectious-disease?utm_source=github&utm_medium=front-office-jobs-list) | Arkansas |  | Dec 28 |
+| Mercy | [Patient Service Representative - Mercy Infectious Disease](https://carejobs.now/jobs/mercy/patient-service-representative-mercy-infectious-disease?utm_source=github&utm_medium=front-office-jobs-list) | Rogers, AR |  | Dec 28 |
 | Arkansas Children's | [Patient Access Representative I](https://carejobs.now/jobs/arkansas-childrens/patient-access-representative-i?utm_source=github&utm_medium=front-office-jobs-list) | Springdale and Little Rock, AR | $17.20-$21.50 per hour | Dec 23 |
 | Arkansas Children's | [Patient Access Representative PRN](https://carejobs.now/jobs/arkansas-childrens/patient-access-representative-prn?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 23 |
 | OrthoArkansas | [Patient Service Representative](https://carejobs.now/jobs/orthoarkansas/patient-service-representative?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Dec 22 |
@@ -54,7 +54,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 
 ## Medical receptionists
 
-**30 open in Arkansas. Updated Jan 1, 2027.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**30 open in Arkansas. Updated Jan 2, 2027.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 | Universal Health Services | [Outpatient Receptionist - White Hall/24 HR](https://carejobs.now/jobs/universal-health-services/outpatient-receptionist-white-hall-24-hr?utm_source=github&utm_medium=front-office-jobs-list) | White Hall, AR |  | Nov 17 |
 | Affordable Dentures & Implants | [Dental Front Office Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-front-office-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Hot Springs, AR |  | Nov 13 |
 | The Blossoms at Newport | [Receptionist Weekend](https://carejobs.now/jobs/the-blossoms-at-newport/receptionist-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Newport, AR |  | Nov 11 |
-| Little Rock Eye Clinic, LLP | [Front Desk Assistant](https://carejobs.now/jobs/little-rock-eye-clinic-llp/front-desk-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Nov 4 |
+| Little Rock Eye Clinic, LLP | [Front Desk Assistant](https://carejobs.now/jobs/little-rock-eye-clinic-llp/front-desk-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Nov 5 |
 | HealthCARE Express | [Front Desk - Bryant, AR](https://carejobs.now/jobs/healthcare-express/front-desk-bryant-ar?utm_source=github&utm_medium=front-office-jobs-list) | Bryant, AR |  | Nov 4 |
 | Universal Health Services | [Outpatient Receptionist - Little Rock/FT](https://carejobs.now/jobs/universal-health-services/outpatient-receptionist-little-rock-ft?utm_source=github&utm_medium=front-office-jobs-list) | Little Rock, AR |  | Nov 2 |
 | The Joint Chiropractic | [Front Desk Coordinator - Conway, AR](https://carejobs.now/jobs/the-joint-chiropractic/front-desk-coordinator-conway-ar?utm_source=github&utm_medium=front-office-jobs-list) | Conway, AR | $15 - $17/ hr | Oct 29 |
@@ -86,7 +86,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 
 ## Medical administrative assistants
 
-**16 open in Arkansas. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**16 open in Arkansas. Updated Jan 2, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 
 ## Medical schedulers
 
-**11 open in Arkansas. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**11 open in Arkansas. Updated Jan 2, 2027.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (48),
 
 ## Medical coders
 
-**10 open in Arkansas. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
+**10 open in Arkansas. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/arkansas?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -7,17 +7,17 @@ description: "132 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashua](../cities/nashua-nh.md) (10), [Concord](../cities/concord-nh.md) (9), [Exeter](../cities/exeter-nh.md) (8), [Manchester](../cities/manchester-nh.md) (8), [Keene](../cities/keene-nh.md) (7), [Lebanon](../cities/lebanon-nh.md) (7), [Littleton](../cities/littleton-nh.md) (6), [Portsmouth](../cities/portsmouth-nh.md) (6)
+By city: [Concord](../cities/concord-nh.md) (9), [Nashua](../cities/nashua-nh.md) (9), [Exeter](../cities/exeter-nh.md) (8), [Manchester](../cities/manchester-nh.md) (8), [Keene](../cities/keene-nh.md) (7), [Lebanon](../cities/lebanon-nh.md) (7), [Littleton](../cities/littleton-nh.md) (6), [Portsmouth](../cities/portsmouth-nh.md) (6)
 
 Jump to: [Patient access representatives](#patient-access-representatives) (47), [Medical receptionists](#medical-receptionists) (23), [Medical administrative assistants](#medical-administrative-assistants) (39), [Medical schedulers](#medical-schedulers) (9), [Health unit coordinators](#health-unit-coordinators) (7), [Medical coders](#medical-coders) (7)
 
 ## Patient access representatives
 
-**47 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.33 and $22.46, with $21.98 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**47 open in New Hampshire. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.33 and $22.46, with $21.98 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,8 +27,8 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 | SolutionHealth | [Patient Service Representative - Southern NH Weight Management - Full Time](https://carejobs.now/jobs/solutionhealth/patient-service-representative-southern-nh-weight-management-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Dec 28 |
 | Mass General Brigham | [Patient Access I](https://carejobs.now/jobs/mass-general-brigham/patient-access-i?utm_source=github&utm_medium=front-office-jobs-list) | Dover, NH | $17.71 - $25.28/Hourly | Dec 24 |
 | SolutionHealth | [Patient Service Representative - OBGYN - Full Time](https://carejobs.now/jobs/solutionhealth/patient-service-representative-obgyn-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Dec 24 |
+| SolutionHealth | [Patient Service Representative - Family Medicine Londonderry - Full Time](https://carejobs.now/jobs/solutionhealth/patient-service-representative-family-medicine-londonderry-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Londonderry, NH |  | Dec 23 |
 | Concord Hospital | [Patient Registrar Radiology / CIC / Full-Time 36hrs / Days](https://carejobs.now/jobs/concord-hospital/patient-registrar-radiology-cic-full-time-36hrs-days?utm_source=github&utm_medium=front-office-jobs-list) | Concord, NH |  | Dec 23 |
-| SolutionHealth | [Patient Service Representative - Immediate Care of Nashua - Part time](https://carejobs.now/jobs/solutionhealth/patient-service-representative-immediate-care-of-nashua-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Dec 23 |
 | Ensemble Health Partners | [Patient Access Specialist - PART TIME](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist-part-time?utm_source=github&utm_medium=front-office-jobs-list) | Nashua and Covenant, NH | $16.83-$22.30/hr | Dec 18 |
 | Covenant Health (New England) | [Patient Service Rep](https://carejobs.now/jobs/covenant-health-new-england/patient-service-rep?utm_source=github&utm_medium=front-office-jobs-list) | Milford, NH |  | Dec 18 |
 | Covenant Health (New England) | [Patient Service Rep - PT](https://carejobs.now/jobs/covenant-health-new-england/patient-service-rep-pt?utm_source=github&utm_medium=front-office-jobs-list) | Nashua, NH |  | Dec 18 |
@@ -48,17 +48,17 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 
 ## Medical receptionists
 
-**23 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.10 and $21.00, with $18.13 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**23 open in New Hampshire. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.13 and $21.00, with $18.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-receptionist/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ConvenientMD | [Medical Receptionist](https://carejobs.now/jobs/convenientmd/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Manchester, Exeter and 5 more, NH |  | Dec 29 |
 | ConvenientMD | [Medical Receptionist - Urgent Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-urgent-care?utm_source=github&utm_medium=front-office-jobs-list) | Lebanon, Keene and 1 more, NH |  | Dec 9 |
 | ConvenientMD | [Medical Receptionist - Primary Care](https://carejobs.now/jobs/convenientmd/medical-receptionist-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Portsmouth and Manchester, NH |  | Nov 27 |
+| Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rye and Bedford, NH | $17.50-$19.50/hr | Jan 1 |
 | Encompass Health | [Receptionist](https://carejobs.now/jobs/encompass-health/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Concord, NH |  | Dec 31 |
 | Bedford Commons OBGYN | [Front Desk Receptionist (Patient Care Coordinator)](https://carejobs.now/jobs/bedford-commons-obgyn/front-desk-receptionist-patient-care-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Bedford, NH |  | Dec 30 |
 | Optima Dermatology | [Medical Receptionist](https://carejobs.now/jobs/optima-dermatology/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Nashua and Bedford, NH |  | Dec 29 |
-| Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Rye and Bedford, NH | $16.94-$19.25/hr | Dec 28 |
 | Benchmark Senior Living | [Receptionist - Per Diem](https://carejobs.now/jobs/benchmark-senior-living/receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Rye, NH | $17-$19.25/hr | Dec 23 |
 | DMC Primary Care | [Medical Front Desk Receptionist](https://carejobs.now/jobs/dmc-primary-care/medical-front-desk-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Windham and Londonderry, NH |  | Dec 23 |
 | Covenant Living | [Weekend Receptionist](https://carejobs.now/jobs/covenant-living/weekend-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Keene, NH | $15.50 - $20.48 per hour | Dec 18 |
@@ -78,7 +78,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 
 ## Medical administrative assistants
 
-**39 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.33 and $23.31, with $22.74 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**39 open in New Hampshire. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.33 and $23.31, with $22.74 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -101,7 +101,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 
 ## Medical schedulers
 
-**9 open in New Hampshire. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**9 open in New Hampshire. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 
 ## Health unit coordinators
 
-**7 open in New Hampshire. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in New Hampshire. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -131,7 +131,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (47),
 
 ## Medical coders
 
-**7 open in New Hampshire. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in New Hampshire. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/new-hampshire?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

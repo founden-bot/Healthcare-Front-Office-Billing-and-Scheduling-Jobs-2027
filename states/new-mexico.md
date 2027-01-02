@@ -7,7 +7,7 @@ description: "107 open healthcare front office, scheduling, billing and coding j
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Patient access representatives
 
-**42 open in New Mexico. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**42 open in New Mexico. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.20 and $20.37, with $20.31 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,12 +27,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 | CHRISTUS Health | [Patient Access Representative - Patient Access Center - Alamogordo, NM](https://carejobs.now/jobs/christus-health/patient-access-representative-patient-access-center-alamogordo-nm?utm_source=github&utm_medium=front-office-jobs-list) | Alamogordo, NM |  | Dec 30 |
 | Three Crosses Regional Hospital | [ER Registration/Admitting Clerk -PRN (rotating)](https://carejobs.now/jobs/three-crosses-regional-hospital/er-registration-admitting-clerk-prn-rotating?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 30 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 30 |
-| UNM Health | [Patient Services Representative](https://carejobs.now/jobs/unm-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 30 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 29 |
+| UNM Health | [Patient Services Representative](https://carejobs.now/jobs/unm-health/patient-services-representative?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM | $16.87-$23.32/hr | Dec 30 |
 | Presbyterian Healthcare Services | [Patient Access Advocate I-PresNow-ABQ](https://carejobs.now/jobs/presbyterian-healthcare-services/patient-access-advocate-i-presnow-abq?utm_source=github&utm_medium=front-office-jobs-list) | Isleta and Coors, NM |  | Dec 29 |
 | Allevio Care | [Patient Experience Specialist](https://carejobs.now/jobs/allevio-care/patient-experience-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Santa Fe and Albuquerque, NM |  | Dec 22 |
 | Ensemble Health Partners | [Associate Specialist, Patient Access](https://carejobs.now/jobs/ensemble-health-partners/associate-specialist-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Los Lunas, NM | $16.83-$24.04/hr | Dec 16 |
 | Holy Cross Medical Center | [Clinic Access Representative - TPS](https://carejobs.now/jobs/holy-cross-medical-center/clinic-access-representative-tps?utm_source=github&utm_medium=front-office-jobs-list) | Taos, NM |  | Dec 16 |
+| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 15 |
 | CHS (Community Health Systems) | [Admitting Clerk ER - FT (Sun to Tues)](https://carejobs.now/jobs/chs-community-health-systems/admitting-clerk-er-ft-sun-to-tues?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Dec 14 |
 | Presbyterian Healthcare Services | [Insurance Verifier and Financial Counselor](https://carejobs.now/jobs/presbyterian-healthcare-services/insurance-verifier-and-financial-counselor?utm_source=github&utm_medium=front-office-jobs-list) | Ruidoso, Capitan and 1 more, NM |  | Dec 14 |
 | Presbyterian Healthcare Services | [Registrar](https://carejobs.now/jobs/presbyterian-healthcare-services/registrar?utm_source=github&utm_medium=front-office-jobs-list) | Clovis and Socorro, NM |  | Dec 12 |
@@ -52,7 +52,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical receptionists
 
-**27 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.94 and $16.63, with $16.50 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**27 open in New Mexico. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $15.94 and $16.63, with $16.50 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical administrative assistants
 
-**18 open in New Mexico. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**18 open in New Mexico. Updated Jan 2, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -99,12 +99,12 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical schedulers
 
-**7 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in New Mexico. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-scheduler/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ardent Health | [Ambulatory Surgery Scheduler Plastic Surgery](https://carejobs.now/jobs/ardent-health/ambulatory-surgery-scheduler-plastic-surgery?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 11 |
-| UNM Health | [Ambulatory Surgical Services OR Scheduler](https://carejobs.now/jobs/unm-health/ambulatory-surgical-services-or-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Dec 9 |
+| UNM Health | [Ambulatory Surgical Services OR Scheduler](https://carejobs.now/jobs/unm-health/ambulatory-surgical-services-or-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM | $16.87-$23.32/hr | Dec 9 |
 | CHS (Community Health Systems) | [Scheduling Specialist - MountainView Heart & Vascular](https://carejobs.now/jobs/chs-community-health-systems/scheduling-specialist-mountainview-heart-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Las Cruces, NM |  | Nov 16 |
 | Addus HomeCare | [Home Care Service Coordinator (Scheduler)](https://carejobs.now/jobs/addus-homecare/home-care-service-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Albuquerque, NM |  | Nov 5 |
 | Holy Cross Medical Center | [Scheduler - Surgical](https://carejobs.now/jobs/holy-cross-medical-center/scheduler-surgical?utm_source=github&utm_medium=front-office-jobs-list) | Taos, NM |  | Nov 4 |
@@ -113,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Health unit coordinators
 
-**6 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in New Mexico. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/health-unit-coordinator/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (42),
 
 ## Medical coders
 
-**7 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
+**7 open in New Mexico. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-coder/new-mexico?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

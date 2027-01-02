@@ -5,9 +5,9 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Trinity Health: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**69 open healthcare front office, scheduling, billing and coding jobs at Trinity Health on this list. Updated Jan 1, 2027.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**71 open healthcare front office, scheduling, billing and coding jobs at Trinity Health on this list. Updated Jan 2, 2027.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -38,11 +38,13 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Representative, Patient Access- FT Evenings](https://carejobs.now/jobs/trinity-health/representative-patient-access-ft-evenings?utm_source=github&utm_medium=front-office-jobs-list) | Davenport, IA |  | Dec 30 |
 | [Surgical Scheduler - Urogynecology Bloomfield](https://carejobs.now/jobs/trinity-health/surgical-scheduler-urogynecology-bloomfield?utm_source=github&utm_medium=front-office-jobs-list) | Bloomfield, CT | $18.70 - $28.05/hour | Dec 30 |
 | [Administrative Assistant](https://carejobs.now/jobs/trinity-health/administrative-assistant?utm_source=github&utm_medium=front-office-jobs-list) | Feasterville, PA |  | Dec 29 |
+| [Medical Office Receptionist](https://carejobs.now/jobs/trinity-health/medical-office-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Schenectady and Albany, NY | $17.50-$22.65/hr | Dec 29 |
+| [Medical Receptionist - Outpatient Behavioral Health](https://carejobs.now/jobs/trinity-health/medical-receptionist-outpatient-behavioral-health?utm_source=github&utm_medium=front-office-jobs-list) | Syracuse, NY | $18.14 - $22.10/hour | Dec 29 |
 | [Receptionist - OB/Gyn - Bettendorf](https://carejobs.now/jobs/trinity-health/receptionist-ob-gyn-bettendorf?utm_source=github&utm_medium=front-office-jobs-list) | Bettendorf, IA |  | Dec 29 |
 | [Revenue Authorization Specialist](https://carejobs.now/jobs/trinity-health/revenue-authorization-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 29 |
 | [Scheduling Specialist, Per Diem](https://carejobs.now/jobs/trinity-health/scheduling-specialist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 29 |
 | [Unit Secretary 32 hours day shift - ER](https://carejobs.now/jobs/trinity-health/unit-secretary-32-hours-day-shift-er?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80/hour | Dec 29 |
-| [Coordinator, Patient Access](https://carejobs.now/jobs/trinity-health/coordinator-patient-access?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 28 |
+| [Front Desk Registration - Imaging Office](https://carejobs.now/jobs/trinity-health/front-desk-registration-imaging-office?utm_source=github&utm_medium=front-office-jobs-list) | Troy, NY | $19.15 - $24.55/hour | Dec 28 |
 | [Patient Financial Counselor - Hospital](https://carejobs.now/jobs/trinity-health/patient-financial-counselor-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Hartford and Waterbury, CT | $18.50-$25/hr | Dec 28 |
 | [Patient Registration Specialist Mixed Shifts](https://carejobs.now/jobs/trinity-health/patient-registration-specialist-mixed-shifts?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, OR |  | Dec 28 |
 | [Receptionist - Clinton North Health Plaza - Full Time](https://carejobs.now/jobs/trinity-health/receptionist-clinton-north-health-plaza-full-time?utm_source=github&utm_medium=front-office-jobs-list) | Clinton, IA |  | Dec 28 |
@@ -63,6 +65,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Surgery Scheduler - Cardiovascular & Thoracic Surgery Ann Arbor Campus](https://carejobs.now/jobs/trinity-health/surgery-scheduler-cardiovascular-thoracic-surgery-ann-arbor-campus?utm_source=github&utm_medium=front-office-jobs-list) | Ypsilanti, MI |  | Dec 21 |
 | [Unit Secretary Main Operating Room FT Day](https://carejobs.now/jobs/trinity-health/unit-secretary-main-operating-room-ft-day?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80 per hour | Dec 21 |
 | [Unit Secretary PT Days](https://carejobs.now/jobs/trinity-health/unit-secretary-pt-days?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50 - $23.80 per hour | Dec 21 |
+| [Authorization Specialist - Medications](https://carejobs.now/jobs/trinity-health/authorization-specialist-medications?utm_source=github&utm_medium=front-office-jobs-list) | Ann Arbor, MI |  | Dec 18 |
 | [Unit Coordinator-Medical Intermediate Care/Intensive Care Unit](https://carejobs.now/jobs/trinity-health/unit-coordinator-medical-intermediate-care-intensive-care-unit?utm_source=github&utm_medium=front-office-jobs-list) | Dublin, OH |  | Dec 18 |
 | [Medical Billing/Revenue Cycle – Saugerties, NY](https://carejobs.now/jobs/trinity-health/medical-billing-revenue-cycle-saugerties-ny?utm_source=github&utm_medium=front-office-jobs-list) | Saugerties, NY | $20.85 - $28.12/hour | Dec 17 |
 | [Medical Receptionist - Gastroenterology](https://carejobs.now/jobs/trinity-health/medical-receptionist-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Waterbury, CT | $17.50 - $23.80/hour | Dec 17 |
@@ -77,8 +80,7 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 | [Medical Records Specialist](https://carejobs.now/jobs/trinity-health/medical-records-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Pensacola, FL |  | Dec 2 |
 | [Per Diem Unit Secretary- Our Lady of Mercy](https://carejobs.now/jobs/trinity-health/per-diem-unit-secretary-our-lady-of-mercy?utm_source=github&utm_medium=front-office-jobs-list) | Guilderland, NY | $16.70 - $22.26/hour | Nov 25 |
 | [Patient Registration Specialist - Baker City](https://carejobs.now/jobs/trinity-health/patient-registration-specialist-baker-city?utm_source=github&utm_medium=front-office-jobs-list) | Baker City, OR |  | Nov 24 |
-| [Health Unit Coordinator](https://carejobs.now/jobs/trinity-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD |  | Nov 21 |
 | [Revenue Integrity Coding Specialist – Medical Groups](https://carejobs.now/jobs/trinity-health/revenue-integrity-coding-specialist-medical-groups?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Nov 20 |
 | [Unit Coordinator - Emergency Department - Nights](https://carejobs.now/jobs/trinity-health/unit-coordinator-emergency-department-nights?utm_source=github&utm_medium=front-office-jobs-list) | Columbus, OH |  | Nov 11 |
-| [Unit Clerk D5](https://carejobs.now/jobs/trinity-health/unit-clerk-d5?utm_source=github&utm_medium=front-office-jobs-list) | Syracuse, NY | $19.10 - $23.15/hour | Oct 7 |
+| [Health Unit Coordinator](https://carejobs.now/jobs/trinity-health/health-unit-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Silver Spring, MD |  | Nov 6 |
 | [Correspondence Representative (Medical Billing Maling Operation) - PFS (100% Work Onsite - Davenport, Iowa)](https://carejobs.now/jobs/trinity-health/correspondence-representative-medical-billing-maling-operation-pfs-100-work-onsite?utm_source=github&utm_medium=front-office-jobs-list) | Davenport, IA | $15.3159 - $22.9739/hour | Jun 7 |

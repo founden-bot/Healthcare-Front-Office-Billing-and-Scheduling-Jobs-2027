@@ -1,23 +1,23 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Connecticut (2027)"
-description: "241 open healthcare front office, scheduling, billing and coding jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "242 open healthcare front office, scheduling, billing and coding jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Connecticut (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hartford](../cities/hartford-ct.md) (22), [Stamford](../cities/stamford-ct.md) (15), [New Haven](../cities/new-haven-ct.md) (10), [New London](../cities/new-london-ct.md) (6), [Waterbury](../cities/waterbury-ct.md) (6), [Hamden](../cities/hamden-ct.md) (5)
 
-Jump to: [Patient access representatives](#patient-access-representatives) (96), [Medical receptionists](#medical-receptionists) (54), [Medical administrative assistants](#medical-administrative-assistants) (25), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (28), [Medical coders](#medical-coders) (8), [Medical billers](#medical-billers) (6)
+Jump to: [Patient access representatives](#patient-access-representatives) (96), [Medical receptionists](#medical-receptionists) (55), [Medical administrative assistants](#medical-administrative-assistants) (25), [Medical schedulers](#medical-schedulers) (24), [Health unit coordinators](#health-unit-coordinators) (28), [Medical coders](#medical-coders) (8), [Medical billers](#medical-billers) (6)
 
 ## Patient access representatives
 
-**96 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.25 and $24.53, with $21.27 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**96 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.25 and $24.53, with $21.27 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/patient-access-representative/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,7 +26,6 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 | Trinity Health | [Patient Access / Registration ADMITTING REGISTRAR 40E](https://carejobs.now/jobs/trinity-health/patient-access-registration-admitting-registrar-40e?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $17.50-$25/hr | Dec 31 |
 | Trinity Health | [Patient Registration Financial Clearance](https://carejobs.now/jobs/trinity-health/patient-registration-financial-clearance?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, CT | $18.75 - 25.00 per hour | Dec 31 |
 | Hanger Clinic | [Patient Access Coordinator](https://carejobs.now/jobs/hanger-clinic/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Vernon, CT |  | Dec 30 |
-| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT |  | Dec 29 |
 | Hartford HealthCare | [PT Access Svcs Registrar I / PAS Midstate](https://carejobs.now/jobs/hartford-healthcare/pt-access-svcs-registrar-i-pas-midstate?utm_source=github&utm_medium=front-office-jobs-list) | Meriden, CT |  | Dec 28 |
 | Trinity Health | [Patient Financial Counselor - Hospital](https://carejobs.now/jobs/trinity-health/patient-financial-counselor-hospital?utm_source=github&utm_medium=front-office-jobs-list) | Hartford and Waterbury, CT | $18.50-$25/hr | Dec 28 |
 | Hartford HealthCare | [Patient Service Coordinator](https://carejobs.now/jobs/hartford-healthcare/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Granby, CT |  | Dec 23 |
@@ -39,6 +38,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 | Concentra | [Patient Service Specialist](https://carejobs.now/jobs/concentra/patient-service-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Stamford and Norwich, CT |  | Dec 17 |
 | Yale New Haven Health | [Patient Financial Access Specialist ED](https://carejobs.now/jobs/yale-new-haven-health/patient-financial-access-specialist-ed?utm_source=github&utm_medium=front-office-jobs-list) | Greenwich, CT | $19.10-$38.67/hr | Dec 15 |
 | Yale New Haven Health | [Patient Financial Access Specialist - OP](https://carejobs.now/jobs/yale-new-haven-health/patient-financial-access-specialist-op?utm_source=github&utm_medium=front-office-jobs-list) | Danbury and Greenwich, CT | $19.10-$38.67/hr | Dec 15 |
+| Ensemble Health Partners | [Patient Access Specialist](https://carejobs.now/jobs/ensemble-health-partners/patient-access-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT |  | Dec 15 |
 | Yale New Haven Health | [Per Diem Patient Access Apprentice](https://carejobs.now/jobs/yale-new-haven-health/per-diem-patient-access-apprentice?utm_source=github&utm_medium=front-office-jobs-list) | New London, CT | $18-$26.68/hr | Dec 14 |
 | Summit Health and CityMD | [Patient Service Representative - Physical Therapy](https://carejobs.now/jobs/summit-health-citymd/patient-service-representative-physical-therapy?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT | $17.55 - $21.30 Hourly | Dec 5 |
 | National Spine & Pain | [Patient Service Coordinator](https://carejobs.now/jobs/national-spine-and-pain/patient-service-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Fairfield, CT |  | Dec 1 |
@@ -51,31 +51,31 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Medical receptionists
 
-**54 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $23.19, with $20.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**55 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.75 and $23.19, with $20.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-receptionist/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomfield and Hamden, CT |  | Dec 30 |
-| U.S. Physical Therapy | [Medical Receptionist](https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
-| UnitedHealth Group | [Medical Receptionist](https://carejobs.now/jobs/unitedhealth-group/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bethel and Torrington, CT |  | Nov 6 |
 | Connecticut Skinhealth | [Medical Receptionist - Branford, CT](https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-branford-ct?utm_source=github&utm_medium=front-office-jobs-list) | Branford, CT | $18-$21/hr | Oct 2 |
 | Connecticut Children's | [Medical Receptionist 2 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-2-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, East Hartford and 2 more, CT |  | Jun 30 |
 | Connecticut Children's | [Medical Receptionist 1 - Hartford County](https://carejobs.now/jobs/connecticut-childrens/medical-receptionist-1-hartford-county?utm_source=github&utm_medium=front-office-jobs-list) | Hartford, East Hartford and 2 more, CT |  | Jan 13, 2025 |
 | Connecticut Skinhealth | [Medical Receptionist - New London, CT](https://carejobs.now/jobs/connecticut-skinhealth/medical-receptionist-new-london-ct?utm_source=github&utm_medium=front-office-jobs-list) | New London, CT | $19-$21/hr | Nov 2 |
+| Benchmark Senior Living | [Front Desk Reception - Per Diem](https://carejobs.now/jobs/benchmark-senior-living/front-desk-reception-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | South Windsor, CT | $18-$19.5/hr | Jan 1 |
+| Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Waterbury, CT | $17.50-$19.50/hr | Jan 1 |
+| Benchmark Senior Living | [Receptionist - Part Time - Evening/Weekend](https://carejobs.now/jobs/benchmark-senior-living/receptionist-part-time-evening-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Meriden, CT | $18-$19.5/hr | Jan 1 |
+| Northbridge Communities | [Receptionist -Weekends](https://carejobs.now/jobs/northbridge-communities/receptionist-weekends?utm_source=github&utm_medium=front-office-jobs-list) | Farmington, CT |  | Jan 1 |
 | Oula | [Front Desk Associate](https://carejobs.now/jobs/oula/front-desk-associate?utm_source=github&utm_medium=front-office-jobs-list) | Greenwich, CT | $18 - $20/hour | Dec 30 |
-| Benchmark Senior Living | [Receptionist - Part Time - Evening/Weekend](https://carejobs.now/jobs/benchmark-senior-living/receptionist-part-time-evening-weekend?utm_source=github&utm_medium=front-office-jobs-list) | Meriden, CT | $17.5/hr | Dec 30 |
+| Refocus Eye Health | [Medical Receptionist](https://carejobs.now/jobs/refocus-eye-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Bloomfield and Hamden, CT |  | Dec 30 |
 | Sea Mar Community Health Centers | [Receptionist](https://carejobs.now/jobs/sea-mar-community-health-centers/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | LCN, CT |  | Dec 30 |
 | Trinity Health | [Medical Receptionist](https://carejobs.now/jobs/trinity-health/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Prospect, Waterbury and 3 more, CT |  | Dec 30 |
 | Trinity Health | [Medical Receptionist - Enfield Primary Care](https://carejobs.now/jobs/trinity-health/medical-receptionist-enfield-primary-care?utm_source=github&utm_medium=front-office-jobs-list) | Enfield, CT |  | Dec 30 |
 | CareOne | [Receptionist](https://carejobs.now/jobs/careone/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Southbury, CT | $15-$25/hr | Dec 29 |
 | IVX Health | [Front Desk Coordinator](https://carejobs.now/jobs/ivx-health/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Danbury, CT |  | Dec 29 |
+| U.S. Physical Therapy | [Medical Receptionist](https://carejobs.now/jobs/us-physical-therapy/medical-receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
 | U.S. Physical Therapy | [Front Desk Coordinator](https://carejobs.now/jobs/us-physical-therapy/front-desk-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Stonington, CT | $17 - $20/hour | Dec 28 |
-| Benchmark Senior Living | [Receptionist](https://carejobs.now/jobs/benchmark-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Waterbury, CT | $16.94-$19.25/hr | Dec 28 |
 | Norwichtown Rehab and Care Center | [Receptionist - Part Time Mon-Friday 2pm-7pm](https://carejobs.now/jobs/norwichtown-rehab-and-care-center/receptionist-part-time-mon-friday-2pm-7pm?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, CT |  | Dec 23 |
 | Stamford Health | [Receptionist/Scheduler - Stamford Omega Drive](https://carejobs.now/jobs/stamford-health/receptionist-scheduler-stamford-omega-drive?utm_source=github&utm_medium=front-office-jobs-list) | Stamford, CT |  | Dec 21 |
 | Northwell Health | [Bi-Lingual Medical Receptionist-FlexStaff (TEMP)](https://carejobs.now/jobs/northwell-health/bi-lingual-medical-receptionist-flexstaff-temp?utm_source=github&utm_medium=front-office-jobs-list) | Bridgeport, CT | $20-$22/hr | Dec 18 |
 | Refocus Eye Health | [Front Desk Representative](https://carejobs.now/jobs/refocus-eye-health/front-desk-representative?utm_source=github&utm_medium=front-office-jobs-list) | West Hartford, Hamden and 1 more, CT |  | Dec 17 |
-| Benchmark Senior Living | [Front Desk Reception - Per Diem](https://carejobs.now/jobs/benchmark-senior-living/front-desk-reception-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | South Windsor, CT | $16.94-$18.19/hr | Dec 17 |
 | Atria Senior Living | [Receptionist](https://carejobs.now/jobs/atria-senior-living/receptionist?utm_source=github&utm_medium=front-office-jobs-list) | Hamden, CT | $13-$24/hr | Dec 17 |
 | Trinity Health | [Medical Receptionist - Gastroenterology](https://carejobs.now/jobs/trinity-health/medical-receptionist-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Waterbury, CT | $17.50 - $23.80/hour | Dec 17 |
 | Hamden Rehabilitation and Healthcare Center | [Receptionist-Per Diem](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/receptionist-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Hamden, CT | $18-$24/hr | Dec 13 |
@@ -88,7 +88,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Medical administrative assistants
 
-**25 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.13 and $26.41, with $23.82 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**25 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.13 and $26.41, with $23.82 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-secretary/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Medical schedulers
 
-**24 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.51 and $28.28, with $23.44 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**24 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $22.51 and $28.28, with $23.44 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-scheduler/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Health unit coordinators
 
-**28 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.65 and $25.22, with $22.52 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**28 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.65 and $25.22, with $22.52 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/health-unit-coordinator/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Medical coders
 
-**8 open in Connecticut. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**8 open in Connecticut. Updated Jan 2, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-coder/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -175,7 +175,7 @@ Jump to: [Patient access representatives](#patient-access-representatives) (96),
 
 ## Medical billers
 
-**6 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
+**6 open in Connecticut. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/medical-biller/connecticut?utm_source=github&utm_medium=front-office-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

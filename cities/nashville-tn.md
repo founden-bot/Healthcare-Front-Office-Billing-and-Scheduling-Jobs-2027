@@ -1,13 +1,13 @@
 ---
 title: "Healthcare Front Office, Billing and Scheduling Jobs in Nashville, TN (2027)"
-description: "25 open healthcare front office, scheduling, billing and coding jobs in Nashville, Tennessee, with the pay each posting states. Updated every day."
+description: "24 open healthcare front office, scheduling, billing and coding jobs in Nashville, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Healthcare Front Office, Billing and Scheduling Jobs in Nashville, TN (2027)
 
-**25 open healthcare front office, scheduling, billing and coding jobs in Nashville, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
+**24 open healthcare front office, scheduling, billing and coding jobs in Nashville, TN, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Tennessee: [patient access representatives](https://carejobs.now/occupations/patient-access-representative/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical receptionists](https://carejobs.now/occupations/medical-receptionist/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical administrative assistants](https://carejobs.now/occupations/medical-secretary/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical schedulers](https://carejobs.now/occupations/medical-scheduler/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [health unit coordinators](https://carejobs.now/occupations/health-unit-coordinator/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical coders](https://carejobs.now/occupations/medical-coder/tennessee?utm_source=github&utm_medium=front-office-jobs-list), [medical billers](https://carejobs.now/occupations/medical-biller/tennessee?utm_source=github&utm_medium=front-office-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
@@ -35,6 +35,5 @@ description: "25 open healthcare front office, scheduling, billing and coding jo
 | Nashville Center For Rehabilitation and Healing | [Receptionist (7a to 7p)](https://carejobs.now/jobs/nashville-center-for-rehabilitation-and-healing/receptionist-7a-to-7p?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 14 |
 | The US Oncology Network | [Scheduler, Remote](https://carejobs.now/jobs/the-us-oncology-network/scheduler-remote?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 11 |
 | Vanderbilt University Medical Center | [Medical Receptionist (Cath Lab Holding Room) 6:00-18:30 (VUH)](https://carejobs.now/jobs/vanderbilt-university-medical-center/medical-receptionist-cath-lab-holding-room-6-00-18-30-vuh?utm_source=github&utm_medium=front-office-jobs-list) |  | Dec 9 |
-| Bookmark Medical | [Coder, Clinical Documentation (Remote)](https://carejobs.now/jobs/bookmark-medical/coder-clinical-documentation-remote?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 11 |
 | Vanderbilt University Medical Center | [Senior Coding Specialist, PRN](https://carejobs.now/jobs/vanderbilt-university-medical-center/senior-coding-specialist-prn?utm_source=github&utm_medium=front-office-jobs-list) |  | Nov 6 |
 | AccentCare | [Scheduler Home Care](https://carejobs.now/jobs/accentcare/scheduler-home-care?utm_source=github&utm_medium=front-office-jobs-list) | $17.00-$19.00 / hourly | Jun 10 |

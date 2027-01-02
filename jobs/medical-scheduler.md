@@ -1,15 +1,15 @@
 ---
 title: "Medical Scheduler Jobs by State (2027)"
-description: "1,327 open jobs for medical schedulers, by state, with the pay each posting states. Updated every day."
+description: "1,326 open jobs for medical schedulers, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Scheduler Jobs by State (2027)
 
-**1,327 open in 43 states. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $21.19 and $25.98, with $23.39 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-scheduler?utm_source=github&utm_medium=front-office-jobs-list).
+**1,326 open in 43 states. Updated Jan 2, 2027.** Half of the hourly pay in the postings is between $21.14 and $26.00, with $23.44 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-scheduler?utm_source=github&utm_medium=front-office-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/medical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) · [All healthcare front office, scheduling, billing and coding jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,17 +21,17 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 36 |  |
 | [Alaska](../states/alaska.md) | 9 | $23.38 |
-| [Arizona](../states/arizona.md) | 35 | $21.28 to $23.85 |
+| [Arizona](../states/arizona.md) | 34 | $21.28 to $23.85 |
 | [Arkansas](../states/arkansas.md) | 11 |  |
-| [California](../states/california.md) | 109 | $25.96 to $31.14 |
-| [Colorado](../states/colorado.md) | 24 | $22.25 to $24.40 |
+| [California](../states/california.md) | 107 | $26.22 to $31.55 |
+| [Colorado](../states/colorado.md) | 23 | $22.15 to $24.45 |
 | [Connecticut](../states/connecticut.md) | 24 | $22.51 to $28.28 |
-| [Florida](../states/florida.md) | 119 | $18.06 to $22.57 |
+| [Florida](../states/florida.md) | 123 | $18.19 to $22.57 |
 | [Georgia](../states/georgia.md) | 32 | $18.08 to $21.13 |
-| [Illinois](../states/illinois.md) | 53 | $21.93 to $24.89 |
+| [Illinois](../states/illinois.md) | 53 | $21.96 to $25.00 |
 | [Indiana](../states/indiana.md) | 33 | $21.07 to $21.57 |
 | [Iowa](../states/iowa.md) | 9 |  |
-| [Kansas](../states/kansas.md) | 10 | $23.82 to $24.32 |
+| [Kansas](../states/kansas.md) | 11 | $23.82 to $24.32 |
 | [Kentucky](../states/kentucky.md) | 28 |  |
 | [Louisiana](../states/louisiana.md) | 12 |  |
 | [Maine](../states/maine.md) | 6 | $21.62 to $24.17 |
@@ -46,22 +46,22 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [New Hampshire](../states/new-hampshire.md) | 9 |  |
 | [New Jersey](../states/new-jersey.md) | 54 | $20.00 to $23.73 |
 | [New Mexico](../states/new-mexico.md) | 7 |  |
-| [New York](../states/new-york.md) | 80 | $22.00 to $25.00 |
+| [New York](../states/new-york.md) | 81 | $22.00 to $25.00 |
 | [North Carolina](../states/north-carolina.md) | 35 | $19.54 to $21.56 |
 | [Ohio](../states/ohio.md) | 65 | $19.19 to $21.92 |
-| [Oklahoma](../states/oklahoma.md) | 18 | $17.31 to $19.50 |
+| [Oklahoma](../states/oklahoma.md) | 17 | $17.25 to $18.00 |
 | [Oregon](../states/oregon.md) | 12 | $21.27 to $27.11 |
-| [Pennsylvania](../states/pennsylvania.md) | 64 | $24.46 to $26.37 |
+| [Pennsylvania](../states/pennsylvania.md) | 63 | $24.46 to $26.37 |
 | [Rhode Island](../states/rhode-island.md) | 5 |  |
 | [South Carolina](../states/south-carolina.md) | 20 | $21.40 to $22.88 |
 | [Tennessee](../states/tennessee.md) | 28 | $18.50 to $20.07 |
 | [Texas](../states/texas.md) | 80 | $19.50 to $22.25 |
-| [Utah](../states/utah.md) | 6 | $18.75 to $25.66 |
+| [Utah](../states/utah.md) | 5 | $18.50 to $22.33 |
 | [Vermont](../states/vermont.md) | 6 | $21.18 to $26.67 |
 | [Virginia](../states/virginia.md) | 25 | $21.85 to $22.78 |
 | [Washington](../states/washington.md) | 24 | $25.73 to $33.38 |
 | [West Virginia](../states/west-virginia.md) | 13 |  |
-| [Wisconsin](../states/wisconsin.md) | 25 | $22.28 to $23.54 |
+| [Wisconsin](../states/wisconsin.md) | 24 | $22.21 to $23.88 |
 
 ## Jobs
 
@@ -69,6 +69,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Medical Assistant/Procedural Scheduler - Heart and Vascular](https://carejobs.now/jobs/providence/medical-assistant-procedural-scheduler-heart-and-vascular?utm_source=github&utm_medium=front-office-jobs-list) | Seattle, WA | $26.47-$40.49/hr | Dec 9 |
 | Valley View Manor | [Nursing Scheduler and Medical records](https://carejobs.now/jobs/valley-view-manor/nursing-scheduler-and-medical-records?utm_source=github&utm_medium=front-office-jobs-list) | Norwich, NY | $22-$28/hr | Nov 11 |
 | Kingman Regional Medical Center | [Outpatient Scheduler (Full Time) - Centralized Scheduling](https://carejobs.now/jobs/kingman-regional-medical-center/outpatient-scheduler-full-time-centralized-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Kingman, AZ |  | Nov 9 |
 | LifePoint Health | [Scheduler - Outpatient Services](https://carejobs.now/jobs/lifepoint-health/scheduler-outpatient-services?utm_source=github&utm_medium=front-office-jobs-list) | Maysville, KY |  | Oct 23 |
@@ -87,9 +88,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Brinton Manor Nursing and Rehabilitation Center | [Staffing Scheduler Coordinator](https://carejobs.now/jobs/brinton-manor-nursing-and-rehabilitation-center/staffing-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Concord Township, PA | $20-$23/hr | Dec 31 |
 | CHS (Community Health Systems) | [Central Scheduler](https://carejobs.now/jobs/chs-community-health-systems/central-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Laredo, TX |  | Dec 31 |
 | Cassia | [Scheduler/ Staffing Coordinator](https://carejobs.now/jobs/cassia/scheduler-staffing-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Johnston, IA |  | Dec 31 |
-| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / CSOHH](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-csohh?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
-| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / Pod 7](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-pod-7?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
-| Cedars-Sinai | [Surgery Scheduler - Fair Oaks Women's Health (Pasadena)](https://carejobs.now/jobs/cedars-sinai/surgery-scheduler-fair-oaks-women-s-health-pasadena?utm_source=github&utm_medium=front-office-jobs-list) | California |  | Dec 31 |
+| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / CSOHH](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-csohh?utm_source=github&utm_medium=front-office-jobs-list) | Pasadena, CA | $26.42-$40.95/hr | Dec 31 |
+| Cedars-Sinai | [Lead Surgery Scheduler - Ops Surgery Scheduling / Pod 7](https://carejobs.now/jobs/cedars-sinai/lead-surgery-scheduler-ops-surgery-scheduling-pod-7?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles, CA | $26.42-$40.95/hr | Dec 31 |
+| Cedars-Sinai | [Surgery Scheduler - Ops Surgery Scheduling / Pod 7](https://carejobs.now/jobs/cedars-sinai/surgery-scheduler-ops-surgery-scheduling-pod-7?utm_source=github&utm_medium=front-office-jobs-list) | Los Angeles and Santa Monica, CA | $25-$37.15/hr | Dec 31 |
 | CentraCare | [Surgery & Physician Scheduling Assistant](https://carejobs.now/jobs/centracare/surgery-physician-scheduling-assistant?utm_source=github&utm_medium=front-office-jobs-list) | St. Cloud, MN | $20.31-$30.47/hr | Dec 31 |
 | Citizens Health | [Surgery Clinic Scheduler](https://carejobs.now/jobs/citizens-health/surgery-clinic-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Colby, KS |  | Dec 31 |
 | EPOCH Senior Living | [Wellness Coordinator (Scheduler)](https://carejobs.now/jobs/epoch-senior-living/wellness-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Norwalk, CT | $22-$25/hr | Dec 31 |
@@ -118,7 +119,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | West Cancer Center | [Patient Scheduling Coordinator - Full Time - Wolf River](https://carejobs.now/jobs/west-cancer-center/patient-scheduling-coordinator-full-time-wolf-river?utm_source=github&utm_medium=front-office-jobs-list) | Germantown, TN |  | Dec 31 |
 | William Newton Hospital - Winfield, Kansas | [SCHEDULER](https://carejobs.now/jobs/william-newton-hospital-winfield-kansas/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Winfield, KS |  | Dec 31 |
 | AdvisaCare | [Homecare Scheduling Coordinator](https://carejobs.now/jobs/advisacare/homecare-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Jackson and East Lansing, MI |  | Dec 30 |
-| Ascension | [Surgical Scheduler](https://carejobs.now/jobs/ascension/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Pensacola, FL | $17.69-$25.02/hr | Dec 30 |
 | Baptist Health (Kentucky) | [Scheduling Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | New Albany, IN |  | Dec 30 |
 | Bronson Healthcare | [Oncology Infusion Scheduler - Full Time 80hrs/week: Bronson Cancer Center (Kalamazoo)](https://carejobs.now/jobs/bronson-healthcare/oncology-infusion-scheduler-full-time-80hrs-week-bronson-cancer-center-kalamazoo?utm_source=github&utm_medium=front-office-jobs-list) | Michigan |  | Dec 30 |
 | Broward Health | [Coordinator Surgical Scheduler](https://carejobs.now/jobs/broward-health/coordinator-surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Fort Lauderdale, FL |  | Dec 30 |
@@ -128,6 +128,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | CaroMont Health | [Procedure Scheduler CMG](https://carejobs.now/jobs/caromont-health/procedure-scheduler-cmg?utm_source=github&utm_medium=front-office-jobs-list) | Gastonia, NC |  | Dec 30 |
 | Compassus | [Patient Scheduler](https://carejobs.now/jobs/compassus/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Everett, WA | $22.86-$33.14 per hour | Dec 30 |
 | Concierge Home Care | [Clinical Team Support (Scheduling Coordinator) – Home Health](https://carejobs.now/jobs/concierge-home-care/clinical-team-support-scheduling-coordinator-home-health?utm_source=github&utm_medium=front-office-jobs-list) | Orange Park, FL | $18-$20/hr | Dec 30 |
+| EyeCare Partners | [Surgery Scheduler - Overland Park, KS](https://carejobs.now/jobs/eyecare-partners/surgery-scheduler-overland-park-ks?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS |  | Dec 30 |
 | Freeman Health System | [Referral Specialist/Scheduler - Institute for Pain Management](https://carejobs.now/jobs/freeman-health-system/referral-specialist-scheduler-institute-for-pain-management?utm_source=github&utm_medium=front-office-jobs-list) | Missouri |  | Dec 30 |
 | Guardian Angel Senior Services | [BIL - Scheduling Coordinator - Billerica, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-scheduling-coordinator-billerica-ma?utm_source=github&utm_medium=front-office-jobs-list) | Billerica, MA | $22-$25/hr | Dec 30 |
 | Guardian Angel Senior Services | [PLY Cape - Scheduling Coordinator - Plymouth, MA](https://carejobs.now/jobs/guardian-angel-senior-services/ply-cape-scheduling-coordinator-plymouth-ma?utm_source=github&utm_medium=front-office-jobs-list) | Plymouth, MA |  | Dec 30 |
@@ -139,6 +140,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Memorial Health System (Gulfport) | [Centralized Scheduler I - Pre-Access - Days - FT](https://carejobs.now/jobs/memorial-health-system-gulfport/centralized-scheduler-i-pre-access-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Biloxi, MS |  | Dec 30 |
 | Memorial Health System (Gulfport) | [Centralized Scheduler II - Pre-Access - Days -FT](https://carejobs.now/jobs/memorial-health-system-gulfport/centralized-scheduler-ii-pre-access-days-ft?utm_source=github&utm_medium=front-office-jobs-list) | Biloxi, MS |  | Dec 30 |
 | Memorial Health System (Gulfport) | [Precertification Specialist - Biloxi Central Scheduling - Days - FT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/precertification-specialist-biloxi-central-scheduling-days-ft-biloxi-location?utm_source=github&utm_medium=front-office-jobs-list) | Gulfport, MS |  | Dec 30 |
+| Mohawk Valley Health System | [MD Scheduler - Cardiology - Utica, NY](https://carejobs.now/jobs/mohawk-valley-health-system/md-scheduler-cardiology-utica-ny?utm_source=github&utm_medium=front-office-jobs-list) | Utica, NY |  | Dec 30 |
 | Mount Sinai Health System | [Scheduling Coordinator I-FPA Access Center](https://carejobs.now/jobs/mount-sinai-health-system/scheduling-coordinator-i-fpa-access-center?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 30 |
 | Mount Sinai Health System | [Scheduling Coordinator II-FPA Access Center](https://carejobs.now/jobs/mount-sinai-health-system/scheduling-coordinator-ii-fpa-access-center?utm_source=github&utm_medium=front-office-jobs-list) | New York, NY |  | Dec 30 |
 | New York Community Care | [Home Care Scheduling Coordinator (Spanish), $25.00-$26.00 + Excellent Job Environment!](https://carejobs.now/jobs/new-york-community-care/home-care-scheduling-coordinator-spanish-25-00-26-00-excellent-job-environment?utm_source=github&utm_medium=front-office-jobs-list) | Yonkers, NY |  | Dec 30 |
@@ -183,7 +185,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | LUX Infusion | [AIC Scheduler / Medical Scheduler-Coordinator](https://carejobs.now/jobs/lux-infusion/aic-scheduler-medical-scheduler-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Overland Park, KS | $22 - $27/hour | Dec 29 |
 | Main Line Health | [Reg - Scheduling Specialist - Media, PA](https://carejobs.now/jobs/main-line-health/reg-scheduling-specialist-media-pa?utm_source=github&utm_medium=front-office-jobs-list) | Media, PA |  | Dec 29 |
 | Mary Washington Healthcare | [Order Organizer/Scheduler - PRN](https://carejobs.now/jobs/mary-washington-healthcare/order-organizer-scheduler-prn?utm_source=github&utm_medium=front-office-jobs-list) | Fredericksburg, VA | $25.42 - $35.59/hour | Dec 29 |
-| Mercy | [Scheduling Coordinator - ENT Clinic - Edmond I-35](https://carejobs.now/jobs/mercy/scheduling-coordinator-ent-clinic-edmond-i-35?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 29 |
+| Mercy | [Scheduling Coordinator - ENT Clinic - Edmond I-35](https://carejobs.now/jobs/mercy/scheduling-coordinator-ent-clinic-edmond-i-35?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Mercyhealth | [Scheduler/Transfer Center Tech- Days](https://carejobs.now/jobs/mercyhealth/scheduler-transfer-center-tech-days?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.92 - $25.99/hour | Dec 29 |
 | Mercyhealth | [Scheduler/Transfer Center Tech-Nights](https://carejobs.now/jobs/mercyhealth/scheduler-transfer-center-tech-nights?utm_source=github&utm_medium=front-office-jobs-list) | Rockford, IL | $17.92 - $25.99/hour | Dec 29 |
 | Nebraska Medicine | [Contact Center Scheduling Associate](https://carejobs.now/jobs/nebraska-medicine/contact-center-scheduling-associate?utm_source=github&utm_medium=front-office-jobs-list) | Omaha, NE |  | Dec 29 |
@@ -215,9 +217,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Haralson Nursing & Rehabilitation Center | [Staffing Coordinator/Scheduler](https://carejobs.now/jobs/haralson-nursing-and-rehabilitation-center/staffing-coordinator-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Bremen, GA |  | Dec 28 |
 | Kaiser Permanente | [Diagnostic Imaging Scheduling Coordinator I](https://carejobs.now/jobs/kaiser-permanente/diagnostic-imaging-scheduling-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Riverside, CA | $28.44-$31.38/hr | Dec 28 |
 | Keck Medicine of USC | [Scheduling Coordinator - Beverly Hills Multispecialty Clinic - Full Time 8 Hour Days (Non-Exempt) (Union)](https://carejobs.now/jobs/keck-medicine-of-usc/scheduling-coordinator-beverly-hills-multispecialty-clinic-full-time-8-hour-days-non?utm_source=github&utm_medium=front-office-jobs-list) | Beverly Hills, CA | $22.88 - $38.90/hour | Dec 28 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler II - Ambulatory Scheduling](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-ii-ambulatory-scheduling?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 28 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler IV - Scheduling and Authorization](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-iv-scheduling-and-authorization?utm_source=github&utm_medium=front-office-jobs-list) | Florida |  | Dec 28 |
 | Liberty Healthcare Management | [Scheduler - Parkview Health and Rehabilitation Center](https://carejobs.now/jobs/liberty-healthcare-management/scheduler-parkview-health-and-rehabilitation-center?utm_source=github&utm_medium=front-office-jobs-list) | Chapel Hill, NC |  | Dec 28 |
 | Maxim Healthcare Services | [Scheduling Coordinator](https://carejobs.now/jobs/maxim-healthcare-services/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Needham, MA | $22-$26/hr | Dec 28 |
-| Mercy | [Scheduling Coordinator - Oncology](https://carejobs.now/jobs/mercy/scheduling-coordinator-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma |  | Dec 28 |
+| Mercy | [Scheduling Coordinator - Oncology](https://carejobs.now/jobs/mercy/scheduling-coordinator-oncology?utm_source=github&utm_medium=front-office-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | Moments Hospice | [Hospice Scheduling Coordinator](https://carejobs.now/jobs/moments-hospice/hospice-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Wisconsin | $25-28 per hour | Dec 28 |
 | Mount Sinai Medical Center (Miami Beach) | [Scheduling Coordinator II](https://carejobs.now/jobs/mount-sinai-medical-center-miami/scheduling-coordinator-ii?utm_source=github&utm_medium=front-office-jobs-list) | Coral Gables, FL |  | Dec 28 |
 | New York Community Care | [Home Care Scheduling Coordinator (Spanish), $26.00-$28.00 + Excellent Job Environment!](https://carejobs.now/jobs/new-york-community-care/home-care-scheduling-coordinator-spanish-26-00-28-00-excellent-job-environment?utm_source=github&utm_medium=front-office-jobs-list) | Bronx, NY |  | Dec 28 |
@@ -230,13 +234,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Jefferson Health | [Scheduling Coordinator](https://carejobs.now/jobs/jefferson-health/scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Allentown, PA |  | Dec 27 |
 | Jefferson Health | [Scheduling Coordinator - Physician Practice](https://carejobs.now/jobs/jefferson-health/scheduling-coordinator-physician-practice?utm_source=github&utm_medium=front-office-jobs-list) | Hazleton, Allentown and 2 more, PA |  | Dec 27 |
 | Excel Dental | [Dental Scheduling Coordinator – Central Office](https://carejobs.now/jobs/excel-dental/dental-scheduling-coordinator-central-office?utm_source=github&utm_medium=front-office-jobs-list) | Lawrence, MA | $22-$27/hr | Dec 26 |
-| Adventist Health | [Surgery Scheduling Associate (Outpatient), Full-time, Day shift](https://carejobs.now/jobs/adventist-health/surgery-scheduling-associate-outpatient-full-time-day-shift?utm_source=github&utm_medium=front-office-jobs-list) | Templeton, CA | $25-$36.39/hr | Dec 25 |
 | Albany Med Health System | [Medical Scheduler - HIV](https://carejobs.now/jobs/albany-med-health-system/medical-scheduler-hiv?utm_source=github&utm_medium=front-office-jobs-list) | Albany, NY | $40,495-$60,080/yr | Dec 24 |
 | Bryan Health | [Operating Room Scheduler](https://carejobs.now/jobs/bryan-health/operating-room-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Dec 24 |
 | Bryan Health | [Patient Scheduling & Service Associate (Receptionist)-Capital Foot & Ankle](https://carejobs.now/jobs/bryan-health/patient-scheduling-service-associate-receptionist-capital-foot-ankle?utm_source=github&utm_medium=front-office-jobs-list) | Lincoln, NE |  | Dec 24 |
 | Complete Care at Margate Park | [Scheduler](https://carejobs.now/jobs/complete-care-at-margate-park/scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $28/hr | Dec 24 |
 | Henry Ford Health | [Scheduling Coordinator - Gastroenterology](https://carejobs.now/jobs/henry-ford-health/scheduling-coordinator-gastroenterology?utm_source=github&utm_medium=front-office-jobs-list) | Jackson, MI |  | Dec 24 |
-| Northwestern Medicine | [Patient Procedure Scheduler - Dermatology Mohs Part time Days](https://carejobs.now/jobs/northwestern-medicine/patient-procedure-scheduler-dermatology-mohs-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL |  | Dec 24 |
+| Northwestern Medicine | [Patient Procedure Scheduler - Dermatology Mohs Part time Days](https://carejobs.now/jobs/northwestern-medicine/patient-procedure-scheduler-dermatology-mohs-part-time-days?utm_source=github&utm_medium=front-office-jobs-list) | Chicago, IL | $21.74-$28.26/hr | Dec 24 |
 | Saratoga Hospital | [Surgical Scheduler](https://carejobs.now/jobs/saratoga-hospital/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Saratoga Springs, NY | $17.25-$27.82/hr | Dec 24 |
 | Sutter Health | [Surgery Scheduler III](https://carejobs.now/jobs/sutter-health/surgery-scheduler-iii?utm_source=github&utm_medium=front-office-jobs-list) | San Francisco, CA | $33.52 to $46.92 / hour | Dec 24 |
 | VITAS Healthcare | [Admissions Scheduler - Hospice](https://carejobs.now/jobs/vitas-healthcare/admissions-scheduler-hospice?utm_source=github&utm_medium=front-office-jobs-list) | Clewiston, FL |  | Dec 24 |
@@ -253,7 +256,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Hennepin Healthcare | [Connection Advisor Senior, (Call Center/Healthcare Scheduler), Remote](https://carejobs.now/jobs/hennepin-healthcare/connection-advisor-senior-call-center-healthcare-scheduler-remote?utm_source=github&utm_medium=front-office-jobs-list) | Minneapolis, MN | $22.69-$29.83/hr | Dec 23 |
 | Highbar Physical Therapy | [Patient Scheduler](https://carejobs.now/jobs/highbar-physical-therapy/patient-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Providence, RI | $18/hour | Dec 23 |
 | Holyoke Medical Center | [Surgical Scheduler](https://carejobs.now/jobs/holyoke-medical-center/surgical-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Springfield and Amherst, MA | $20.57-$30.69/hr | Dec 23 |
-| Intermountain Health | [Surgery Scheduler](https://carejobs.now/jobs/intermountain-health/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Wheat Ridge, CO | $19.41 - $28.14/hour | Dec 23 |
+| Lakeland Regional Health | [LRHPG Patient Scheduler II - Hospitalists](https://carejobs.now/jobs/lakeland-regional-health/lrhpg-patient-scheduler-ii-hospitalists?utm_source=github&utm_medium=front-office-jobs-list) | Florida | $17.12 - $19.69/hour | Dec 23 |
 | MUSC Health | [Clinic Scheduler](https://carejobs.now/jobs/musc-health/clinic-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | PPCP Appian and Charleston, SC |  | Dec 23 |
 | Medical Center Hospital | [Registration and Scheduling Coordinator](https://carejobs.now/jobs/medical-center-hospital/registration-and-scheduling-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Odessa, TX |  | Dec 23 |
 | Midwest Vision Partners | [Surgery Scheduler](https://carejobs.now/jobs/midwest-vision-partners/surgery-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Bloomfield Hills, MI |  | Dec 23 |
@@ -265,7 +268,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Pediatric Home Service | [Scheduling Coordinator- Home Care Nursing](https://carejobs.now/jobs/pediatric-home-service/scheduling-coordinator-home-care-nursing?utm_source=github&utm_medium=front-office-jobs-list) | St. Louis, MO |  | Dec 23 |
 | Providence | [Procedural Scheduler](https://carejobs.now/jobs/providence/procedural-scheduler?utm_source=github&utm_medium=front-office-jobs-list) | Everett and Seattle, WA | $22.62-$35.78/hr | Dec 23 |
 | Surgery Partners | [Surgery Scheduler - Cool Springs Surgery Center](https://carejobs.now/jobs/surgery-partners/surgery-scheduler-cool-springs-surgery-center?utm_source=github&utm_medium=front-office-jobs-list) | Franklin, TN |  | Dec 23 |
-| Touchette Regional Hospital | [Scheduler Ins. Verification Rep](https://carejobs.now/jobs/touchette-regional-hospital/scheduler-ins-verification-rep?utm_source=github&utm_medium=front-office-jobs-list) | Cahokia Heights and Sauget, IL | $16.84-$25.25/hr | Dec 23 |
-| Tufts Medicine | [Staff Scheduling Coordinator Per Diem](https://carejobs.now/jobs/tufts-medicine/staff-scheduling-coordinator-per-diem?utm_source=github&utm_medium=front-office-jobs-list) | Melrose, MA | $21.53 - $26.91/hour | Dec 23 |
-| UnitedHealth Group | [Radiology Scheduler Call Center](https://carejobs.now/jobs/unitedhealth-group/radiology-scheduler-call-center?utm_source=github&utm_medium=front-office-jobs-list) | Middletown, NY | $16.00 to $29.00 per hour | Dec 23 |
-| UofL Health | [Medical Scheduler, Surgery, 8a-4:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-scheduler-surgery-8a-4-30p-louisville-ky?utm_source=github&utm_medium=front-office-jobs-list) | Louisville, KY |  | Dec 23 |
+| Touchette Regional Hospital | [Scheduler Ins. Verification Rep](https://carejobs.now/jobs/touchette-regional-hospital/scheduler-ins-verification-rep?utm_source=github&utm_medium=front-office-jobs-list) | Cahokia Heights, IL | $16.84-$25.25/hr | Dec 23 |

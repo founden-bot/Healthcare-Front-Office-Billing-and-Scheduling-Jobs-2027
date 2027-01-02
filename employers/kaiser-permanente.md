@@ -5,19 +5,19 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Kaiser Permanente: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**14 open healthcare front office, scheduling, billing and coding jobs at Kaiser Permanente on this list. Updated Jan 1, 2027.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**14 open healthcare front office, scheduling, billing and coding jobs at Kaiser Permanente on this list. Updated Jan 2, 2027.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Patient Access Services Clerk](https://carejobs.now/jobs/kaiser-permanente/patient-access-services-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wailuku, HI | $27.78-$30.72/hr | Dec 29 |
 | [Scheduling Coordinator (Temporary)](https://carejobs.now/jobs/kaiser-permanente/scheduling-coordinator-temporary?utm_source=github&utm_medium=front-office-jobs-list) | Fontana, CA | $28.83-$31.8/hr | Dec 29 |
 | [Unit Secretary](https://carejobs.now/jobs/kaiser-permanente/unit-secretary?utm_source=github&utm_medium=front-office-jobs-list) | Ontario, CA | $28.22-$31.13/hr | Dec 29 |
 | [Diagnostic Imaging Scheduling Coordinator I](https://carejobs.now/jobs/kaiser-permanente/diagnostic-imaging-scheduling-coordinator-i?utm_source=github&utm_medium=front-office-jobs-list) | Riverside, CA | $28.44-$31.38/hr | Dec 28 |
 | [Administrative Specialist III](https://carejobs.now/jobs/kaiser-permanente/administrative-specialist-iii?utm_source=github&utm_medium=front-office-jobs-list) | Littleton, CO | $70500-$91190/yr | Dec 23 |
+| [Patient Access Services Clerk](https://carejobs.now/jobs/kaiser-permanente/patient-access-services-clerk?utm_source=github&utm_medium=front-office-jobs-list) | Wailuku, HI | $27.78-$30.72/hr | Dec 23 |
 | [Patient Access Coordinator](https://carejobs.now/jobs/kaiser-permanente/patient-access-coordinator?utm_source=github&utm_medium=front-office-jobs-list) | Reno, NV | $21.15-$27.34/hr | Dec 18 |
 | [Surgery Scheduling Representative II SH-OC](https://carejobs.now/jobs/kaiser-permanente/surgery-scheduling-representative-ii-sh-oc?utm_source=github&utm_medium=front-office-jobs-list) | Hyattsville, MD | $33.3-$48.27/hr | Dec 18 |
 | [Patient Registration Associate](https://carejobs.now/jobs/kaiser-permanente/patient-registration-associate?utm_source=github&utm_medium=front-office-jobs-list) | Lakewood, CO | $26.4-$35.95/hr | Dec 17 |

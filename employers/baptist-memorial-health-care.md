@@ -5,15 +5,15 @@ description: "Open healthcare front office, scheduling, billing and coding jobs 
 
 # Baptist Memorial Health Care: healthcare front office, scheduling, billing and coding jobs (2027)
 
-**8 open healthcare front office, scheduling, billing and coding jobs at Baptist Memorial Health Care on this list. Updated Jan 1, 2027.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
+**8 open healthcare front office, scheduling, billing and coding jobs at Baptist Memorial Health Care on this list. Updated Jan 2, 2027.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=front-office-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All healthcare front office, scheduling, billing and coding jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 29 |
+| [Billing Specialist](https://carejobs.now/jobs/baptist-memorial-health-care/billing-specialist?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Dec 19 |
 | [Coder 3](https://carejobs.now/jobs/baptist-memorial-health-care/coder-3?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Nov 30 |
 | [Certified Medical Assistant-/Scheduler II-Rheumatology Clinic](https://carejobs.now/jobs/baptist-memorial-health-care/certified-medical-assistant-scheduler-ii-rheumatology-clinic?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Nov 11 |
 | [Assistant-Administrative](https://carejobs.now/jobs/baptist-memorial-health-care/assistant-administrative?utm_source=github&utm_medium=front-office-jobs-list) | Memphis, TN |  | Nov 10 |
